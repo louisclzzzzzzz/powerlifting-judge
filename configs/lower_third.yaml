@@ -1,0 +1,45 @@
+# Géométrie du bandeau d'athlète (lower third) de la retransmission IPF Chemnitz 2025.
+# Il s'affiche à l'appel de l'athlète (chrono de 60 s), avant chaque essai :
+#
+#   -69kg        RANK 6 to 5                                   00:51
+#   [GER][drapeau]  Melanie
+#                   Wirtz
+#   [172.5 vert] [180.0 blanc] [vide]                     [172.5 jaune]
+#   VisitMalta ........................................ CHEMNITZ 2025   <- bande d'ancrage
+#
+# Les cases d'essai : vert = essai valide, rouge = essai refusé, texte blanc sans case =
+# essai en cours (sa colonne donne le numéro d'essai), vide = pas encore tenté.
+# La case jaune = meilleur essai actuel.
+#
+# Aucune image n'est versionnée : le gabarit d'ancrage est recoupé dans la vidéo à
+# `anchor.ref_time` à chaque exécution.
+
+video_id: CNDv4MzYW7c
+anchor:
+  ref_time: 989.0              # frame de référence où le bandeau est entièrement affiché
+  rect_xyxy: [110, 668, 760, 690]   # bande « VisitMalta … CHEMNITZ 2025 » (coordonnées image)
+  search_xyxy: [0, 540, 820, 720]   # zone où chercher la bande
+  match_min: 0.55              # corrélation normalisée minimale (fond < 0.4, bandeau 0.6-1.0)
+
+# Champs, en pixels relatifs au coin haut-gauche de la bande d'ancrage : [x0, y0, x1, y1]
+fields:
+  rank:    [210, -106, 420, -83]
+  country: [15, -67, 65, -40]
+  name:    [125, -71, 650, -35]
+  slot1:   [127, -28, 192, -2]
+  slot2:   [227, -28, 292, -2]
+  slot3:   [327, -28, 392, -2]
+  best:    [555, -28, 620, -2]
+
+slot_colors:                    # teinte OpenCV (0-180) de la case, pixels saturés seulement
+  good:    [40, 85]            # vert
+  no_lift: [[0, 10], [165, 180]]  # rouge
+  best:    [15, 35]            # jaune
+  min_sat: 80
+  min_val: 90                 # ignore les pixels sombres (saturation non fiable)
+  min_colored_frac: 0.35       # part de pixels saturés pour dire « case colorée »
+  min_text_frac: 0.03          # part de pixels blancs pour dire « texte présent »
+
+scan:
+  fps: 2
+  frames_per_banner: 6         # frames OCRisées par bandeau (vote)

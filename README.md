@@ -23,7 +23,7 @@ Règle : aucun label n'est deviné. En cas de doute, la valeur est `unknown` ave
 
 ## Installation
 
-Prérequis système : Python ≥ 3.11, `ffmpeg` (tesseract optionnel).
+Prérequis système : Python ≥ 3.11, `ffmpeg`, `tesseract` (OCR du bandeau, étape 6).
 
 ```bash
 uv venv .venv && source .venv/bin/activate
@@ -40,7 +40,8 @@ uv pip install -r requirements.txt
 | 3. Résultats OPL | `src/opl_results.py` | `data/annotations/opl_squats.csv` |
 | 4. Détection des verdicts | `src/detect_verdicts.py` | `data/annotations/verdicts_detected.csv` |
 | 5. Mapping cartons | (manuel) | `configs/card_mapping.yaml` |
-| 6. Alignement vidéo ↔ OPL | `src/align.py` | `data/annotations/aligned.csv` |
+| 6a. Lecture du bandeau (OCR) | `src/read_banners.py` | `data/annotations/banners_ocr.csv` |
+| 6b. Alignement vidéo ↔ OPL | `src/align.py` | `data/annotations/aligned.csv` |
 | 7. Découpage des clips | `src/make_clips.py` | `data/clips/*.mp4` |
 | 8–9. Annotations + revue | `src/review.py` | `data/annotations/squats_v0.csv` |
 
@@ -160,6 +161,74 @@ Limites :
   trancher, et tout sous-motif doit venir d'une revue vidéo.
 - **Règle des 2 lumières sur 3 :** elle n'est pas écrite explicitement dans le texte FR.
   C'est une convention, vérifiée contre OPL à l'étape 6.
+
+### 6. Alignement vidéo ↔ OPL
+
+```bash
+python -m src.read_banners      # 6a : OCR du bandeau avant chaque verdict (~2 min)
+python -m src.align             # 6b : alignement + taux d'accord
+```
+
+**Pourquoi l'OCR :** l'alignement par la seule séquence good / no lift ne suffit pas. Une
+recherche exhaustive sur tous les groupes possibles de 17 athlètes en une seule série de rounds
+ne trouve aucune solution, même à 4 erreurs près. La raison : la vidéo contient **2 vagues**
+(8 puis 9 athlètes) qui font chacune leurs 3 rounds. Avec cette inconnue, le signal binaire
+good / no lift ne permet pas d'identifier les athlètes. Le repli OCR est donc nécessaire.
+
+**6a. Bandeau d'athlète** (`configs/lower_third.yaml`) : il s'affiche à l'appel de l'athlète,
+jamais pendant l'essai.
+- Il est localisé par corrélation avec la bande « VisitMalta … CHEMNITZ 2025 ». Le gabarit
+  est recoupé dans la vidéo, aucune image n'est versionnée.
+- Pour le verdict n° i, on prend la dernière apparition du bandeau entre les verdicts i-1 et
+  i, et on OCRise 6 frames avec un vote.
+- Champs lus : pays, nom, et les 3 cases d'essai. Une case verte = valide, rouge = refusé,
+  texte blanc sans case = **essai en cours** (sa colonne donne le numéro d'essai), vide = pas
+  encore tenté.
+- Résultat : 51 bandeaux sur 51, et numéro d'essai + charge lus pour les 51. Les vignettes
+  sont dans `data/frames/banners/`.
+
+**6b. Alignement** (`src/align.py`) :
+1. **Score d'indices** entre chaque verdict et chaque essai OPL : nom (similarité tolérante à
+   l'OCR), pays (code CIO), numéro d'essai et charge. Le résultat good / no lift n'entre
+   **pas** dans ce score, pour que le taux d'accord reste une mesure indépendante.
+2. **Groupe et vagues :** les athlètes identifiées avec certitude (nom + pays) forment le
+   groupe. Une nouvelle vague commence quand un 1er essai suit un 2e ou un 3e essai.
+3. **Séquence attendue (règle des rounds) :** dans chaque vague, tous les 1ers essais par
+   charge croissante, puis les 2es, puis les 3es.
+   - En cas d'égalité de charge, l'ordre dépend du tirage au sort, inconnu : on prend
+     l'ordre observé.
+   - Si une athlète de l'égalité n'a pas de bandeau lu, toutes les permutations sont
+     essayées et on garde la meilleure. Une note le signale.
+4. **Alignement de Needleman-Wunsch** tolérant aux trous : verdict manqué, essai absent de la
+   vidéo, fausse détection.
+   - Un verdict sans bandeau est apparié par sa position.
+   - Il ne peut pas prendre un essai déjà vu sur un autre bandeau.
+5. **Confiance :** 0,4 × nom + 0,2 × pays + 0,2 × n° d'essai + 0,2 × charge, ou 0,3 si
+   l'appariement repose sur la position seule.
+   - Les cas ambigus (confiance < 0,8 ou 2e candidat à moins de 0,15) reçoivent une colonne
+     `candidates`.
+   - Testé en retirant un verdict et 3 bandeaux : un trou propre, des candidats proposés, pas
+     d'erreur d'appariement.
+
+Sorties :
+- `aligned.csv` : `athlete`, `attempt`, `load_kg`, `opl_result`, `banner_result` (résultat
+  affiché plus tard sur le bandeau), `detected_decision`, `agree`, `lights`, `cards`, valeurs
+  OCR, `confidence`, `candidates`, `notes`.
+- `aligned.summary.json` : taux d'accord, tableau croisé, vagues, trous et désaccords.
+
+**Résultats sur CNDv4MzYW7c :**
+- 51/51 verdicts alignés, confiance minimale 0,96.
+- Les 8 athlètes absentes de la vidéo forment vraisemblablement le groupe A, dont Berton, l'athlète qui n'a
+  qu'un squat dans OPL.
+- **Accord lumières (majorité) ↔ OPL : 47/51 = 92,2 %.** Les 4 désaccords vont tous dans le
+  même sens : lumières **2 blanches / 1 rouge** (good), mais essai **refusé** dans OPL.
+  - Pour 2 d'entre eux, le bandeau suivant confirme le refus (case rouge).
+  - L'art. 8.1 §9 permet au jury d'**inverser une décision non unanime** après visionnage du
+    replay. C'est l'explication la plus probable, mais elle n'est pas affichée à l'écran.
+  - Ces essais auront `result = no_lift` (décision officielle) et `reason = unknown`, avec
+    une note : le motif de l'inversion n'est pas connu.
+- **Cases vertes / rouges du bandeau ↔ OPL : 34/34.** Le résultat officiel affiché par la
+  retransmission concorde toujours avec OPL.
 
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 

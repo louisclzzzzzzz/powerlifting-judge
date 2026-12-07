@@ -8,4 +8,4 @@ requests>=2.32
 
 # Système (hors pip, à installer via le gestionnaire de paquets) :
 #   ffmpeg   — découpe/ré-encodage des clips (brew install ffmpeg)
-#   tesseract — optionnel, uniquement si l'OCR devient nécessaire
+#   tesseract — OCR du bandeau d'athlète (étape 6, src/read_banners.py), appelé en ligne de commande
