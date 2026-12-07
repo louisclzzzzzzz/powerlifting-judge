@@ -1,0 +1,32 @@
+# Paramètres du découpage des clips (étape 7, src/make_clips.py).
+#
+# Un clip couvre l'essai jusqu'à juste avant le verdict :
+#   t_end   = t_verdict - gap_before_lights_s      (le panneau des lumières n'est jamais visible)
+#   t_start = t_verdict - pre_s, repoussé si besoin après :
+#     - la disparition du panneau du verdict précédent (+ margin_s) ;
+#     - le dernier volet « IPF » (transition de replay) dans la fenêtre (+ margin_s). Ce volet
+#       encadre le replay de l'essai PRÉCÉDENT : sans cette règle, le clip pourrait commencer
+#       sur le mouvement d'une autre athlète.
+
+pre_s: 25.0
+gap_before_lights_s: 1.0
+margin_s: 0.5
+min_duration_s: 10.0           # en dessous : clip produit quand même, avec une note
+
+# Détection du volet de transition (logo IPF sur fond bleu marine, ~1 s)
+wipe:
+  fps: 5
+  size: [64, 36]               # image réduite pour l'analyse
+  hue: [110, 130]              # bleu marine (OpenCV 0-180)
+  min_sat: 120
+  val: [40, 140]
+  min_frac: 0.4                # part de pixels bleu marine pour dire « volet »
+
+encode:
+  vcodec: libx264
+  crf: 18
+  preset: medium
+  pix_fmt: yuv420p
+  # Pas de son par défaut : la réaction du public ou du commentateur juste avant les lumières
+  # peut trahir le verdict (fuite de label).
+  audio: false

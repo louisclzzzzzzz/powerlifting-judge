@@ -230,6 +230,52 @@ Sorties :
 - **Cases vertes / rouges du bandeau ↔ OPL : 34/34.** Le résultat officiel affiché par la
   retransmission concorde toujours avec OPL.
 
+### 7. Découpage des clips
+
+```bash
+python -m src.make_clips                  # 51 clips, ~3 min (ré-encodage + vérifications)
+python -m src.make_clips --pre 20 --gap 1 # autres bornes que configs/clips.yaml
+python -m src.make_clips --only 29        # un seul clip
+```
+
+**Bornes** (`configs/clips.yaml`) :
+- **Fin :** `t_end = t_verdict − 1 s`. Le panneau des lumières n'apparaît jamais dans le clip.
+- **Début :** `t_start = t_verdict − 25 s`, repoussé si besoin après le panneau du verdict
+  précédent et après le dernier volet « IPF » de la fenêtre.
+- **Pourquoi le volet :** après chaque verdict, la retransmission diffuse le replay de
+  l'essai, encadré par deux volets « IPF » (logo sur fond bleu marine, environ 1 s, détectés
+  par la part de pixels bleu marine). Sans cette règle, 2 clips (n° 28 et 39) auraient
+  commencé dans le volet de sortie du replay de l'athlète précédente. Ils démarrent 0,8 s et
+  1 s plus tard.
+
+**Découpe exacte à la frame :** les bornes sont calées sur la grille des frames (30 fps, start
+time 0). ffmpeg vise le milieu entre deux frames (`-ss (k − ½)/fps`) et prend un nombre de
+frames explicite (`-frames:v n`). L'encodage est libx264 CRF 18, sans son.
+
+**Pourquoi sans son :** la réaction du public ou du commentateur juste avant les lumières
+peut trahir le verdict. Le son est réactivable avec `encode.audio: true`.
+
+**Vérifications automatiques** (colonnes de `clips.csv`) :
+- Le nombre de frames est exactement celui attendu.
+- La première et la dernière frame sont identiques aux frames source n° `frame_start` et
+  `frame_start + n − 1`, lues par OpenCV comme référence indépendante de ffmpeg.
+  - Écart toléré quand la source contient deux images identiques consécutives.
+- Aucun panneau de verdict (`panel_frames = 0`) ni volet de replay (`wipes_in_clip = 0`) dans
+  le clip.
+
+Sorties :
+- `data/clips/<video_id>_sq_<det_id>.mp4` (ignoré par git).
+- `data/annotations/clips.csv` : `clip_id`, `t_start`, `t_end`, `t_verdict`, `frame_start`,
+  `start_rule`, contrôles et notes.
+- `clips.provenance.json` : configuration, modèle de commande ffmpeg, version d'ffmpeg.
+- Planches de contrôle dans `data/frames/clips/` : 6 frames par clip.
+
+**Résultat sur CNDv4MzYW7c :** 51 clips de 23 à 24 s (20,4 min, 361 Mo), tous vérifiés.
+Contenu typique : l'arrivée à la barre, parfois précédée de la fiche de l'athlète, puis le
+dégagement, la descente, la remontée et le replacement. Le cadrage change en cours d'essai
+(face rapproché, plan large, vue du dessus, côté), ce qui servira pour `camera_view` et
+`hip_knee_visible` à l'étape 8.
+
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
 ## Arborescence
