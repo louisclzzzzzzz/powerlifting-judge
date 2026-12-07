@@ -1,1 +1,95 @@
-# Mapping carton -> motif (squat) — rempli à l'étape 5, a_verifier: true.
+# Correspondance carton de motif -> faute, d'après le règlement technique IPF 2025 (FR).
+#
+# Source : « REGLEMENT IPF 2025 (IPF_Technical_Rules_Book_2025) », édition du 16 mars 2025 – Rev2
+#   URL    : https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/french/FR-Reglt_IPF_2025_18_03_2025_Mar_16_v2.pdf
+#   SHA-256: 9499eeb559b0d53a8313055c70f92824a7b497d5d6f44ac5f801c9f822acac28
+#
+# Articles utilisés :
+#   - Art. 2.9 « Cartons (ou raquettes) d'essais » (p. 8-9) : après l'allumage des lampes, chaque
+#     arbitre qui refuse un essai indique « la raison (ou les raisons) » par un carton ou un système
+#     lumineux. Échec n° 1 = carton rouge, n° 2 = bleu, n° 3 = jaune. Un tableau répartit les fautes
+#     de chaque épreuve entre les trois couleurs.
+#   - Art. 4.1 « Flexion de jambes », liste « Fautes à sanctionner » n° 1 à 9 (p. 18-19).
+#   - Art. 2.8 « Système lumineux de contrôle » (p. 8) : une lampe par arbitre, blanche = accordé,
+#     rouge = refusé, allumées toutes ensemble. Cela justifie la détection par front montant.
+#   - Art. 7.4 (p. 35) : décision par lampes, puis carton précisant la faute.
+#
+# Les motifs ci-dessous sont des reformulations courtes. Les numéros `art_4_1_fautes`
+# renvoient à la liste de l'art. 4.1. Les entrées `squat` ont été vérifiées à la main contre le
+# règlement (2026-12-07). Les `hypotheses_affichage` restent `a_verifier: true` : elles ne sont
+# pas démontrables avec cette seule vidéo.
+#
+# Lien avec l'incrustation vidéo (configs/overlay_roi.yaml, `card_slots_dx`) : le point affiché
+# sous une lumière rouge prend la couleur du carton, à un emplacement fixe propre à chaque couleur
+# (rouge à gauche, bleu au centre, jaune à droite). Cette convention d'affichage est observée,
+# pas documentée par l'IPF : voir `hypotheses_affichage`.
+
+source:
+  document: "Règlement technique IPF 2025 (FR), édition du 16 mars 2025 – Rev2"
+  url: "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/french/FR-Reglt_IPF_2025_18_03_2025_Mar_16_v2.pdf"
+  sha256: "9499eeb559b0d53a8313055c70f92824a7b497d5d6f44ac5f801c9f822acac28"
+  retrieved: "2026-12-07"
+
+squat:
+  red:
+    code: R
+    numero_echec: 1
+    motif_court: profondeur_insuffisante
+    motif: >-
+      Ne pas fléchir les genoux et descendre jusqu'à ce que le haut des cuisses, au pli de la
+      hanche, passe sous le sommet des genoux.
+    art_4_1_fautes: [5]
+    articles: ["2.9 (tableau, p. 9)", "4.1 faute 5 (p. 19)"]
+    a_verifier: false
+    valide_par: "revue manuelle du règlement (art. 2.9 p. 8-9, art. 4.1 p. 18-19), 2026-12-07"
+
+  blue:
+    code: B
+    numero_echec: 2
+    motif_court: verrouillage_ou_remontee
+    motif: >-
+      Ne pas être droit, genoux verrouillés, au début ou à la fin du mouvement ; double rebond
+      ou plusieurs tentatives de remontée en position basse ; tout mouvement de la barre vers le
+      bas pendant la montée.
+    art_4_1_fautes: [2, 3]
+    articles: ["2.9 (tableau, p. 9)", "4.1 fautes 2 et 3 (p. 19)"]
+    a_verifier: false
+    valide_par: "revue manuelle du règlement (art. 2.9 p. 8-9, art. 4.1 p. 18-19), 2026-12-07"
+
+  yellow:
+    code: Y
+    numero_echec: 3
+    motif_court: autre_faute_ou_essai_non_termine
+    motif: >-
+      Pas en avant, en arrière ou latéral (le décollement des orteils ou des talons est
+      autorisé) ; non-respect des signaux du chef de plateau au début ou à la fin ; contact de
+      la barre ou de l'athlète avec les suiveurs-chargeurs pour faciliter le mouvement ; appui
+      des coudes ou des bras sur les cuisses ; barre lâchée ou jetée après la fin du mouvement ;
+      non-respect des règles de l'épreuve ; essai non terminé.
+    art_4_1_fautes: [1, 4, 6, 7, 8, 9]
+    hors_liste_4_1: ["essai non terminé (présent seulement dans le tableau de l'art. 2.9)"]
+    articles: ["2.9 (tableau, p. 9)", "4.1 fautes 1, 4, 6, 7, 8, 9 (p. 19)"]
+    a_verifier: false
+    valide_par: "revue manuelle du règlement (art. 2.9 p. 8-9, art. 4.1 p. 18-19), 2026-12-07"
+    attention: >-
+      Le jaune est un fourre-tout. Il couvre des fautes techniques (pas, signaux, aide) ET
+      l'essai non terminé (athlète qui ne remonte pas). La couleur seule ne permet pas de
+      distinguer ces cas : un sous-motif éventuel doit venir de la revue vidéo, jamais d'une
+      supposition.
+
+# Règles de dérivation du champ `reason` (squats_v0.csv, étape 8)
+regles_reason:
+  - "La décision suit la majorité des lumières : au moins 2 rouges = no_lift. ATTENTION : cette règle de majorité n'est pas écrite explicitement dans le texte FR (art. 2.8 et 7.4 ne définissent que blanc = accordé et rouge = refusé). C'est la convention appliquée, à confirmer par l'accord avec OPL (étape 6)."
+  - "reason = ensemble des motifs des cartons des arbitres qui refusent, par ex. 'profondeur_insuffisante'."
+  - "Un carton d'un arbitre minoritaire (ex. WRW avec -R-) est gardé dans `cards`, mais l'essai reste good : reason = 'none' et le carton minoritaire va dans `notes`."
+  - "Un arbitre peut indiquer plusieurs raisons (art. 2.9 : « la raison (ou les raisons) ») : plusieurs points sous une même lumière = plusieurs motifs."
+  - "Carton '?' (indéterminé) ou absent sous une lumière rouge => reason = unknown + note."
+  - "Si les arbitres qui refusent ne donnent pas tous la même couleur, tous les motifs sont listés, sans hiérarchie."
+
+hypotheses_affichage:
+  - texte: "La couleur du point affiché sous une lumière rouge est celle du carton de motif (rouge/bleu/jaune)."
+    statut: observe_non_documente
+    a_verifier: true
+  - texte: "Chaque couleur a un emplacement fixe sous le disque (rouge -10 px, bleu +1 px, jaune +12 px), ce qui permet d'afficher plusieurs motifs par arbitre."
+    statut: observe_sur_CNDv4MzYW7c
+    a_verifier: true

@@ -139,6 +139,28 @@ Sorties :
 verdict). Ensuite vient l'écran « UP NEXT — BENCH PRESS » (~1:01:56) puis le développé
 couché (~1:11:30).
 
+### 5. Mapping cartons → motifs
+
+`configs/card_mapping.yaml`, rempli à la main d'après le règlement technique IPF 2025 (FR,
+édition du 16 mars 2025 – Rev2, SHA-256 dans le fichier) :
+
+| Carton | Motif court (squat) | Art. 4.1, fautes n° |
+|---|---|---|
+| rouge (échec n° 1) | `profondeur_insuffisante` | 5 |
+| bleu (échec n° 2) | `verrouillage_ou_remontee` (genoux non verrouillés, double rebond, barre qui redescend) | 2, 3 |
+| jaune (échec n° 3) | `autre_faute_ou_essai_non_termine` (pas, signaux, aide des suiveurs, coudes sur les cuisses, barre lâchée, non-conformité, **essai non terminé**) | 1, 4, 6, 7, 8, 9 + tableau 2.9 |
+
+Articles utilisés : 2.8 (lampes), 2.9 (cartons et tableau des fautes), 4.1 (fautes au squat),
+7.4 (lampes puis carton). Mapping vérifié à la main contre le règlement (2026-12-07).
+Les hypothèses d'affichage (couleur du point = carton, emplacement fixe par couleur) restent
+`a_verifier: true`, car cette seule vidéo ne permet pas de les démontrer.
+
+Limites :
+- **Jaune :** il mélange fautes techniques et essai non terminé. La couleur ne suffit pas à
+  trancher, et tout sous-motif doit venir d'une revue vidéo.
+- **Règle des 2 lumières sur 3 :** elle n'est pas écrite explicitement dans le texte FR.
+  C'est une convention, vérifiée contre OPL à l'étape 6.
+
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
 ## Arborescence
