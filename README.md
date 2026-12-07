@@ -59,6 +59,38 @@ résolution sont mesurés par `ffprobe` sur le fichier téléchargé (pas décla
 YouTube), avec titre, chaîne, date de mise en ligne, format yt-dlp et version de l'outil.
 Un fichier par vidéo, nommé par l'identifiant YouTube, pour passer à plusieurs vidéos.
 
+### 3. Résultats OpenPowerlifting
+
+```bash
+python -m src.opl_results                                   # défaut : ipf/2503, F, 69 kg, Open, Raw
+python -m src.opl_results --meet ipf/2503 --sex F --weight-class 69 --division Open
+python -m src.opl_results --source bulk                     # forcer le repli sur le CSV bulk
+```
+
+Produit `data/annotations/opl_squats.csv`, avec une ligne par essai de squat :
+
+| Colonne | Sens |
+|---|---|
+| `athlete`, `country`, `bodyweight_kg`, `place`… | identité et contexte (OPL) |
+| `attempt` | 1, 2 ou 3 |
+| `load_kg` | charge en valeur absolue |
+| `result` | `good` (charge positive), `no_lift` (charge négative), `missing` (champ vide) |
+| `opl_value` | valeur brute OPL, pour la traçabilité |
+| `notes` | explication de tout `missing` ou de toute incohérence |
+
+Il produit aussi `opl_squats.provenance.json` : commit opl-data épinglé, URL et SHA-256
+des fichiers, filtres appliqués, date de récupération.
+
+- **Source principale :** `entries.csv` du dépôt opl-data, lu au commit qui l'a modifié
+  en dernier (et non `main`). Le résultat est donc reproductible même si OPL corrige le
+  fichier plus tard.
+- **Repli :** CSV bulk OPL (~170 Mo), filtré sur fédération + date + nom de compétition.
+  Les deux sources ont été comparées sur ipf/2503 : 75/75 essais identiques.
+- **Contrôles automatiques :** le max des essais valides doit être égal à `Best3SquatKg`,
+  et les charges ne doivent pas diminuer d'un essai à l'autre (règle IPF).
+- **Limite :** OPL ne contient ni le groupe (A/B), ni l'ordre de passage, ni le motif des
+  refus.
+
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
 ## Arborescence
