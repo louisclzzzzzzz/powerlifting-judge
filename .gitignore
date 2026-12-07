@@ -1,0 +1,34 @@
+# --- Données lourdes : jamais commitées (vidéos, frames, clips) ---
+data/raw/*
+data/frames/*
+data/clips/*
+!data/raw/.gitkeep
+!data/frames/.gitkeep
+!data/clips/.gitkeep
+# data/annotations/ reste versionné (URL + timecodes uniquement)
+
+# Sécurité supplémentaire : aucun média où que ce soit
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.part
+*.ytdl
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+
+# Python / env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / éditeurs
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+# Runtime
+yt-dlp>=2025.1.1
+opencv-python>=4.10
+pandas>=2.2
+numpy>=1.26
+pyyaml>=6.0
+requests>=2.32
+
+# Système (hors pip, à installer via le gestionnaire de paquets) :
+#   ffmpeg   — découpe/ré-encodage des clips (brew install ffmpeg)
+#   tesseract — optionnel, uniquement si l'OCR devient nécessaire
