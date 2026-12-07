@@ -32,3 +32,10 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
+
+# Config locale du Browser pane (Claude Code)
+.claude/
+.venv-mlx/
+
+# Graphe de connaissances généré localement (graphify)
+graphify-out/

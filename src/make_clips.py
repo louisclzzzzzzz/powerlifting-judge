@@ -13,8 +13,15 @@ Contrôles (--verify, actif par défaut) :
   - première et dernière frame du clip == frames source à t_start et t_end (écart en frames) ;
   - aucun panneau de verdict et aucun volet de replay dans le clip.
 
+Deux versions :
+  - « context » (défaut) : ~24 s avant les lumières, découpe automatique (étape 7) ;
+  - « movement » : réduite au mouvement, de t_move_start à t_move_end (marqués à la revue,
+    étape 9, dans squats_v0.csv), avec une petite marge, sans jamais dépasser le clip context.
+    Sortie : data/clips/movement/ et data/annotations/clips_movement.csv.
+
 Usage :
     python -m src.make_clips                 # tous les clips
+    python -m src.make_clips --segment movement   # clips réduits au mouvement (après la revue)
     python -m src.make_clips --only 1 29     # quelques det_id
     python -m src.make_clips --pre 20        # surcharge de configs/clips.yaml
 """
@@ -24,6 +31,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -175,6 +183,46 @@ def contact_row(clip: Path, label: str, n: int = 6, tw: int = 200) -> np.ndarray
 
 # --------------------------------------------------------------------------- main
 
+def main_movement(args, cfg: dict) -> int:
+    """Clips réduits au mouvement, à partir des moments clés marqués à la revue."""
+    mv, enc = cfg["movement"], cfg["encode"]
+    rows = pd.read_csv(args.squats, dtype=str, keep_default_na=False)
+    num = lambda v: float(v) if re.fullmatch(r"-?\d+(\.\d+)?", v or "") else None  # noqa: E731
+    ready = rows[[num(a) is not None and num(b) is not None for a, b in zip(rows.t_move_start, rows.t_move_end)]]
+    if args.only:
+        ready = ready[ready.clip_id.str[-3:].astype(int).isin(args.only)]
+    skipped = len(rows) - len(ready)
+    meta = probe(args.video)
+    fps = meta["fps"]
+    src = cv2.VideoCapture(str(args.video))
+    ocfg = yaml.safe_load(OVERLAY_CFG.read_text())
+    clf = Classifier(ocfg)
+    out_dir = CLIPS_DIR / "movement"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_rows = []
+    for r in ready.itertuples():
+        a = max(float(r.t_start), float(r.t_move_start) - mv["pad_before_s"])
+        b = min(float(r.t_end), float(r.t_move_end) + mv["pad_after_s"])
+        k0, k1 = math.ceil(a * fps - 1e-6), math.ceil(b * fps - 1e-6)
+        out = out_dir / f"{r.clip_id}.mp4"
+        cut(args.video, out, k0, k1 - k0, fps, enc)
+        res, notes = verify(out, src, k0, k1 - k0, clf, ocfg, cfg["wipe"])
+        tb = num(r.t_bottom)
+        out_rows.append({"clip_id": r.clip_id, "source_url": r.source_url, "t_start": round(k0 / fps, 4),
+                         "t_end": round(k1 / fps, 4), "t_move_start": r.t_move_start, "t_bottom": r.t_bottom,
+                         "t_move_end": r.t_move_end,
+                         "bottom_offset_s": round(tb - k0 / fps, 4) if tb is not None else "",
+                         "file": str(out.relative_to(ROOT)), **res, "notes": " ; ".join(notes)})
+        print(f"{r.clip_id}  {fmt_t(k0 / fps)} → {fmt_t(k1 / fps)}  ({(k1 - k0) / fps:4.1f} s)"
+              + (f"  [{' ; '.join(notes)}]" if notes else ""))
+    if out_rows and not args.only:
+        pd.DataFrame(out_rows).to_csv(ANN / "clips_movement.csv", index=False)
+        print(f"→ data/annotations/clips_movement.csv ({len(out_rows)} clips)")
+    if skipped:
+        print(f"{skipped} clip(s) sans t_move_start / t_move_end numériques : ignorés (non revus ou « inconnu »)")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--video", type=Path, default=DEFAULT_VIDEO)
@@ -186,9 +234,14 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--gap", type=float, help="écart avant les lumières (s), surcharge la config")
     p.add_argument("--only", type=int, nargs="*", help="det_id à traiter")
     p.add_argument("--no-verify", action="store_true")
+    p.add_argument("--segment", choices=["context", "movement"], default="context")
+    p.add_argument("--squats", type=Path, default=ANN / "squats_v0.csv",
+                   help="source des moments clés pour --segment movement")
     args = p.parse_args(argv)
 
     cfg = yaml.safe_load(args.config.read_text())
+    if args.segment == "movement":
+        return main_movement(args, cfg)
     pre = args.pre if args.pre is not None else cfg["pre_s"]
     gap = args.gap if args.gap is not None else cfg["gap_before_lights_s"]
     margin, wcfg, enc = cfg["margin_s"], cfg["wipe"], cfg["encode"]

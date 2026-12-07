@@ -5,7 +5,8 @@ Dataset de vidéos de squats de compétition de force athlétique (IPF), annoté
 de fondation vidéo et un VLM capables de juger un mouvement et d'expliquer le verdict.
 
 > Statut : v0, prototype sur une seule vidéo (Mondial IPF Classic 2025, Chemnitz,
-> femmes −69 kg, groupe B). Objectif : 20 à 30 squats validés à la main.
+> femmes −69 kg, groupe B). **30 squats validés à la main, dont 50 % refusés.**
+> Chiffres, cas d'échec et pistes pour plusieurs vidéos : [REPORT.md](REPORT.md).
 
 ## Principe
 
@@ -271,6 +272,19 @@ Sorties :
 - `clips.provenance.json` : configuration, modèle de commande ffmpeg, version d'ffmpeg.
 - Planches de contrôle dans `data/frames/clips/` : 6 frames par clip.
 
+**Version réduite au mouvement** (après la revue) :
+
+```bash
+python -m src.make_clips --segment movement
+```
+
+- Elle découpe de `t_move_start − 0,5 s` à `t_move_end + 0,5 s` (marges dans `movement` de
+  `configs/clips.yaml`), sans jamais dépasser le clip context.
+- Mêmes vérifications que le clip context.
+- Sorties : `data/clips/movement/` et `data/annotations/clips_movement.csv`. Ce manifeste
+  contient `bottom_offset_s`, la position de l'image la plus basse dans le clip.
+- Les clips sans moments clés numériques (non revus ou `inconnu`) sont ignorés.
+
 **Résultat sur CNDv4MzYW7c :** 51 clips de 23 à 24 s (20,4 min, 361 Mo), tous vérifiés.
 Contenu typique : l'arrivée à la barre, parfois précédée de la fiche de l'athlète, puis le
 dégagement, la descente, la remontée et le replacement. Le cadrage change en cours d'essai
@@ -288,6 +302,7 @@ Une ligne par clip. Colonnes :
 | Colonne | Contenu |
 |---|---|
 | `clip_id`, `source_url`, `t_start`, `t_end`, `t_verdict` | clip (s, temps absolu dans la vidéo source) |
+| `t_move_start`, `t_bottom`, `t_move_end` | moments clés marqués à la revue (s, vidéo source), ou `unknown` |
 | `athlete`, `attempt`, `load_kg`, `lift` | essai OPL aligné (étape 6) |
 | `result` | décision **officielle** : OPL, recoupée avec le bandeau (`good` / `no_lift`) |
 | `lights`, `cards` | lecture de l'incrustation (étape 4) : `W`/`R` et `-`/`R`/`B`/`Y` par arbitre |
@@ -312,15 +327,75 @@ Règles pour `reason` (`configs/card_mapping.yaml`, `regles_reason`) :
   - `autre_faute_ou_essai_non_termine` × 10 (tous des RRR/YYY) ;
   - `unknown` × 4 (les décisions inversées) ;
   - `profondeur_insuffisante` × 1.
-- Parmi les `good`, 11 ont un carton rouge minoritaire : ce sont des cas limites.
+- Parmi les `good`, 7 ont un carton rouge minoritaire : ce sont des cas limites. Les 4 autres cartons
+  minoritaires appartiennent aux décisions inversées.
 
-Les autres commandes seront documentées au fur et à mesure de l'implémentation.
+### 9. Revue manuelle
+
+```bash
+python -m src.review select      # marque 30 clips à revoir (colonne review_status)
+python -m src.review serve       # http://127.0.0.1:8765
+```
+
+**Sélection** (`select --target 30`) :
+- Elle prend tous les refusés (15), les valides avec un carton rouge minoritaire (7), et des
+  valides sans carton comme témoins (8), en privilégiant les athlètes les moins représentées.
+- Résultat : **30 clips, dont 50 % refusés**.
+- Les 21 autres clips sont `not_selected`. Un clip déjà `validated` n'est jamais modifié.
+
+**Outil** : une page HTML locale et un serveur Python de la bibliothèque standard, sans
+dépendance de plus. Il n'écoute que sur 127.0.0.1.
+- **Lecteur du clip :** ralenti 0,25× / 0,5×, image par image, ±1 s, et temps affiché par
+  rapport aux lumières.
+- **Mode « Source (bornes) » :** lit la vidéo d'origine autour du clip. Les boutons « Début =
+  ici » et « Fin = ici » corrigent les bornes (calées sur la grille des frames).
+  - À l'enregistrement, le clip est redécoupé comme à l'étape 7, et l'ancienne borne est
+    gardée dans `notes`.
+- **Moments clés** (boutons « = ici » ou touches 1 / 2 / 3, en mode clip ou source) :
+  - `t_move_start` : l'athlète est immobile après le recul, juste avant le signal de départ ;
+  - `t_bottom` : l'image la plus basse, où l'on juge la profondeur. C'est l'image clé pour
+    `hip_knee_visible` et pour un VLM ;
+  - `t_move_end` : l'athlète est debout, genoux verrouillés (fin du mouvement, pas le
+    replacement au rack). Pour un essai raté : reprise de la barre par les suiveurs, ou fin
+    du clip si elle n'est pas visible.
+
+  Les trois sont obligatoires pour valider (`inconnu` est accepté), dans cet ordre, et à
+  l'intérieur du clip.
+- **Formulaire :**
+  - `result` ;
+  - `reason` : `none`, `unknown`, ou un ou plusieurs motifs, avec en option un sous-motif du
+    jaune (`autre_faute_ou_essai_non_termine/essai_non_termine`…) ;
+  - `hip_knee_visible` ;
+  - `camera_view` (`front`, `oblique`, `side`, `top`, `multi`, `unknown`) ;
+  - `notes`.
+- **Contrôles bloquants :**
+  - un essai `good` a `reason = none` ;
+  - un `no_lift` a un motif ou `unknown` ;
+  - `hip_knee_visible` et les 3 moments clés sont obligatoires pour valider ;
+  - la fin du clip reste au moins 0,5 s avant les lumières.
+- **Traçabilité :** chaque enregistrement réécrit `squats_v0.csv` (écriture atomique, statut
+  `pending` → `validated`) et ajoute le détail des changements à
+  `data/annotations/review_log.jsonl`.
+- **Raccourcis :** espace, ← →, `,` `.`, J / K, ⌘/Ctrl+S, ⌘/Ctrl+Entrée (valider et passer au
+  suivant).
+- **Écriture par script :** ne pas modifier `squats_v0.csv` par script pendant qu'une revue
+  est ouverte (le verrou du serveur ne protège que ses propres écritures). Tout script doit
+  ajouter une ligne au journal avec un champ `by`.
+
+**Résultat sur CNDv4MzYW7c :** 30 clips validés (15 `good`, 15 `no_lift`), tous en
+`camera_view = oblique`, `hip_knee_visible` 17 `yes` / 13 `partial`.
+- Motifs des refus : `…/essai_non_termine` × 7, `…/aide_suiveurs` × 1, jaune sans
+  sous-motif × 2, `profondeur_insuffisante` × 1, `unknown` × 4 (inversions du jury).
+- 30 clips « mouvement » de 3,6 à 6,7 s (`--segment movement`).
+- Provenance de chaque champ manuel dans `review_log.jsonl` (`"by": "claude"` pour les
+  valeurs pré-remplies par Claude). Détails : [REPORT.md](REPORT.md).
+
 
 ## Arborescence
 
 ```
 pl-judge/
-  configs/       overlay_roi.yaml, card_mapping.yaml
+  configs/       overlay_roi.yaml, card_mapping.yaml, lower_third.yaml, clips.yaml
   data/
     raw/         vidéos sources        (ignoré par git)
     frames/      vignettes de debug    (ignoré par git)
@@ -328,4 +403,5 @@ pl-judge/
     annotations/ CSV d'annotations     (versionné)
   src/           scripts du pipeline
   notebooks/     exploration
+  REPORT.md      rapport v0 (stats, cas d'échec, pistes)
 ```

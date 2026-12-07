@@ -15,6 +15,8 @@ Règles (aucun label deviné) :
       * no_lift mais lumières en majorité blanches (décision inversée, art. 8.1 §9) → unknown ;
       * carton absent ou illisible (« ? ») sous une lumière rouge → unknown.
   - hip_knee_visible : vide, à remplir à la main (yes / no / partial) à l'étape 9.
+  - t_move_start, t_bottom, t_move_end : vides, marqués à la main à l'étape 9 (début du mouvement,
+    image la plus basse, athlète debout genoux verrouillés ; secondes dans la vidéo source).
   - camera_view : unknown, à renseigner à la revue (le cadrage change pendant le clip).
   - confidence : confiance de l'alignement clip ↔ essai OPL (étape 6).
 
@@ -34,7 +36,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 ANN = ROOT / "data" / "annotations"
-COLUMNS = ["clip_id", "source_url", "t_start", "t_end", "t_verdict", "athlete", "attempt", "load_kg",
+COLUMNS = ["clip_id", "source_url", "t_start", "t_end", "t_verdict", "t_move_start", "t_bottom", "t_move_end",
+           "athlete", "attempt", "load_kg",
            "lift", "result", "lights", "cards", "reason", "hip_knee_visible", "camera_view",
            "confidence", "notes"]
 TOKEN = re.compile(r"\([RBY?]+\)|[-RBY?]")
@@ -135,7 +138,7 @@ def main(argv: list[str] | None = None) -> int:
         notes.append("camera_view à renseigner à la revue")
         rows.append({
             "clip_id": r.clip_id, "source_url": r.source_url, "t_start": r.t_start, "t_end": r.t_end,
-            "t_verdict": r.t_verdict, "athlete": r.athlete, "attempt": int(r.attempt), "load_kg": r.load_kg,
+            "t_verdict": r.t_verdict, "t_move_start": "", "t_bottom": "", "t_move_end": "", "athlete": r.athlete, "attempt": int(r.attempt), "load_kg": r.load_kg,
             "lift": "squat", "result": result, "lights": r.lights, "cards": r.cards, "reason": reason,
             "hip_knee_visible": "", "camera_view": "unknown", "confidence": r.confidence,
             "notes": " ; ".join(notes),
