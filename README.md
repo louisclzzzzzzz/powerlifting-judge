@@ -43,7 +43,8 @@ uv pip install -r requirements.txt
 | 6a. Lecture du bandeau (OCR) | `src/read_banners.py` | `data/annotations/banners_ocr.csv` |
 | 6b. Alignement vidéo ↔ OPL | `src/align.py` | `data/annotations/aligned.csv` |
 | 7. Découpage des clips | `src/make_clips.py` | `data/clips/*.mp4` |
-| 8–9. Annotations + revue | `src/review.py` | `data/annotations/squats_v0.csv` |
+| 8. Annotations | `src/build_dataset.py` | `data/annotations/squats_v0.csv` |
+| 9. Revue manuelle | `src/review.py` | `data/annotations/squats_v0.csv` (réécrit) |
 
 Toutes les commandes se lancent depuis la racine `pl-judge/`, venv activé.
 
@@ -275,6 +276,43 @@ Contenu typique : l'arrivée à la barre, parfois précédée de la fiche de l'a
 dégagement, la descente, la remontée et le replacement. Le cadrage change en cours d'essai
 (face rapproché, plan large, vue du dessus, côté), ce qui servira pour `camera_view` et
 `hip_knee_visible` à l'étape 8.
+
+### 8. Annotations : `squats_v0.csv`
+
+```bash
+python -m src.build_dataset            # refuse d'écraser un fichier déjà revu (sauf --force)
+```
+
+Une ligne par clip. Colonnes :
+
+| Colonne | Contenu |
+|---|---|
+| `clip_id`, `source_url`, `t_start`, `t_end`, `t_verdict` | clip (s, temps absolu dans la vidéo source) |
+| `athlete`, `attempt`, `load_kg`, `lift` | essai OPL aligné (étape 6) |
+| `result` | décision **officielle** : OPL, recoupée avec le bandeau (`good` / `no_lift`) |
+| `lights`, `cards` | lecture de l'incrustation (étape 4) : `W`/`R` et `-`/`R`/`B`/`Y` par arbitre |
+| `reason` | motif dérivé des cartons (étape 5), plusieurs motifs séparés par `\|` |
+| `hip_knee_visible` | **vide**, à remplir à la main (`yes` / `no` / `partial`) |
+| `camera_view` | `unknown` : le cadrage change pendant le clip, à renseigner à la revue |
+| `confidence` | confiance de l'alignement clip ↔ essai OPL |
+| `notes` | carton minoritaire, inversion de décision, sources, réserves |
+
+Règles pour `reason` (`configs/card_mapping.yaml`, `regles_reason`) :
+- **`good` :** `none`. Un carton rouge minoritaire va dans `notes`.
+- **`no_lift` avec une majorité de lumières rouges :** motifs des cartons des arbitres qui
+  refusent.
+- **`no_lift` avec une majorité de lumières blanches** (décision inversée, art. 8.1 §9) :
+  `unknown`, car le motif de l'inversion n'est pas affiché.
+- **Carton absent ou illisible sous une lumière rouge :** `unknown`.
+
+**Résultat sur CNDv4MzYW7c :**
+- 51 clips : 36 `good` et 15 `no_lift` (29 %).
+- `reason` :
+  - `none` × 36 ;
+  - `autre_faute_ou_essai_non_termine` × 10 (tous des RRR/YYY) ;
+  - `unknown` × 4 (les décisions inversées) ;
+  - `profondeur_insuffisante` × 1.
+- Parmi les `good`, 11 ont un carton rouge minoritaire : ce sont des cas limites.
 
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
