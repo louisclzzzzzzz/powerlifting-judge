@@ -44,7 +44,22 @@ uv pip install -r requirements.txt
 | 7. Découpage des clips | `src/make_clips.py` | `data/clips/*.mp4` |
 | 8–9. Annotations + revue | `src/review.py` | `data/annotations/squats_v0.csv` |
 
-Les commandes exactes seront documentées au fur et à mesure de l'implémentation.
+Toutes les commandes se lancent depuis la racine `pl-judge/`, venv activé.
+
+### 2. Téléchargement
+
+```bash
+python -m src.download "https://www.youtube.com/watch?v=CNDv4MzYW7c"   # 720p par défaut
+python -m src.download <url> --height 1080                              # autre résolution max
+python -m src.download <url> --meta-only                                # recalcule seulement les métadonnées
+```
+
+Produit `data/raw/<video_id>.mp4` et `data/raw/<video_id>.meta.json`. Durée, fps et
+résolution sont mesurés par `ffprobe` sur le fichier téléchargé (pas déclarés par
+YouTube), avec titre, chaîne, date de mise en ligne, format yt-dlp et version de l'outil.
+Un fichier par vidéo, nommé par l'identifiant YouTube, pour passer à plusieurs vidéos.
+
+Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
 ## Arborescence
 
