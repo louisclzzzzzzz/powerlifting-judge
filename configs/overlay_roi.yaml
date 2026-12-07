@@ -1,1 +1,73 @@
-# ROI du panneau de lumières — rempli à l'étape 4 (calibration).
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: CNDv4MzYW7c
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1127
+- 647
+- 107
+- 41
+crop_xywh:
+- 1121
+- 641
+- 120
+- 54
+lights_center_xy:
+- - 1144.5
+  - 664.6
+- - 1179.5
+  - 664.7
+- - 1215.1
+  - 664.6
+light_radius_px: 14.6
+card_band:
+  y: 683.7
+  half_h: 4
+card_dot_dx_observed:
+- -10.9
+- -10.9
+- -10.9
+- -10.7
+- 11.5
+- 11.5
+- 11.6
+card_slots_dx:
+  red: -10.5
+  blue: 1.0
+  yellow: 12.5
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 960.5
+  - 962.0
+  - 1021.0
+  - 1023.0
+  - 1739.5
+  - 1868.0
+  n_dot_samples: 7
+  created_utc: '2026-12-07T14:57:30+00:00'
+validated: true
+validated_by: revue manuelle (images data/frames/calibration/), 2026-12-07

@@ -91,6 +91,54 @@ des fichiers, filtres appliqués, date de récupération.
 - **Limite :** OPL ne contient ni le groupe (A/B), ni l'ordre de passage, ni le motif des
   refus.
 
+### 4. Détection des verdicts dans l'incrustation
+
+```bash
+# a) Calibration : timestamps (s) où le panneau est visible, dont au moins une lumière rouge
+python -m src.detect_verdicts calibrate --at 960.5 962 1021 1023 1739.5 1868 --check 950 1100
+# b) Scan (~2 fps, ROI seule décodée, front montant affiné à 30 fps)
+python -m src.detect_verdicts scan --start 780 --end 3720
+```
+
+**Calibration :** elle localise automatiquement le panneau : un rectangle noir contenant
+3 disques clairs alignés. Elle écrit `configs/overlay_roi.yaml` avec `validated: false`, à
+passer à `true` après revue manuelle, et les images de debug dans `data/frames/calibration/`.
+
+Lecture d'une frame :
+- **Panneau visible :** au moins 80 % de fond noir et 3 disques allumés.
+- **Lumières :** `W` si le disque est clair et peu saturé, `R` s'il est clair, saturé et
+  dominé par le rouge.
+- **Cartons :** toute la bande sous les disques est analysée. Chaque tache saturée de
+  12 px ou plus est rattachée au disque le plus proche. Sa couleur vient de la teinte
+  (moyenne circulaire) et est vérifiée par sa position : chaque couleur a un emplacement
+  fixe sous le disque (**rouge −10 px, bleu +1 px, jaune +12 px** par rapport au centre).
+  Si la couleur et l'emplacement ne concordent pas, le carton est noté `?`.
+- **Seuil de 12 px :** le débordement de chrominance du disque rouge (sous-échantillonnage
+  4:2:0) produit des taches de moins de 5 px, que ce seuil élimine.
+
+**Scan :** une apparition, c'est au moins 2 frames consécutives avec le panneau visible.
+Les lumières et cartons retenus sont les plus fréquents parmi ses frames, hors frames de
+transition. Des contrôles de cohérence remplissent `notes` : point sous une lumière
+blanche, lumière rouge sans point, couleur indéterminée, lecture instable.
+
+**Précision du timecode :** `t_verdict` est la première frame où le panneau est visible.
+L'affinage à 30 fps cherche dans ±0,5 s autour de la détection grossière, car le filtre
+`fps` de ffmpeg peut renvoyer une frame décalée de ±0,25 s. Ce timecode a été vérifié à la
+frame près contre un décodage avec timestamps absolus (`-copyts` + `showinfo`). Si
+l'affinage échoue, une note le signale.
+
+Sorties :
+- `data/annotations/verdicts_detected.csv` : une ligne par apparition, avec `t_verdict`,
+  `lights`, `cards`, `card_dx`, `decision` (good si au plus 1 rouge), les taux d'accord
+  et `notes`.
+- `data/frames/verdicts/verdict_<id>_<t>.png` : vignette annotée de la ROI pour chaque
+  détection.
+- `--dump-readings` (optionnel) : la lecture brute de chaque frame, pour le debug.
+
+**Partie squat de la vidéo CNDv4MzYW7c :** de 0:15:59 (1er verdict) à 1:01:23 (dernier
+verdict). Ensuite vient l'écran « UP NEXT — BENCH PRESS » (~1:01:56) puis le développé
+couché (~1:11:30).
+
 Les autres commandes seront documentées au fur et à mesure de l'implémentation.
 
 ## Arborescence
