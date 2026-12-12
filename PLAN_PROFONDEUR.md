@@ -121,6 +121,17 @@ n'ajouter V-JEPA que s'il apporte quelque chose de profil.**
   (sonde, CV retransmission 0,682 → 0,705, IC 95 % de l'écart [−0,017 ; +0,065] ; juge 3 voies
   inchangé). La saccade n'est pas le facteur limitant ; le vrai défaut est la pose qui suit un aide
   ou un arbitre (choix de l'athlète dans `pose_features.athlete_track`). Juge officiel inchangé (s3).
+  → **choix de l'athlète corrigé** le 12 déc. (`PL_GROUP_FILTER=1`, variante `s3g`, fichiers `__g`) :
+  le repère « groupe » ignore les silhouettes coupées au bord. Clics « profil » : 49 → 56/57 bons.
+  Sur les 1 841 essais (174 refus), IC 95 % par bootstrap sur les athlètes :
+  - squelette (angle de cuisse) 0,648 → **0,672** (+0,025 [+0,008 ; +0,043]) ;
+  - juge 3 voies, CV athlète 0,781 → **0,802** (+0,021 [+0,005 ; +0,037]) ;
+    CV retransmission 0,745 → 0,749 (+0,004 [−0,012 ; +0,021]) ;
+  - sonde seule : CV athlète +0,023 [−0,002 ; +0,049], CV retransmission −0,026 [−0,052 ; −0,001]
+    (baisse sur des retransmissions dont les recadrages n'ont pas changé : effet de l'entraînement) ;
+  - Reno (726 essais, 89 refus) : juge +0,049 (athlète) et +0,050 (retransmission), IC > 0 ;
+  - 165 essais au choix changé : juge 0,62 → 0,85.
+  Décision à prendre : faire de `s3g` le juge officiel (demande l'accord de l'utilisateur).
 - [ ] 2.4 Trouver des vidéos de profil jugées par des arbitres (compétitions locales, clubs) ou
   en filmer : il faut les lumières de chaque essai. L'outil servira à les saisir.
 

@@ -1029,3 +1029,13 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   s3g → extraction V-JEPA → sonde attentive → évaluation, tout suffixé `g`
   (`pose_features__squats_v7__g.csv`, `depth_crop_s3g`, `vitl-depth-s3g`, `depth_eval__squats_v7__g.*`).
   En parallèle de la file de nuit (64 Go de mémoire, 81 % libres). Journal `logs/athlete_g.log`.
+- **19:05** File `athlete_g` terminée (19:00, toutes les étapes OK). Comparaison avec la référence
+  sur les mêmes 1 841 essais (174 refus), bootstrap par athlète (2 000 tirages) :
+  squelette angle de cuisse 0,648 → 0,672 (+0,025 [+0,008 ; +0,043]) ; juge 3 voies CV athlète
+  0,781 → 0,802 (+0,021 [+0,005 ; +0,037]), CV retransmission 0,745 → 0,749 (n.s.) ; sonde seule
+  CV athlète +0,023 (n.s.), CV retransmission −0,026 [−0,052 ; −0,001]. Reno : juge +0,05 dans les
+  deux CV (IC > 0). Les 165 essais au choix changé : juge 0,62 → 0,85. Reno profil (55) : squelette
+  0,894 → 0,860 (−0,034, IC touche 0). La baisse de la sonde en CV retransmission vient de
+  Chemnitz, Druskininkai, Malte, dont les recadrages n'ont pas changé : effet du jeu d'entraînement,
+  pas des recadrages. Fichiers `data/predictions/*__g*`, `depth_attn__vitl-depth-s3g__squats_v7.oof.csv`.
+  Juge officiel non modifié ; bascule proposée à l'utilisateur.
