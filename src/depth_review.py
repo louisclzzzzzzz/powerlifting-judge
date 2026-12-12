@@ -9,8 +9,9 @@ Deux commandes (venv .venv-mlx, depuis pl-judge/) :
 
     python -m src.depth_review queues [--dataset squats_v7.csv]
         Construit data/annotations/depth_review_queues.csv, trois files :
-          profil      les 62 essais de Reno filmés de profil : avis sur la profondeur, point bas,
-                      position de la hanche et du genou au point bas (contrôle du choix B) ;
+          profil      les 62 essais de Reno filmés de profil : ça passe (marge limite / normale /
+                      très large) ou refus ou invisible, point bas, position de la hanche et du
+                      genou au point bas (contrôle du choix B) ;
           erreurs     les 20 refus pour profondeur les plus ratés et les 10 fausses alarmes les plus
                       fortes du juge de profondeur officiel (validation par retransmission) : cause ;
           recadrages  les recadrages s3 dont la pose est fiable sur moins de la moitié des images.
@@ -49,16 +50,18 @@ UI = Path(__file__).with_name("depth_review_ui.html")
 CROP = "depth_crop_s3"
 LOCK = threading.Lock()
 
-FIELDS = ["queue", "clip_id", "avis_profondeur", "cause", "recadrage", "t_bas_clip",
+FIELDS = ["queue", "clip_id", "avis_profondeur", "marge", "cause", "recadrage", "t_bas_clip",
           "hanche_x", "hanche_y", "genou_x", "genou_y", "note", "revu_le"]
 CHOICES = {
     "avis_profondeur": ["sous_le_genou", "limite", "au_dessus", "invisible"],
     "cause": ["pose_ou_recadrage", "occlusion", "angle_camera", "label_douteux",
               "vraie_erreur_modele", "autre"],
     "recadrage": ["bon", "hanche_hors_cadre", "genou_hors_cadre", "mauvaise_personne", "autre"],
+    # file profil : si ça passe, de combien (curseur à 3 crans) ; avis_profondeur vaut alors sous_le_genou
+    "marge": ["limite", "normale", "tres_large"],
 }
 QUEUE_FIELDS = {   # champs proposés par file (l'interface n'affiche que ceux-là)
-    "profil": ["avis_profondeur", "t_bas_clip", "points", "note"],
+    "profil": ["marge", "t_bas_clip", "points", "note"],   # marge = curseur + boutons refus / invisible
     "erreurs": ["cause", "avis_profondeur", "t_bas_clip", "points", "note"],
     "recadrages": ["recadrage", "note"],
 }
@@ -112,7 +115,11 @@ def build_queues(dataset: str) -> None:
 
 def load_reviews() -> pd.DataFrame:
     if OUT.exists():
-        return pd.read_csv(OUT, dtype=str).fillna("")
+        df = pd.read_csv(OUT, dtype=str).fillna("")
+        for k in FIELDS:              # colonnes ajoutées après coup (ex. marge, 12 déc.)
+            if k not in df:
+                df[k] = ""
+        return df
     return pd.DataFrame(columns=FIELDS)
 
 
@@ -215,6 +222,10 @@ class Handler(BaseHTTPRequestHandler):
         for k, allowed in CHOICES.items():
             if rec.get(k) and rec[k] not in allowed:
                 return self._json({"ok": False, "erreur": f"{k} : valeur inconnue"}, HTTPStatus.BAD_REQUEST)
+        if rec.get("marge") and rec.get("avis_profondeur") not in ("", "sous_le_genou"):
+            return self._json({"ok": False, "erreur": "marge seulement si ça passe"}, HTTPStatus.BAD_REQUEST)
+        if rec.get("marge"):
+            rec["avis_profondeur"] = "sous_le_genou"
         save_review(rec)
         return self._json({"ok": True})
 

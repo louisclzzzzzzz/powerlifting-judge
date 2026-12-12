@@ -46,6 +46,13 @@
   .help { color:var(--dim); font-size:12px; margin-top:10px; }
   .mode { color:var(--mid); font-weight:600; }
   .msg { min-height:18px; color:var(--ok); margin-top:6px; }
+  .marge { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .curs { width:230px; }
+  .curs input[type=range] { width:100%; accent-color:var(--ok); margin:4px 0 0; }
+  .curs.unset input[type=range] { opacity:.35; }
+  .curs .ticks { display:flex; justify-content:space-between; font-size:12px; color:var(--dim); }
+  .curs .ticks span.on { color:var(--ok); font-weight:700; }
+  .curs .st { font-size:12px; margin-bottom:2px; }
   kbd { background:#2b2f37; border:1px solid #444; border-radius:3px; padding:0 4px; font-size:11px; }
 </style>
 </head>
@@ -76,7 +83,7 @@
       <kbd>espace</kbd> lecture · <kbd>←</kbd><kbd>→</kbd> image par image · <kbd>A</kbd> point bas annoté ·
       <kbd>B</kbd> marquer le point bas ici · <kbd>H</kbd> puis clic : pli de la hanche · <kbd>G</kbd> puis clic : haut du genou ·
       <kbd>molette</kbd> ou pincement : zoom sur la vidéo · glisser : déplacer · <kbd>+</kbd><kbd>−</kbd> zoom · <kbd>0</kbd> taille réelle ·
-      <kbd>1</kbd>–<kbd>4</kbd> avis profondeur · <kbd>Entrée</kbd> enregistrer et suivant · <kbd>N</kbd> suivant sans enregistrer
+      <kbd>1</kbd>–<kbd>4</kbd> avis profondeur (profil : <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> curseur, <kbd>4</kbd> refus, <kbd>5</kbd> invisible) · <kbd>Entrée</kbd> enregistrer et suivant · <kbd>N</kbd> suivant sans enregistrer
     </div>
   </section>
   <aside class="side">
@@ -97,7 +104,8 @@ const LABELS = {
   recadrage: {bon:"bon", hanche_hors_cadre:"hanche hors cadre", genou_hors_cadre:"genou hors cadre",
               mauvaise_personne:"mauvaise personne", autre:"autre"},
 };
-const TITLES = {avis_profondeur:"Votre avis sur la profondeur", cause:"Cause de l'erreur", recadrage:"Recadrage"};
+const TITLES = {avis_profondeur:"Votre avis sur la profondeur", cause:"Cause de l'erreur", recadrage:"Recadrage", marge:"Votre avis sur la profondeur"};
+const MARGES = ["limite", "normale", "tres_large"], MARGE_TXT = ["limite", "normale", "très large"];
 let D, queue = "profil", items = [], cur = 0, rev = {}, mode = null, pts = {};
 const V = document.getElementById("main"), C = document.getElementById("crop"), O = document.getElementById("over");
 const VP = document.getElementById("vp"), ST = document.getElementById("stage");
@@ -150,7 +158,16 @@ function show() {
   const f = D.queue_fields[queue];
   let h = "";
   for (const k of f) {
-    if (D.choices[k]) {
+    if (k === "marge") {
+      const mi = MARGES.indexOf(old.marge);
+      h += `<fieldset><legend>${TITLES[k]}</legend><div class="marge">
+        <div class="curs ${mi < 0 ? "unset" : ""}" id="curs"><div class="st" id="cursst"></div>
+          <input type="range" id="marge" min="0" max="2" step="1" value="${mi < 0 ? 1 : mi}">
+          <div class="ticks">${MARGE_TXT.map((t, i) => `<span>${i + 1} · ${t}</span>`).join("")}</div></div>
+        <div>` + [["au_dessus", "4 · refus"], ["invisible", "5 · invisible"]].map(([v, t]) =>
+          `<label class="opt"><input type="radio" name="avis_profondeur" value="${v}" ${old.avis_profondeur === v ? "checked" : ""}><span>${t}</span></label>`).join("<br>") +
+        `</div></div></fieldset>`;
+    } else if (D.choices[k]) {
       h += `<fieldset><legend>${TITLES[k]}</legend>` + D.choices[k].map(v =>
         `<label class="opt"><input type="radio" name="${k}" value="${v}" ${old[k] === v ? "checked" : ""}><span>${LABELS[k][v]}</span></label>`).join("") + `</fieldset>`;
     } else if (k === "t_bas_clip") {
@@ -165,6 +182,14 @@ function show() {
     }
   }
   form.innerHTML = h;
+  const cr = document.getElementById("marge");
+  if (cr) {
+    cr.oninput = () => setMarge(+cr.value);
+    cr.onchange = () => cr.blur();          // les flèches restent pour l'image par image
+    cr.onpointerdown = () => setMarge(+cr.value);
+    document.querySelectorAll("input[name=avis_profondeur]").forEach(o => o.onchange = () => setMarge(null));
+    cursText();
+  }
   document.getElementById("cropbox").style.display = queue === "profil" ? "none" : "";
   setMode(null); draw();
 }
@@ -232,17 +257,35 @@ function draw() {
   }
   const i = document.getElementById("ptinfo"); if (i && !mode) i.innerHTML = ptText();
 }
+function setMarge(i) {            // i = 0..2 : ça passe avec cette marge ; null : refus ou invisible
+  const c = document.getElementById("curs"); if (!c) return;
+  if (i === null) c.classList.add("unset");
+  else { c.classList.remove("unset"); document.getElementById("marge").value = i;
+         document.querySelectorAll("input[name=avis_profondeur]").forEach(o => o.checked = false); }
+  cursText();
+}
+function cursText() {
+  const c = document.getElementById("curs"), on = !c.classList.contains("unset"), i = +document.getElementById("marge").value;
+  document.getElementById("cursst").innerHTML = on ? `<span style="color:var(--ok)">ça passe : <b>${MARGE_TXT[i]}</b></span>`
+    : (val("avis_profondeur") ? `<span style="color:var(--dim)">curseur inactif</span>` : `<span style="color:var(--mid)">ça passe ? glissez le curseur</span>`);
+  c.querySelectorAll(".ticks span").forEach((s, j) => s.className = on && j === i ? "on" : "");
+}
 function markBottom() { const t = document.getElementById("tbas"); if (t) t.value = V.currentTime.toFixed(3); }
 function val(k) { const e = document.querySelector(`input[name=${k}]:checked`); return e ? e.value : ""; }
 async function save() {
   const r = items[cur]; if (!r) return;
   const rec = {queue, clip_id: r.clip_id};
   for (const k of Object.keys(D.choices)) rec[k] = val(k);
+  const cu = document.getElementById("curs");
+  if (cu) {
+    if (!cu.classList.contains("unset")) { rec.marge = MARGES[+document.getElementById("marge").value]; rec.avis_profondeur = "sous_le_genou"; }
+    else if (!rec.avis_profondeur) { msg("Glisser le curseur (ça passe) ou choisir refus / invisible.", true); return; }
+  }
   rec.t_bas_clip = document.getElementById("tbas")?.value || "";
   rec.note = document.getElementById("note")?.value || "";
   if (pts.H) [rec.hanche_x, rec.hanche_y] = pts.H.map(v => v.toFixed(4));
   if (pts.G) [rec.genou_x, rec.genou_y] = pts.G.map(v => v.toFixed(4));
-  const need = D.queue_fields[queue].find(k => D.choices[k]);
+  const need = D.queue_fields[queue].find(k => D.choices[k] && k !== "marge");
   if (need && !rec[need]) { msg(`Choisir « ${TITLES[need]} » avant d'enregistrer.`, true); return; }
   const res = await (await fetch("/api/save", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(rec)})).json();
   if (!res.ok) { msg(res.erreur, true); return; }
@@ -275,6 +318,10 @@ document.addEventListener("keydown", e => {
   else if (k === "+" || k === "=") zoomKey(1.5);
   else if (k === "-" || k === "_") zoomKey(1 / 1.5);
   else if (k === "0") zoomReset();
+  else if (document.getElementById("curs") && "12345".includes(k) && k) {     // file profil
+    if (+k <= 3) setMarge(+k - 1);
+    else { document.querySelectorAll("input[name=avis_profondeur]")[+k - 4].checked = true; setMarge(null); }
+  }
   else if ("1234".includes(k) && k) { const o = document.querySelectorAll("input[name=avis_profondeur]")[+k - 1]; if (o) o.checked = true; }
   else if (k === "enter") { e.preventDefault(); save(); }
   else if (k === "n") { cur = Math.min(cur + 1, items.length - 1); refresh(false); show(); }

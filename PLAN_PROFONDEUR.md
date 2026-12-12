@@ -100,7 +100,7 @@ n'ajouter V-JEPA que s'il apporte quelque chose de profil.**
   (serveur `depth-review` dans `../.claude/launch.json`). Trois files dans
   `data/annotations/depth_review_queues.csv` : `profil` (62), `erreurs` (30), `recadrages` (188).
   Révisions : `data/annotations/depth_review.csv` (+ historique `depth_review_log.jsonl`).
-- [ ] 2.2 **À la main** : réviser la file `profil` (avis, point bas, hanche, genou). Mesure ensuite :
+- [ ] 2.2 **À la main** : réviser la file `profil` (ça passe avec marge limite / normale / très large, ou refus, ou invisible ; point bas, hanche, genou). Mesure ensuite :
   accord avis humain / arbitres, et hanche sous genou d'après les clics / arbitres.
 - [ ] 2.3 **À la main** : réviser `erreurs` (cause) et `recadrages` (qualité) → analyse d'erreurs (point 5).
 - [ ] 2.4 Trouver des vidéos de profil jugées par des arbitres (compétitions locales, clubs) ou

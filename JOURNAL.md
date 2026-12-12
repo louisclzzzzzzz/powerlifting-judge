@@ -974,3 +974,11 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   Les points hanche/genou restent en coordonnées normalisées de l'image entière : vérifié (clic à
   (0,300 ; 0,600) sous zoom ×1,8 → enregistré (0,300 ; 0,599)). État des révisions à 14:35 :
   erreurs 30/30, recadrages 188/188, profil 0/62.
+- **14:55** Outil de révision, file `profil` : les boutons « sous le genou » et « limite » sont remplacés
+  par un **curseur à 3 crans** « ça passe : limite / normale / très large » (nouvelle colonne `marge`,
+  `avis_profondeur` vaut alors `sous_le_genou`) ; restent les boutons « refus » (`au_dessus`) et
+  « invisible ». Touches `1`–`3` curseur, `4` refus, `5` invisible. Le serveur refuse une marge avec un
+  refus ou invisible. File `erreurs` inchangée. Avant la modification, `depth_review.csv` et le
+  journal JSONL ont été archivés dans `data/annotations/archive_depth_review_2026-12-12/`.
+  17 essais `profil` étaient déjà revus avec les anciens boutons (8 sous le genou, 5 limite,
+  1 au-dessus, 3 invisible) : les 13 « ça passe » n'ont pas de marge, à refaire si on la veut.
