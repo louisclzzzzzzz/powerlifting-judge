@@ -59,7 +59,7 @@ CHOICES = {
 }
 QUEUE_FIELDS = {   # champs proposés par file (l'interface n'affiche que ceux-là)
     "profil": ["avis_profondeur", "t_bas_clip", "points", "note"],
-    "erreurs": ["cause", "avis_profondeur", "note"],
+    "erreurs": ["cause", "avis_profondeur", "t_bas_clip", "points", "note"],
     "recadrages": ["recadrage", "note"],
 }
 

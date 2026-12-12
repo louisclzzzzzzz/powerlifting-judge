@@ -965,3 +965,6 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   arrêtés avec l'accord de l'utilisateur. DONNEES.md : volume disque corrigé (~133 Go, dont `data/raw/` 60 Go).
 - **12:42** Rappels : 3 événements dans l'agenda (révisions à 15 h et 16 h, lecture du bilan le 13 à 8 h 30)
   et une tâche planifiée `pl-judge-bilan-nuit-17` (13 déc., 7 h 15) qui écrit le bilan de la nuit ici.
+- **13:00** Outil de révision : la touche H ne faisait rien dans la file `erreurs` (points prévus seulement pour
+  `profil`, sans message). Corrigé : points hanche/genou et point bas aussi dans `erreurs`, message clair dans
+  `recadrages`, bandeau jaune sur la vidéo pendant le placement, Échap pour annuler. Serveur relancé.

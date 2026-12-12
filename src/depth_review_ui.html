@@ -19,6 +19,7 @@
   #main { max-width:100%; width:860px; }
   #crop { width:256px; height:256px; }
   canvas#over { position:absolute; left:0; top:0; pointer-events:none; }
+  #banner { position:absolute; left:0; right:0; top:0; padding:6px 10px; background:rgba(212,167,44,.92); color:#111; font-weight:700; display:none; border-radius:6px 6px 0 0; }
   .ctrl { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
   .ctrl button, .side button { background:#2b2f37; border:1px solid #444; color:var(--txt); padding:5px 9px; border-radius:6px; cursor:pointer; }
   .ctrl button:hover, .side button:hover { border-color:var(--acc); }
@@ -55,7 +56,7 @@
 <main>
   <section>
     <div class="vids">
-      <div class="vwrap"><video id="main" preload="auto" muted playsinline></video><canvas id="over"></canvas></div>
+      <div class="vwrap"><video id="main" preload="auto" muted playsinline></video><canvas id="over"></canvas><div id="banner"></div></div>
       <div id="cropbox"><div style="color:var(--dim);font-size:12px;margin-bottom:4px">Recadrage s3 (± 1 s autour du point bas)</div>
         <video id="crop" preload="auto" muted loop playsinline></video></div>
     </div>
@@ -161,7 +162,12 @@ function show() {
   setMode(null); draw();
 }
 function fit() { O.width = V.clientWidth; O.height = V.clientHeight; draw(); }
-function setMode(m) { mode = m; O.style.pointerEvents = m ? "auto" : "none"; O.style.cursor = m ? "crosshair" : "";
+function setMode(m) {
+  if (m && !document.getElementById("ptinfo")) { msg(`Pas de points dans la file « ${queue} » : passez à « profil » ou « erreurs ».`, true); return; }
+  mode = m; O.style.pointerEvents = m ? "auto" : "none"; O.style.cursor = m ? "crosshair" : "";
+  const bn = document.getElementById("banner");
+  bn.style.display = m ? "block" : "none";
+  bn.textContent = m === "H" ? "Cliquez sur le pli de la hanche (Échap pour annuler)" : m === "G" ? "Cliquez sur le haut du genou (Échap pour annuler)" : "";
   const i = document.getElementById("ptinfo"); if (i) i.innerHTML = m ? `<span class="mode">cliquez : ${m === "H" ? "pli de la hanche" : "haut du genou"}</span>` : ptText(); }
 function ptText() {
   let s = []; if (pts.H) s.push(`hanche (${pts.H[0].toFixed(3)}, ${pts.H[1].toFixed(3)})`); if (pts.G) s.push(`genou (${pts.G[0].toFixed(3)}, ${pts.G[1].toFixed(3)})`);
@@ -202,7 +208,7 @@ async function save() {
   if (!document.getElementById("todo").checked) cur++;
   refresh(false); show();
 }
-function msg(t, bad) { const m = document.getElementById("msg"); m.textContent = t; m.style.color = bad ? "var(--bad)" : "var(--ok)"; setTimeout(() => m.textContent = "", 2500); }
+function msg(t, bad) { const m = document.getElementById("msg"); m.textContent = t; m.style.color = bad ? "var(--bad)" : "var(--ok)"; setTimeout(() => m.textContent = "", 4000); }
 document.getElementById("bSave").onclick = save;
 document.getElementById("todo").onchange = () => refresh(true);
 document.getElementById("bPlay").onclick = () => V.paused ? V.play() : V.pause();
@@ -220,8 +226,9 @@ document.addEventListener("keydown", e => {
   else if (k === "arrowright") { e.preventDefault(); V.pause(); V.currentTime += 1 / FPS; }
   else if (k === "a") document.getElementById("bBot").click();
   else if (k === "b") markBottom();
-  else if (k === "h" && document.getElementById("ptinfo")) { V.pause(); setMode("H"); }
-  else if (k === "g" && document.getElementById("ptinfo")) { V.pause(); setMode("G"); }
+  else if (k === "h") { V.pause(); setMode("H"); }
+  else if (k === "g") { V.pause(); setMode("G"); }
+  else if (k === "escape") setMode(null);
   else if ("1234".includes(k) && k) { const o = document.querySelectorAll("input[name=avis_profondeur]")[+k - 1]; if (o) o.checked = true; }
   else if (k === "enter") { e.preventDefault(); save(); }
   else if (k === "n") { cur = Math.min(cur + 1, items.length - 1); refresh(false); show(); }
