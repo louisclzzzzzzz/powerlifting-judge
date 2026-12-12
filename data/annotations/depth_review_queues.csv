@@ -1,0 +1,281 @@
+queue,rank,clip_id,pourquoi,athlete,broadcast,attempt,load_kg,result,lights,cards,reason,angle,t_bas_annote_clip
+profil,0,9ukzMorOT9g_sq_001,"Reno, vue de profil",Yuki Arai,reno2026,1,85.0,good,WWW,,none,profil_fixe,21.5
+profil,1,9ukzMorOT9g_sq_002,"Reno, vue de profil",Fabiola Aldana Obreque,reno2026,1,85.0,good,WWW,,none,profil_fixe,19.5
+profil,2,9ukzMorOT9g_sq_003,"Reno, vue de profil",Kazuyo Shindo,reno2026,1,102.5,no_lift,RRW,,profondeur_insuffisante,profil_fixe,20.0
+profil,3,9ukzMorOT9g_sq_005,"Reno, vue de profil",Helen Frank,reno2026,1,117.5,good,WWW,,none,profil_fixe,20.8
+profil,4,9ukzMorOT9g_sq_006,"Reno, vue de profil",Maiko Okamoto,reno2026,1,117.5,good,WRW,,none,profil_fixe,21.0
+profil,5,9ukzMorOT9g_sq_007,"Reno, vue de profil",Elise Rummens,reno2026,1,127.5,good,WRW,,none,profil_fixe,22.0
+profil,6,9ukzMorOT9g_sq_008,"Reno, vue de profil",Shanee Cesard,reno2026,1,130.0,good,WRW,,none,profil_fixe,21.3
+profil,7,9ukzMorOT9g_sq_009,"Reno, vue de profil",Emma Drackford,reno2026,1,135.0,good,WWW,,none,profil_fixe,21.0
+profil,8,9ukzMorOT9g_sq_010,"Reno, vue de profil",Maricela Cortez,reno2026,1,147.5,good,WRW,,none,profil_fixe,21.0
+profil,9,9ukzMorOT9g_sq_011,"Reno, vue de profil",Yuki Arai,reno2026,2,92.5,good,WWW,,none,profil_fixe,21.5
+profil,10,9ukzMorOT9g_sq_012,"Reno, vue de profil",Fabiola Aldana Obreque,reno2026,2,95.0,good,WWW,,none,profil_fixe,20.0
+profil,11,9ukzMorOT9g_sq_013,"Reno, vue de profil",Kazuyo Shindo,reno2026,2,102.5,good,WWW,,none,profil_fixe,22.0
+profil,12,9ukzMorOT9g_sq_014,"Reno, vue de profil",Maiko Okamoto,reno2026,2,122.5,good,WWW,,none,profil_fixe,21.0
+profil,13,9ukzMorOT9g_sq_015,"Reno, vue de profil",Patria Jimenez,reno2026,2,125.0,good,WRW,,none,profil_fixe,21.0
+profil,14,9ukzMorOT9g_sq_016,"Reno, vue de profil",Helen Frank,reno2026,2,125.0,good,WWW,,none,profil_fixe,20.0
+profil,15,9ukzMorOT9g_sq_017,"Reno, vue de profil",Elise Rummens,reno2026,2,135.0,good,WRW,,none,profil_fixe,21.0
+profil,16,9ukzMorOT9g_sq_018,"Reno, vue de profil",Shanee Cesard,reno2026,2,140.0,good,WWW,,none,profil_fixe,20.5
+profil,17,9ukzMorOT9g_sq_019,"Reno, vue de profil",Emma Drackford,reno2026,2,140.0,good,WWW,,none,profil_fixe,20.0
+profil,18,9ukzMorOT9g_sq_020,"Reno, vue de profil",Maricela Cortez,reno2026,2,152.5,no_lift,RRW,,profondeur_insuffisante,profil_fixe,21.0
+profil,19,9ukzMorOT9g_sq_021,"Reno, vue de profil",Yuki Arai,reno2026,3,100.0,good,WRW,,none,profil_fixe,20.5
+profil,20,9ukzMorOT9g_sq_022,"Reno, vue de profil",Fabiola Aldana Obreque,reno2026,3,102.5,good,WWW,,none,profil_fixe,18.0
+profil,21,9ukzMorOT9g_sq_023,"Reno, vue de profil",Kazuyo Shindo,reno2026,3,110.0,no_lift,WRR,,verrouillage_ou_remontee,profil_fixe,20.0
+profil,22,9ukzMorOT9g_sq_024,"Reno, vue de profil",Patria Jimenez,reno2026,3,127.5,good,WWW,,none,profil_fixe,20.5
+profil,23,9ukzMorOT9g_sq_025,"Reno, vue de profil",Helen Frank,reno2026,3,127.5,good,WWW,,none,profil_fixe,20.0
+profil,24,9ukzMorOT9g_sq_026,"Reno, vue de profil",Maiko Okamoto,reno2026,3,127.5,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,21.0
+profil,25,9ukzMorOT9g_sq_027,"Reno, vue de profil",Elise Rummens,reno2026,3,140.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,20.5
+profil,26,9ukzMorOT9g_sq_028,"Reno, vue de profil",Shanee Cesard,reno2026,3,145.0,no_lift,WRR,,profondeur_insuffisante|verrouillage_ou_remontee,profil_fixe,19.5
+profil,27,9ukzMorOT9g_sq_029,"Reno, vue de profil",Emma Drackford,reno2026,3,145.0,no_lift,RWR,,verrouillage_ou_remontee,profil_fixe,14.5
+profil,28,9ukzMorOT9g_sq_030,"Reno, vue de profil",Maricela Cortez,reno2026,3,152.5,good,WWW,,none,profil_fixe,20.0
+profil,29,9ukzMorOT9g_sq_031,"Reno, vue de profil",Martha Rodriguez,reno2026,1,110.0,good,WWW,,none,profil_fixe,21.5
+profil,30,9ukzMorOT9g_sq_032,"Reno, vue de profil",Jessica Kallage-Götze,reno2026,1,122.5,good,WWW,,none,profil_fixe,21.5
+profil,31,9ukzMorOT9g_sq_033,"Reno, vue de profil",Meaghan Trovato,reno2026,1,127.5,good,WWW,,none,profil_fixe,21.0
+profil,32,9ukzMorOT9g_sq_034,"Reno, vue de profil",Gisele Barbosa Lourenço,reno2026,1,127.5,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,21.0
+profil,33,9ukzMorOT9g_sq_035,"Reno, vue de profil",Catherine Woodward,reno2026,1,130.0,good,WWW,,none,profil_fixe,22.0
+profil,34,9ukzMorOT9g_sq_036,"Reno, vue de profil",Morayo Akinsanya,reno2026,1,137.5,good,WWW,,none,profil_fixe,21.0
+profil,35,9ukzMorOT9g_sq_037,"Reno, vue de profil",Molly Jones #1,reno2026,1,145.0,good,WWW,,none,profil_fixe,21.0
+profil,36,9ukzMorOT9g_sq_038,"Reno, vue de profil",Hannah Yardy,reno2026,1,145.0,good,WWW,,none,profil_fixe,21.0
+profil,37,9ukzMorOT9g_sq_039,"Reno, vue de profil",Nataly Martinez Rosas,reno2026,1,150.0,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,22.0
+profil,38,9ukzMorOT9g_sq_040,"Reno, vue de profil",Yvy Llambes,reno2026,1,165.0,good,WWW,,none,profil_fixe,21.0
+profil,39,9ukzMorOT9g_sq_041,"Reno, vue de profil",Sahyuri Lalime,reno2026,1,170.0,no_lift,RRW,,profondeur_insuffisante,profil_fixe,20.5
+profil,40,9ukzMorOT9g_sq_042,"Reno, vue de profil",Martha Rodriguez,reno2026,2,117.5,good,WWW,,none,profil_fixe,20.5
+profil,41,9ukzMorOT9g_sq_043,"Reno, vue de profil",Gisele Barbosa Lourenço,reno2026,2,127.5,no_lift,RRR,,profondeur_insuffisante,profil_fixe,21.0
+profil,42,9ukzMorOT9g_sq_044,"Reno, vue de profil",Jessica Kallage-Götze,reno2026,2,130.0,good,WWW,,none,profil_fixe,21.0
+profil,43,9ukzMorOT9g_sq_045,"Reno, vue de profil",Meaghan Trovato,reno2026,2,132.5,good,WWW,,none,profil_fixe,20.5
+profil,44,9ukzMorOT9g_sq_046,"Reno, vue de profil",Catherine Woodward,reno2026,2,137.5,good,WWW,,none,profil_fixe,21.5
+profil,45,9ukzMorOT9g_sq_047,"Reno, vue de profil",Morayo Akinsanya,reno2026,2,147.5,good,WWW,,none,profil_fixe,20.5
+profil,46,9ukzMorOT9g_sq_048,"Reno, vue de profil",Nataly Martinez Rosas,reno2026,2,150.0,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,19.5
+profil,47,9ukzMorOT9g_sq_049,"Reno, vue de profil",Molly Jones #1,reno2026,2,155.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,21.0
+profil,48,9ukzMorOT9g_sq_050,"Reno, vue de profil",Hannah Yardy,reno2026,2,155.0,good,WRW,,none,profil_fixe,21.0
+profil,49,9ukzMorOT9g_sq_051,"Reno, vue de profil",Yvy Llambes,reno2026,2,175.0,good,WWW,,none,profil_fixe,20.0
+profil,50,9ukzMorOT9g_sq_052,"Reno, vue de profil",Sahyuri Lalime,reno2026,2,175.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,20.5
+profil,51,9ukzMorOT9g_sq_053,"Reno, vue de profil",Martha Rodriguez,reno2026,3,125.0,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,19.0
+profil,52,9ukzMorOT9g_sq_054,"Reno, vue de profil",Gisele Barbosa Lourenço,reno2026,3,127.5,good,WRW,,none,profil_fixe,20.5
+profil,53,9ukzMorOT9g_sq_055,"Reno, vue de profil",Jessica Kallage-Götze,reno2026,3,135.0,good,WWW,,none,profil_fixe,20.8
+profil,54,9ukzMorOT9g_sq_056,"Reno, vue de profil",Meaghan Trovato,reno2026,3,137.5,good,WWR,,none,profil_fixe,15.5
+profil,55,9ukzMorOT9g_sq_057,"Reno, vue de profil",Catherine Woodward,reno2026,3,142.5,good,WWW,,none,profil_fixe,20.0
+profil,56,9ukzMorOT9g_sq_058,"Reno, vue de profil",Nataly Martinez Rosas,reno2026,3,150.0,good,WWW,,none,profil_fixe,17.5
+profil,57,9ukzMorOT9g_sq_059,"Reno, vue de profil",Morayo Akinsanya,reno2026,3,152.5,good,WRW,,none,profil_fixe,20.5
+profil,58,9ukzMorOT9g_sq_060,"Reno, vue de profil",Molly Jones #1,reno2026,3,157.5,good,WRW,,none,profil_fixe,20.5
+profil,59,9ukzMorOT9g_sq_061,"Reno, vue de profil",Hannah Yardy,reno2026,3,160.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,20.0
+profil,60,9ukzMorOT9g_sq_062,"Reno, vue de profil",Sahyuri Lalime,reno2026,3,175.0,good,WRW,,none,profil_fixe,20.0
+profil,61,9ukzMorOT9g_sq_063,"Reno, vue de profil",Yvy Llambes,reno2026,3,177.5,good,WWW,,none,profil_fixe,20.0
+erreurs,0,KVWuV0CyXiM_sq_027,"refus profondeur raté (score 0.20, rang centile)",Regin SGA Stergakis,malaga2025,1,295.0,no_lift,RWR,R-R,profondeur_insuffisante,unknown,20.5
+erreurs,1,X7F5HwnYSbw_sq_005,"refus profondeur raté (score 0.22, rang centile)",Harri Hagfors,reno2026,1,200.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,21.0
+erreurs,2,FCTZ73jEeHM_sq_006,"refus profondeur raté (score 0.26, rang centile)",Reece Smith,reno2026,1,280.0,no_lift,RWR,,profondeur_insuffisante,profil_fixe,20.5
+erreurs,3,X7F5HwnYSbw_sq_026,"refus profondeur raté (score 0.28, rang centile)",John Richardson #1,reno2026,3,207.5,no_lift,RWR,,profondeur_insuffisante,profil_fixe,20.0
+erreurs,4,c3miZsS-l68_sq_044,"refus profondeur raté (score 0.29, rang centile)",Bob Eucker,reno2026,2,257.5,no_lift,WRR,,profondeur_insuffisante,profil_fixe,19.4
+erreurs,5,8HyLg6L1Nyo_sq_017,"refus profondeur raté (score 0.31, rang centile)",Leonardo Cruz #1,druskininkai2026,3,205.0,no_lift,RRR,YY(RY),autre_faute_ou_essai_non_termine|profondeur_insuffisante,oblique_avant_gauche_multicam,22.0
+erreurs,6,X7F5HwnYSbw_sq_010,"refus profondeur raté (score 0.32, rang centile)",Jose Manuel Selem Ramirez,reno2026,2,160.0,no_lift,RRW,,profondeur_insuffisante,profil_fixe,20.5
+erreurs,7,Bgu2BWL8hHY_sq_031,"refus profondeur raté (score 0.34, rang centile)",Ute Ellringmann,reno2026,1,85.0,no_lift,RWR,,profondeur_insuffisante,profil_fixe,21.5
+erreurs,8,kHoc8AY4bgo_sq_045,"refus profondeur raté (score 0.34, rang centile)",Joshua Hely,commonwealth2026,3,277.5,no_lift,RRR,(YR)YY,autre_faute_ou_essai_non_termine|profondeur_insuffisante,unknown,19.7
+erreurs,9,Bq-Xi243f04_sq_043,"refus profondeur raté (score 0.36, rang centile)",Stéphan Latour,reno2026,2,85.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,21.5
+erreurs,10,IzxiCh9mlXI_sq_048,"refus profondeur raté (score 0.37, rang centile)",Sara Soto Guzman,reno2026,2,117.5,no_lift,RRW,,profondeur_insuffisante|verrouillage_ou_remontee,profil_fixe,20.0
+erreurs,11,Bgu2BWL8hHY_sq_052,"refus profondeur raté (score 0.38, rang centile)",Åsa Blomgren,reno2026,2,140.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,21.0
+erreurs,12,c3miZsS-l68_sq_016,"refus profondeur raté (score 0.39, rang centile)",Ryan J Stills,reno2026,2,305.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,18.5
+erreurs,13,X7F5HwnYSbw_sq_055,"refus profondeur raté (score 0.39, rang centile)",Bob Sadler,reno2026,3,220.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,17.8
+erreurs,14,KVWuV0CyXiM_sq_028,"refus profondeur raté (score 0.41, rang centile)",Toni Johannessen Amengual,malaga2025,1,295.0,no_lift,RWR,R-R,profondeur_insuffisante,unknown,20.2
+erreurs,15,huO-oHQcm_4_sq_045,"refus profondeur raté (score 0.41, rang centile)",Tsuyoshi Hidaka,reno2026,2,252.5,no_lift,WRR,,profondeur_insuffisante,profil_fixe,21.0
+erreurs,16,Bgu2BWL8hHY_sq_049,"refus profondeur raté (score 0.42, rang centile)",Brenda Hunter,reno2026,2,127.5,no_lift,RWR,,profondeur_insuffisante,profil_fixe,21.5
+erreurs,17,kq6KUshvl1A_sq_076,"refus profondeur raté (score 0.42, rang centile)",Edoardo Mazzucchielli,chemnitz2025,1,290.0,no_lift,RRR,RRR,profondeur_insuffisante,face+gros_plans,20.5
+erreurs,18,jmJI3xfxC00_sq_012,"refus profondeur raté (score 0.42, rang centile)",Jorge Tejeda,reno2026,2,190.0,no_lift,RRW,,profondeur_insuffisante,profil_fixe,20.0
+erreurs,19,mA3bN8JZaGE_sq_030,"refus profondeur raté (score 0.46, rang centile)",Comfort Adedokun,druskininkai2026,3,167.5,no_lift,RRW,RR-,profondeur_insuffisante,oblique_avant_gauche_multicam,19.5
+erreurs,20,JEVTczyf45w_sq_013,"fausse alarme : valide sans carton, score 0.97",Yi Syuen Ong,druskininkai2026,2,125.0,good,WWW,---,none,oblique_avant_gauche_multicam,18.0
+erreurs,21,FaOpagHT7-M_sq_007,"fausse alarme : valide sans carton, score 0.95",Wei-Chen Huang,chemnitz2025,1,192.5,good,WWW,---,none,face+gros_plans,20.5
+erreurs,22,Bq-Xi243f04_sq_022,"fausse alarme : valide sans carton, score 0.93",Raymond Robinson,reno2026,3,160.0,good,WWW,,none,profil_fixe,20.0
+erreurs,23,JEVTczyf45w_sq_044,"fausse alarme : valide sans carton, score 0.92",Ewelina Kalinowska,druskininkai2026,2,150.0,good,WWW,---,none,oblique_avant_gauche_multicam,20.0
+erreurs,24,B-10Aml7LEQ_sq_008,"fausse alarme : valide sans carton, score 0.92",John Terragni,reno2026,1,152.5,good,WWW,,none,profil_fixe,20.0
+erreurs,25,B-10Aml7LEQ_sq_020,"fausse alarme : valide sans carton, score 0.92",Barry Patchett,reno2026,3,105.0,good,WWW,,none,profil_fixe,18.5
+erreurs,26,Bgu2BWL8hHY_sq_009,"fausse alarme : valide sans carton, score 0.92",Heather Tagg,reno2026,1,132.5,good,WWW,,none,profil_fixe,20.0
+erreurs,27,wxxHK8ndIvc_sq_045,"fausse alarme : valide sans carton, score 0.91",Ilyes Bentalha,druskininkai2026,2,377.5,good,WWW,---,none,oblique_avant_gauche_multicam,21.0
+erreurs,28,7_90qt_-zOE_sq_046,"fausse alarme : valide sans carton, score 0.91",Karlo Mikešić,malta2026,2,310.0,good,WWW,---,none,unknown,19.6
+erreurs,29,7_90qt_-zOE_sq_038,"fausse alarme : valide sans carton, score 0.91",Regin SGA Stergakis,malta2026,1,315.0,good,WWW,---,none,unknown,19.7
+recadrages,0,7_90qt_-zOE_sq_066,pose fiable sur 1% des images,Antonio Pérez Barros,malta2026,3,345.0,good,WRW,-R-,none,unknown,18.8
+recadrages,1,EfFKTdSTrMc_sq_047,pose fiable sur 1% des images,Amélie Mierger,croatia2024,3,252.5,good,WWW,---,none,unknown,19.2
+recadrages,2,vdFOExXQMVQ_sq_053,pose fiable sur 1% des images,Benjamin Parraguez,maltajr2024,3,305.0,good,WRW,-R-,none,unknown,18.6
+recadrages,3,vdFOExXQMVQ_sq_044,pose fiable sur 1% des images,Benjamin Parraguez,maltajr2024,2,290.0,good,WWW,---,none,unknown,19.5
+recadrages,4,EfFKTdSTrMc_sq_041,pose fiable sur 1% des images,Sonita Muluh,croatia2024,2,255.0,good,WWW,---,none,unknown,20.4
+recadrages,5,EfFKTdSTrMc_sq_028,pose fiable sur 1% des images,Mónika Lovas,croatia2024,1,165.0,good,WWW,---,none,unknown,19.1
+recadrages,6,KmJs0mtZOEM_sq_032,pose fiable sur 1% des images,Kwaku Nyarko,druskininkai2026,2,225.0,good,WRW,-Y-,none,oblique_avant_gauche_multicam,19.5
+recadrages,7,kB-pq-8VMqM_sq_047,pose fiable sur 1% des images,Víctor Vázquez Hernández-Carrillo,malaga2025,1,325.0,no_lift,WWR,--R,unknown,unknown,17.2
+recadrages,8,FaOpagHT7-M_sq_014,pose fiable sur 1% des images,Dion Louie,chemnitz2025,2,167.5,good,WWW,---,none,face+gros_plans,19.0
+recadrages,9,wQkrGcbSMko_sq_023,pose fiable sur 1% des images,Ding Kai Tan,chemnitz2025,3,270.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,18.5
+recadrages,10,E5yr-3fF8KM_sq_027,pose fiable sur 1% des images,Alhanouf Altamimi,chemnitz2025,3,127.5,good,WWW,---,none,face+gros_plans,19.0
+recadrages,11,FaOpagHT7-M_sq_029,pose fiable sur 1% des images,Iván Campano Díaz,chemnitz2025,3,215.0,good,WWW,---,none,face+gros_plans,20.0
+recadrages,12,FaOpagHT7-M_sq_032,pose fiable sur 1% des images,Antoine Garcia,chemnitz2025,3,230.0,good,WWW,---,none,face+gros_plans,19.5
+recadrages,13,FaOpagHT7-M_sq_022,pose fiable sur 1% des images,Kwaku Nyarko,chemnitz2025,2,212.5,good,WWW,---,none,face+gros_plans,20.5
+recadrages,14,FaOpagHT7-M_sq_031,pose fiable sur 1% des images,Kwaku Nyarko,chemnitz2025,3,217.5,no_lift,RWR,R-R,profondeur_insuffisante,face+gros_plans,20.0
+recadrages,15,FaOpagHT7-M_sq_019,pose fiable sur 1% des images,Bryann Siong,chemnitz2025,2,210.0,no_lift,RRR,(R?)(R?)(R?),unknown,face+gros_plans,12.5
+recadrages,16,kq6KUshvl1A_sq_007,pose fiable sur 1% des images,Youngmin Seo,chemnitz2025,1,237.5,good,WRW,-R-,none,face+gros_plans,20.0
+recadrages,17,kq6KUshvl1A_sq_041,pose fiable sur 1% des images,Karlo Međugorac,chemnitz2025,1,260.0,good,WWR,--R,none,face+gros_plans,19.5
+recadrages,18,wQkrGcbSMko_sq_009,pose fiable sur 1% des images,Bernardo Ibañez Pawahton,chemnitz2025,1,280.0,no_lift,RRW,RB-,profondeur_insuffisante|verrouillage_ou_remontee,face+gros_plans,19.0
+recadrages,19,NWIq5HReOvQ_sq_020,pose fiable sur 1% des images,Shawn Farrugia,chemnitz2025,2,217.5,good,WWW,---,none,face+gros_plans,20.0
+recadrages,20,FaOpagHT7-M_sq_023,pose fiable sur 1% des images,Antoine Garcia,chemnitz2025,2,225.0,good,WWW,---,none,face+gros_plans,21.0
+recadrages,21,wQkrGcbSMko_sq_056,pose fiable sur 1% des images,Fares Sboui,chemnitz2025,2,322.5,good,WWW,---,none,face+gros_plans,21.0
+recadrages,22,wQkrGcbSMko_sq_057,pose fiable sur 1% des images,Timo Jakobi,chemnitz2025,2,332.5,good,RWW,R--,none,face+gros_plans,21.0
+recadrages,23,NWIq5HReOvQ_sq_038,pose fiable sur 1% des images,Diego Barquin,chemnitz2025,3,250.0,good,WWW,---,none,face+gros_plans,19.5
+recadrages,24,FaOpagHT7-M_sq_020,pose fiable sur 1% des images,Iván Campano Díaz,chemnitz2025,2,210.0,good,WWW,---,none,face+gros_plans,21.3
+recadrages,25,KmJs0mtZOEM_sq_042,pose fiable sur 1% des images,Giorgi Gelashvili,druskininkai2026,3,202.5,no_lift,RRW,RR-,profondeur_insuffisante,oblique_avant_gauche_multicam,22.0
+recadrages,26,FaOpagHT7-M_sq_010,pose fiable sur 2% des images,Iván Campano Díaz,chemnitz2025,1,200.0,good,WWR,--(R?),none,face+gros_plans,22.0
+recadrages,27,FaOpagHT7-M_sq_012,pose fiable sur 2% des images,Antoine Garcia,chemnitz2025,1,210.0,good,WWW,---,none,face+gros_plans,22.0
+recadrages,28,FaOpagHT7-M_sq_013,pose fiable sur 2% des images,Manteng Ieong,chemnitz2025,2,130.0,good,WWW,---,none,face+gros_plans,22.0
+recadrages,29,wQkrGcbSMko_sq_062,pose fiable sur 2% des images,Uroš Pihler,chemnitz2025,3,305.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,22.0
+recadrages,30,kq6KUshvl1A_sq_090,pose fiable sur 4% des images,Daniel Emil Ussing,chemnitz2025,3,262.5,good,WWW,---,none,face+gros_plans,19.0
+recadrages,31,KmJs0mtZOEM_sq_046,pose fiable sur 4% des images,Iván Campano Díaz,druskininkai2026,3,220.0,good,WWW,---,none,oblique_avant_gauche_multicam,19.0
+recadrages,32,kq6KUshvl1A_sq_017,pose fiable sur 4% des images,Youngmin Seo,chemnitz2025,2,247.5,no_lift,WRR,-RR,profondeur_insuffisante,face+gros_plans,19.5
+recadrages,33,FaOpagHT7-M_sq_018,pose fiable sur 5% des images,Wei-Chen Huang,chemnitz2025,2,197.5,good,WWW,---,none,face+gros_plans,20.0
+recadrages,34,kB-pq-8VMqM_sq_036,pose fiable sur 5% des images,Ellen Grönlund,malaga2025,3,205.0,good,WWW,---,none,unknown,19.5
+recadrages,35,7_90qt_-zOE_sq_056,pose fiable sur 6% des images,Jacob Slump,malta2026,3,310.0,good,WWW,---,none,unknown,20.0
+recadrages,36,7_90qt_-zOE_sq_064,pose fiable sur 6% des images,Jonathan Celis,malta2026,3,335.0,good,WRW,-Y-,none,unknown,18.6
+recadrages,37,kq6KUshvl1A_sq_006,pose fiable sur 6% des images,Jethro Shaw,chemnitz2025,1,235.0,good,WWW,---,none,face+gros_plans,20.3
+recadrages,38,7_90qt_-zOE_sq_013,pose fiable sur 6% des images,Rafaela Reis,malta2026,2,185.0,good,WWW,---,none,unknown,20.5
+recadrages,39,IzxiCh9mlXI_sq_035,pose fiable sur 7% des images,Sophie Aprile,reno2026,1,100.0,good,WWW,,none,profil_fixe,22.0
+recadrages,40,NWIq5HReOvQ_sq_033,pose fiable sur 8% des images,Shawn Farrugia,chemnitz2025,3,230.0,good,WWW,---,none,face+gros_plans,19.0
+recadrages,41,7_90qt_-zOE_sq_052,pose fiable sur 9% des images,Timo Jakobi,malta2026,2,332.5,good,WWW,---,none,unknown,20.3
+recadrages,42,NWIq5HReOvQ_sq_023,pose fiable sur 9% des images,Shiva Karout,chemnitz2025,2,230.0,good,WRW,-R-,none,face+gros_plans,18.5
+recadrages,43,NWIq5HReOvQ_sq_025,pose fiable sur 10% des images,Diego Barquin,chemnitz2025,2,240.0,good,WWW,---,none,face+gros_plans,18.0
+recadrages,44,NWIq5HReOvQ_sq_024,pose fiable sur 10% des images,John Strachan,chemnitz2025,2,235.0,good,WWW,---,none,face+gros_plans,19.0
+recadrages,45,kB-pq-8VMqM_sq_001,pose fiable sur 11% des images,Jorill Nese,malaga2025,1,167.5,good,WWW,---,none,unknown,8.0
+recadrages,46,KmJs0mtZOEM_sq_041,pose fiable sur 12% des images,Joenas Madera,druskininkai2026,3,195.0,good,WWW,---,none,oblique_avant_gauche_multicam,20.0
+recadrages,47,NWIq5HReOvQ_sq_031,pose fiable sur 12% des images,Luka Babić,chemnitz2025,3,205.0,good,WWW,---,none,face+gros_plans,19.5
+recadrages,48,kq6KUshvl1A_sq_015,pose fiable sur 13% des images,Juan Pereyra #2,chemnitz2025,2,230.0,good,WWR,--R,none,face+gros_plans,19.5
+recadrages,49,kq6KUshvl1A_sq_070,pose fiable sur 13% des images,Mohamad Tarek El Assi,chemnitz2025,1,262.5,good,WWW,---,none,face+gros_plans,20.0
+recadrages,50,NWIq5HReOvQ_sq_009,pose fiable sur 13% des images,Adel Al Lanqawi,chemnitz2025,1,215.0,good,WWW,---,none,face+gros_plans,18.0
+recadrages,51,EfFKTdSTrMc_sq_030,pose fiable sur 14% des images,Victoria Cavalier-Hirth,croatia2024,1,190.0,good,WWW,---,none,unknown,17.1
+recadrages,52,kq6KUshvl1A_sq_026,pose fiable sur 14% des images,Juan Pereyra #2,chemnitz2025,3,242.5,no_lift,WWR,--R,unknown,face+gros_plans,20.0
+recadrages,53,KVWuV0CyXiM_sq_040,pose fiable sur 14% des images,Toni Johannessen Amengual,malaga2025,3,305.0,good,WWW,---,none,unknown,20.0
+recadrages,54,kq6KUshvl1A_sq_073,pose fiable sur 14% des images,Aaron Blackmore,chemnitz2025,1,275.0,good,WWW,---,none,face+gros_plans,20.0
+recadrages,55,kq6KUshvl1A_sq_018,pose fiable sur 15% des images,Jethro Shaw,chemnitz2025,2,247.5,good,WWW,---,none,face+gros_plans,18.5
+recadrages,56,FCTZ73jEeHM_sq_014,pose fiable sur 16% des images,Matthew Lucas #1,reno2026,2,275.0,good,RWW,,none,profil_fixe,20.0
+recadrages,57,kq6KUshvl1A_sq_080,pose fiable sur 16% des images,Jakub Bellak,chemnitz2025,2,270.0,good,WRW,-R-,none,face+gros_plans,20.5
+recadrages,58,-0uLQyV32dg_sq_029,pose fiable sur 16% des images,Katie Paskin,reno2026,3,100.0,good,WWW,,none,profil_fixe,20.0
+recadrages,59,NWIq5HReOvQ_sq_032,pose fiable sur 16% des images,Adel Al Lanqawi,chemnitz2025,3,225.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,18.0
+recadrages,60,FCTZ73jEeHM_sq_029,pose fiable sur 17% des images,Matthew Lucas #1,reno2026,3,295.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,17.5
+recadrages,61,kq6KUshvl1A_sq_100,pose fiable sur 17% des images,Cian Madden,chemnitz2025,3,305.0,good,WWW,---,none,face+gros_plans,20.5
+recadrages,62,kq6KUshvl1A_sq_098,pose fiable sur 18% des images,Alexander Wei Rui Ang,chemnitz2025,3,300.0,good,WWR,--R,none,face+gros_plans,19.5
+recadrages,63,-0uLQyV32dg_sq_028,pose fiable sur 18% des images,Stef Kean,reno2026,2,147.5,good,WWW,,none,profil_fixe,21.0
+recadrages,64,kB-pq-8VMqM_sq_058,pose fiable sur 20% des images,Siim Salin,malaga2025,3,322.5,good,WWW,---,none,unknown,20.4
+recadrages,65,FCTZ73jEeHM_sq_004,pose fiable sur 20% des images,Didzis Bērziņš,reno2026,1,275.0,good,WWW,,none,profil_fixe,18.5
+recadrages,66,FCTZ73jEeHM_sq_005,pose fiable sur 21% des images,Matthew Lucas #1,reno2026,1,275.0,no_lift,RWR,,profondeur_insuffisante,profil_fixe,20.5
+recadrages,67,kq6KUshvl1A_sq_033,pose fiable sur 21% des images,Aimene Ibrahim El Khalil Nouari,chemnitz2025,3,312.5,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,20.0
+recadrages,68,kq6KUshvl1A_sq_048,pose fiable sur 21% des images,Jurgen Dalli,chemnitz2025,2,257.5,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,20.0
+recadrages,69,kq6KUshvl1A_sq_087,pose fiable sur 22% des images,Adam Jones #1,chemnitz2025,2,295.0,no_lift,WRW,-R-,unknown,face+gros_plans,20.0
+recadrages,70,kq6KUshvl1A_sq_078,pose fiable sur 22% des images,Daniel Emil Ussing,chemnitz2025,2,257.5,good,WWW,---,none,face+gros_plans,20.0
+recadrages,71,mYEfLA5VBYE_sq_020,pose fiable sur 22% des images,Stanley Odin,tartu2023,2,365.0,good,WWW,---,none,unknown,20.7
+recadrages,72,KmJs0mtZOEM_sq_006,pose fiable sur 23% des images,Giorgi Gelashvili,druskininkai2026,1,192.5,good,WWW,---,none,oblique_avant_gauche_multicam,22.0
+recadrages,73,vdFOExXQMVQ_sq_052,pose fiable sur 24% des images,Najeeb Alkooheji,maltajr2024,3,262.5,no_lift,RRR,RRB,profondeur_insuffisante|verrouillage_ou_remontee,unknown,18.8
+recadrages,74,X7F5HwnYSbw_sq_054,pose fiable sur 24% des images,Jukka Kallionkieli,reno2026,3,205.0,good,WWW,,none,profil_fixe,19.0
+recadrages,75,X7F5HwnYSbw_sq_041,pose fiable sur 24% des images,Harold Veilleux,reno2026,1,245.0,good,WWW,,none,profil_fixe,21.0
+recadrages,76,wQkrGcbSMko_sq_012,pose fiable sur 24% des images,Marin Milikić,chemnitz2025,2,260.0,good,WRW,-R-,none,face+gros_plans,18.5
+recadrages,77,mYEfLA5VBYE_sq_023,pose fiable sur 25% des images,Temur Samkharadze,tartu2023,2,404.0,good,WWW,---,none,unknown,19.3
+recadrages,78,KVWuV0CyXiM_sq_046,pose fiable sur 25% des images,Emil Norling,malaga2025,3,337.5,good,WWW,---,none,unknown,20.0
+recadrages,79,KmJs0mtZOEM_sq_023,pose fiable sur 25% des images,Iván Cancel Castro,druskininkai2026,2,187.5,good,WRW,-R-,none,oblique_avant_gauche_multicam,19.5
+recadrages,80,FCTZ73jEeHM_sq_013,pose fiable sur 26% des images,Jason Anderson,reno2026,2,260.0,good,RWW,,none,profil_fixe,20.5
+recadrages,81,vdFOExXQMVQ_sq_050,pose fiable sur 26% des images,Temur Samkharadze,maltajr2024,2,370.0,good,WWW,---,none,unknown,20.2
+recadrages,82,FCTZ73jEeHM_sq_021,pose fiable sur 26% des images,Akira Nakajima,reno2026,2,300.0,good,WWR,,none,profil_fixe,19.0
+recadrages,83,X7F5HwnYSbw_sq_050,pose fiable sur 27% des images,Harold Veilleux,reno2026,2,262.5,no_lift,WRR,,profondeur_insuffisante,profil_fixe,19.0
+recadrages,84,X7F5HwnYSbw_sq_055,pose fiable sur 27% des images,Bob Sadler,reno2026,3,220.0,no_lift,WRR,,profondeur_insuffisante,profil_fixe,17.8
+recadrages,85,FCTZ73jEeHM_sq_024,pose fiable sur 27% des images,Michael Tuchscherer,reno2026,2,320.0,good,WWW,,none,profil_fixe,20.5
+recadrages,86,mYEfLA5VBYE_sq_009,pose fiable sur 27% des images,Stanley Odin,tartu2023,1,340.0,good,WWW,---,none,unknown,19.2
+recadrages,87,kq6KUshvl1A_sq_012,pose fiable sur 27% des images,Alex Dennis,chemnitz2025,2,212.5,good,WWW,---,none,face+gros_plans,14.5
+recadrages,88,1wQjFCpjhyQ_sq_043,pose fiable sur 28% des images,Amélie Picher-Plante,chemnitz2025,1,150.0,good,WWW,---,none,face+gros_plans,19.5
+recadrages,89,EfFKTdSTrMc_sq_043,pose fiable sur 29% des images,Þorbjörg Matthíasdóttir,croatia2024,3,190.0,good,WWW,---,none,unknown,18.5
+recadrages,90,wQkrGcbSMko_sq_013,pose fiable sur 29% des images,Alexandros Kinanis,chemnitz2025,2,270.0,no_lift,RRW,RR-,profondeur_insuffisante,face+gros_plans,19.0
+recadrages,91,wQkrGcbSMko_sq_033,pose fiable sur 29% des images,Abdallah Mohamed,chemnitz2025,1,270.0,good,WWW,---,none,face+gros_plans,20.5
+recadrages,92,kB-pq-8VMqM_sq_038,pose fiable sur 30% des images,Lucie Stefaniková,malaga2025,3,216.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,unknown,19.4
+recadrages,93,kq6KUshvl1A_sq_069,pose fiable sur 30% des images,Thomas Jost #1,chemnitz2025,1,260.0,no_lift,RWR,R-R,profondeur_insuffisante,face+gros_plans,20.0
+recadrages,94,X7F5HwnYSbw_sq_059,pose fiable sur 30% des images,Harold Veilleux,reno2026,3,262.5,good,WWR,,none,profil_fixe,20.0
+recadrages,95,jmJI3xfxC00_sq_019,pose fiable sur 31% des images,Karim Houas,reno2026,2,215.0,good,WWW,,none,profil_fixe,20.5
+recadrages,96,FCTZ73jEeHM_sq_011,pose fiable sur 31% des images,Jari Saario,reno2026,1,290.0,good,RWW,,none,profil_fixe,18.0
+recadrages,97,1wQjFCpjhyQ_sq_072,pose fiable sur 31% des images,Elena Zuccaro,chemnitz2025,3,170.0,good,WWR,--R,none,face+gros_plans,19.5
+recadrages,98,-0uLQyV32dg_sq_034,pose fiable sur 32% des images,Tiffany Tran,reno2026,3,115.0,good,WWW,,none,profil_fixe,19.0
+recadrages,99,QVjeY204Pxc_sq_028,pose fiable sur 33% des images,Viktória Flávia Tóth,druskininkai2026,3,132.5,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,oblique_avant_gauche_multicam,20.5
+recadrages,100,kq6KUshvl1A_sq_088,pose fiable sur 33% des images,Cian Madden,chemnitz2025,2,297.5,good,WWW,---,none,face+gros_plans,20.5
+recadrages,101,RjVXEY8lJvk_sq_011,pose fiable sur 33% des images,Gail St. Croix,reno2026,2,87.5,good,WWR,,none,profil_fixe,20.5
+recadrages,102,jmJI3xfxC00_sq_034,pose fiable sur 33% des images,Edward Ruland,reno2026,1,200.0,good,WWW,,none,profil_fixe,21.0
+recadrages,103,B-10Aml7LEQ_sq_050,pose fiable sur 33% des images,Roger Gedye,reno2026,3,160.0,good,WWW,,none,profil_fixe,19.5
+recadrages,104,X7F5HwnYSbw_sq_011,pose fiable sur 34% des images,Luis Zerpa,reno2026,2,170.0,good,WWW,,none,profil_fixe,21.5
+recadrages,105,jmJI3xfxC00_sq_055,pose fiable sur 34% des images,Edward Ruland,reno2026,3,230.0,good,WWW,,none,profil_fixe,21.5
+recadrages,106,KmJs0mtZOEM_sq_049,pose fiable sur 35% des images,Franklin León,druskininkai2026,3,230.0,good,WWW,---,none,oblique_avant_gauche_multicam,21.0
+recadrages,107,X7F5HwnYSbw_sq_028,pose fiable sur 35% des images,Harri Hagfors,reno2026,3,212.5,good,WWW,,none,profil_fixe,21.0
+recadrages,108,Bq-Xi243f04_sq_066,pose fiable sur 35% des images,Makoto Doi,reno2026,3,232.5,good,WWW,,none,profil_fixe,20.0
+recadrages,109,Bq-Xi243f04_sq_010,pose fiable sur 35% des images,Michael Rodriguez #1,reno2026,1,205.0,no_lift,RWR,,profondeur_insuffisante,profil_fixe,20.0
+recadrages,110,X7F5HwnYSbw_sq_039,pose fiable sur 36% des images,Denis Bensch,reno2026,1,210.0,good,WWW,,none,profil_fixe,21.5
+recadrages,111,jmJI3xfxC00_sq_044,pose fiable sur 36% des images,Edward Ruland,reno2026,2,217.5,good,WWW,,none,profil_fixe,21.5
+recadrages,112,JEVTczyf45w_sq_051,pose fiable sur 36% des images,Sopiko Kvantchiani,druskininkai2026,2,180.0,good,WWW,---,none,oblique_avant_gauche_multicam,18.0
+recadrages,113,X7F5HwnYSbw_sq_060,pose fiable sur 36% des images,Wilson Martinez,reno2026,3,270.0,good,WWW,,none,profil_fixe,19.0
+recadrages,114,Bq-Xi243f04_sq_007,pose fiable sur 36% des images,Carlos Burgos,reno2026,1,170.0,good,WRW,,none,profil_fixe,20.5
+recadrages,115,EfFKTdSTrMc_sq_032,pose fiable sur 36% des images,Matilda Hjälle,croatia2024,1,205.0,good,WWW,---,none,unknown,20.6
+recadrages,116,FaOpagHT7-M_sq_016,pose fiable sur 36% des images,Chee Wan Lee,chemnitz2025,2,185.0,good,WWW,---,none,face+gros_plans,20.0
+recadrages,117,X7F5HwnYSbw_sq_020,pose fiable sur 37% des images,David Ricks,reno2026,2,240.0,good,WWW,,none,profil_fixe,20.0
+recadrages,118,mA3bN8JZaGE_sq_014,pose fiable sur 37% des images,Liudmyla Bychok,druskininkai2026,1,205.0,good,WWW,---,none,oblique_avant_gauche_multicam,21.5
+recadrages,119,X7F5HwnYSbw_sq_053,pose fiable sur 38% des images,Aldo Muñoz,reno2026,3,165.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,21.0
+recadrages,120,jmJI3xfxC00_sq_035,pose fiable sur 38% des images,Sean Minto,reno2026,1,205.0,good,WWW,,none,profil_fixe,20.5
+recadrages,121,FCTZ73jEeHM_sq_008,pose fiable sur 38% des images,Akira Nakajima,reno2026,1,285.0,no_lift,RWR,,verrouillage_ou_remontee|autre_faute_ou_essai_non_termine,profil_fixe,21.0
+recadrages,122,X7F5HwnYSbw_sq_030,pose fiable sur 38% des images,Eric Dumas,reno2026,3,230.0,no_lift,RRW,,profondeur_insuffisante,profil_fixe,20.0
+recadrages,123,NWIq5HReOvQ_sq_007,pose fiable sur 38% des images,Shawn Farrugia,chemnitz2025,1,202.5,good,WWW,---,none,face+gros_plans,20.5
+recadrages,124,fXIAIFS6FHE_sq_037,pose fiable sur 38% des images,Ellen Grönlund,druskininkai2026,1,187.5,good,RWW,R--,none,oblique_avant_gauche_multicam,20.0
+recadrages,125,X7F5HwnYSbw_sq_023,pose fiable sur 39% des images,Luis Zerpa,reno2026,3,180.0,good,WWW,,none,profil_fixe,21.5
+recadrages,126,X7F5HwnYSbw_sq_056,pose fiable sur 39% des images,David Charnock,reno2026,3,230.0,good,WWW,,none,profil_fixe,18.0
+recadrages,127,X7F5HwnYSbw_sq_058,pose fiable sur 39% des images,Jens Vinther,reno2026,3,242.5,no_lift,WRR,,profondeur_insuffisante,profil_fixe,20.0
+recadrages,128,FCTZ73jEeHM_sq_028,pose fiable sur 40% des images,Didzis Bērziņš,reno2026,3,292.5,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,20.5
+recadrages,129,X7F5HwnYSbw_sq_032,pose fiable sur 40% des images,David Ricks,reno2026,3,265.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,19.0
+recadrages,130,X7F5HwnYSbw_sq_044,pose fiable sur 40% des images,Aldo Muñoz,reno2026,2,165.0,no_lift,RRR,,autre_faute_ou_essai_non_termine,profil_fixe,19.5
+recadrages,131,FCTZ73jEeHM_sq_006,pose fiable sur 40% des images,Reece Smith,reno2026,1,280.0,no_lift,RWR,,profondeur_insuffisante,profil_fixe,20.5
+recadrages,132,B-10Aml7LEQ_sq_011,pose fiable sur 41% des images,Barry Lilley,reno2026,2,100.0,no_lift,WRR,,unknown,profil_fixe,21.5
+recadrages,133,X7F5HwnYSbw_sq_009,pose fiable sur 41% des images,Derek Pomana,reno2026,1,265.0,good,WWW,,none,profil_fixe,21.5
+recadrages,134,jmJI3xfxC00_sq_013,pose fiable sur 41% des images,Rajeev Rajagopal,reno2026,2,192.5,good,WWW,,none,profil_fixe,21.5
+recadrages,135,X7F5HwnYSbw_sq_048,pose fiable sur 41% des images,Denis Bensch,reno2026,2,227.5,good,WWW,,none,profil_fixe,21.5
+recadrages,136,kq6KUshvl1A_sq_099,pose fiable sur 41% des images,Aaron Blackmore,chemnitz2025,3,305.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,20.5
+recadrages,137,kq6KUshvl1A_sq_051,pose fiable sur 41% des images,Mikaele Kise,chemnitz2025,2,275.0,good,WWW,---,none,face+gros_plans,20.5
+recadrages,138,X7F5HwnYSbw_sq_046,pose fiable sur 41% des images,David Charnock,reno2026,2,210.0,good,WWW,,none,profil_fixe,20.5
+recadrages,139,kq6KUshvl1A_sq_094,pose fiable sur 41% des images,Alexander Örn Kárason,chemnitz2025,3,285.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,21.5
+recadrages,140,X7F5HwnYSbw_sq_019,pose fiable sur 41% des images,Privat Madienguela,reno2026,2,225.0,good,WWW,,none,profil_fixe,21.0
+recadrages,141,kq6KUshvl1A_sq_024,pose fiable sur 42% des images,Wei-Te Lee,chemnitz2025,3,230.0,no_lift,RRR,YYY,autre_faute_ou_essai_non_termine,face+gros_plans,20.5
+recadrages,142,FCTZ73jEeHM_sq_026,pose fiable sur 42% des images,Jason Wong,reno2026,3,290.0,good,WWW,,none,profil_fixe,20.0
+recadrages,143,KmJs0mtZOEM_sq_045,pose fiable sur 42% des images,Yao-Wei You,druskininkai2026,3,210.0,good,WWW,---,none,oblique_avant_gauche_multicam,19.5
+recadrages,144,FaOpagHT7-M_sq_007,pose fiable sur 42% des images,Wei-Chen Huang,chemnitz2025,1,192.5,good,WWW,---,none,face+gros_plans,20.5
+recadrages,145,1wQjFCpjhyQ_sq_042,pose fiable sur 43% des images,Katja Babič,chemnitz2025,1,145.0,good,WWW,---,none,face+gros_plans,21.0
+recadrages,146,jmJI3xfxC00_sq_023,pose fiable sur 43% des images,Rajeev Rajagopal,reno2026,3,200.0,good,WWW,,none,profil_fixe,21.0
+recadrages,147,jmJI3xfxC00_sq_008,pose fiable sur 43% des images,Jesus Fragoso,reno2026,1,195.0,good,WWW,,none,profil_fixe,21.0
+recadrages,148,KmJs0mtZOEM_sq_004,pose fiable sur 43% des images,Kemal Ergin,druskininkai2026,1,175.0,good,WWW,---,none,oblique_avant_gauche_multicam,21.0
+recadrages,149,jmJI3xfxC00_sq_028,pose fiable sur 43% des images,Jesus Fragoso,reno2026,3,215.0,good,WWW,,none,profil_fixe,17.5
+recadrages,150,jmJI3xfxC00_sq_047,pose fiable sur 43% des images,Brad McKim,reno2026,2,232.5,good,WWW,,none,profil_fixe,21.0
+recadrages,151,jmJI3xfxC00_sq_025,pose fiable sur 43% des images,Albin Markwardt,reno2026,3,207.5,good,WWW,,none,profil_fixe,20.0
+recadrages,152,jmJI3xfxC00_sq_045,pose fiable sur 43% des images,Sean Minto,reno2026,2,220.0,good,WWW,,none,profil_fixe,20.5
+recadrages,153,fXIAIFS6FHE_sq_065,pose fiable sur 44% des images,Tessa Ophoff,druskininkai2026,3,207.5,good,WWW,---,none,oblique_avant_gauche_multicam,20.5
+recadrages,154,1wQjFCpjhyQ_sq_056,pose fiable sur 44% des images,Joya Khairallah,chemnitz2025,2,157.5,good,WWW,---,none,face+gros_plans,21.0
+recadrages,155,X7F5HwnYSbw_sq_016,pose fiable sur 44% des images,Clifford MacDuff,reno2026,2,205.0,good,WWW,,none,profil_fixe,21.0
+recadrages,156,X7F5HwnYSbw_sq_017,pose fiable sur 44% des images,Harri Hagfors,reno2026,2,205.0,good,WWW,,none,profil_fixe,21.0
+recadrages,157,Bq-Xi243f04_sq_015,pose fiable sur 44% des images,James Nahirniak,reno2026,2,167.5,good,WWW,,none,profil_fixe,21.0
+recadrages,158,jmJI3xfxC00_sq_016,pose fiable sur 45% des images,David Spencer,reno2026,2,200.0,good,WWW,,none,profil_fixe,21.5
+recadrages,159,X7F5HwnYSbw_sq_036,pose fiable sur 45% des images,David Charnock,reno2026,1,190.0,good,WWW,,none,profil_fixe,21.0
+recadrages,160,X7F5HwnYSbw_sq_051,pose fiable sur 45% des images,Wilson Martinez,reno2026,2,265.0,good,WWW,,none,profil_fixe,20.0
+recadrages,161,KVWuV0CyXiM_sq_028,pose fiable sur 45% des images,Toni Johannessen Amengual,malaga2025,1,295.0,no_lift,RWR,R-R,profondeur_insuffisante,unknown,20.2
+recadrages,162,huO-oHQcm_4_sq_009,pose fiable sur 45% des images,Simon Gee #1,reno2026,1,245.0,good,WWW,,none,profil_fixe,21.5
+recadrages,163,X7F5HwnYSbw_sq_049,pose fiable sur 45% des images,Jens Vinther,reno2026,2,237.5,good,WWW,,none,profil_fixe,20.5
+recadrages,164,jmJI3xfxC00_sq_048,pose fiable sur 46% des images,Fabrice Houbre,reno2026,2,260.0,good,WWW,,none,profil_fixe,21.0
+recadrages,165,X7F5HwnYSbw_sq_037,pose fiable sur 46% des images,Jukka Kallionkieli,reno2026,1,195.0,good,WWW,,none,profil_fixe,20.0
+recadrages,166,jmJI3xfxC00_sq_039,pose fiable sur 46% des images,Junichi Inui,reno2026,1,250.0,good,WWW,,none,profil_fixe,20.0
+recadrages,167,X7F5HwnYSbw_sq_035,pose fiable sur 46% des images,Aldo Muñoz,reno2026,1,147.5,good,WRW,,none,profil_fixe,21.5
+recadrages,168,jmJI3xfxC00_sq_004,pose fiable sur 46% des images,Kevin Steiger,reno2026,1,180.0,good,WWW,,none,profil_fixe,21.0
+recadrages,169,jmJI3xfxC00_sq_018,pose fiable sur 47% des images,Jesus Fragoso,reno2026,2,210.0,good,WWW,,none,profil_fixe,20.0
+recadrages,170,jmJI3xfxC00_sq_032,pose fiable sur 47% des images,Jóhann Tómas Sigurðsson,reno2026,1,185.0,good,WWW,,none,profil_fixe,21.0
+recadrages,171,FCTZ73jEeHM_sq_034,pose fiable sur 47% des images,Reece Smith,reno2026,3,310.0,good,WWW,,none,profil_fixe,19.0
+recadrages,172,jmJI3xfxC00_sq_015,pose fiable sur 47% des images,Albin Markwardt,reno2026,2,197.5,good,WWW,,none,profil_fixe,20.5
+recadrages,173,QVjeY204Pxc_sq_029,pose fiable sur 47% des images,Elise Rummens,druskininkai2026,3,137.5,good,RWW,R--,none,oblique_avant_gauche_multicam,18.5
+recadrages,174,jmJI3xfxC00_sq_009,pose fiable sur 47% des images,Karim Houas,reno2026,1,205.0,good,WWW,,none,profil_fixe,21.5
+recadrages,175,jmJI3xfxC00_sq_020,pose fiable sur 47% des images,Diego Sevilla Marín,reno2026,2,225.0,good,WWW,,none,profil_fixe,21.5
+recadrages,176,jmJI3xfxC00_sq_040,pose fiable sur 47% des images,Alessandro Cuoghi,reno2026,1,255.0,good,WWW,,none,profil_fixe,21.0
+recadrages,177,5A8hwM41emk_sq_016,pose fiable sur 48% des images,Denise Günther,druskininkai2026,2,175.0,no_lift,WWR,--R,unknown,oblique_avant_gauche_multicam,20.0
+recadrages,178,X7F5HwnYSbw_sq_057,pose fiable sur 48% des images,Denis Bensch,reno2026,3,240.0,good,WWW,,none,profil_fixe,20.5
+recadrages,179,jmJI3xfxC00_sq_010,pose fiable sur 48% des images,Diego Sevilla Marín,reno2026,1,210.0,good,WWW,,none,profil_fixe,22.0
+recadrages,180,FCTZ73jEeHM_sq_020,pose fiable sur 48% des images,Reece Smith,reno2026,2,300.0,good,WWW,,none,profil_fixe,19.6
+recadrages,181,X7F5HwnYSbw_sq_042,pose fiable sur 49% des images,Wilson Martinez,reno2026,1,255.0,good,WWW,,none,profil_fixe,20.5
+recadrages,182,jmJI3xfxC00_sq_027,pose fiable sur 49% des images,David Spencer,reno2026,3,215.0,no_lift,RRR,,profondeur_insuffisante,profil_fixe,22.0
+recadrages,183,X7F5HwnYSbw_sq_012,pose fiable sur 49% des images,Jeff Olsen,reno2026,2,195.0,good,WWW,,none,profil_fixe,21.0
+recadrages,184,X7F5HwnYSbw_sq_006,pose fiable sur 49% des images,Privat Madienguela,reno2026,1,210.0,good,WWW,,none,profil_fixe,21.0
+recadrages,185,FaOpagHT7-M_sq_008,pose fiable sur 49% des images,Kyosuke Yoshioka,chemnitz2025,1,195.0,good,WWW,---,none,face+gros_plans,21.0
+recadrages,186,EfFKTdSTrMc_sq_021,pose fiable sur 50% des images,Anna Kronborg Haar,croatia2024,3,182.5,good,WWR,--B,none,unknown,15.3
+recadrages,187,X7F5HwnYSbw_sq_001,pose fiable sur 50% des images,Jeff Olsen,reno2026,1,180.0,good,WWW,,none,profil_fixe,21.5

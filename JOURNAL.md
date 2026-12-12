@@ -935,3 +935,33 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   (+ 0,074 [+ 0,046 ; + 0,101] par athlète ; + 0,042 [+ 0,014 ; + 0,070] par retransmission).
 - Les sondes linéaires sur recadrage s'effondrent par retransmission (0,60-0,65) : sur-apprentissage du décor.
 - Étapes 1.1 à 1.6 cochées dans PLAN_PROFONDEUR.md. Reste 1.7 (réentraîner les derniers blocs) et la décision A/B de l'étape 2.
+
+## 2026-12-12 — choix B, outil de révision, juge officiel, préparation de la nuit 1.7
+
+- **12:30** Commit `c4c344c` : tout le code et les documents non versionnés depuis l'étape 9 (3 490 fichiers,
+  surtout annotations et prédictions). `logs/` ajouté au `.gitignore`.
+- **12:32** `src/depth_judge.py` : juge de profondeur officiel `juge_profondeur` = moyenne des rangs centiles
+  (juge actuel, sonde attentive s3 `n_depth`, angle de cuisse), sans apprentissage donc sans fuite.
+  v7 : **0,781** (athlète) / **0,745** (compétition inconnue), contre 0,702 / 0,691 pour le juge actuel.
+  Version à 2 scores (sans squelette) gardée sous `juge_profondeur_2` (0,776 / 0,733).
+  Scores par essai : `data/predictions/depth_judge__squats_v7.csv`.
+- **12:33** Test de profil, 62 essais de Reno (`squats_reno_side.csv`, déjà dans v7 ; 9 refus profondeur) :
+  squelette seul 0,89, juge actuel 0,76, sonde s3 compétition inconnue **0,52**, juge officiel 0,87.
+  Sur tout Reno (`profil_fixe`, 726 essais) : squelette 0,72, sonde 0,66. Le modèle appris sur les
+  retransmissions ne se transfère pas de profil ; la géométrie du squelette fait l'essentiel.
+- **12:35** Décision de l'utilisateur pour l'étape 2 : **choix B** (décisions des arbitres), avec un outil de
+  révision à la main. `src/depth_review.py` + `src/depth_review_ui.html` (port 8771, serveur `depth-review`) :
+  files `profil` (62), `erreurs` (20 refus ratés + 10 fausses alarmes, validation par retransmission ; 14 des
+  20 refus ratés sont à Reno), `recadrages` (188 recadrages s3 avec pose fiable < 50 %). Testé dans le
+  navigateur (lecture, points hanche/genou, enregistrement) ; ligne de test effacée.
+- **12:38** `src/depth_finetune.py` (étape 1.7) : cache de l'entrée des 2 derniers blocs (16 images, s3,
+  0,18 s par essai, ~8,5 Go), puis réentraînement blocs + tête par pli. Contrôle : sortie par le cache
+  = sortie du modèle complet (cosinus 0,999). ~0,1 s par essai et par époque. `depth_judge attn --center` :
+  retire la moyenne des jetons de chaque retransmission (décor fixe).
+- **12:40** `scripts/nuit_profondeur_17.sh` lancé (`nohup caffeinate -i`), démarre à 22 h, arrêt à 7 h :
+  cache → sonde centrée → ft2 par retransmission (~2 h 30) → témoin gelé (~1 h 30) → ft2 par athlète.
+  Journal `logs/nuit_profondeur_17.log`.
+- **12:41** Ménage : `queue_reno.sh`, son `caffeinate` et `agy_backfill` (en pause quota depuis le 8 déc.)
+  arrêtés avec l'accord de l'utilisateur. DONNEES.md : volume disque corrigé (~133 Go, dont `data/raw/` 60 Go).
+- **12:42** Rappels : 3 événements dans l'agenda (révisions à 15 h et 16 h, lecture du bilan le 13 à 8 h 30)
+  et une tâche planifiée `pl-judge-bilan-nuit-17` (13 déc., 7 h 15) qui écrit le bilan de la nuit ici.

@@ -43,7 +43,11 @@ route des prochains jours. On coche au fur et à mesure et on note les résultat
 - [x] 1.4 Sonde linéaire (logistique sur le refus, ridge sur `n_depth`).
 - [x] 1.5 Sonde attentive sur les jetons (une requête apprise, perte refus + `n_depth`).
 - [x] 1.6 Variantes de recadrage (plus serré 1,6 ×, plus large 3,0 ×), si le temps le permet.
-- [ ] 1.7 Si la sonde plafonne : réentraîner les derniers blocs de V-JEPA.
+- [x] 1.8 Juge de profondeur officiel = moyenne des rangs (juge actuel, sonde attentive s3,
+  angle de cuisse) : `juge_profondeur`, 0,781 (athlète) / 0,745 (compétition inconnue) ;
+  scores par essai dans `data/predictions/depth_judge__squats_v7.csv`.
+- [ ] 1.7 Réentraîner les 2 derniers blocs de V-JEPA (`src/depth_finetune.py`), nuit du 12 au 13 déc.
+  Témoins : mêmes 16 images blocs gelés (`-gel`), et sonde s3 sans décor moyen (`-centre`).
 
 Pronostic : AUC M1 entre 0,75 et 0,80 au mieux. C'est la limite de ce que montrent les images.
 
@@ -74,10 +78,41 @@ M1 = AUC refus profondeur contre essais valides. IC95 par bootstrap sur les athl
 
 Un juge utile filmera de profil, au téléphone. Il faut un jeu de test de profil avec une vérité connue.
 
-**Décision en attente** (posée le 9 déc., pas encore tranchée) :
-- A. annotation géométrique à la main au point bas (pli de la hanche sous le haut du genou) ;
-  hors de la règle « labels uniquement des arbitres » ;
-- B. uniquement des vidéos jugées par des arbitres (compétitions locales filmées de profil).
+**Décision du 12 déc. : B.** La vérité reste la décision des arbitres (compétitions filmées de
+profil). La révision à la main (outil `src.depth_review`) sert de contrôle, jamais de label.
+
+**Premier test (12 déc.), 62 essais de Reno filmés de profil** (55 dans la population, 9 refus
+profondeur ; IC95 très larges) :
+
+| Score | M1 |
+|---|---|
+| Squelette seul (angle de cuisse) | **0,89** [0,80 ; 0,97] |
+| Juge actuel, compétition inconnue | 0,76 [0,52 ; 0,96] |
+| Sonde attentive s3, compétition inconnue | 0,52 [0,34 ; 0,70] |
+| Juge de profondeur officiel (3 scores), compétition inconnue | 0,87 [0,73 ; 0,97] |
+
+De profil, la géométrie du squelette fait l'essentiel ; le modèle appris sur les retransmissions
+ne se transfère pas. Sur les 726 essais de Reno (`profil_fixe`), même tendance : squelette 0,72,
+sonde 0,66 (compétition inconnue). **Conséquence pour l'étape 2 : partir du squelette, et
+n'ajouter V-JEPA que s'il apporte quelque chose de profil.**
+
+- [x] 2.1 Outil de révision à la main : `python -m src.depth_review serve` → http://127.0.0.1:8771
+  (serveur `depth-review` dans `../.claude/launch.json`). Trois files dans
+  `data/annotations/depth_review_queues.csv` : `profil` (62), `erreurs` (30), `recadrages` (188).
+  Révisions : `data/annotations/depth_review.csv` (+ historique `depth_review_log.jsonl`).
+- [ ] 2.2 **À la main** : réviser la file `profil` (avis, point bas, hanche, genou). Mesure ensuite :
+  accord avis humain / arbitres, et hanche sous genou d'après les clics / arbitres.
+- [ ] 2.3 **À la main** : réviser `erreurs` (cause) et `recadrages` (qualité) → analyse d'erreurs (point 5).
+- [ ] 2.4 Trouver des vidéos de profil jugées par des arbitres (compétitions locales, clubs) ou
+  en filmer : il faut les lumières de chaque essai. L'outil servira à les saisir.
+
+### À faire à la main (rappels dans l'agenda)
+
+| Quand | Quoi | Durée |
+|---|---|---|
+| 12 déc., 15 h | Révision `profil` (62 essais) | ~45 min |
+| 12 déc., 16 h | Révision `erreurs` (30) puis `recadrages` (50 suffisent) | ~45 min |
+| 13 déc., 8 h 30 | Lire le bilan de la nuit (écrit à 7 h 15 dans JOURNAL.md par une tâche planifiée) | 15 min |
 
 ## À ne plus faire (bilan du 9 déc.)
 
@@ -88,12 +123,17 @@ Un juge utile filmera de profil, au téléphone. Il faut un jeu de test de profi
 
 ## Rangement (à faire en journée, pas la nuit)
 
-- Commit du code non versionné (16 modules de `src/`).
+- [x] Commit du code non versionné (12 déc., `c4c344c`).
 - Une seule table d'essais + manifeste des versions ; un seul script d'évaluation.
-- `queue_reno.sh` et son `caffeinate` tournent depuis le 8 déc. (pause quota `agy_backfill`
-  jusqu'au ~14 déc.) : à arrêter avec l'accord de l'utilisateur.
+- [x] `queue_reno.sh`, son `caffeinate` et `agy_backfill` arrêtés le 12 déc. (accord de l'utilisateur).
+  Reste 28 clips de `c3miZsS-l68` sans moments agy.
+- [x] DONNEES.md : volume disque corrigé (`data/raw/` = 60 Go).
 
 ## Exécution
 
 - Nuit du 9 au 10 déc. : `scripts/nuit_profondeur.sh` attend la fin de v6 et de v7 (autre session),
   puis enchaîne 1.1 → 1.6 jusqu'à 7 h. Journal `logs/nuit_profondeur.log`.
+- Nuit du 12 au 13 déc. : `scripts/nuit_profondeur_17.sh` (lancé à 12 h 40, démarre à 22 h) :
+  cache des jetons → sonde centrée → ft2 par retransmission → témoin gelé → ft2 par athlète.
+  Arrêt à 7 h. Journal `logs/nuit_profondeur_17.log`. Bilan automatique à 7 h 15 (tâche planifiée
+  `pl-judge-bilan-nuit-17`).

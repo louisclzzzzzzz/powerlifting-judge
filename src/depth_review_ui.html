@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Révision profondeur</title>
+<style>
+  :root { --bg:#16181c; --panel:#1f2228; --txt:#e8e8ea; --dim:#9aa0aa; --acc:#4f9dff; --ok:#3cb371; --bad:#e5534b; --mid:#d4a72c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.4 -apple-system, system-ui, sans-serif; background:var(--bg); color:var(--txt); }
+  header { display:flex; gap:12px; align-items:center; padding:8px 14px; background:var(--panel); border-bottom:1px solid #333; flex-wrap:wrap; }
+  header h1 { font-size:15px; margin:0 8px 0 0; }
+  .tabs button { background:none; border:1px solid #444; color:var(--txt); padding:4px 10px; border-radius:6px; cursor:pointer; }
+  .tabs button.on { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .prog { color:var(--dim); margin-left:auto; }
+  main { display:grid; grid-template-columns: 1fr 360px; gap:14px; padding:14px; }
+  .vids { display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; }
+  .vwrap { position:relative; display:inline-block; }
+  video { display:block; background:#000; border-radius:6px; }
+  #main { max-width:100%; width:860px; }
+  #crop { width:256px; height:256px; }
+  canvas#over { position:absolute; left:0; top:0; pointer-events:none; }
+  .ctrl { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .ctrl button, .side button { background:#2b2f37; border:1px solid #444; color:var(--txt); padding:5px 9px; border-radius:6px; cursor:pointer; }
+  .ctrl button:hover, .side button:hover { border-color:var(--acc); }
+  .ctrl .t { font-variant-numeric:tabular-nums; color:var(--dim); min-width:120px; }
+  .side { background:var(--panel); border-radius:8px; padding:12px; align-self:start; }
+  .meta { color:var(--dim); margin-bottom:10px; }
+  .meta b { color:var(--txt); }
+  .why { background:#2b2f37; padding:6px 8px; border-radius:6px; margin:6px 0 12px; }
+  fieldset { border:1px solid #3a3e46; border-radius:6px; margin:0 0 10px; padding:8px; }
+  legend { color:var(--dim); padding:0 4px; }
+  .opt { display:inline-block; margin:2px; }
+  .opt input { display:none; }
+  .opt span { display:inline-block; padding:4px 8px; border:1px solid #444; border-radius:6px; cursor:pointer; }
+  .opt input:checked + span { background:var(--acc); border-color:var(--acc); color:#fff; }
+  textarea { width:100%; min-height:54px; background:#111; color:var(--txt); border:1px solid #444; border-radius:6px; padding:6px; }
+  .save { width:100%; background:var(--ok)!important; border-color:var(--ok)!important; color:#fff; font-weight:600; padding:8px!important; }
+  .list { margin-top:10px; max-height:240px; overflow:auto; font-size:12px; }
+  .list div { padding:2px 4px; cursor:pointer; border-radius:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .list div.cur { background:#2f3a4d; }
+  .list div.done::before { content:"✓ "; color:var(--ok); }
+  .help { color:var(--dim); font-size:12px; margin-top:10px; }
+  .mode { color:var(--mid); font-weight:600; }
+  .msg { min-height:18px; color:var(--ok); margin-top:6px; }
+  kbd { background:#2b2f37; border:1px solid #444; border-radius:3px; padding:0 4px; font-size:11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Révision profondeur</h1>
+  <div class="tabs" id="tabs"></div>
+  <label style="color:var(--dim)"><input type="checkbox" id="todo" checked> à faire seulement</label>
+  <div class="prog" id="prog"></div>
+</header>
+<main>
+  <section>
+    <div class="vids">
+      <div class="vwrap"><video id="main" preload="auto" muted playsinline></video><canvas id="over"></canvas></div>
+      <div id="cropbox"><div style="color:var(--dim);font-size:12px;margin-bottom:4px">Recadrage s3 (± 1 s autour du point bas)</div>
+        <video id="crop" preload="auto" muted loop playsinline></video></div>
+    </div>
+    <div class="ctrl">
+      <button id="bPlay">▶︎ / ❚❚</button>
+      <button data-step="-1">◀︎ 1 img</button><button data-step="1">1 img ▶︎</button>
+      <button data-jump="-0.5">− 0,5 s</button><button data-jump="0.5">+ 0,5 s</button>
+      <button id="bBot">→ point bas annoté</button>
+      <select id="rate"><option>0.25</option><option>0.5</option><option selected>1</option></select>
+      <span class="t" id="time"></span>
+    </div>
+    <div class="help">
+      <kbd>espace</kbd> lecture · <kbd>←</kbd><kbd>→</kbd> image par image · <kbd>A</kbd> point bas annoté ·
+      <kbd>B</kbd> marquer le point bas ici · <kbd>H</kbd> puis clic : pli de la hanche · <kbd>G</kbd> puis clic : haut du genou ·
+      <kbd>1</kbd>–<kbd>4</kbd> avis profondeur · <kbd>Entrée</kbd> enregistrer et suivant · <kbd>N</kbd> suivant sans enregistrer
+    </div>
+  </section>
+  <aside class="side">
+    <div class="meta" id="meta"></div>
+    <div class="why" id="why"></div>
+    <form id="form"></form>
+    <button class="save" id="bSave">Enregistrer et suivant (Entrée)</button>
+    <div class="msg" id="msg"></div>
+    <div class="list" id="list"></div>
+  </aside>
+</main>
+<script>
+const FPS = 30;
+const LABELS = {
+  avis_profondeur: {sous_le_genou:"1 · sous le genou (valide)", limite:"2 · limite", au_dessus:"3 · au-dessus (refus)", invisible:"4 · invisible"},
+  cause: {pose_ou_recadrage:"pose / recadrage", occlusion:"occlusion (suiveurs, barre)", angle_camera:"angle de caméra",
+          label_douteux:"label douteux", vraie_erreur_modele:"vraie erreur du modèle", autre:"autre"},
+  recadrage: {bon:"bon", hanche_hors_cadre:"hanche hors cadre", genou_hors_cadre:"genou hors cadre",
+              mauvaise_personne:"mauvaise personne", autre:"autre"},
+};
+const TITLES = {avis_profondeur:"Votre avis sur la profondeur", cause:"Cause de l'erreur", recadrage:"Recadrage"};
+let D, queue = "profil", items = [], cur = 0, rev = {}, mode = null, pts = {};
+const V = document.getElementById("main"), C = document.getElementById("crop"), O = document.getElementById("over");
+
+async function load() {
+  D = await (await fetch("/api/data")).json();
+  rev = {};
+  for (const r of D.reviews) rev[r.queue + "|" + r.clip_id] = r;
+  const tabs = document.getElementById("tabs"); tabs.innerHTML = "";
+  for (const q of Object.keys(D.queue_fields)) {
+    const b = document.createElement("button"); b.textContent = q; b.className = q === queue ? "on" : "";
+    b.onclick = () => { queue = q; refresh(true); for (const x of tabs.children) x.className = x === b ? "on" : ""; };
+    tabs.appendChild(b);
+  }
+  refresh(true);
+}
+function refresh(first) {
+  const all = D.queues.filter(r => r.queue === queue).sort((a, b) => a.rank - b.rank);
+  const todo = document.getElementById("todo").checked;
+  items = todo ? all.filter(r => !rev[queue + "|" + r.clip_id]) : all;
+  const done = all.filter(r => rev[queue + "|" + r.clip_id]).length;
+  document.getElementById("prog").textContent = `${queue} : ${done} / ${all.length} revus`;
+  if (first) cur = 0;
+  cur = Math.min(cur, Math.max(items.length - 1, 0));
+  const L = document.getElementById("list"); L.innerHTML = "";
+  items.forEach((r, i) => {
+    const d = document.createElement("div");
+    d.textContent = `${r.clip_id} · ${r.broadcast} · ${r.result} ${r.lights || ""} ${r.cards || ""}`;
+    d.className = (i === cur ? "cur " : "") + (rev[queue + "|" + r.clip_id] ? "done" : "");
+    d.onclick = () => { cur = i; show(); refresh(false); };
+    L.appendChild(d);
+  });
+  if (first) show();
+}
+function show() {
+  const r = items[cur];
+  const meta = document.getElementById("meta"), why = document.getElementById("why"), form = document.getElementById("form");
+  if (!r) { meta.innerHTML = "<b>File terminée.</b> Décochez « à faire seulement » pour revoir."; why.textContent = ""; form.innerHTML = ""; V.removeAttribute("src"); C.removeAttribute("src"); return; }
+  const old = rev[queue + "|" + r.clip_id] || {};
+  meta.innerHTML = `<b>${r.clip_id}</b><br>${r.athlete} · essai ${r.attempt} · ${r.load_kg} kg<br>${r.broadcast} · ${r.angle || ""}<br>
+    Arbitres : <b>${r.result}</b> · lumières ${r.lights || "?"} · cartons ${r.cards || "—"}<br>motif : ${r.reason}`;
+  why.textContent = r.pourquoi;
+  V.src = `/media/clip/${r.clip_id}.mp4`; C.src = `/media/crop/${r.clip_id}.mp4`;
+  V.onloadedmetadata = () => { V.currentTime = r.t_bas_annote_clip > 0 ? Math.max(r.t_bas_annote_clip - 2, 0) : 0; fit(); };
+  C.oncanplay = () => C.play();
+  pts = {};
+  if (old.hanche_x) pts.H = [+old.hanche_x, +old.hanche_y];
+  if (old.genou_x) pts.G = [+old.genou_x, +old.genou_y];
+  const f = D.queue_fields[queue];
+  let h = "";
+  for (const k of f) {
+    if (D.choices[k]) {
+      h += `<fieldset><legend>${TITLES[k]}</legend>` + D.choices[k].map(v =>
+        `<label class="opt"><input type="radio" name="${k}" value="${v}" ${old[k] === v ? "checked" : ""}><span>${LABELS[k][v]}</span></label>`).join("") + `</fieldset>`;
+    } else if (k === "t_bas_clip") {
+      h += `<fieldset><legend>Point bas (s dans le clip)</legend><input id="tbas" value="${old.t_bas_clip || ""}" size="8" style="background:#111;color:#eee;border:1px solid #444;border-radius:4px;padding:3px"> <button type="button" onclick="markBottom()">ici (B)</button>
+            <span style="color:var(--dim)">annoté : ${r.t_bas_annote_clip ?? "?"}</span></fieldset>`;
+    } else if (k === "points") {
+      h += `<fieldset><legend>Au point bas, cliquer sur la vidéo</legend>
+            <button type="button" onclick="setMode('H')">Pli de la hanche (H)</button> <button type="button" onclick="setMode('G')">Haut du genou (G)</button>
+            <button type="button" onclick="pts={};draw()">effacer</button><div id="ptinfo" style="margin-top:4px;color:var(--dim)"></div></fieldset>`;
+    } else if (k === "note") {
+      h += `<fieldset><legend>Note</legend><textarea id="note">${old.note || ""}</textarea></fieldset>`;
+    }
+  }
+  form.innerHTML = h;
+  document.getElementById("cropbox").style.display = queue === "profil" ? "none" : "";
+  setMode(null); draw();
+}
+function fit() { O.width = V.clientWidth; O.height = V.clientHeight; draw(); }
+function setMode(m) { mode = m; O.style.pointerEvents = m ? "auto" : "none"; O.style.cursor = m ? "crosshair" : "";
+  const i = document.getElementById("ptinfo"); if (i) i.innerHTML = m ? `<span class="mode">cliquez : ${m === "H" ? "pli de la hanche" : "haut du genou"}</span>` : ptText(); }
+function ptText() {
+  let s = []; if (pts.H) s.push(`hanche (${pts.H[0].toFixed(3)}, ${pts.H[1].toFixed(3)})`); if (pts.G) s.push(`genou (${pts.G[0].toFixed(3)}, ${pts.G[1].toFixed(3)})`);
+  if (pts.H && pts.G) s.push(pts.H[1] > pts.G[1] ? "→ hanche <b>sous</b> le genou" : "→ hanche <b>au-dessus</b> du genou");
+  return s.join("<br>");
+}
+O.addEventListener("click", e => {
+  if (!mode) return; const b = O.getBoundingClientRect();
+  pts[mode] = [(e.clientX - b.left) / b.width, (e.clientY - b.top) / b.height];
+  if (!document.getElementById("tbas")?.value) markBottom();
+  setMode(null); draw();
+});
+function draw() {
+  const g = O.getContext("2d"); g.clearRect(0, 0, O.width, O.height);
+  for (const [k, c] of [["H", "#ff5a5a"], ["G", "#4f9dff"]]) if (pts[k]) {
+    const x = pts[k][0] * O.width, y = pts[k][1] * O.height;
+    g.strokeStyle = c; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 7, 0, 7); g.stroke();
+    g.beginPath(); g.moveTo(0, y); g.lineTo(O.width, y); g.setLineDash([4, 4]); g.stroke(); g.setLineDash([]);
+    g.fillStyle = c; g.font = "bold 13px sans-serif"; g.fillText(k === "H" ? "hanche" : "genou", x + 10, y - 8);
+  }
+  const i = document.getElementById("ptinfo"); if (i && !mode) i.innerHTML = ptText();
+}
+function markBottom() { const t = document.getElementById("tbas"); if (t) t.value = V.currentTime.toFixed(3); }
+function val(k) { const e = document.querySelector(`input[name=${k}]:checked`); return e ? e.value : ""; }
+async function save() {
+  const r = items[cur]; if (!r) return;
+  const rec = {queue, clip_id: r.clip_id};
+  for (const k of Object.keys(D.choices)) rec[k] = val(k);
+  rec.t_bas_clip = document.getElementById("tbas")?.value || "";
+  rec.note = document.getElementById("note")?.value || "";
+  if (pts.H) [rec.hanche_x, rec.hanche_y] = pts.H.map(v => v.toFixed(4));
+  if (pts.G) [rec.genou_x, rec.genou_y] = pts.G.map(v => v.toFixed(4));
+  const need = D.queue_fields[queue].find(k => D.choices[k]);
+  if (need && !rec[need]) { msg(`Choisir « ${TITLES[need]} » avant d'enregistrer.`, true); return; }
+  const res = await (await fetch("/api/save", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(rec)})).json();
+  if (!res.ok) { msg(res.erreur, true); return; }
+  rev[queue + "|" + r.clip_id] = rec; msg("Enregistré.");
+  if (!document.getElementById("todo").checked) cur++;
+  refresh(false); show();
+}
+function msg(t, bad) { const m = document.getElementById("msg"); m.textContent = t; m.style.color = bad ? "var(--bad)" : "var(--ok)"; setTimeout(() => m.textContent = "", 2500); }
+document.getElementById("bSave").onclick = save;
+document.getElementById("todo").onchange = () => refresh(true);
+document.getElementById("bPlay").onclick = () => V.paused ? V.play() : V.pause();
+document.getElementById("bBot").onclick = () => { const r = items[cur]; if (r && r.t_bas_annote_clip) { V.pause(); V.currentTime = r.t_bas_annote_clip; } };
+document.getElementById("rate").onchange = e => V.playbackRate = +e.target.value;
+document.querySelectorAll("[data-step]").forEach(b => b.onclick = () => { V.pause(); V.currentTime += +b.dataset.step / FPS; });
+document.querySelectorAll("[data-jump]").forEach(b => b.onclick = () => { V.currentTime += +b.dataset.jump; });
+V.ontimeupdate = () => { const r = items[cur]; document.getElementById("time").textContent = `${V.currentTime.toFixed(2)} s` + (r && r.t_bas_annote_clip ? ` (bas annoté ${(+r.t_bas_annote_clip).toFixed(2)})` : ""); };
+window.onresize = fit;
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" && e.target.type === "text") { if (e.key === "Escape") e.target.blur(); return; }
+  const k = e.key.toLowerCase();
+  if (k === " ") { e.preventDefault(); V.paused ? V.play() : V.pause(); }
+  else if (k === "arrowleft") { e.preventDefault(); V.pause(); V.currentTime -= 1 / FPS; }
+  else if (k === "arrowright") { e.preventDefault(); V.pause(); V.currentTime += 1 / FPS; }
+  else if (k === "a") document.getElementById("bBot").click();
+  else if (k === "b") markBottom();
+  else if (k === "h" && document.getElementById("ptinfo")) { V.pause(); setMode("H"); }
+  else if (k === "g" && document.getElementById("ptinfo")) { V.pause(); setMode("G"); }
+  else if ("1234".includes(k) && k) { const o = document.querySelectorAll("input[name=avis_profondeur]")[+k - 1]; if (o) o.checked = true; }
+  else if (k === "enter") { e.preventDefault(); save(); }
+  else if (k === "n") { cur = Math.min(cur + 1, items.length - 1); refresh(false); show(); }
+});
+load();
+</script>
+</body>
+</html>

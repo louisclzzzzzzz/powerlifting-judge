@@ -138,6 +138,20 @@ def linear_oof(df: pd.DataFrame, X: np.ndarray, cv: str, kind: str, C: float) ->
 
 # --------------------------------------------------------------------------- évaluation
 
+FUSION_VARIANT = "vitl-depth-s3"   # sonde attentive retenue pour le juge officiel (nuit du 10 déc.)
+
+
+def fusion_score(*scores: np.ndarray, mask: np.ndarray) -> np.ndarray:
+    """Moyenne des rangs centiles de plusieurs scores, calculée sur la population (NaN ailleurs)."""
+    n = len(scores[0])
+    out = np.full(n, np.nan)
+    ok = mask.copy()
+    for x in scores:
+        ok &= ~np.isnan(x)
+    out[ok] = np.mean([pd.Series(x[ok]).rank(pct=True).values for x in scores], axis=0)
+    return out
+
+
 def evaluate(dataset: str) -> None:
     stem = Path(dataset).stem
     df = load(dataset)
@@ -198,6 +212,24 @@ def evaluate(dataset: str) -> None:
             if f"p__{cv}" in a:
                 add(f"attn_{v}", cv, a[f"p__{cv}"].values, prob=True)
                 add(f"attn_{v}_ndepth", cv, a[f"n__{cv}"].values)
+
+    # juge de profondeur officiel : moyenne des rangs (juge actuel, sonde attentive FUSION_VARIANT,
+    # angle de cuisse du squelette). Pas d'apprentissage dans la fusion : les entrées sont déjà hors
+    # pli (le squelette n'apprend rien), donc pas de fuite. Le squelette compte surtout de profil.
+    official = None
+    for cv in ("athlete", "broadcast"):
+        cols = [f"juge_actuel_p_nolift__{cv}", f"attn_{FUSION_VARIANT}_ndepth__{cv}", "squelette_angle_cuisse__-"]
+        if all(c in oof for c in cols):
+            add("juge_profondeur_2", cv, fusion_score(*(oof[c].values for c in cols[:2]), mask=df.in_pop.values))
+            s = fusion_score(*(oof[c].values for c in cols), mask=df.in_pop.values)
+            add("juge_profondeur", cv, s)
+            official = official if official is not None else {}
+            official[cv] = s
+    if official:
+        out = oof[["clip_id", "athlete", "broadcast", "result", "reason", "n_depth", "y_depth", "in_pop"]].copy()
+        for cv, s in official.items():
+            out[f"score__{cv}"] = np.round(s, 4)
+        out.to_csv(PRED / f"depth_judge__{stem}.csv", index=False)
 
     res = pd.DataFrame(rows)
     PRED.mkdir(parents=True, exist_ok=True)
@@ -420,7 +452,10 @@ def extract(dataset: str, scale: float, force: bool) -> None:
 
 # --------------------------------------------------------------------------- sonde attentive
 
-def attn(dataset: str, scale: float, epochs: int, seeds: int) -> None:
+def attn(dataset: str, scale: float, epochs: int, seeds: int, center: bool = False) -> None:
+    """Sonde attentive hors pli. `center` : retire à chaque essai la moyenne des jetons de sa
+    retransmission (position par position), pour effacer le décor fixe. Sans label : la moyenne
+    de la retransmission test est calculée sur ses propres vidéos, ce qui reste honnête."""
     import torch
     from torch import nn
     stem = Path(dataset).stem
@@ -432,6 +467,10 @@ def attn(dataset: str, scale: float, epochs: int, seeds: int) -> None:
     X = np.zeros((len(df), 256, 1024), np.float16)
     for i in idx_all:
         X[i] = np.load(d / f"{df.clip_id[i]}.npz")["grid"].reshape(256, -1)
+    if center:
+        for b in df.broadcast.unique():
+            ii = idx_all[df.broadcast.values[idx_all] == b]
+            X[ii] = (X[ii].astype(np.float32) - X[ii].astype(np.float32).mean(0, keepdims=True)).astype(np.float16)
     dev = "mps" if torch.backends.mps.is_available() else "cpu"
     Xt = torch.from_numpy(X)
     yb = torch.tensor(df.y_depth.values, dtype=torch.float32)
@@ -482,7 +521,7 @@ def attn(dataset: str, scale: float, epochs: int, seeds: int) -> None:
         res[f"p__{cv}"] = pb.round(4)
         res[f"n__{cv}"] = pn.round(4)
         print(cv, metrics(df, pb, prob=True), flush=True)
-    out = PRED / f"depth_attn__vitl-depth-{tag(scale)}__{stem}.oof.csv"
+    out = PRED / f"depth_attn__vitl-depth-{tag(scale)}{'-centre' if center else ''}__{stem}.oof.csv"
     res.to_csv(out, index=False)
     print(out, flush=True)
 
@@ -506,6 +545,7 @@ def main(argv=None) -> int:
     a_ = sub.add_parser("attn")
     a_.add_argument("--epochs", type=int, default=30)
     a_.add_argument("--seeds", type=int, default=3)
+    a_.add_argument("--center", action="store_true", help="retirer la moyenne des jetons par retransmission")
     a = p.parse_args(argv)
     if a.cmd == "eval":
         evaluate(a.dataset)
@@ -519,7 +559,7 @@ def main(argv=None) -> int:
     elif a.cmd == "extract":
         extract(a.dataset, a.scale, a.force)
     else:
-        attn(a.dataset, a.scale, a.epochs, a.seeds)
+        attn(a.dataset, a.scale, a.epochs, a.seeds, a.center)
     return 0
 
 

@@ -18,14 +18,15 @@ fichiers du dépôt (`data/annotations/squats_v1.csv`, `data/predictions/*.summa
 | Décision officielle | **756 `good`** (78 %), **216 `no_lift`** (22 %), 1 `unknown` |
 | Labels | Décision officielle (OpenPowerlifting + bandeau), lumières des 3 arbitres, cartons de motif, motif normalisé |
 | Qualité des annotations | 30 clips **revus à la main** (`review_status = validated`), 943 en **pré-annotation automatique** (`moments_source = agy`) |
-| Volume sur disque | ~59 Go (clips 15 Go, modèles 42 Go, features 0,3 Go, annotations 7,6 Mo) |
+| Volume sur disque (12 déc.) | ~133 Go : vidéos sources `data/raw/` 60 Go (24 vidéos), clips 26 Go, modèles 42 Go, features 5 Go, annotations 23 Mo |
 | Meilleur résultat modèle | V-JEPA 2 + sonde linéaire : AUC **0,82** (CV par athlète), **0,69** (CV par retransmission) |
 
 ![Pipeline de construction](docs/img/fig_pipeline.png)
 
 Principe du dépôt : **seules les annotations sont versionnées** (URL + timecodes + labels). Les
-vidéos, frames et clips sont ignorés par git. Les vidéos sources elles-mêmes ne sont plus sur
-disque : `data/raw/` ne contient que les métadonnées `*.meta.json`.
+vidéos, frames et clips sont ignorés par git. **Correction du 12 déc.** : `data/raw/` contient de
+nouveau 24 vidéos sources (60 Go), retéléchargées pour les retransmissions ajoutées après la v1 ;
+elles ne sont pas versionnées.
 
 ## 2. Sources
 
