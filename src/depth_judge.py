@@ -23,6 +23,12 @@ de la caméra), gardé s'il est à moins de 0,75 s du point bas annoté, sinon p
 Fenêtre de ± 1 s. Carré centré sur le milieu hanche-genou (lissé par plan), côté = SCALE × tibia
 (80e centile par plan), lu sur le clip 720p `data/clips/<clip_id>.mp4`, réduit à 256².
 
+Recadrage stabilisé (`--stable`, 12 déc.) : mêmes point bas et côté, mais dans chaque plan le centre
+suit une droite (ajustement robuste sur la fenêtre, pour suivre un panoramique lent) au lieu de la pose
+image par image ; les positions à plus d'un tiers de côté de la référence (aide, autre personne) sont
+écartées ; interpolation à chaque image vidéo (plus d'escalier à 15 i/s). Dossiers suffixés `stab`
+(ex. depth_crop_s3stab, vitl-depth-s3stab).
+
 Sorties (ignorées par git) :
     data/clips/depth_crop_s<SCALE>/<clip_id>.mp4
     data/features/depth_crop_s<SCALE>/<clip_id>.npz     t, centres, côtés, point bas, ok
@@ -56,8 +62,11 @@ REPO = "facebook/vjepa2-vitl-fpc64-256"
 NFRAMES = 64
 
 
+STABLE = False     # --stable : recadrage stabilisé, dossiers suffixés « stab »
+
+
 def tag(scale: float) -> str:
-    return f"s{scale:g}"
+    return f"s{scale:g}" + ("stab" if STABLE else "")
 
 
 def crop_dirs(scale: float) -> tuple[Path, Path]:
@@ -293,9 +302,52 @@ def plan_crop(row, scale: float) -> dict:
                 sm = pd.Series(seg).rolling(w, center=True, min_periods=1).median().values
                 arr[m] = np.where(np.isfinite(seg), sm, np.nan)
     ok = np.isfinite(cx) & np.isfinite(cy)
+    if STABLE:
+        cx, cy, side, ok = _stabilize(t, shot, cx, cy, side, s["shin"], tb)
+        ok_win = ok[np.abs(t - tb) <= WIN]
     cx, cy, side = _fill(cx, t), _fill(cy, t), _fill(side, t)
-    return {"t": t, "cx": cx, "cy": cy, "side": side * scale, "ok": ok, "tb": float(tb), "tb_src": src,
+    out = {"t": t, "shot": shot, "cx": cx, "cy": cy, "side": side * scale, "ok": ok, "tb": float(tb), "tb_src": src,
             "size": z["size"]}
+    if STABLE:
+        out["ok_frac"] = float(ok_win.mean()) if len(ok_win) else 0.0
+    return out
+
+
+def _stabilize(t, shot, cx, cy, side, shin, tb):
+    """Cadre stable par plan, sur la fenêtre ± (WIN + 0,3 s). Référence = la position la plus dense
+    (nombre de positions à moins d'un tibia, pondéré par la proximité du point bas dans le plan du
+    point bas) : c'est une vraie position de l'athlète, jamais un point entre deux personnes. Les
+    positions à plus d'un tibia (1/3 du côté) de la référence sont écartées (aide, autre personne) ;
+    centre = droite ajustée sur les positions retenues (suit un panoramique lent) ou leur médiane.
+    Le côté reste celui du plan entier (80e centile du tibia), plus stable que sur la seule fenêtre."""
+    cx, cy = cx.copy(), cy.copy()
+    ok = np.zeros(len(t), bool)
+    win = np.abs(t - tb) <= WIN + 0.3
+    kb = shot[int(np.argmin(np.abs(t - tb)))]
+    for k in np.unique(shot[win]):
+        m = (shot == k) & win
+        good = np.flatnonzero(m & np.isfinite(cx) & np.isfinite(cy))
+        sd = np.nanmedian(side[m]) if np.isfinite(side[m]).any() else np.nan
+        if len(good) < 3 or not np.isfinite(sd):
+            continue
+        P = np.stack([cx[good], cy[good]], 1)
+        close = np.linalg.norm(P[:, None] - P[None], axis=-1) <= sd
+        w = np.exp(-np.abs(t[good] - tb) / 0.5) if k == kb else np.ones(len(good))
+        i = int(np.argmax(close.astype(float) @ w))
+        rx, ry = np.median(P[close[i]], 0)
+        inl = good[np.hypot(cx[good] - rx, cy[good] - ry) <= sd]
+        if len(inl) < 3:
+            inl = good[close[i]]
+        tt = t[inl]
+        if tt.max() - tt.min() >= 0.5:                            # assez long : droite (panoramique lent)
+            fx, fy = np.polyfit(tt, cx[inl], 1), np.polyfit(tt, cy[inl], 1)
+            cx[m], cy[m] = np.polyval(fx, t[m]), np.polyval(fy, t[m])
+        else:
+            cx[m], cy[m] = np.median(cx[inl]), np.median(cy[inl])
+        ok[inl] = True
+    keep = win & np.isfinite(cx)
+    cx[~keep], cy[~keep] = np.nan, np.nan
+    return cx, cy, side, ok
 
 
 def crop_one(row, scale: float, force: bool) -> str:
@@ -321,7 +373,14 @@ def crop_one(row, scale: float, force: bool) -> str:
             break
         tv = fi / fps
         k = int(np.argmin(np.abs(p["t"] - tv)))
-        c = np.array([p["cx"][k] * sx, p["cy"][k] * sy])
+        if STABLE:                       # interpolation entre deux poses du même plan
+            j = int(np.clip(np.searchsorted(p["t"], tv), 1, len(p["t"]) - 1))
+            if p["shot"][j - 1] == p["shot"][j]:
+                c = np.array([np.interp(tv, p["t"], p["cx"]) * sx, np.interp(tv, p["t"], p["cy"]) * sy])
+            else:
+                c = np.array([p["cx"][k] * sx, p["cy"][k] * sy])
+        else:
+            c = np.array([p["cx"][k] * sx, p["cy"][k] * sy])
         sd = max(p["side"][k] * sx, 32.0)
         x1, y1 = (c - sd / 2).round().astype(int)
         sdi = int(round(sd))
@@ -344,9 +403,9 @@ def crop_one(row, scale: float, force: bool) -> str:
     tmp.rename(dst)
     k0 = int(np.argmin(np.abs(p["t"] - p["tb"])))
     np.savez_compressed(out_box / f"{row.clip_id}.npz", frames=np.array(centers, np.float32),
-                        tb=p["tb"], tb_src=p["tb_src"], ok_frac=float(p["ok"].mean()),
+                        tb=p["tb"], tb_src=p["tb_src"], ok_frac=p.get("ok_frac", float(p["ok"].mean())),
                         ok_bottom=bool(p["ok"][k0]))
-    return f"{len(frames)} images, point bas {p['tb']:.2f} s ({p['tb_src']}), suivi {p['ok'].mean():.0%}"
+    return f"{len(frames)} images, point bas {p['tb']:.2f} s ({p['tb_src']}), suivi {p.get('ok_frac', p['ok'].mean()):.0%}"
 
 
 def crop(dataset: str, scale: float, shard: str, only: list[str] | None, force: bool) -> None:
@@ -532,6 +591,7 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--dataset", default="squats_v7.csv")
     p.add_argument("--scale", type=float, default=2.2, help="côté du carré en longueurs de tibia")
+    p.add_argument("--stable", action="store_true", help="recadrage stabilisé (dossiers suffixés « stab »)")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("eval")
     c = sub.add_parser("crop")
@@ -547,6 +607,8 @@ def main(argv=None) -> int:
     a_.add_argument("--seeds", type=int, default=3)
     a_.add_argument("--center", action="store_true", help="retirer la moyenne des jetons par retransmission")
     a = p.parse_args(argv)
+    global STABLE
+    STABLE = a.stable
     if a.cmd == "eval":
         evaluate(a.dataset)
     elif a.cmd == "crop":

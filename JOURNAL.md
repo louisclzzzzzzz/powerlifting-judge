@@ -990,3 +990,14 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   proche, donc en escalier, et centré sur le milieu hanche-genou qui descend avec l'athlète ;
   (2) vidéos 60 i/s avec 1/3 d'images dupliquées ; (3) sauts du cadre vers un aide (9 % des essais).
   Seuls les sauts nuisent : sonde AUC 0,46 sur ces essais contre 0,69 (IC 95 % de l'écart [+0,08 ; +0,38]).
+- **15:08** **Recadrage stabilisé** (`src/depth_judge.py --stable`, dossiers `*_s3stab`) : dans chaque plan,
+  référence = position la plus dense près du point bas, positions à plus d'un tibia écartées (aides),
+  centre sur une droite (panoramique lent), côté du plan entier, interpolation à chaque image vidéo.
+  Test sur 10 clips (5 plus gros sauts, 3 « saute sur l'aide » de la révision, 2 normaux) : plus aucun
+  saut, l'athlète reste dans le cadre (planche `logs/depth_crop_stab_compare.jpg`). Reste faux :
+  `RjVXEY8lJvk_sq_014`, où la pose suit un arbitre au point bas (déjà faux avant).
+  1re version écartée : référence = médiane près du point bas (tombait entre l'aide et l'athlète) et
+  côté sur la seule fenêtre (trop serré).
+- **15:08** File `scripts/stab_s3.sh` lancée (`nohup caffeinate -i`, PID 89607) : crop (4 processus) →
+  planche → extraction V-JEPA (~46 min) → sonde attentive → éval ; arrêt de sécurité à 21 h 50.
+  Journal `logs/stab_s3.log`, fin `logs/stab_s3.done`. Ne touche pas aux dossiers s3 de la nuit.
