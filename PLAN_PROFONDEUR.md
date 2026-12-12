@@ -46,8 +46,10 @@ route des prochains jours. On coche au fur et à mesure et on note les résultat
 - [x] 1.8 Juge de profondeur officiel = moyenne des rangs (juge actuel, sonde attentive s3,
   angle de cuisse) : `juge_profondeur`, 0,781 (athlète) / 0,745 (compétition inconnue) ;
   scores par essai dans `data/predictions/depth_judge__squats_v7.csv`.
-- [ ] 1.7 Réentraîner les 2 derniers blocs de V-JEPA (`src/depth_finetune.py`), nuit du 12 au 13 déc.
+- [x] 1.7 Réentraîner les 2 derniers blocs de V-JEPA (`src/depth_finetune.py`), lancé le 12 déc. à 16 h 58.
   Témoins : mêmes 16 images blocs gelés (`-gel`), et sonde s3 sans décor moyen (`-centre`).
+  Résultat (CV retransmission, 1 841 essais) : affinage AUC 0,654, figé 0,655, sonde actuelle 0,681.
+  **Pas de gain : piste close.** File arrêtée à la main pendant la CV athlète (pli 7/10).
 
 Pronostic : AUC M1 entre 0,75 et 0,80 au mieux. C'est la limite de ce que montrent les images.
 

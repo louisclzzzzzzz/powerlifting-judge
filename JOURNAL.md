@@ -1039,3 +1039,9 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   Chemnitz, Druskininkai, Malte, dont les recadrages n'ont pas changé : effet du jeu d'entraînement,
   pas des recadrages. Fichiers `data/predictions/*__g*`, `depth_attn__vitl-depth-s3g__squats_v7.oof.csv`.
   Juge officiel non modifié ; bascule proposée à l'utilisateur.
+- **22:19** File de nuit 1.7 **arrêtée à la main** (demande de l'utilisateur) pendant `ft2_athlete`
+  (pli 7/10) : le résultat principal était connu. CV retransmission, sur 1 841 essais (174 refus) :
+  affinage des 2 derniers blocs (`attn_vitl-depth-s3-f16-ft2_ndepth`) AUC **0,654**, témoin figé
+  (`-ft2-gel`) **0,655**, sonde attentive actuelle (`attn_vitl-depth-s3_ndepth`) **0,681**. L'affinage de
+  V-JEPA n'apporte rien ; piste close. Juge officiel inchangé (0,781 athlète, 0,745 retransmission).
+  Pas de prédictions `ft2_athlete` (pli interrompu). Journaux `logs/nuit_profondeur_17*.log`.
