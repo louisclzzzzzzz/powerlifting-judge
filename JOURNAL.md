@@ -982,3 +982,11 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   journal JSONL ont été archivés dans `data/annotations/archive_depth_review_2026-12-12/`.
   17 essais `profil` étaient déjà revus avec les anciens boutons (8 sous le genou, 5 limite,
   1 au-dessus, 3 invisible) : les 13 « ça passe » n'ont pas de marge, à refaire si on la veut.
+- **15:05** Révisions à la main terminées (profil 62, erreurs 30, recadrages 188). Bilan dans
+  PLAN_PROFONDEUR.md (2.2 et 2.3 cochés) : avis humain vs refus profondeur AUC 0,84 ; clics AUC 0,78 ;
+  causes d'erreurs : angle 8, vraie erreur 8, occlusion 6, recadrage 6 ; recadrages « suspects » 172/188 bons.
+- **15:05** Saccades des recadrages s3 (remarque de l'utilisateur), mesure sur 2 107 recadrages →
+  `logs/crop_jitter_s3.csv`. Cause du « saccadé » : (1) cadre recalculé à chaque pose (15 i/s) au plus
+  proche, donc en escalier, et centré sur le milieu hanche-genou qui descend avec l'athlète ;
+  (2) vidéos 60 i/s avec 1/3 d'images dupliquées ; (3) sauts du cadre vers un aide (9 % des essais).
+  Seuls les sauts nuisent : sonde AUC 0,46 sur ces essais contre 0,69 (IC 95 % de l'écart [+0,08 ; +0,38]).

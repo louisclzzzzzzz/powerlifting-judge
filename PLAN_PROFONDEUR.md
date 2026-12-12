@@ -100,9 +100,24 @@ n'ajouter V-JEPA que s'il apporte quelque chose de profil.**
   (serveur `depth-review` dans `../.claude/launch.json`). Trois files dans
   `data/annotations/depth_review_queues.csv` : `profil` (62), `erreurs` (30), `recadrages` (188).
   Révisions : `data/annotations/depth_review.csv` (+ historique `depth_review_log.jsonl`).
-- [ ] 2.2 **À la main** : réviser la file `profil` (ça passe avec marge limite / normale / très large, ou refus, ou invisible ; point bas, hanche, genou). Mesure ensuite :
-  accord avis humain / arbitres, et hanche sous genou d'après les clics / arbitres.
-- [ ] 2.3 **À la main** : réviser `erreurs` (cause) et `recadrages` (qualité) → analyse d'erreurs (point 5).
+- [x] 2.2 **À la main** : file `profil` révisée (62/62, 12 déc.). Avis humain vs refus pour profondeur :
+  AUC **0,84** (38 essais avec marge ou refus, 9 refus) ; l'humain voit 8 refus profondeur sur 9, mais
+  appelle aussi « refus » 7 essais validés. Clics hanche/genou : AUC **0,78** (51 essais) ; l'écart
+  hanche − genou est minuscule (± 0,5 % de la hauteur d'image), à la limite de la précision du clic.
+  13 essais revus avant le curseur n'ont pas de marge.
+- [x] 2.3 **À la main** : `erreurs` (30) et `recadrages` (188) révisés. Causes des 30 erreurs : angle de
+  caméra 8 (dont 7 des 20 refus ratés), vraie erreur du modèle 8, occlusion 6 (dont 5 des 10 fausses
+  alarmes : aides qui cachent), pose/recadrage 6 (cadre l'aide), label douteux 1, autre 1. Recadrages
+  à `ok_frac` < 0,5 : **172/188 bons** (le critère `ok_frac` signale surtout de fausses alertes),
+  8 mauvaise personne, 7 hanche ou genou hors cadre.
+  **Saccades du recadrage** (mesurées sur les 2 107 recadrages, `logs/crop_jitter_s3.csv`) :
+  - sauts du cadre (> 25 % du côté en une image, souvent vers un aide) : 9 % des essais (Reno 14 %,
+    Commonwealth 64 %). Sur ces essais la sonde tombe au hasard : AUC 0,46 contre 0,69 (écart
+    +0,24, IC 95 % [+0,08 ; +0,38]) ; juge 0,68 contre 0,75 ;
+  - images dupliquées (vidéos 60 i/s dont 1/3 d'images répétées : Druskininkai, Malaga, Malte) :
+    pas d'effet visible (AUC 0,76 sur ces essais) ;
+  - micro-tremblement (cadre qui suit la pose à 15 i/s, en escalier) : ~0,4 % du côté, pas d'effet net.
+  → piste : **recadrage stabilisé** (cadre fixe par plan, sans saut vers les aides), étape 1.9.
 - [ ] 2.4 Trouver des vidéos de profil jugées par des arbitres (compétitions locales, clubs) ou
   en filmer : il faut les lumières de chaque essai. L'outil servira à les saisir.
 
