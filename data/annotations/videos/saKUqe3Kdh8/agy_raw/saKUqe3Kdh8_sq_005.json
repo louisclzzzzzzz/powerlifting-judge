@@ -1,0 +1,71 @@
+{
+  "clip_id": "saKUqe3Kdh8_sq_005",
+  "model": "gemini-4-neon-medium",
+  "seconds": 38.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6cb0b595-6303-4942-85d8-bfcb9e39c13e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la sort du rack et se stabilise debout avant d'amorcer sa descente vers 16,7 s. Elle atteint le point le plus bas du squat à 18,0 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 19,5 s.\",\"essai_termine\":true,\"t_bottom\":18,\"t_move_end\":19.5,\"t_move_start\":16.7}\n",
+    "duration_seconds": 36.487404,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la sort du rack et se stabilise debout avant d'amorcer sa descente vers 16,7 s. Elle atteint le point le plus bas du squat à 18,0 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 19,5 s.",
+      "essai_termine": true,
+      "t_bottom": 18,
+      "t_move_end": 19.5,
+      "t_move_start": 16.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7426,
+      "output_tokens": 4128,
+      "thinking_tokens": 3716,
+      "cache_read_tokens": 22870,
+      "total_tokens": 11554
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la sort du rack et se stabilise debout avant d'amorcer sa descente vers 16,7 s. Elle atteint le point le plus bas du squat à 18,0 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 19,5 s.",
+    "essai_termine": true,
+    "t_bottom": 18,
+    "t_move_end": 19.5,
+    "t_move_start": 16.7
+  }
+}

@@ -1,0 +1,43 @@
+det_id,t_verdict,t_verdict_hms,t_onset,t_offset,duration_s,n_frames,lights,lights_agreement,cards,cards_agreement,card_dx,decision,notes,badge_text,thumbnail
+1,345.8,0:05:45.80,346.0,350.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_001_00345.80.png
+2,391.067,0:06:31.07,391.0,395.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_002_00391.07.png
+3,430.667,0:07:10.67,430.5,435.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_003_00430.67.png
+4,483.167,0:08:03.17,483.0,487.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_004_00483.17.png
+5,537.7,0:08:57.70,537.5,542.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_005_00537.70.png
+6,591.4,0:09:51.40,591.5,596.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_006_00591.40.png
+7,660.767,0:11:00.77,661.0,665.0,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_007_00660.77.png
+8,711.533,0:11:51.53,711.5,716.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_008_00711.53.png
+9,776.267,0:12:56.27,776.5,780.5,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_009_00776.27.png
+10,830.333,0:13:50.33,830.5,834.5,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_010_00830.33.png
+11,886.9,0:14:46.90,887.0,891.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_011_00886.90.png
+12,939.033,0:15:39.03,939.0,943.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_012_00939.03.png
+13,1022.567,0:17:02.57,1022.5,1027.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_013_01022.57.png
+14,1076.533,0:17:56.53,1076.5,1081.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_014_01076.53.png
+15,1138.4,0:18:58.40,1138.5,1143.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_015_01138.40.png
+16,1197.167,0:19:57.17,1197.0,1201.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_016_01197.17.png
+17,1233.1,0:20:33.10,1233.0,1237.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_017_01233.10.png
+18,1275.3,0:21:15.30,1275.5,1280.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_018_01275.30.png
+19,1336.533,0:22:16.53,1336.5,1341.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_019_01336.53.png
+20,1391.4,0:23:11.40,1391.5,1396.0,4.5,10,RWW,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_020_01391.40.png
+21,1446.4,0:24:06.40,1446.5,1451.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_021_01446.40.png
+22,1503.9,0:25:03.90,1504.0,1508.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_022_01503.90.png
+23,1574.933,0:26:14.93,1575.0,1579.5,4.5,10,RWW,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_023_01574.93.png
+24,1647.7,0:27:27.70,1647.5,1652.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_024_01647.70.png
+25,1735.733,0:28:55.73,1735.5,1740.0,4.5,10,RWR,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_025_01735.73.png
+26,1799.233,0:29:59.23,1799.0,1803.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_026_01799.23.png
+27,1881.467,0:31:21.47,1881.5,1886.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_027_01881.47.png
+28,1942.267,0:32:22.27,1942.5,1946.5,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_028_01942.27.png
+29,2009.167,0:33:29.17,2009.0,2013.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_029_02009.17.png
+30,2063.5,0:34:23.50,2063.5,2068.0,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / YELLOW CARD,data/frames/verdicts/-0uLQyV32dg/verdict_030_02063.50.png
+31,2106.233,0:35:06.23,2106.0,2110.5,4.5,10,RWW,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_031_02106.23.png
+32,2157.367,0:35:57.37,2157.5,2162.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_032_02157.37.png
+33,2231.833,0:37:11.83,2232.0,2236.5,4.5,10,RWW,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_033_02231.83.png
+34,2290.067,0:38:10.07,2290.0,2294.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_034_02290.07.png
+35,2353.467,0:39:13.47,2353.5,2358.0,4.5,10,RWR,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_035_02353.47.png
+36,2414.467,0:40:14.47,2414.5,2419.0,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH,data/frames/verdicts/-0uLQyV32dg/verdict_036_02414.47.png
+37,2481.167,0:41:21.17,2481.0,2485.5,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / BLUE CARD,data/frames/verdicts/-0uLQyV32dg/verdict_037_02481.17.png
+38,2549.3,0:42:29.30,2549.5,2553.5,4.0,9,RRW,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH / BLUE CARD,data/frames/verdicts/-0uLQyV32dg/verdict_038_02549.30.png
+39,2594.8,0:43:14.80,2595.0,2599.0,4.0,9,RRR,1.0,,1.0,,no_lift,,NO LIFT / YELLOW CARD,data/frames/verdicts/-0uLQyV32dg/verdict_039_02594.80.png
+40,2655.567,0:44:15.57,2655.5,2660.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_040_02655.57.png
+41,2735.0,0:45:35.00,2735.0,2739.5,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / YELLOW CARD,data/frames/verdicts/-0uLQyV32dg/verdict_041_02735.00.png
+42,2795.367,0:46:35.37,2795.5,2800.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/-0uLQyV32dg/verdict_042_02795.37.png

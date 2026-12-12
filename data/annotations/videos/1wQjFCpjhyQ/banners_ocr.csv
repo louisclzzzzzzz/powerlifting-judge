@@ -1,0 +1,73 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,461.367,0:07:41.37,True,429.367,437.367,0.594,6.0,THA,RANK,,Nutnicha ; Sangsathien,Nutnicha . Sangsathien ¦ Nutnicha ; Sangsathien,current,117.5,empty,,empty,,1.0,117.5,
+2,514.6,0:08:34.60,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+3,564.533,0:09:24.53,True,540.1,545.1,0.647,6.0,CYP,RANK |,,Christoforou,Christoforou,current,125.0,empty,,empty,,1.0,125.0,
+4,633.767,0:10:33.77,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+5,690.6,0:11:30.60,True,662.767,664.267,0.596,4.0,SUI,RANK,,uk Wandeler,Anouk Wandeler ¦ uk Wandeler,current,130.0,empty,,empty,,1.0,130.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+6,742.867,0:12:22.87,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+7,798.167,0:13:18.17,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+8,851.6,0:14:11.60,True,818.667,818.667,0.573,1.0,JPN,RANK,,Rasai,Rasai,current,132.5,empty,,empty,,1.0,132.5,
+9,904.6,0:15:04.60,True,875.6,877.6,0.6,5.0,BEL,RANK,,Coinne,Coinne,current,132.5,empty,,empty,,1.0,132.5,
+10,944.067,0:15:44.07,True,929.6,930.6,0.659,3.0,BRA,RANK,,Coelho,Coelho,current,132.5,empty,,empty,,1.0,132.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+11,998.367,0:16:38.37,True,965.067,970.567,0.638,6.0,CZE,RANK .,,aterina Balasova,aterina Balasova,current,135.0,empty,,empty,,1.0,135.0,
+12,1065.567,0:17:45.57,True,1030.367,1030.867,0.637,2.0,QAT,,,Ree eenan,Ree eenan,current,150.0,empty,,empty,,1.0,150.0,
+13,1122.333,0:18:42.33,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+14,1165.6,0:19:25.60,True,1150.333,1151.833,0.597,4.0,CYP,RANK |,125.0,Christoforou,Christoforou,good,125.0,current,130.0,empty,,2.0,130.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+15,1217.2,0:20:17.20,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+16,1279.867,0:21:19.87,True,1240.2,1242.7,0.648,3.0,SUI,RANK,130.0,uk Wandeler,uk Wandeler,good,130.0,current,135.0,empty,,2.0,135.0,
+17,1334.767,0:22:14.77,True,1299.367,1301.867,0.6,3.0,CZE,RANK,130.0,Bedle kova,Bedle kova,good,130.0,current,137.5,empty,,2.0,137.5,
+18,1395.367,0:23:15.37,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+19,1451.067,0:24:11.07,True,1414.867,1418.867,0.633,6.0,SUI,RANK | 7,130.0,Anna. Henzi,Anna Henzi ¦ Anna. Henzi,good,130.0,current,137.5,empty,,2.0,137.5,
+20,1505.033,0:25:05.03,True,1470.567,1477.067,0.727,6.0,IRL,RANK,130.0,Amelia Crook,Amelia Crook,good,130.0,current,137.5,empty,,2.0,137.5,
+21,1562.867,0:26:02.87,True,1526.033,1533.533,0.746,6.0,BEL,RANK =.,132.5,Zoe | Coinne,Zoe | Coinne,good,132.5,current,140.0,empty,,2.0,140.0,
+22,1604.533,0:26:44.53,True,1584.367,1587.867,0.659,6.0,BRA,"RANK |. (> ""’",132.5,Mariana Coelho,Marian Coelho ¦ Mariana Coelho,good,132.5,current,140.0,empty,,2.0,140.0,
+23,1658.367,0:27:38.37,True,1625.533,1633.033,0.702,6.0,CZE,RANK...,135.0,Katerina Balasova,Katerina Balasova,good,135.0,current,142.5,empty,,2.0,142.5,
+24,1717.4,0:28:37.40,True,1683.867,1687.367,0.665,6.0,QAT,RANK |,150.0,Lauren Keenan,Lauren Keenan,good,150.0,current,155.0,empty,,2.0,155.0,
+25,1780.033,0:29:40.03,True,1749.4,1750.4,0.575,3.0,THA,RANK SO,,Nutnicha . Sangsathien,Nutnicha . Sangsathien,good,117.5,good,125.0,current,130.0,3.0,130.0,
+26,1842.867,0:30:42.87,True,1801.033,1805.033,0.707,6.0,SUI,RANK .,130.0,Anouk Wandeler,Anouk Wandeler,good,130.0,no_lift,135.0,current,135.0,3.0,135.0,
+27,1894.8,0:31:34.80,True,1861.867,1865.867,0.734,6.0,SGP,RANK | 7,130.0,Michelle Lee,Michelle Lee ¦ Michelle | Lee,good,122.5,good,130.0,current,135.0,3.0,135.0,
+28,1949.833,0:32:29.83,True,1909.3,1918.8,0.729,6.0,JPN,RANK fiw:,137.5,Kanan | Kasai,Kanan . Kasai ¦ Kanan . Kasal ¦ Kanan | Kasai,good,132.5,good,137.5,current,140.0,3.0,140.0,
+29,1989.167,0:33:09.17,True,1970.333,1973.333,0.624,6.0,CYP,RANK,130.0,Olga . Christoforou,Olga . Christoforou,good,125.0,good,130.0,current,140.0,3.0,140.0,
+30,2042.367,0:34:02.37,True,2007.667,2018.667,0.664,6.0,CZE,RANK |,137.5,Kristyna Bed lekova,Kristyna Bed lekova ¦ Kristyna Bedlekova,good,130.0,good,137.5,current,142.5,3.0,142.5,
+31,2107.367,0:35:07.37,True,2063.867,2085.367,0.647,6.0,SUI,RANK... |,,Anna. Henzi,Anna. Henzi,good,130.0,good,137.5,current,142.5,3.0,142.5,
+32,2162.4,0:36:02.40,True,2123.867,2129.867,0.703,6.0,IRL,RANK .«: |,137.5,Amelia Crook,Amelia Crook,good,130.0,good,137.5,current,142.5,3.0,142.5,
+33,2222.833,0:37:02.83,True,2184.4,2194.9,0.721,6.0,BEL,RANK | .,140.0,Zoe | Coinne,"Zoe , Coinne ¦ Zoe . Coinne ¦ Zoe | Coinne",good,132.5,good,140.0,current,142.5,3.0,142.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+34,2280.067,0:38:00.07,True,2242.333,2247.833,0.681,6.0,CZE,RANK .,142.5,Katerina Balasova,Katerina Balasova ¦ Katerina « Balasova,good,135.0,good,142.5,current,147.5,3.0,147.5,
+35,2330.133,0:38:50.13,True,2300.567,2308.067,0.691,6.0,BRA,RANK.,140.0,Mariana Coelho,Mariana Coelho,good,132.5,good,140.0,current,147.5,3.0,147.5,
+36,2387.2,0:39:47.20,True,2345.633,2351.133,0.704,6.0,QAT,RANK,150.0,Lauren Keenan,Lauren Keenan,good,150.0,no_lift,155.0,current,155.0,3.0,155.0,
+37,2477.467,0:41:17.47,True,2433.7,2445.2,0.677,6.0,ISL,RANK,,Drifa Rikardsdottir,Drifa . Rikardsdottir ¦ Drifa Rikardsdottir,current,127.5,empty,,empty,,1.0,127.5,
+38,2535.6,0:42:15.60,True,2500.967,2503.467,0.643,6.0,SRB,RANK |,,Anastasia Njerges Orcik,Anastasia Njerges Orcik,current,137.5,empty,,empty,,1.0,137.5,
+39,2587.767,0:43:07.77,True,2556.1,2561.1,0.651,6.0,DEN,RANK,,Mathilde Oestergaard,Mathilde Oestergaard,current,140.0,empty,,empty,,1.0,140.0,
+40,2654.933,0:44:14.93,True,2607.267,2615.267,0.688,6.0,JPN,RANK |,,Fuka Kondo,Fuka Kondo,current,142.5,empty,,empty,,1.0,142.5,
+41,2721.2,0:45:21.20,True,2681.933,2688.933,0.731,6.0,NZL,RANK,,Dana Ye-Lee,Dana Ye-Lee,current,145.0,empty,,empty,,1.0,145.0,
+42,2780.167,0:46:20.17,True,2747.2,2754.2,0.674,6.0,SLO,RANK,,Katja | Babic,Katja | Babic,current,145.0,empty,,empty,,1.0,145.0,
+43,2823.967,0:47:03.97,True,2800.167,2810.667,0.7,6.0,CAN,RANK .—,,Amelie Picher-Plante,Amelie Picher-Plante,current,150.0,empty,,empty,,1.0,150.0,
+44,2869.333,0:47:49.33,True,2843.967,2849.967,0.695,6.0,CHN,RANK .—,,Zhiyin Huang,Zhiyin Huang,current,150.0,empty,,empty,,1.0,150.0,
+45,2923.8,0:48:43.80,True,2890.833,2898.833,0.678,6.0,LBN,RANK  .- °,,Khairallah,Khairallah ¦ hairallah,current,152.5,empty,,empty,,1.0,152.5,
+46,2973.533,0:49:33.53,True,2944.3,2950.3,0.616,6.0,GER,RANK |.,,Jacqueline Ulrich,Jacqueline Ulrich,current,152.5,empty,,empty,,1.0,152.5,
+47,3028.833,0:50:28.83,True,2998.533,3007.533,0.667,6.0,KUW,RANK |,,Mariam Alhaddad,Mariam Alhaddad,current,155.0,empty,,empty,,1.0,155.0,
+48,3084.867,0:51:24.87,True,3050.833,3056.833,0.63,6.0,ITA,RANK ©— |,,Elena Zuccaro,Elena Zuccaro,current,157.5,empty,,empty,,1.0,157.5,
+49,3148.133,0:52:28.13,True,3114.367,3120.867,0.634,6.0,ISL,RANK,127.5,Drifa . Rikardsdottir,Drifa . Rikardsdottir ¦ Drifa Rikardsdottir,good,127.5,current,135.0,empty,,2.0,135.0,
+50,3207.633,0:53:27.63,True,3173.633,3174.633,0.696,3.0,SRB,RANK —.,,Anastasia Njerges Orcik,Anastasia Nierges Orcik ¦ Anastasia Nierges Orcik \ ¦ Anastasia Njerges Orcik,no_lift,137.5,current,137.5,empty,,2.0,137.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+51,3267.233,0:54:27.23,True,3227.633,3241.633,0.738,6.0,DEN,RANK .,140.0,Mathilde Oestergaard,Mathilde Oestergaard,good,140.0,current,147.5,empty,,2.0,147.5,
+52,3336.567,0:55:36.57,True,3288.233,3299.233,0.696,6.0,JPN,RANK,142.5,Fuka Kondo,Fuka Kondo,good,142.5,current,150.0,empty,,2.0,150.0,
+53,3398.067,0:56:38.07,True,3357.567,3364.067,0.638,6.0,NZL,"RANK a,",,Dana Ye-Lee,Dana Ye-Lee ¦ Dana Ye-Lee -,good,145.0,current,150.0,empty,,2.0,150.0,
+54,3440.8,0:57:20.80,True,3418.067,3427.067,0.654,6.0,CHN,RANK |.,,Zhiyin Huang,Zhiyin Huang,no_lift,150.0,current,150.0,empty,,2.0,150.0,
+55,3497.2,0:58:17.20,True,3462.3,3466.3,0.619,6.0,SLO,RANK —_—,145.0,Katja | Babic,Babic ¦ Katja | Babic,good,145.0,current,152.5,empty,,2.0,152.5,
+56,3552.667,0:59:12.67,True,3519.7,3520.2,0.622,2.0,LBN,RANK. °-.,152.5,Khiairallah,Khairallah ¦ Khiairallah,good,152.5,current,157.5,empty,,2.0,157.5,
+57,3600.367,1:00:00.37,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+58,3650.4,1:00:50.40,True,3623.867,3623.867,0.573,1.0,CAN,,150.0,Ameli Picher-Plante,Ameli Picher-Plante,good,150.0,current,160.0,empty,,2.0,160.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+59,3704.867,1:01:44.87,True,3674.9,3674.9,0.591,1.0,KUM,RANK _,155.0,Alhaddad,Alhaddad,good,155.0,current,162.5,empty,,2.0,162.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+60,3777.167,1:02:57.17,True,3736.367,3737.867,0.613,4.0,ITA,RANK | |,157.5,rate uccaro,rate . uccaro ¦ rate uccaro,good,157.5,current,165.0,empty,,2.0,165.0,"3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+61,3854.933,1:04:14.93,True,3812.167,3815.667,0.596,3.0,ISL,RANK |,135.0,Rikardsdottir,Rikardsdottir,good,127.5,good,135.0,current,140.0,3.0,140.0,
+62,3917.8,1:05:17.80,True,3875.933,3880.433,0.592,6.0,SRB,RANK | |,137.5,Nierges Orcik,Nierge ; jerges Orcik ¦ Nierges Orcik ¦ Nierges Orcik :,no_lift,137.5,good,137.5,current,142.5,3.0,142.5,
+63,3976.533,1:06:16.53,True,3943.3,3943.3,0.562,1.0,DEN,RANK,,Oeste estergaard,Oeste estergaard,good,140.0,good,147.5,current,152.5,3.0,152.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+64,4039.133,1:07:19.13,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+65,4117.967,1:08:37.97,True,4059.633,4062.633,0.626,6.0,JPN,RANK _ |,150.0,Kondo,Kondo,good,142.5,good,150.0,current,155.0,3.0,155.0,
+66,4168.333,1:09:28.33,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+67,4230.233,1:10:30.23,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+68,4280.433,1:11:20.43,True,4250.733,4253.233,0.639,6.0,CAN,RANK «©.,160.0,Ameli Picher-Plante,Ameli Picher-Plante ¦ Picher-Plante,good,150.0,good,160.0,current,162.5,3.0,162.5,
+69,4328.733,1:12:08.73,True,4304.433,4305.933,0.568,4.0,LBN,RANK -. |,157.5,Khairallah,Khairallah,good,152.5,good,157.5,current,162.5,3.0,162.5,
+70,4378.367,1:12:58.37,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+71,4442.733,1:14:02.73,True,4409.867,4409.867,0.606,1.0,KUW,RANK.,162.5,Alhaddad,Alhaddad,good,155.0,good,162.5,current,165.0,3.0,165.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+72,4514.6,1:15:14.60,True,4464.733,4465.733,0.629,3.0,ITA,RANK °.,165.0,rate uccaro,Oe uccaro ¦ rate uccaro,good,157.5,good,165.0,current,170.0,3.0,170.0,

@@ -1,0 +1,71 @@
+{
+  "clip_id": "QVjeY204Pxc_sq_018",
+  "model": "gemini-4-neon-medium",
+  "seconds": 39.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "511978d5-9565-4ae6-91da-9b8889d6cbca",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la sort des supports puis se stabilise debout avant d'entamer la descente à 19,5 s. Elle atteint le point le plus bas à 21,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.5}\n",
+    "duration_seconds": 37.357574,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la sort des supports puis se stabilise debout avant d'entamer la descente à 19,5 s. Elle atteint le point le plus bas à 21,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7269,
+      "output_tokens": 3931,
+      "thinking_tokens": 3532,
+      "cache_read_tokens": 22852,
+      "total_tokens": 11200
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la sort des supports puis se stabilise debout avant d'entamer la descente à 19,5 s. Elle atteint le point le plus bas à 21,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.5
+  }
+}

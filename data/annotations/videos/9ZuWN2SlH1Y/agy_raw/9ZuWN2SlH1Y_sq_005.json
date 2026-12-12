@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ZuWN2SlH1Y_sq_005",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "800606fb-6107-4872-8de9-c8a38d1691b0",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"La vidéo montre d'abord un officiel sur scène jusqu'à t=17.5s, puis coupe sur l'athlète déjà en position sur le plateau à t=18.0s alors qu'elle entame sa descente en squat. Elle atteint le point le plus bas à t=20.0s, remonte seule jusqu'à verrouiller les genoux à t=22.0s, puis repose la barre sur les montants entre t=23.0s et t=23.5s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18}\n",
+    "duration_seconds": 16.201542,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "La vidéo montre d'abord un officiel sur scène jusqu'à t=17.5s, puis coupe sur l'athlète déjà en position sur le plateau à t=18.0s alors qu'elle entame sa descente en squat. Elle atteint le point le plus bas à t=20.0s, remonte seule jusqu'à verrouiller les genoux à t=22.0s, puis repose la barre sur les montants entre t=23.0s et t=23.5s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 20546,
+      "output_tokens": 2681,
+      "thinking_tokens": 2241,
+      "cache_read_tokens": 11114,
+      "total_tokens": 23227
+    }
+  },
+  "answer": {
+    "description": "La vidéo montre d'abord un officiel sur scène jusqu'à t=17.5s, puis coupe sur l'athlète déjà en position sur le plateau à t=18.0s alors qu'elle entame sa descente en squat. Elle atteint le point le plus bas à t=20.0s, remonte seule jusqu'à verrouiller les genoux à t=22.0s, puis repose la barre sur les montants entre t=23.0s et t=23.5s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18
+  }
+}

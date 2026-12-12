@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_044",
+  "model": "gemini-4-neon-medium",
+  "seconds": 41.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "99bfdb28-1717-4da3-aec7-5898547be56b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 6,0 s, se place puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 18,5 s. Elle remonte ensuite seule, avec une phase ascendante lente entre 19,0 s et 20,5 s, pour revenir debout genoux verrouillés à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":18.5,\"t_move_end\":22.5,\"t_move_start\":17}\n",
+    "duration_seconds": 40.115265,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 6,0 s, se place puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 18,5 s. Elle remonte ensuite seule, avec une phase ascendante lente entre 19,0 s et 20,5 s, pour revenir debout genoux verrouillés à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 18.5,
+      "t_move_end": 22.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7536,
+      "output_tokens": 4647,
+      "thinking_tokens": 4231,
+      "cache_read_tokens": 22840,
+      "total_tokens": 12183
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 6,0 s, se place puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 18,5 s. Elle remonte ensuite seule, avec une phase ascendante lente entre 19,0 s et 20,5 s, pour revenir debout genoux verrouillés à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 18.5,
+    "t_move_end": 22.5,
+    "t_move_start": 17
+  }
+}

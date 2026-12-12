@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_015",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "f9c67988-fd0c-44a0-bcce-07b1e011b2d4",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place, amorce la descente du squat vers 18,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet des genoux à 22,5 s avant de replacer la barre avec les suiveurs.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22.5,\"t_move_start\":18.5}\n",
+    "duration_seconds": 14.416501,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place, amorce la descente du squat vers 18,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet des genoux à 22,5 s avant de replacer la barre avec les suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22.5,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18415,
+      "output_tokens": 2172,
+      "thinking_tokens": 1759,
+      "cache_read_tokens": 13173,
+      "total_tokens": 20587
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place, amorce la descente du squat vers 18,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet des genoux à 22,5 s avant de replacer la barre avec les suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22.5,
+    "t_move_start": 18.5
+  }
+}

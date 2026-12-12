@@ -1,0 +1,98 @@
+{
+  "n_detected": 47,
+  "n_opl_attempts_group": 48,
+  "n_aligned": 47,
+  "n_low_confidence": 1,
+  "verdict_agreement": {
+    "agree": 47,
+    "total": 47,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 32,
+    "total": 32
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Mario Montaño Camacho",
+      "Richard van Bezooijen",
+      "Trygve Sletten",
+      "William Pickering #1",
+      "Sil Maris",
+      "Christian Ayandokun",
+      "Richmond Baiden",
+      "Jakub Sedláček"
+    ],
+    [
+      "Vladimir Mbassi",
+      "Corentin Clément",
+      "Regin SGA Stergakis",
+      "Toni Johannessen Amengual",
+      "Ben Pape",
+      "Timo Jakobi",
+      "Antonio Pérez Barros",
+      "Emil Norling"
+    ]
+  ],
+  "not_in_video": [
+    "Aaron Blackmore",
+    "Alexander Örn Kárason",
+    "Bohdan Radysh",
+    "Bruno Santos",
+    "Cian Madden",
+    "Colin Morales",
+    "Daniel Emil Ussing",
+    "Gordan Klasić",
+    "Harrison Asena Kidaha",
+    "Jacob Slump",
+    "Jaka Pikl",
+    "Jakub Bellak",
+    "Jonathan Celis",
+    "Karlo Mikešić",
+    "Kenneth Nwaezeigwe",
+    "Luigi Barone",
+    "Maksym Skrypkin",
+    "Margus Silbaum",
+    "Matej Šalić",
+    "Patryk Szeliga",
+    "Rudi Starc",
+    "Soeren Glent-Madsen",
+    "Szilárd Bereczki-Király",
+    "Tamás Temesvári",
+    "Thomas Jost #1",
+    "Uroš Pihler",
+    "Valentino Maraš",
+    "Viktor Samúelsson",
+    "Áron Hegedűs #1"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 275 kg entre Richard van Bezooijen, Trygve Sletten, William Pickering #1 → ordre observé",
+    "vague 1, round 1 : égalité à 290 kg entre Richmond Baiden, Jakub Sedláček → ordre observé",
+    "vague 1, round 2 : égalité à 292.5 kg entre Sil Maris, William Pickering #1 → ordre observé",
+    "vague 1, round 3 : égalité à 295 kg entre Richard van Bezooijen, Trygve Sletten → ordre observé",
+    "vague 1, round 3 : égalité à 302.5 kg entre Sil Maris, William Pickering #1 → ordre observé",
+    "vague 2, round 1 : égalité à 295 kg entre Regin SGA Stergakis, Toni Johannessen Amengual → ordre observé",
+    "vague 2, round 2 : égalité à 320 kg entre Ben Pape, Antonio Pérez Barros → ordre observé",
+    "vague 2, round 3 : égalité à 305 kg entre Toni Johannessen Amengual, Vladimir Mbassi → ordre observé",
+    "vague 2, round 3 : égalité à 337.5 kg entre Timo Jakobi, Emil Norling → ordre observé",
+    "vague 2, round 1 : égalité à 300 kg entre Ben Pape, Antonio Pérez Barros → ordre NON observé (tirage inconnu), choisi par l'alignement : Ben Pape, Antonio Pérez Barros"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Antonio Pérez Barros",
+      "attempt": 1
+    }
+  ]
+}

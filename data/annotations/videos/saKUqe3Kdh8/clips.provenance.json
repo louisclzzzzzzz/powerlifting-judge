@@ -1,0 +1,49 @@
+{
+  "video": "saKUqe3Kdh8",
+  "source_meta": {
+    "frames": null,
+    "fps": 30.0,
+    "start_time": 0.0,
+    "duration": 13095.055964,
+    "width": 1280,
+    "height": 720
+  },
+  "config": {
+    "pre_s": 25.0,
+    "gap_before_lights_s": 1.0,
+    "margin_s": 0.5,
+    "min_duration_s": 10.0,
+    "wipe": {
+      "fps": 5,
+      "size": [
+        64,
+        36
+      ],
+      "hue": [
+        110,
+        130
+      ],
+      "min_sat": 120,
+      "val": [
+        40,
+        140
+      ],
+      "min_frac": 0.4
+    },
+    "movement": {
+      "pad_before_s": 0.5,
+      "pad_after_s": 0.5
+    },
+    "encode": {
+      "vcodec": "libx264",
+      "crf": 18,
+      "preset": "medium",
+      "pix_fmt": "yuv420p",
+      "audio": false
+    }
+  },
+  "pre_s": 25.0,
+  "gap_before_lights_s": 1.0,
+  "ffmpeg_template": "ffmpeg -y -ss <(frame_start-0.5)/fps> -i <video> -frames:v <n> -map 0:v:0 -an -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -movflags +faststart <out>",
+  "ffmpeg_version": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers"
+}

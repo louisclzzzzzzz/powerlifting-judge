@@ -1,0 +1,71 @@
+{
+  "clip_id": "ob8CMXwB5IA_sq_003",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 23.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "4d206995-6e5f-4416-a395-d27ee1115d17",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place et reste immobile debout jusqu'à environ 19,0 s, puis effectue la flexion jusqu'au point le plus bas vers 21,0 s. Elle remonte ensuite seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 21.07659,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place et reste immobile debout jusqu'à environ 19,0 s, puis effectue la flexion jusqu'au point le plus bas vers 21,0 s. Elle remonte ensuite seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18539,
+      "output_tokens": 3450,
+      "thinking_tokens": 3049,
+      "cache_read_tokens": 13174,
+      "total_tokens": 21989
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place et reste immobile debout jusqu'à environ 19,0 s, puis effectue la flexion jusqu'au point le plus bas vers 21,0 s. Elle remonte ensuite seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

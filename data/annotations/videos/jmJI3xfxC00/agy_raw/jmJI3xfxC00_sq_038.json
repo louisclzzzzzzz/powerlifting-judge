@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_038",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "397eb4bd-8974-4ba3-8660-d8637c643843",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et recule pour se positionner face à la caméra. Il amorce sa descente à 19,5 s, atteint le point le plus bas du squat à 21,5 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":19.5}\n",
+    "duration_seconds": 19.544464,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et recule pour se positionner face à la caméra. Il amorce sa descente à 19,5 s, atteint le point le plus bas du squat à 21,5 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18633,
+      "output_tokens": 3306,
+      "thinking_tokens": 2900,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21939
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et recule pour se positionner face à la caméra. Il amorce sa descente à 19,5 s, atteint le point le plus bas du squat à 21,5 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 19.5
+  }
+}

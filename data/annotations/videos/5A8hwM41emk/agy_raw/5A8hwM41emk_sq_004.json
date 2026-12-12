@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_004",
+  "model": "gemini-4-neon-medium",
+  "seconds": 61.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "a1943f3d-c27c-4234-b7eb-b4fdb6ef0664",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke vers 11,0 s, recule pour ajuster ses appuis et se stabilise debout. Elle commence sa descente vers 20,5 s, atteint le point le plus bas autour de 21,7 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.7,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 59.531573,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke vers 11,0 s, recule pour ajuster ses appuis et se stabilise debout. Elle commence sa descente vers 20,5 s, atteint le point le plus bas autour de 21,7 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.7,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7671,
+      "output_tokens": 7492,
+      "thinking_tokens": 7079,
+      "cache_read_tokens": 22848,
+      "total_tokens": 15163
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke vers 11,0 s, recule pour ajuster ses appuis et se stabilise debout. Elle commence sa descente vers 20,5 s, atteint le point le plus bas autour de 21,7 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.7,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

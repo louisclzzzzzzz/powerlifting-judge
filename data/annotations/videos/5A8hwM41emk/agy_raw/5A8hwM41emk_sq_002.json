@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_002",
+  "model": "gemini-4-neon-medium",
+  "seconds": 40.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "c7e98e84-e2d0-4138-8c62-df89cb73c5f5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack et se met en place jusqu'à 14,5 s, puis entame la descente du squat à partir de 15,5 s pour atteindre le point le plus bas à 16,5 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.\",\"essai_termine\":true,\"t_bottom\":16.5,\"t_move_end\":18.5,\"t_move_start\":15.5}\n",
+    "duration_seconds": 38.92917,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack et se met en place jusqu'à 14,5 s, puis entame la descente du squat à partir de 15,5 s pour atteindre le point le plus bas à 16,5 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.",
+      "essai_termine": true,
+      "t_bottom": 16.5,
+      "t_move_end": 18.5,
+      "t_move_start": 15.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7408,
+      "output_tokens": 4727,
+      "thinking_tokens": 4299,
+      "cache_read_tokens": 22862,
+      "total_tokens": 12135
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack et se met en place jusqu'à 14,5 s, puis entame la descente du squat à partir de 15,5 s pour atteindre le point le plus bas à 16,5 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.",
+    "essai_termine": true,
+    "t_bottom": 16.5,
+    "t_move_end": 18.5,
+    "t_move_start": 15.5
+  }
+}

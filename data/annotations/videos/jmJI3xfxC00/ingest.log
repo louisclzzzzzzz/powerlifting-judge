@@ -1,0 +1,176 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 83 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/opl_squats_83.csv
+10 athlètes, 30 essais → data/annotations/videos/jmJI3xfxC00/opl_squats_83.csv
+résultats : {'good': 22, 'no_lift': 8}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 93 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/opl_squats_93.csv
+10 athlètes, 30 essais → data/annotations/videos/jmJI3xfxC00/opl_squats_93.csv
+résultats : {'good': 24, 'no_lift': 6}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/jmJI3xfxC00.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+24990 frames lues, 180 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/jmJI3xfxC00.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/banners_ocr.csv
+#1 0:04:09.93 'JOSE TEJEDA' essai 1 @ 175.0 [current,empty,empty]
+#2 0:05:07.83 'JUNICHI YOKOGI' essai 1 @ 180.0 [current,empty,empty]
+#3 0:05:58.83 'DAVID SPENCER' essai 1 @ 180.0 [current,empty,empty]
+#4 0:06:51.67 'KEVIN STEIGER' essai 1 @ 180.0 [current,empty,empty]
+#5 0:07:49.80 'RAJEEV RAJAGOPAL' essai 1 @ 182.5 [current,empty,empty]
+#6 0:08:41.67 'ALBIN MARKWARDT' essai 1 @ 185.0 [current,empty,empty]
+#7 0:09:32.40 'THOMAS KONSTANTY' essai 1 @ 185.0 [current,empty,empty]
+#8 0:10:42.40 'JESUS FRAGOSO' essai 1 @ 195.0 [current,empty,empty]
+#9 0:11:41.47 'KARIM HOUAS' essai 1 @ 205.0 [current,empty,empty]
+#10 0:12:29.87 'DIEGO SEVILLA MARIN' essai 1 @ 210.0 [current,empty,empty]
+#11 0:13:37.17 'JUNICHI YOKOGI' essai 2 @ 190.0 [good,current,empty]
+#12 0:14:31.10 'JOSE TEJEDA' essai 2 @ 190.0 [good,current,empty]
+#13 0:15:29.13 'RAJEEV RAJAGOPAL' essai 2 @ 192.5 [good,current,empty]
+#14 0:16:28.70 'KEVIN STEIGER' essai 2 @ 192.5 [good,current,empty]
+#16 0:18:34.60 'DAVID SPENCER' essai 2 @ 200.0 [good,current,empty]
+#17 0:19:27.77 'THOMAS KONSTANTY' essai 2 @ 200.0 [good,current,empty]
+#18 0:20:44.83 'JESUS FRAGOSO' essai 2 @ 210.0 [good,current,empty]
+#19 0:21:48.57 'KARIM HOUAS' essai 2 @ 215.0 [good,current,empty]
+#20 0:22:39.13 'DIEGO SEVILLA MARIN' essai 2 @ 225.0 [good,current,empty]
+#21 0:23:42.23 'JUNICHI YOKOGI' essai 3 @ 190.0 [good,no_lift,current]
+#22 0:25:01.17 'JOSE TEJEDA' essai 3 @ 190.0 [good,no_lift,current]
+#23 0:26:09.73 'RAJEEV RAJAGOPAL' essai 3 @ 200.0 [good,good,current]
+#24 0:27:13.33 'KEVIN STEIGER' essai 3 @ 200.0 [good,good,current]
+#25 0:28:17.03 'ALBIN MARKWARDT' essai 3 @ 207.5 [good,good,current]
+#26 0:29:14.73 'THOMAS KONSTANTY' essai 3 @ 210.0 [good,good,current]
+#27 0:30:18.50 'DAVID SPENCER' essai 3 @ 215.0 [good,good,current]
+#28 0:31:27.60 'JESUS FRAGOSO' essai 3 @ 215.0 [good,good,current]
+#29 0:32:34.20 'KARIM HOUAS' essai 3 @ 220.0 [good,good,current]
+#30 0:33:31.77 'DIEGO SEVILLA MARIN' essai 3 @ 235.0 [good,good,current]
+#31 0:34:20.23 'EDSON KAMOGAW' essai 1 @ 180.0 [current,empty,empty]
+#32 0:34:58.23 'JOHANN TOMAS SIGURDSSC' essai 1 @ 185.0 [current,empty,empty]
+#33 0:35:54.27 'MARIO HERNANDE' essai 1 @ 190.0 [current,empty,empty]
+#34 0:36:41.17 'EDWARD RULAN' essai 1 @ 200.0 [current,empty,empty]
+#35 0:37:44.50 'SEAN MINTO' essai 1 @ 205.0 [current,empty,empty]
+#36 0:38:33.37 'BRAD MCKIM' essai 1 @ 220.0 [current,empty,empty]
+#37 0:39:18.97 'BRAD MCKIM' essai 1 @ 220.0 [current,empty,empty]
+#38 0:40:22.50 'FABRICE HOUBR' essai 1 @ 245.0 [current,empty,empty]
+#39 0:41:17.70 'JUNICHI INUI' essai 1 @ 250.0 [current,empty,empty]
+#40 0:42:11.53 'ALESSANDRO CUOGI' essai 1 @ 255.0 [current,empty,empty]
+#41 0:43:07.43 'EDSON KAMOGAW' essai 2 @ 192.5 [good,current,empty]
+#42 0:43:50.70 'JOHANN TOMAS SIGURDSSC' essai 2 @ 195.0 [good,current,empty]
+#43 0:44:46.27 'MARIO HERNANDE' essai 2 @ 200.0 [good,current,empty]
+#44 0:45:31.40 'EDWARD RULAN' essai 2 @ 217.5 [good,current,empty]
+#45 0:46:26.47 'SEAN MINTO' essai 2 @ 220.0 [good,current,empty]
+#47 0:48:17.87 'BRAD MCKIM' essai 2 @ 232.5 [good,current,empty]
+#48 0:49:10.20 'FABRICE HOUBR' essai 2 @ 260.0 [good,current,empty]
+#49 0:50:15.10 'JUNICHI INUI' essai 2 @ 265.0 [good,current,empty]
+#50 0:51:07.17 'ALESSANDRO CUOGI' essai 2 @ 267.5 [good,current,empty]
+#51 0:52:03.80 'EDSON KAMOGAW' essai 3 @ 200.0 [good,good,current]
+#52 0:52:50.00 'JOHANN TOMAS SIGURDSSC' essai 3 @ 200.0 [good,good,current]
+#53 0:53:55.87 'MARIO HERNANDE' essai 3 @ 205.0 [good,good,current]
+#54 0:55:00.83 'SEAN MINTO' essai 3 @ 225.0 [good,good,current]
+#55 0:55:43.73 'EDWARD RULAN' essai 3 @ 230.0 [good,good,current]
+#57 0:57:32.70 'BRAD MCKIM' essai 3 @ 242.5 [good,good,current]
+#58 0:58:41.77 'JUNICHI INUI' essai 3 @ 265.0 [good,no_lift,current]
+#59 0:59:42.10 'FABRICE HOUBR' essai 3 @ 267.5 [good,good,current]
+#60 1:00:39.43 'ALESSANDRO CUOGI' essai 3 @ 275.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/banners_ocr.csv (57/60 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/aligned.csv --video-url https://www.youtube.com/watch?v=jmJI3xfxC00
+vagues : [9, 8] athlètes → 51 essais OPL attendus ; 60 verdicts détectés
+  vague 1 : Jorge Tejeda, Junichi Yokogi, David Spencer, Kevin Steiger, Rajeev Rajagopal, Albin Markwardt, Jesus Fragoso, Karim Houas, Diego Sevilla Marín
+  vague 2 : Edson Kamogawa, Jóhann Tómas Sigurðsson, Edward Ruland, Sean Minto, Brad McKim, Fabrice Houbre, Junichi Inui, Alessandro Cuoghi
+alignés : 51 ; confiance < 0.8 : 22
+accord détection ↔ OPL : 50/51 = 98.0%
+cases du bandeau ↔ OPL : 34/34
+  désaccord #22 0:25:01.17 Jorge Tejeda essai 3 : WWR/nan → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 180 kg entre Junichi Yokogi, David Spencer, Kevin Steiger → ordre observé
+  note : vague 1, round 2 : égalité à 190 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé
+  note : vague 1, round 2 : égalité à 192.5 kg entre Rajeev Rajagopal, Kevin Steiger → ordre observé
+  note : vague 1, round 3 : égalité à 190 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé
+  note : vague 1, round 3 : égalité à 200 kg entre Rajeev Rajagopal, Kevin Steiger → ordre observé
+  note : vague 1, round 3 : égalité à 215 kg entre David Spencer, Jesus Fragoso → ordre observé
+  note : vague 2, round 3 : égalité à 200 kg entre Jóhann Tómas Sigurðsson, Edson Kamogawa → ordre NON observé (tirage inconnu), choisi par l'alignement : Edson Kamogawa, Jóhann Tómas Sigurðsson
+trous : [7, 17, 26, 33, 36, 43, 46, 53, 56] []
+→ data/annotations/videos/jmJI3xfxC00/aligned.csv, data/annotations/videos/jmJI3xfxC00/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/jmJI3xfxC00.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/clips.csv
+jmJI3xfxC00_sq_001  0:03:44.93 → 0:04:08.93  (24.0 s, pre)
+jmJI3xfxC00_sq_002  0:04:42.83 → 0:05:06.83  (24.0 s, pre)
+jmJI3xfxC00_sq_003  0:05:33.83 → 0:05:57.83  (24.0 s, pre)
+jmJI3xfxC00_sq_004  0:06:26.68 → 0:06:50.68  (24.0 s, pre)
+jmJI3xfxC00_sq_005  0:07:24.80 → 0:07:48.80  (24.0 s, pre)
+jmJI3xfxC00_sq_006  0:08:16.68 → 0:08:40.68  (24.0 s, pre)
+jmJI3xfxC00_sq_007  0:09:07.40 → 0:09:31.40  (24.0 s, pre)
+jmJI3xfxC00_sq_008  0:10:17.40 → 0:10:41.40  (24.0 s, pre)
+jmJI3xfxC00_sq_009  0:11:16.48 → 0:11:40.48  (24.0 s, pre)
+jmJI3xfxC00_sq_010  0:12:04.88 → 0:12:28.88  (24.0 s, pre)
+jmJI3xfxC00_sq_011  0:13:12.18 → 0:13:36.18  (24.0 s, pre)
+jmJI3xfxC00_sq_012  0:14:06.10 → 0:14:30.10  (24.0 s, pre)
+jmJI3xfxC00_sq_013  0:15:04.13 → 0:15:28.13  (24.0 s, pre)
+jmJI3xfxC00_sq_014  0:16:03.70 → 0:16:27.70  (24.0 s, pre)
+jmJI3xfxC00_sq_015  0:17:05.23 → 0:17:29.23  (24.0 s, pre)
+jmJI3xfxC00_sq_016  0:18:09.60 → 0:18:33.60  (24.0 s, pre)
+jmJI3xfxC00_sq_017  0:19:02.78 → 0:19:26.78  (24.0 s, pre)
+jmJI3xfxC00_sq_018  0:20:19.83 → 0:20:43.83  (24.0 s, pre)
+jmJI3xfxC00_sq_019  0:21:23.58 → 0:21:47.58  (24.0 s, pre)
+jmJI3xfxC00_sq_020  0:22:14.13 → 0:22:38.13  (24.0 s, pre)
+jmJI3xfxC00_sq_021  0:23:17.23 → 0:23:41.23  (24.0 s, pre)
+jmJI3xfxC00_sq_022  0:24:36.18 → 0:25:00.18  (24.0 s, pre)
+jmJI3xfxC00_sq_023  0:25:44.73 → 0:26:08.73  (24.0 s, pre)
+jmJI3xfxC00_sq_024  0:26:48.33 → 0:27:12.33  (24.0 s, pre)
+jmJI3xfxC00_sq_025  0:27:52.03 → 0:28:16.03  (24.0 s, pre)
+jmJI3xfxC00_sq_026  0:28:49.73 → 0:29:13.73  (24.0 s, pre)
+jmJI3xfxC00_sq_027  0:29:53.50 → 0:30:17.50  (24.0 s, pre)
+jmJI3xfxC00_sq_028  0:31:02.60 → 0:31:26.60  (24.0 s, pre)
+jmJI3xfxC00_sq_029  0:32:09.20 → 0:32:33.20  (24.0 s, pre)
+jmJI3xfxC00_sq_030  0:33:06.78 → 0:33:30.78  (24.0 s, pre)
+jmJI3xfxC00_sq_031  0:33:55.23 → 0:34:19.23  (24.0 s, pre)
+jmJI3xfxC00_sq_032  0:34:33.23 → 0:34:57.23  (24.0 s, pre)
+jmJI3xfxC00_sq_033  0:35:29.28 → 0:35:53.28  (24.0 s, pre)
+jmJI3xfxC00_sq_034  0:36:16.18 → 0:36:40.18  (24.0 s, pre)
+jmJI3xfxC00_sq_035  0:37:19.50 → 0:37:43.50  (24.0 s, pre)
+jmJI3xfxC00_sq_036  0:38:08.38 → 0:38:32.38  (24.0 s, pre)
+jmJI3xfxC00_sq_037  0:38:53.98 → 0:39:17.98  (24.0 s, pre)
+jmJI3xfxC00_sq_038  0:39:57.50 → 0:40:21.50  (24.0 s, pre)
+jmJI3xfxC00_sq_039  0:40:52.70 → 0:41:16.70  (24.0 s, pre)
+jmJI3xfxC00_sq_040  0:41:46.53 → 0:42:10.53  (24.0 s, pre)
+jmJI3xfxC00_sq_041  0:42:42.43 → 0:43:06.43  (24.0 s, pre)
+jmJI3xfxC00_sq_042  0:43:25.70 → 0:43:49.70  (24.0 s, pre)
+jmJI3xfxC00_sq_043  0:44:21.28 → 0:44:45.28  (24.0 s, pre)
+jmJI3xfxC00_sq_044  0:45:06.40 → 0:45:30.40  (24.0 s, pre)
+jmJI3xfxC00_sq_045  0:46:01.48 → 0:46:25.48  (24.0 s, pre)
+jmJI3xfxC00_sq_046  0:47:01.88 → 0:47:25.88  (24.0 s, pre)
+jmJI3xfxC00_sq_047  0:47:52.88 → 0:48:16.88  (24.0 s, pre)
+jmJI3xfxC00_sq_048  0:48:45.20 → 0:49:09.20  (24.0 s, pre)
+jmJI3xfxC00_sq_049  0:49:50.10 → 0:50:14.10  (24.0 s, pre)
+jmJI3xfxC00_sq_050  0:50:42.18 → 0:51:06.18  (24.0 s, pre)
+jmJI3xfxC00_sq_051  0:51:38.80 → 0:52:02.80  (24.0 s, pre)
+jmJI3xfxC00_sq_052  0:52:25.00 → 0:52:49.00  (24.0 s, pre)
+jmJI3xfxC00_sq_053  0:53:30.88 → 0:53:54.88  (24.0 s, pre)
+jmJI3xfxC00_sq_054  0:54:35.83 → 0:54:59.83  (24.0 s, pre)
+jmJI3xfxC00_sq_055  0:55:18.73 → 0:55:42.73  (24.0 s, pre)
+jmJI3xfxC00_sq_056  0:56:11.78 → 0:56:35.78  (24.0 s, pre)
+jmJI3xfxC00_sq_057  0:57:07.70 → 0:57:31.70  (24.0 s, pre)
+jmJI3xfxC00_sq_058  0:58:16.78 → 0:58:40.78  (24.0 s, pre)
+jmJI3xfxC00_sq_059  0:59:17.10 → 0:59:41.10  (24.0 s, pre)
+jmJI3xfxC00_sq_060  1:00:14.43 → 1:00:38.43  (24.0 s, pre)
+→ data/annotations/videos/jmJI3xfxC00/clips.csv (60 clips, 24.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/jmJI3xfxC00/squats.csv
+51 clips → data/annotations/videos/jmJI3xfxC00/squats.csv
+result : {'good': 40, 'no_lift': 11}  (refusés : 11/51 = 22%)
+reason : {'none': 40, 'autre_faute_ou_essai_non_termine': 6, 'profondeur_insuffisante': 2, 'profondeur_insuffisante|verrouillage_ou_remontee': 1, 'unknown': 1, 'verrouillage_ou_remontee': 1}
+confidence min : 0.300

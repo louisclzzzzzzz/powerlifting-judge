@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_020",
+  "model": "gemini-4-neon-medium",
+  "seconds": 65.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "9bd2157f-f16d-43c6-901a-ba78c7a236aa",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke puis recule pour se positionner debout. Il entame sa descente juste après 19 s, atteint le point le plus bas à 21 s, puis remonte seul avec un léger ralentissement en milieu de phase concentrique jusqu'à revenir debout, genoux verrouillés, à 23 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.2}\n",
+    "duration_seconds": 62.880673,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke puis recule pour se positionner debout. Il entame sa descente juste après 19 s, atteint le point le plus bas à 21 s, puis remonte seul avec un léger ralentissement en milieu de phase concentrique jusqu'à revenir debout, genoux verrouillés, à 23 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7764,
+      "output_tokens": 6648,
+      "thinking_tokens": 6235,
+      "cache_read_tokens": 22863,
+      "total_tokens": 14412
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke puis recule pour se positionner debout. Il entame sa descente juste après 19 s, atteint le point le plus bas à 21 s, puis remonte seul avec un léger ralentissement en milieu de phase concentrique jusqu'à revenir debout, genoux verrouillés, à 23 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.2
+  }
+}

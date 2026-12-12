@@ -1,0 +1,71 @@
+{
+  "clip_id": "saKUqe3Kdh8_sq_051",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e252c660-216f-41a9-af06-42ca29f9cc86",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers t=8.5s, se stabilise puis commence sa descente juste après t=17.0s pour atteindre le point le plus bas à t=18.0s. Elle entame la remontée mais reste bloquée à mi-parcours entre t=19.5s et t=21.5s, redescend à t=22.0s et les suiveurs reprennent la barre pour l'aider à la reposer sur le rack entre t=22.5s et t=23.0s.\",\"essai_termine\":false,\"t_bottom\":18,\"t_move_end\":22,\"t_move_start\":17.2}\n",
+    "duration_seconds": 22.819048,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers t=8.5s, se stabilise puis commence sa descente juste après t=17.0s pour atteindre le point le plus bas à t=18.0s. Elle entame la remontée mais reste bloquée à mi-parcours entre t=19.5s et t=21.5s, redescend à t=22.0s et les suiveurs reprennent la barre pour l'aider à la reposer sur le rack entre t=22.5s et t=23.0s.",
+      "essai_termine": false,
+      "t_bottom": 18,
+      "t_move_end": 22,
+      "t_move_start": 17.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18580,
+      "output_tokens": 4827,
+      "thinking_tokens": 4374,
+      "cache_read_tokens": 13164,
+      "total_tokens": 23407
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers t=8.5s, se stabilise puis commence sa descente juste après t=17.0s pour atteindre le point le plus bas à t=18.0s. Elle entame la remontée mais reste bloquée à mi-parcours entre t=19.5s et t=21.5s, redescend à t=22.0s et les suiveurs reprennent la barre pour l'aider à la reposer sur le rack entre t=22.5s et t=23.0s.",
+    "essai_termine": false,
+    "t_bottom": 18,
+    "t_move_end": 22,
+    "t_move_start": 17.2
+  }
+}

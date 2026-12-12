@@ -1,0 +1,71 @@
+{
+  "clip_id": "JEVTczyf45w_sq_022",
+  "model": "gemini-4-neon-medium",
+  "seconds": 43.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0db16920-f282-45b0-9255-c8947f676d28",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète entame sa descente en squat vers 18,5 s, atteint le point le plus bas à 20,0 s puis amorce la remontée avant de rester bloquée à mi-hauteur entre 21,0 s et 22,0 s. Elle redescend ensuite et les suiveurs reprennent la barre à 23,0 s pour l'aider à la remonter vers le rack.\",\"essai_termine\":false,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 41.645046,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète entame sa descente en squat vers 18,5 s, atteint le point le plus bas à 20,0 s puis amorce la remontée avant de rester bloquée à mi-hauteur entre 21,0 s et 22,0 s. Elle redescend ensuite et les suiveurs reprennent la barre à 23,0 s pour l'aider à la remonter vers le rack.",
+      "essai_termine": false,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7508,
+      "output_tokens": 4398,
+      "thinking_tokens": 3978,
+      "cache_read_tokens": 22870,
+      "total_tokens": 11906
+    }
+  },
+  "answer": {
+    "description": "L'athlète entame sa descente en squat vers 18,5 s, atteint le point le plus bas à 20,0 s puis amorce la remontée avant de rester bloquée à mi-hauteur entre 21,0 s et 22,0 s. Elle redescend ensuite et les suiveurs reprennent la barre à 23,0 s pour l'aider à la remonter vers le rack.",
+    "essai_termine": false,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

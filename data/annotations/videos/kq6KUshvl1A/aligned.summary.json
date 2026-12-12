@@ -1,0 +1,189 @@
+{
+  "n_detected": 101,
+  "n_opl_attempts_group": 99,
+  "n_aligned": 98,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 90,
+    "total": 98,
+    "rate": 0.9184,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 64,
+        "opl_no_lift": 7
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 26
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 66,
+    "total": 66
+  },
+  "disagreements": [
+    {
+      "det_id": 26.0,
+      "t_verdict_hms": "0:38:31.53",
+      "athlete": "Juan Pereyra #2",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 59.0,
+      "t_verdict_hms": "1:16:15.73",
+      "athlete": "Rafael Dio",
+      "attempt": 3.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 68.0,
+      "t_verdict_hms": "1:26:43.53",
+      "athlete": "Alexander Örn Kárason",
+      "attempt": 1.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 72.0,
+      "t_verdict_hms": "1:30:58.50",
+      "athlete": "Jakub Bellak",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 75.0,
+      "t_verdict_hms": "1:33:44.97",
+      "athlete": "Adam Jones #1",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 84.0,
+      "t_verdict_hms": "1:43:44.90",
+      "athlete": "Alexander Wei Rui Ang",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 87.0,
+      "t_verdict_hms": "1:46:42.43",
+      "athlete": "Adam Jones #1",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 92.0,
+      "t_verdict_hms": "1:52:27.53",
+      "athlete": "Mohamad Tarek El Assi",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Alex Dennis",
+      "Wei-Te Lee",
+      "Tak Kan Law",
+      "Juan Pereyra #2",
+      "Jethro Shaw",
+      "Ian Pace",
+      "Leon Piskač",
+      "Nkosinathi Ntuli",
+      "Aimene Ibrahim El Khalil Nouari",
+      "Youngmin Seo",
+      "Giorgos Stylianoudis"
+    ],
+    [
+      "Mohammed Alrefadi",
+      "Andrew Rubinstein",
+      "Jurgen Dalli",
+      "Harrison Asena Kidaha",
+      "Rafael Dio",
+      "Leonardo Hermisdorf Ferreira",
+      "Mikaele Kise",
+      "Karlo Međugorac",
+      "Kyriakos Michail",
+      "Miroslav Nečas",
+      "Shimon Tsuruya"
+    ],
+    [
+      "Daniel Emil Ussing",
+      "Alexander Örn Kárason",
+      "Thomas Jost #1",
+      "Mohamad Tarek El Assi",
+      "Alexander Wei Rui Ang",
+      "Jakub Bellak",
+      "Aaron Blackmore",
+      "Cian Madden",
+      "Adam Jones #1",
+      "Edoardo Mazzucchielli",
+      "Ilyes Bentalha"
+    ]
+  ],
+  "not_in_video": [
+    "Christian Ayandokun",
+    "Emil Krastev",
+    "Guillaume Jean Marie Flore",
+    "Gustav Hedlund",
+    "Jonathan Cayco",
+    "Julien Balangwe Bakinien",
+    "Kwaku Antwi",
+    "Semih Aygün"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 245 kg entre Ian Pace, Leon Piskač → ordre observé",
+    "vague 1, round 2 : égalité à 220 kg entre Wei-Te Lee, Giorgos Stylianoudis → ordre observé",
+    "vague 1, round 2 : égalité à 247.5 kg entre Tak Kan Law, Youngmin Seo, Jethro Shaw → ordre observé",
+    "vague 1, round 2 : égalité à 260 kg entre Nkosinathi Ntuli, Leon Piskač → ordre observé",
+    "vague 1, round 3 : égalité à 230 kg entre Wei-Te Lee, Giorgos Stylianoudis → ordre observé",
+    "vague 1, round 3 : égalité à 260 kg entre Nkosinathi Ntuli, Ian Pace → ordre observé",
+    "vague 2, round 1 : égalité à 250 kg entre Rafael Dio, Leonardo Hermisdorf Ferreira → ordre observé",
+    "vague 2, round 2 : égalité à 257.5 kg entre Harrison Asena Kidaha, Jurgen Dalli → ordre observé",
+    "vague 2, round 3 : égalité à 270 kg entre Rafael Dio, Harrison Asena Kidaha → ordre observé",
+    "vague 3, round 1 : égalité à 260 kg entre Alexander Örn Kárason, Thomas Jost #1 → ordre observé",
+    "vague 3, round 1 : égalité à 270 kg entre Alexander Wei Rui Ang, Jakub Bellak → ordre observé",
+    "vague 3, round 2 : égalité à 270 kg entre Thomas Jost #1, Jakub Bellak → ordre observé",
+    "vague 3, round 2 : égalité à 275 kg entre Alexander Örn Kárason, Mohamad Tarek El Assi → ordre observé",
+    "vague 3, round 2 : égalité à 290 kg entre Aaron Blackmore, Edoardo Mazzucchielli → ordre observé",
+    "vague 3, round 3 : égalité à 285 kg entre Alexander Örn Kárason, Jakub Bellak → ordre observé",
+    "vague 3, round 3 : égalité à 305 kg entre Aaron Blackmore, Cian Madden → ordre observé",
+    "vague 1, round 1 : égalité à 230 kg entre Tak Kan Law, Juan Pereyra #2 → ordre NON observé (tirage inconnu), choisi par l'alignement : Tak Kan Law, Juan Pereyra #2",
+    "vague 2, round 3 : égalité à 260 kg entre Andrew Rubinstein, Mohammed Alrefadi → ordre NON observé (tirage inconnu), choisi par l'alignement : Andrew Rubinstein, Mohammed Alrefadi"
+  ],
+  "unmatched_detections": [
+    67.0,
+    81.0,
+    93.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Karlo Međugorac",
+      "attempt": 2.0
+    }
+  ]
+}

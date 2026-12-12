@@ -1,0 +1,71 @@
+{
+  "clip_id": "mA3bN8JZaGE_sq_013",
+  "model": "gemini-4-neon-medium",
+  "seconds": 40.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "4d771ea1-d7e1-4bd8-b132-8f9d7effecdd",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Agnes Rudin sort la barre de 202,5 kg du rack, se stabilise puis entame la descente du squat à 20,0 s pour atteindre le point le plus bas à 21,0 s. Elle remonte ensuite seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":20}\n",
+    "duration_seconds": 38.403634,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Agnes Rudin sort la barre de 202,5 kg du rack, se stabilise puis entame la descente du squat à 20,0 s pour atteindre le point le plus bas à 21,0 s. Elle remonte ensuite seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7506,
+      "output_tokens": 4677,
+      "thinking_tokens": 4282,
+      "cache_read_tokens": 22840,
+      "total_tokens": 12183
+    }
+  },
+  "answer": {
+    "description": "Agnes Rudin sort la barre de 202,5 kg du rack, se stabilise puis entame la descente du squat à 20,0 s pour atteindre le point le plus bas à 21,0 s. Elle remonte ensuite seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 20
+  }
+}

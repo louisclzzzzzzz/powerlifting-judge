@@ -1,0 +1,71 @@
+{
+  "clip_id": "FCTZ73jEeHM_sq_035",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "74cdee10-2c1c-491b-9050-3f1e6a2c1abd",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 7,0 s, recule et se stabilise, puis commence sa descente après 15,5 s (autour de 15,8 s) pour atteindre le point le plus bas à 17,5 s. Lors de la remontée, son buste bascule vers l'avant vers 19,0 s et les suiveurs reprennent la barre à 19,5 s avant de l'aider à la reposer dans le rack.\",\"essai_termine\":false,\"t_bottom\":17.5,\"t_move_end\":19.5,\"t_move_start\":15.8}\n",
+    "duration_seconds": 21.848247,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 7,0 s, recule et se stabilise, puis commence sa descente après 15,5 s (autour de 15,8 s) pour atteindre le point le plus bas à 17,5 s. Lors de la remontée, son buste bascule vers l'avant vers 19,0 s et les suiveurs reprennent la barre à 19,5 s avant de l'aider à la reposer dans le rack.",
+      "essai_termine": false,
+      "t_bottom": 17.5,
+      "t_move_end": 19.5,
+      "t_move_start": 15.8
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18369,
+      "output_tokens": 3955,
+      "thinking_tokens": 3516,
+      "cache_read_tokens": 13162,
+      "total_tokens": 22324
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 7,0 s, recule et se stabilise, puis commence sa descente après 15,5 s (autour de 15,8 s) pour atteindre le point le plus bas à 17,5 s. Lors de la remontée, son buste bascule vers l'avant vers 19,0 s et les suiveurs reprennent la barre à 19,5 s avant de l'aider à la reposer dans le rack.",
+    "essai_termine": false,
+    "t_bottom": 17.5,
+    "t_move_end": 19.5,
+    "t_move_start": 15.8
+  }
+}

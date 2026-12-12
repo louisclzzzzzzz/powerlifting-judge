@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_094",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 31.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "bc895989-1567-4e2d-a6e9-76a8ff5ad722",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se stabilise puis entame sa descente à 19,5 s pour atteindre le point le plus bas à 21,5 s. Il reste bloqué près du point bas jusqu'à 23,0 s, moment où les pareurs saisissent et remontent la barre jusqu'à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 29.399532,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se stabilise puis entame sa descente à 19,5 s pour atteindre le point le plus bas à 21,5 s. Il reste bloqué près du point bas jusqu'à 23,0 s, moment où les pareurs saisissent et remontent la barre jusqu'à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18576,
+      "output_tokens": 4876,
+      "thinking_tokens": 4465,
+      "cache_read_tokens": 13167,
+      "total_tokens": 23452
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se stabilise puis entame sa descente à 19,5 s pour atteindre le point le plus bas à 21,5 s. Il reste bloqué près du point bas jusqu'à 23,0 s, moment où les pareurs saisissent et remontent la barre jusqu'à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19.5
+  }
+}

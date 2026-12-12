@@ -1,0 +1,71 @@
+{
+  "clip_id": "FCTZ73jEeHM_sq_010",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 27.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "868b563a-1ec1-4f3f-8ddc-05636bcd2788",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre vers 8,5 s, la déracke vers 11,5 s, puis la repose directement sur les supports vers 14,5-15,0 s sans entamer de descente de squat. Il quitte ensuite le plateau tandis que les suiveurs ajustent la hauteur du rack.\",\"essai_termine\":false,\"t_bottom\":null,\"t_move_end\":null,\"t_move_start\":null}\n",
+    "duration_seconds": 25.025972,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre vers 8,5 s, la déracke vers 11,5 s, puis la repose directement sur les supports vers 14,5-15,0 s sans entamer de descente de squat. Il quitte ensuite le plateau tandis que les suiveurs ajustent la hauteur du rack.",
+      "essai_termine": false,
+      "t_bottom": null,
+      "t_move_end": null,
+      "t_move_start": null
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18755,
+      "output_tokens": 5063,
+      "thinking_tokens": 4670,
+      "cache_read_tokens": 13159,
+      "total_tokens": 23818
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre vers 8,5 s, la déracke vers 11,5 s, puis la repose directement sur les supports vers 14,5-15,0 s sans entamer de descente de squat. Il quitte ensuite le plateau tandis que les suiveurs ajustent la hauteur du rack.",
+    "essai_termine": false,
+    "t_bottom": null,
+    "t_move_end": null,
+    "t_move_start": null
+  }
+}

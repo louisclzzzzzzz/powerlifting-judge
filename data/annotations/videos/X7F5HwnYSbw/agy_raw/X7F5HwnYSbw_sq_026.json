@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_026",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b3e480ad-ed52-4a68-98d9-28a95e68d661",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place en position de départ debout face à la caméra, puis entame sa descente vers 18,5 s, atteint le point le plus bas du squat à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s. Les suiveurs n'interviennent pas pendant l'essai.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 16.030892,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place en position de départ debout face à la caméra, puis entame sa descente vers 18,5 s, atteint le point le plus bas du squat à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s. Les suiveurs n'interviennent pas pendant l'essai.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18343,
+      "output_tokens": 2785,
+      "thinking_tokens": 2379,
+      "cache_read_tokens": 13164,
+      "total_tokens": 21128
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place en position de départ debout face à la caméra, puis entame sa descente vers 18,5 s, atteint le point le plus bas du squat à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 23,0 s. Les suiveurs n'interviennent pas pendant l'essai.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

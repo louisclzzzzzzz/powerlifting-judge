@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_028",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 15.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "77e9a6c1-f36b-47b5-881b-9d40f129860e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente après 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 13.744043,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente après 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18355,
+      "output_tokens": 2307,
+      "thinking_tokens": 1906,
+      "cache_read_tokens": 13174,
+      "total_tokens": 20662
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente après 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

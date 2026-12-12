@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "11eaf56e-a9b1-42ae-a468-b70760de4bc0",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se met en place avec la barre sur le dos puis débute la descente vers 17,7 s, atteint le point le plus bas vers 19,5 s, traverse un point difficile lors de la remontée entre 21,0 s et 22,5 s, et revient debout genoux verrouillés seul à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":23.5,\"t_move_start\":17.7}\n",
+    "duration_seconds": 18.863477,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se met en place avec la barre sur le dos puis débute la descente vers 17,7 s, atteint le point le plus bas vers 19,5 s, traverse un point difficile lors de la remontée entre 21,0 s et 22,5 s, et revient debout genoux verrouillés seul à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 23.5,
+      "t_move_start": 17.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18632,
+      "output_tokens": 3443,
+      "thinking_tokens": 3029,
+      "cache_read_tokens": 13162,
+      "total_tokens": 22075
+    }
+  },
+  "answer": {
+    "description": "L'athlète se met en place avec la barre sur le dos puis débute la descente vers 17,7 s, atteint le point le plus bas vers 19,5 s, traverse un point difficile lors de la remontée entre 21,0 s et 22,5 s, et revient debout genoux verrouillés seul à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 23.5,
+    "t_move_start": 17.7
+  }
+}

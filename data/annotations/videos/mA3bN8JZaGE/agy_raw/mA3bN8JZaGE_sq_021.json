@@ -1,0 +1,71 @@
+{
+  "clip_id": "mA3bN8JZaGE_sq_021",
+  "model": "gemini-4-neon-medium",
+  "seconds": 48.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "2a642c23-d594-412a-b9e5-d84e1685ff1b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, recule pour ajuster ses appuis et attend debout jusqu'à 19,0 s. Elle descend en squat jusqu'au point le plus bas à 21,0 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":19}\n",
+    "duration_seconds": 46.887081,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, recule pour ajuster ses appuis et attend debout jusqu'à 19,0 s. Elle descend en squat jusqu'au point le plus bas à 21,0 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7724,
+      "output_tokens": 4855,
+      "thinking_tokens": 4455,
+      "cache_read_tokens": 22870,
+      "total_tokens": 12579
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, recule pour ajuster ses appuis et attend debout jusqu'à 19,0 s. Elle descend en squat jusqu'au point le plus bas à 21,0 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 19
+  }
+}

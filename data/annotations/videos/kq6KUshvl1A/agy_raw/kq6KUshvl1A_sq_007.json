@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_007",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "73480c65-502f-4a8c-9392-860a967eaa70",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (tenue KOR) sort la barre des supports, se stabilise debout jusqu'à t=18.0s, puis descend en squat jusqu'au point le plus bas à t=20.0s. Il remonte ensuite complètement seul, sans aide des suiveurs, jusqu'à revenir debout genoux verrouillés à t=22.0s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18}\n",
+    "duration_seconds": 17.545354,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (tenue KOR) sort la barre des supports, se stabilise debout jusqu'à t=18.0s, puis descend en squat jusqu'au point le plus bas à t=20.0s. Il remonte ensuite complètement seul, sans aide des suiveurs, jusqu'à revenir debout genoux verrouillés à t=22.0s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31694,
+      "output_tokens": 2824,
+      "thinking_tokens": 2424,
+      "cache_read_tokens": 0,
+      "total_tokens": 34518
+    }
+  },
+  "answer": {
+    "description": "L'athlète (tenue KOR) sort la barre des supports, se stabilise debout jusqu'à t=18.0s, puis descend en squat jusqu'au point le plus bas à t=20.0s. Il remonte ensuite complètement seul, sans aide des suiveurs, jusqu'à revenir debout genoux verrouillés à t=22.0s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18
+  }
+}

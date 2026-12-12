@@ -1,0 +1,308 @@
+clip_id,athlete,broadcast,result,lights,lights_majority,reversed,p_no_lift,lp_good,lp_no,split
+CNDv4MzYW7c_sq_001,Kristl Kannemeyer,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_002,Yuki Chang Yoke Ti,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_003,Monika Kulicka,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_004,Asya Chakarova,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_005,Matea Bumba,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_006,Rianna Graham,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_007,Reina Jimbo,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_008,Chandler Babb,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_012,Monika Kulicka,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_014,Matea Bumba,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_015,Reina Jimbo,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_017,Kristl Kannemeyer,chemnitz2025,no_lift,WRR,no_lift,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_018,Asya Chakarova,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_019,Yuki Chang Yoke Ti,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_025,Lucie Peterová,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_026,Yu Nomura,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_029,Jana Dutordoir,chemnitz2025,no_lift,WRW,good,True,0.26894,-0.375,-1.375,train
+CNDv4MzYW7c_sq_032,Sabina Materek,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_035,Jana Dutordoir,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_037,Chiara Luraschi,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_041,Sabina Materek,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_042,Jordan Bright,chemnitz2025,no_lift,WRW,good,True,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_044,Jana Dutordoir,chemnitz2025,good,WRW,good,False,0.26894,-0.375,-1.375,train
+CNDv4MzYW7c_sq_045,Yu Nomura,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_046,Chiara Luraschi,chemnitz2025,no_lift,WWR,good,True,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_047,Kaya Goossens,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,test
+CNDv4MzYW7c_sq_048,Raphaela Jungmann,chemnitz2025,no_lift,WRW,good,True,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_049,Melanie Wirtz,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_050,Sabina Materek,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+CNDv4MzYW7c_sq_051,Jordan Bright,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_001,Nutnicha Sangsathien,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_002,Michelle Lee,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_003,Olga Christoforou,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_004,Amelia Crook,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_005,Anouk Wandeler,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_006,Anna Henzi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_007,Kristýna Bedleková,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_008,Kanan Kasai,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_009,Zoé Coinne,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+1wQjFCpjhyQ_sq_010,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,test
+1wQjFCpjhyQ_sq_011,Kateřina Balášová,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_012,Lauren Keenan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_013,Nutnicha Sangsathien,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_014,Olga Christoforou,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_015,Michelle Lee,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_016,Anouk Wandeler,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_017,Kristýna Bedleková,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_018,Kanan Kasai,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_019,Anna Henzi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_020,Amelia Crook,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+1wQjFCpjhyQ_sq_021,Zoé Coinne,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_022,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_023,Kateřina Balášová,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_024,Lauren Keenan,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_025,Nutnicha Sangsathien,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_026,Anouk Wandeler,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_027,Michelle Lee,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_028,Kanan Kasai,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_029,Olga Christoforou,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_030,Kristýna Bedleková,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_031,Anna Henzi,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+1wQjFCpjhyQ_sq_032,Amelia Crook,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_033,Zoé Coinne,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+1wQjFCpjhyQ_sq_034,Kateřina Balášová,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_035,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_036,Lauren Keenan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_037,Drífa Ríkarðsdóttir,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_038,Anastasia Njergeš Orčik,chemnitz2025,no_lift,WWR,good,True,0.2227,-0.25,-1.5,test
+1wQjFCpjhyQ_sq_039,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_040,Fuka Kondo,chemnitz2025,good,RWW,good,False,0.26894,-0.375,-1.375,test
+1wQjFCpjhyQ_sq_042,Katja Babič,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_043,Amélie Picher-Plante,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_044,Zhiyin Huang,chemnitz2025,no_lift,WWR,good,True,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_045,Joya Khairallah,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_046,Jacqueline Ulrich,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_047,Mariam Alhaddad,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_048,Elena Zuccaro,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_049,Drífa Ríkarðsdóttir,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+1wQjFCpjhyQ_sq_050,Anastasia Njergeš Orčik,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_051,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,test
+1wQjFCpjhyQ_sq_052,Fuka Kondo,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_054,Zhiyin Huang,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_055,Katja Babič,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_056,Joya Khairallah,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_057,Jacqueline Ulrich,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_058,Amélie Picher-Plante,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_060,Elena Zuccaro,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,test
+1wQjFCpjhyQ_sq_061,Drífa Ríkarðsdóttir,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_062,Anastasia Njergeš Orčik,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_063,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_065,Fuka Kondo,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+1wQjFCpjhyQ_sq_066,Katja Babič,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_068,Amélie Picher-Plante,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_069,Joya Khairallah,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_070,Jacqueline Ulrich,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_071,Mariam Alhaddad,chemnitz2025,good,RWW,good,False,0.24509,-0.25,-1.375,train
+1wQjFCpjhyQ_sq_072,Elena Zuccaro,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,test
+EzhNEFRBOEY_sq_001,Maria Pezkine,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_002,Laura Rettig,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_003,Pia Marangoni,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_004,Krisztina Lilla Dékány,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_005,Miki Kuniyoshi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_006,Barbora Josková,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_007,Helene Marie Eckardt,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+EzhNEFRBOEY_sq_008,Valerie Velemanová,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_009,Mia Kovacs,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_010,Maiara Suellen Cabral da Silva,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_011,Hema Govind,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_012,Dariya Iskiv,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+EzhNEFRBOEY_sq_013,Maria Pezkine,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_014,Laura Rettig,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_015,Pia Marangoni,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_016,Krisztina Lilla Dékány,chemnitz2025,no_lift,RRR,no_lift,False,0.26894,-0.375,-1.375,train
+EzhNEFRBOEY_sq_017,Miki Kuniyoshi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_018,Barbora Josková,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_019,Helene Marie Eckardt,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_020,Valerie Velemanová,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_021,Mia Kovacs,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_022,Maiara Suellen Cabral da Silva,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_023,Hema Govind,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_024,Dariya Iskiv,chemnitz2025,no_lift,RWW,good,True,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_025,Maria Pezkine,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_026,Laura Rettig,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_027,Pia Marangoni,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_028,Krisztina Lilla Dékány,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_029,Miki Kuniyoshi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_030,Barbora Josková,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_031,Helene Marie Eckardt,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_032,Valerie Velemanová,chemnitz2025,good,WWW,good,False,0.26894,-0.375,-1.375,train
+EzhNEFRBOEY_sq_033,Mia Kovacs,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_034,Maiara Suellen Cabral da Silva,chemnitz2025,no_lift,RWR,no_lift,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_035,Hema Govind,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+EzhNEFRBOEY_sq_036,Dariya Iskiv,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_001,Lina Gerutė,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_002,Yi Syuen Ong,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_004,Mary Dunning,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_008,Andria Chatzigianni,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_009,Yiqian Zhou,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_012,Lina Gerutė,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_013,Yi Syuen Ong,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_016,Yiqian Zhou,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_020,Andria Chatzigianni,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_022,Lina Gerutė,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_023,Yi Syuen Ong,druskininkai2026,good,WRW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_025,Mary Dunning,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_026,Andria Chatzigianni,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_034,Ewelina Kalinowska,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_035,Dominika Jansová,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_036,Judith Edith Torres,druskininkai2026,no_lift,RWW,good,True,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_037,Jody Stevens,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_038,Ana-Maria Visan,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_039,Deimantė Žurinskaitė,druskininkai2026,no_lift,RWR,no_lift,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_040,Sahyuri Lalime,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_041,Sopiko Kvantchiani,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_042,Jana Wolf,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_044,Ewelina Kalinowska,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_045,Judith Edith Torres,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_046,Dominika Jansová,druskininkai2026,no_lift,RRW,no_lift,False,0.24509,-0.25,-1.375,train
+JEVTczyf45w_sq_047,Ana-Maria Visan,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_001,Chien-Tang Liao,chemnitz2025,good,RWR,no_lift,True,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_002,Zeyue Wu,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_003,Sami Siltala,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_004,Dawid Blacha,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_005,Ioannis Savva,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_006,Luka Babić,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_007,Shawn Farrugia,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_008,Alain Jost,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_009,Adel Al Lanqawi,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_010,Shiva Karout,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_011,Diego Barquin,chemnitz2025,good,WWR,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_012,John Strachan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_013,Tatsuya Kawashima,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_014,Chien-Tang Liao,chemnitz2025,no_lift,WRW,good,True,0.26894,-0.375,-1.375,train
+NWIq5HReOvQ_sq_015,Zeyue Wu,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_016,Sami Siltala,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_017,Ioannis Savva,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_018,Dawid Blacha,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_019,Luka Babić,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_020,Shawn Farrugia,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_021,Adel Al Lanqawi,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_022,Alain Jost,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_023,Shiva Karout,chemnitz2025,good,WRW,good,False,0.26894,-0.375,-1.375,train
+NWIq5HReOvQ_sq_024,John Strachan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_025,Diego Barquin,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_027,Chien-Tang Liao,chemnitz2025,good,RWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_028,Zeyue Wu,chemnitz2025,no_lift,WRR,no_lift,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_029,Ioannis Savva,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_030,Dawid Blacha,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_031,Luka Babić,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_032,Adel Al Lanqawi,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_033,Shawn Farrugia,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+NWIq5HReOvQ_sq_034,Alain Jost,chemnitz2025,good,WWW,good,False,0.2227,-0.25,-1.5,train
+NWIq5HReOvQ_sq_035,Shiva Karout,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_036,John Strachan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_037,Tatsuya Kawashima,chemnitz2025,good,WRW,good,False,0.24509,-0.25,-1.375,train
+NWIq5HReOvQ_sq_038,Diego Barquin,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_001,Viktória Flávia Tóth,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_002,Florence Bondy,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_003,Michelle Lee,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_004,Elise Rummens,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_005,Samantha Kratz,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_006,Anna Boukalová,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_007,Anouk Wandeler,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_008,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_009,Katja Babič,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_010,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,WWW,good,False,0.2227,-0.25,-1.5,train
+QVjeY204Pxc_sq_011,Zhiyin Huang,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_012,Marthe Henry,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_013,Lauren Keenan,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_014,Viktória Flávia Tóth,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_015,Florence Bondy,druskininkai2026,no_lift,WRR,no_lift,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_016,Michelle Lee,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_017,Elise Rummens,druskininkai2026,no_lift,WRW,good,True,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_018,Anouk Wandeler,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_019,Anna Boukalová,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_020,Samantha Kratz,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_021,Katja Babič,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_022,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_023,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,0.2227,-0.25,-1.5,test
+QVjeY204Pxc_sq_024,Zhiyin Huang,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_025,Marthe Henry,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_026,Lauren Keenan,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_027,Florence Bondy,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_028,Viktória Flávia Tóth,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_029,Elise Rummens,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_030,Michelle Lee,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_031,Anna Boukalová,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_032,Anouk Wandeler,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_033,Samantha Kratz,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_034,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_035,Katja Babič,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_036,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+QVjeY204Pxc_sq_037,Marthe Henry,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_038,Zhiyin Huang,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+QVjeY204Pxc_sq_039,Lauren Keenan,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_001,Yim Chee Liang,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_002,Eri Inoue,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_003,Rachel Tan Li Ting,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_004,Andria Chatzigianni,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_005,Lindiwe Mchunu,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_006,Lea Žunić,chemnitz2025,good,RWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_007,Hinano Miura,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_008,Xiyao Liu,chemnitz2025,good,WWW,good,False,0.2227,-0.25,-1.5,train
+saKUqe3Kdh8_sq_009,Deimantė Žurinskaitė,chemnitz2025,no_lift,RRW,no_lift,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_010,Ewelina Kalinowska,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+saKUqe3Kdh8_sq_011,Yim Chee Liang,chemnitz2025,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_001,Ding Kai Tan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_002,Daniel Duke #1,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_003,Marin Milikić,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_004,Alexandros Kinanis,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_005,Jaco Jacobsz,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_006,Arturo Axel Arredondo Carrasco,chemnitz2025,good,WWW,good,False,0.2227,-0.25,-1.5,train
+wQkrGcbSMko_sq_007,Benjamin Sacco,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_008,Winston Ang,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wQkrGcbSMko_sq_009,Bernardo Ibañez Pawahton,chemnitz2025,no_lift,RRW,no_lift,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_010,Daniel Duke #1,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wQkrGcbSMko_sq_011,Ding Kai Tan,chemnitz2025,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_002,Patrik Tomko,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_003,Dominic Boss,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_004,Martynas Norkus,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_005,Vitor de Paula,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_007,Hynek Fránek,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_008,Erik Mata,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_009,Rodrigo Jamar Santanna,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_011,Siwoo Jung,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_012,Patrik Tomko,druskininkai2026,good,WWW,good,False,0.2227,-0.25,-1.5,test
+wxxHK8ndIvc_sq_013,Dominic Boss,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_014,Martynas Norkus,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_015,Vitor de Paula,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_016,Erik Mata,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_017,Rodrigo Jamar Santanna,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_018,Hynek Fránek,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_020,Siwoo Jung,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_021,Dominic Boss,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_022,Martynas Norkus,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_023,Vitor de Paula,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_024,Patrik Tomko,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_025,Rodrigo Jamar Santanna,druskininkai2026,no_lift,RRR,no_lift,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_026,Erik Mata,druskininkai2026,good,RWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_027,Hynek Fránek,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,test
+wxxHK8ndIvc_sq_028,Samuel Forsberg,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_029,Kenneth Nwaezeigwe,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_030,Matthew Henry #1,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_031,Alexander Örn Kárason,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_032,Jacob Slump,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_033,Imad Hamich,druskininkai2026,good,WRW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_034,Bjarne Dücker,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_035,Jonathan Celis,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_036,Ilyes Bentalha,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_037,Samuel Forsberg,druskininkai2026,good,WWW,good,False,0.2227,-0.25,-1.5,train
+wxxHK8ndIvc_sq_038,Kenneth Nwaezeigwe,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_039,Matthew Henry #1,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_040,Jacob Slump,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_041,Alexander Örn Kárason,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_042,Imad Hamich,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_043,Bjarne Dücker,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_044,Jonathan Celis,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_045,Ilyes Bentalha,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_046,Kenneth Nwaezeigwe,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_047,Samuel Forsberg,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_048,Jacob Slump,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_049,Matthew Henry #1,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_050,Alexander Örn Kárason,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_051,Imad Hamich,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_052,Bjarne Dücker,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_053,Jonathan Celis,druskininkai2026,good,WWW,good,False,0.24509,-0.25,-1.375,train
+wxxHK8ndIvc_sq_054,Ilyes Bentalha,druskininkai2026,good,WWR,good,False,0.24509,-0.25,-1.375,train

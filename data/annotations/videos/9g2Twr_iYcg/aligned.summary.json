@@ -1,0 +1,74 @@
+{
+  "n_detected": 13,
+  "n_opl_attempts_group": 18,
+  "n_aligned": 13,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 13,
+    "total": 13,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 10,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 12,
+    "total": 12
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Iván Cancel",
+      "Matteo Xaxa",
+      "Bill Tenerelli",
+      "Shawn Frasquillo",
+      "Tsunao Kudou",
+      "Brice Bourdeau"
+    ]
+  ],
+  "not_in_video": [
+    "Carlos Mata",
+    "David White",
+    "Dean Trottier",
+    "Johnny Hel",
+    "Jonathon Artale",
+    "Jorge Gutho Pereira de Paula Mendes",
+    "Raúl Osuna Sánchez-Infante",
+    "Victor Herrera",
+    "Yuki Shibuya",
+    "Åke Erskjäns"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 180 kg entre Brice Bourdeau, Shawn Frasquillo, Tsunao Kudou → ordre NON observé (tirage inconnu), choisi par l'alignement : Brice Bourdeau, Shawn Frasquillo, Tsunao Kudou"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Matteo Xaxa",
+      "attempt": 1
+    },
+    {
+      "athlete": "Bill Tenerelli",
+      "attempt": 1
+    },
+    {
+      "athlete": "Brice Bourdeau",
+      "attempt": 1
+    },
+    {
+      "athlete": "Shawn Frasquillo",
+      "attempt": 1
+    },
+    {
+      "athlete": "Tsunao Kudou",
+      "attempt": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "mA3bN8JZaGE_sq_010",
+  "model": "gemini-4-neon-medium",
+  "seconds": 63.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "363d905e-12e6-4195-bdd6-3f91430ee78c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se positionne et commence à descendre vers 21,0 s pour atteindre le point le plus bas à 22,0 s. Elle reste bloquée sans parvenir à remonter et les trois suiveurs reprennent la barre à 23,0 s pour la remonter.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23,\"t_move_start\":21}\n",
+    "duration_seconds": 61.896505,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se positionne et commence à descendre vers 21,0 s pour atteindre le point le plus bas à 22,0 s. Elle reste bloquée sans parvenir à remonter et les trois suiveurs reprennent la barre à 23,0 s pour la remonter.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23,
+      "t_move_start": 21
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7454,
+      "output_tokens": 5957,
+      "thinking_tokens": 5563,
+      "cache_read_tokens": 22858,
+      "total_tokens": 13411
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se positionne et commence à descendre vers 21,0 s pour atteindre le point le plus bas à 22,0 s. Elle reste bloquée sans parvenir à remonter et les trois suiveurs reprennent la barre à 23,0 s pour la remonter.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23,
+    "t_move_start": 21
+  }
+}

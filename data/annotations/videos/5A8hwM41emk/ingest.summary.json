@@ -1,0 +1,55 @@
+{
+  "video_id": "5A8hwM41emk",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "F 69 Open",
+  "section": {
+    "n_all": 152,
+    "n_squat": 50,
+    "squat_first_t": 263.467,
+    "squat_last_t": 3122.9,
+    "next_section_t": 3779.1
+  },
+  "aligned_agreement": {
+    "agree": 49,
+    "total": 50,
+    "rate": 0.98,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 37,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "n_low_confidence": 2,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 16.0,
+      "t_verdict_hms": "0:18:41.93",
+      "athlete": "Denise Günther",
+      "attempt": 2,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 50,
+  "results": {
+    "good": 37,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 31,
+    "RRR": 10,
+    "WRW": 3,
+    "RRW": 2,
+    "RWW": 2,
+    "WWR": 2
+  }
+}

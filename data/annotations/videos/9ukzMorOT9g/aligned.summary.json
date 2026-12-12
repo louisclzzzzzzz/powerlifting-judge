@@ -1,0 +1,68 @@
+{
+  "n_detected": 63,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 63,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 63,
+    "total": 63,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 16
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 41,
+    "total": 41
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Yuki Arai",
+      "Fabiola Aldana Obreque",
+      "Kazuyo Shindo",
+      "Patria Jimenez",
+      "Helen Frank",
+      "Maiko Okamoto",
+      "Elise Rummens",
+      "Shanee Cesard",
+      "Emma Drackford",
+      "Maricela Cortez"
+    ],
+    [
+      "Martha Rodriguez",
+      "Jessica Kallage-Götze",
+      "Meaghan Trovato",
+      "Gisele Barbosa Lourenço",
+      "Morayo Akinsanya",
+      "Molly Jones #1",
+      "Hannah Yardy",
+      "Nataly Martinez Rosas",
+      "Yvy Llambes",
+      "Sahyuri Lalime",
+      "Catherine Woodward"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 85 kg entre Yuki Arai, Fabiola Aldana Obreque → ordre observé",
+    "vague 1, round 1 : égalité à 117.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé",
+    "vague 1, round 2 : égalité à 125 kg entre Patria Jimenez, Helen Frank → ordre observé",
+    "vague 1, round 2 : égalité à 140 kg entre Shanee Cesard, Emma Drackford → ordre observé",
+    "vague 1, round 3 : égalité à 127.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé",
+    "vague 1, round 3 : égalité à 145 kg entre Shanee Cesard, Emma Drackford → ordre observé",
+    "vague 2, round 1 : égalité à 145 kg entre Molly Jones #1, Hannah Yardy → ordre observé",
+    "vague 2, round 2 : égalité à 155 kg entre Molly Jones #1, Hannah Yardy → ordre observé",
+    "vague 2, round 2 : égalité à 175 kg entre Yvy Llambes, Sahyuri Lalime → ordre observé",
+    "vague 2, round 1 : égalité à 127.5 kg entre Gisele Barbosa Lourenço, Meaghan Trovato → ordre NON observé (tirage inconnu), choisi par l'alignement : Meaghan Trovato, Gisele Barbosa Lourenço"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ZuWN2SlH1Y_sq_052",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6c669c9a-fcab-4783-ba25-7509ab98bce2",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 9,0 s et se stabilise debout avant que la caméra ne passe de face à 17,0 s. Elle entame sa descente après 18,0 s, atteint le point le plus bas à 19,5 s, amorce une remontée jusqu'à 21,0 s puis redescend sous la barre ; les suiveurs reprennent la barre et arrêtent le mouvement vers 22,0 s.\",\"essai_termine\":false,\"t_bottom\":19.5,\"t_move_end\":22,\"t_move_start\":18}\n",
+    "duration_seconds": 19.423553,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 9,0 s et se stabilise debout avant que la caméra ne passe de face à 17,0 s. Elle entame sa descente après 18,0 s, atteint le point le plus bas à 19,5 s, amorce une remontée jusqu'à 21,0 s puis redescend sous la barre ; les suiveurs reprennent la barre et arrêtent le mouvement vers 22,0 s.",
+      "essai_termine": false,
+      "t_bottom": 19.5,
+      "t_move_end": 22,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18667,
+      "output_tokens": 3020,
+      "thinking_tokens": 2585,
+      "cache_read_tokens": 13159,
+      "total_tokens": 21687
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 9,0 s et se stabilise debout avant que la caméra ne passe de face à 17,0 s. Elle entame sa descente après 18,0 s, atteint le point le plus bas à 19,5 s, amorce une remontée jusqu'à 21,0 s puis redescend sous la barre ; les suiveurs reprennent la barre et arrêtent le mouvement vers 22,0 s.",
+    "essai_termine": false,
+    "t_bottom": 19.5,
+    "t_move_end": 22,
+    "t_move_start": 18
+  }
+}

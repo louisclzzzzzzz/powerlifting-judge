@@ -1,0 +1,78 @@
+{
+  "video_id": "NWIq5HReOvQ",
+  "broadcast": "chemnitz2025",
+  "meet": "ipf/2503",
+  "category": "M 74 Open",
+  "section": {
+    "n_all": 119,
+    "n_squat": 39,
+    "squat_first_t": 805.667,
+    "squat_last_t": 3049.4,
+    "next_section_t": 4340.8
+  },
+  "aligned_agreement": {
+    "agree": 35,
+    "total": 38,
+    "rate": 0.9211,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 30,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "n_low_confidence": 13,
+  "unmatched_detections": [
+    39
+  ],
+  "disagreements": [
+    {
+      "det_id": 1,
+      "t_verdict_hms": "0:13:25.67",
+      "athlete": "Chien-Tang Liao",
+      "attempt": 1.0,
+      "lights": "RWR",
+      "cards": "R-B",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 14,
+      "t_verdict_hms": "0:26:04.37",
+      "athlete": "Chien-Tang Liao",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-Y-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 26,
+      "t_verdict_hms": "0:38:11.77",
+      "athlete": "Tatsuya Kawashima",
+      "attempt": 2.0,
+      "lights": "RRR",
+      "cards": "RRR",
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "n_clips": 38,
+  "results": {
+    "good": 32,
+    "no_lift": 6
+  },
+  "lights": {
+    "WWW": 25,
+    "RRR": 5,
+    "WRW": 4,
+    "RWR": 1,
+    "WWR": 1,
+    "RWW": 1,
+    "WRR": 1
+  }
+}

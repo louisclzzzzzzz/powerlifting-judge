@@ -1,0 +1,40 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,241.033,0:04:01.03,True,213.033,219.533,0.997,6,HUN,Rank - 1,,VIKTORIA FLAVIA,VIKTORIA FLAVIA ¦ ViIKTORIA FLAVIA,current,120.0,empty,,empty,,1.0,120.0,
+2,293.567,0:04:53.57,True,266.033,276.533,0.997,6,THA,Rank - 1,,BONby,BONDbY ¦ BONDy ¦ BONbY ¦ BONby ¦ BONbyY,current,122.5,empty,,empty,,1.0,122.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+3,349.267,0:05:49.27,True,318.067,330.567,0.997,6,SGP,Rank - 1,,CEE,"CEE ¦ CEE"" ¦ PER ¦ rep ¦ rep""",current,125.0,empty,,empty,,1.0,125.0,
+4,398.167,0:06:38.17,True,370.767,378.267,0.997,6,BEL,Rank - 1,,ROMMENS,ROMMENS,current,130.0,empty,,empty,,1.0,130.0,
+5,445.233,0:07:25.23,True,422.167,433.167,0.997,6,AUS,Rank - 1,,RRATZ,RRATZ,current,135.0,empty,,empty,,1.0,135.0,
+6,504.333,0:08:24.33,True,474.233,484.233,0.997,6,CZE,Rank - 1,,BOUKALOVA,BOUKALOVA ¦ BOUKALOVA a,current,135.0,empty,,empty,,1.0,135.0,
+7,564.733,0:09:24.73,True,527.3330000000001,535.8330000000001,0.997,6,SUI,Rank - 1,,WANDELER,WANDELER,current,135.0,empty,,empty,,1.0,135.0,
+8,616.967,0:10:16.97,True,588.733,599.733,1.0,6,DEN,Rank - 1,,OESTERGAARD,OESTERGAARD,current,145.0,empty,,empty,,1.0,145.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+9,665.767,0:11:05.77,True,639.467,645.467,0.997,6,SLO,Rank - 1,,BABIC,BABIC,current,145.0,empty,,empty,,1.0,145.0,
+10,712.533,0:11:52.53,True,687.267,694.267,0.997,6,MEX,Rank - 3,,BELA TORRE,BE 'L’a TORRE ¦ BE '’a TORRE ¦ BEA TORRE ¦ BELA TORRE ¦ DE LA TORRE,current,145.0,empty,,empty,,1.0,145.0,
+11,758.1,0:12:38.10,True,738.533,745.533,0.997,6,CHN,Rank - 1,,AUANG,AANG ¦ ARUANG ¦ AUANG,current,147.5,empty,,empty,,1.0,147.5,
+12,803.0,0:13:23.00,True,778.1,793.1,0.997,6,CAN,Rank - 1,,HENRY,HENRY,current,152.5,empty,,empty,,1.0,152.5,
+13,862.3,0:14:22.30,True,828.0,838.0,0.997,6,QAT,Rank - 1,,REENAN,REENAN,current,157.5,empty,,empty,,1.0,157.5,
+14,911.367,0:15:11.37,True,890.8,897.8,0.997,6,HUN,Rank 13-11,120.0,VIKTORIA FLAVIA,VIKTORIA FLAVIA ¦ ViIKTORIA FLAVIA,good,120.0,current,127.5,empty,,2.0,127.5,
+15,967.8,0:16:07.80,True,931.367,946.867,0.997,6,THA,Rank 13-11,122.5,BONby,BONDbyY ¦ BONDy ¦ BONDyY ¦ BONby,good,122.5,current,127.5,empty,,2.0,127.5,
+16,1018.3,0:16:58.30,True,987.8,1002.3,0.997,6,SGP,Rank 12 - 10,125.0,ERS,"CEE"" id ¦ ERS ¦ Epes ¦ rep",good,125.0,current,135.0,empty,,2.0,135.0,
+17,1071.867,0:17:51.87,True,1038.3,1050.3,0.997,6,BEL,Rank 11-7,130.0,ROMMENS,ROMMENS,good,130.0,current,137.5,empty,,2.0,137.5,
+18,1124.867,0:18:44.87,True,1114.867,1116.867,0.559,5,VTT,OS,,a,a,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+19,1191.267,0:19:51.27,True,1177.367,1179.367,0.563,5,ER,OS,,-— a,-— a ¦ ¥ bas,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+20,1240.2,0:20:40.20,True,1211.267,1224.767,0.997,6,AUS,Rank 9-6,135.0,RRATZ,RRATZ,good,135.0,current,145.0,empty,,2.0,145.0,
+21,1294.333,0:21:34.33,True,1259.7,1273.7,0.997,6,SLO,Rank 4-3,145.0,BABIC,BABIC,good,145.0,current,150.0,empty,,2.0,150.0,
+22,1344.133,0:22:24.13,True,1314.833,1323.833,0.997,6,MEX,Rank 7 - 4,145.0,BELA TORRE,BELA TORRE ¦ DE LA TORRE,good,145.0,current,150.0,empty,,2.0,150.0,
+23,1397.0,0:23:17.00,True,1364.633,1378.633,0.997,6,DEN,Rank 6-3,145.0,OESTERGAARD,OESTERGAARD,good,145.0,current,152.5,empty,,2.0,152.5,
+24,1445.267,0:24:05.27,True,1416.0,1428.0,0.997,6,CHN,Rank 6-2,147.5,AUANG,AUANG ¦ HUANG,good,147.5,current,155.0,empty,,2.0,155.0,
+25,1491.5,0:24:51.50,True,1482.767,1484.267,0.562,4,S,OS,,— =,- a — - — — ¦ a a a ¦ — = ¦ — a a,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+26,1551.2,0:25:51.20,True,1528.0,1531.5,0.564,6,F,OS,,: 7 i.,-_ 5 Pad ¦ : 7 i. ¦ : a “4 ¦ : az --_ ¦ _—— _— Roe 4 ae” 4 ¦ a aie.,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+27,1616.1,0:26:56.10,True,1580.7,1593.2,0.878,6,THA,Rank 13-11,122.5,BONby,BONDbY ¦ BONDyY ¦ BONby ¦ BONbyY,good,122.5,no_lift,127.5,current,130.0,3.0,130.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+28,1663.633,0:27:43.63,True,1635.1,1643.6,0.742,6,HUN,Rank 13-11,127.5,VIKTORIA FLAVIA,VIKTORIA FLAVIA,good,120.0,good,127.5,current,132.5,3.0,132.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+29,1716.933,0:28:36.93,True,1685.133,1693.133,0.778,6,BEL,Rank 12 - 10,130.0,RUMMENS,RUMMENS ¦ RUMMENS — ll,good,130.0,no_lift,137.5,current,137.5,3.0,137.5,
+30,1771.3,0:29:31.30,True,1751.933,1754.433,0.564,6,VST,OS,,; _ = Bs = oe,- _— = : __ a ¦ ; _ = Bs = oe ¦ _ ~. oo — ¦ an. ¦ | 7 ~ al 4,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+31,1826.767,0:30:26.77,True,1816.3,1819.3,0.562,6,,OS,,: - Rew .,- = : ¦ : - Rew . ¦ = i,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+32,1893.367,0:31:33.37,True,1846.267,1855.767,0.715,6,SUI,Rank 9-7,142.5,Anouk WANDELER,Anouk WANDELER ¦ “Anouk ee “ G=— WANDELER _. =,good,135.0,good,142.5,current,147.5,3.0,147.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+33,1949.733,0:32:29.73,True,1915.367,1927.367,0.713,6,AUS,Rank 9-6,145.0,Samantha KRATZ,Samantha KRATZ,good,135.0,good,145.0,current,150.0,3.0,150.0,
+34,2004.0,0:33:24.00,True,1969.733,1979.233,0.785,6,MEX,Rank 7-5,150.0,DE LA TORRE,DE LA TORRE ¦ DE LA TORRE a aa |,good,145.0,good,150.0,current,152.5,3.0,152.5,
+35,2060.233,0:34:20.23,True,2023.5,2034.0,0.713,6,SLO,Rank 6-3,150.0,BABIC,BABIC,good,145.0,good,150.0,current,155.0,3.0,155.0,
+36,2112.633,0:35:12.63,True,2081.733,2088.233,0.734,6,DEN,Rank 5 - 2,152.5,Mathilde OESTERGAARD,Mathilde OESTERGAARD ¦ Mathilde ™ OESTERGAARD - a,good,145.0,good,152.5,current,160.0,3.0,160.0,
+37,2153.167,0:35:53.17,True,2132.133,2144.133,0.773,6,CAN,Rank 3 - 2,157.5,Marthe HENRY,Marthe HENRY,good,152.5,good,157.5,current,160.0,3.0,160.0,
+38,2198.767,0:36:38.77,True,2172.667,2182.667,0.772,6,CHN,Rank 5-4,155.0,Zhiyin HUANG,Zhiyin HUANG,good,147.5,good,155.0,current,160.0,3.0,160.0,
+39,2261.8,0:37:41.80,True,2218.267,2229.767,0.734,6,QAT,Rank 1,167.5,KEENAN,KEENAN ¦ KEENAN poe,good,157.5,good,167.5,current,172.5,3.0,172.5,

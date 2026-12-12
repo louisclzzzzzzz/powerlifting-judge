@@ -1,0 +1,160 @@
+$ src.opl_results --meet ipf/2603 --sex M --weight-class 105 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/opl_squats_105.csv
+26 athlètes, 78 essais → data/annotations/videos/wxxHK8ndIvc/opl_squats_105.csv
+résultats : {'good': 66, 'no_lift': 12}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wxxHK8ndIvc.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+21140 frames lues, 160 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wxxHK8ndIvc.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/banners_ocr.csv
+#  1 0:04:36.13  NSSHSG | \ a Y | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  2 0:05:35.37  YYGGAF | “ -" | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  3 0:06:22.27  NGD | Ny a Se ' ori | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  4 0:07:02.33  QRWPIW |  | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  5 0:07:53.50  NGB | Ly ee ye \ y a | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  6 0:08:48.17  FRVMIW | \ vv © ({#g@ | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  7 0:09:33.23  CZE | FRANEK | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+#  8 0:10:27.37  HUN | Mata ERIK | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  9 0:11:12.73  BRA | Rodrigo SANT'ANNA | essai 1 @ 287.5 | curr:287.5 empt:- empt:-
+# 10 0:12:20.10  KOR |  | essai 2 @ 235.0 | no_l:235.0 curr:235.0 empt:-
+# 11 0:13:24.47  KOR | Siwoo JUNG | essai 2 @ 252.5 | good:245.0 curr:252.5 empt:-
+# 12 0:14:15.97  SVK | Patrik TOMKO | essai 2 @ 260.0 | good:245.0 curr:260.0 empt:-
+# 13 0:15:05.73  SUI | Dominic BOSS | essai 2 @ 260.0 | good:250.0 curr:260.0 empt:-
+# 14 0:15:51.53  ETBPIWG |  | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:16:45.37  BRA | Vitor DE PAULA | essai 2 @ 270.0 | good:260.0 curr:270.0 empt:-
+# 16 0:17:49.10  HUN | Mata ERIK | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-
+# 17 0:18:37.77  ONSHBDWUPG | ~ - ° 9 7 | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 18 0:19:27.97  CZE | FRANEK | essai 2 @ 295.0 | good:275.0 curr:295.0 empt:-
+# 19 0:20:28.33  BQR | ‘ x — | | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 20 0:21:37.10  KOR | Siwoo JUNG | essai 3 @ 257.5 | good:245.0 good:252.5 curr:257.5
+# 21 0:22:32.93  SUI | Dominic BOSS | essai 3 @ 267.5 | good:250.0 good:260.0 curr:267.5
+# 22 0:23:16.13  LTU | NORKUS | essai 3 @ 270.0 | good:250.0 good:265.0 curr:270.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 23 0:24:16.60  BDW |  | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 24 0:25:10.13  SVK | Patrik TOMKO | essai 3 @ 275.0 | good:245.0 good:260.0 curr:275.0
+# 25 0:26:06.87  BRA | Rodrigo SANT'ANNA | essai 3 @ 295.0 | good:287.5 no_l:295.0 curr:295.0
+# 26 0:27:03.60  HUN | Mata ERIK | essai 3 @ 305.0 | good:280.0 good:295.0 curr:305.0
+# 27 0:28:01.60   |  | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 28 0:28:54.27  AUS | FORSBERG | essai 1 @ 272.5 | curr:272.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 29 0:29:52.90  OO |  | essai None @ None | empt:- empt:- empt:-  [essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 30 0:30:58.10  IRL | Matthew HENRY | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+# 31 0:32:00.17  ISL | Alexander KARASON | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+# 32 0:32:42.93  NED | Jacob SLUMP | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+# 33 0:33:28.33  BEL | HAMICH | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 34 0:34:36.60  GER | BUECKER | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+# 35 0:35:24.97  BEL | CELIS | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+# 36 0:36:26.77  ALG | BENTALHA | essai 1 @ 360.0 | curr:360.0 empt:- empt:-
+# 37 0:37:21.03  AUS | FORSBERG | essai 2 @ 290.0 | good:272.5 curr:290.0 empt:-
+# 38 0:38:25.30  IRL | NWAEZEIGWE | essai 2 @ 292.5 | good:275.0 curr:292.5 empt:-
+# 39 0:39:28.90  IRL | HENRY | essai 2 @ 295.0 | good:275.0 curr:295.0 empt:-
+# 40 0:40:14.63  NED | S{UMP | essai 2 @ 297.5 | good:285.0 curr:297.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 41 0:41:17.17  ISL | KARASON | essai 2 @ 302.5 | good:280.0 curr:302.5 empt:-
+# 42 0:42:10.90  BEL | HAMICH | essai 2 @ 312.5 | good:295.0 curr:312.5 empt:-
+# 43 0:43:14.00  GER | BUECKER | essai 2 @ 315.0 | good:305.0 curr:315.0 empt:-
+# 44 0:44:08.37  BEL | CHS | essai 2 @ 322.5 | good:305.0 curr:322.5 empt:-
+# 45 0:45:24.77  EE |  | essai None @ None | no_l:25.0 empt:- empt:-  [essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 46 0:46:33.80  IRL | NWAEZEIGWE | essai 3 @ 302.5 | good:275.0 good:292.5 curr:302.5
+# 47 0:47:14.43  AUS | FORSBERG | essai 3 @ 302.5 | good:272.5 good:290.0 curr:302.5
+# 48 0:48:09.07  NED | éf{Ump | essai 3 @ 302.5 | good:285.0 good:297.5 curr:302.5
+# 49 0:49:18.43  IRL | HENRY | essai 3 @ 315.0 | good:275.0 good:295.0 curr:315.0
+# 50 0:50:27.07  ISL | KARASON | essai 3 @ 315.0 | good:280.0 good:302.5 curr:315.0
+# 51 0:51:14.60  BEL | HAMICH | essai 3 @ 320.0 | good:295.0 good:312.5 curr:320.0
+# 52 0:52:17.13  GER | BUECKER | essai 3 @ 322.5 | good:305.0 good:315.0 curr:322.5
+# 53 0:53:20.53  FSRPW | ~ UZ = ga | essai None @ None | no_l:- ?:- empt:-  [état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 54 0:54:33.37  ALG | BENTALHA | essai 3 @ 382.5 | good:360.0 good:377.5 curr:382.5
+→ data/annotations/videos/wxxHK8ndIvc/banners_ocr.csv  (54/54 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/aligned.csv --video-url https://www.youtube.com/watch?v=wxxHK8ndIvc
+vagues : [8, 9] athlètes → 51 essais OPL attendus ; 54 verdicts détectés
+  vague 1 : Hynek Fránek, Erik Mata, Rodrigo Jamar Santanna, Siwoo Jung, Patrik Tomko, Dominic Boss, Vitor de Paula, Martynas Norkus
+  vague 2 : Samuel Forsberg, Matthew Henry #1, Alexander Örn Kárason, Jacob Slump, Imad Hamich, Bjarne Dücker, Jonathan Celis, Ilyes Bentalha, Kenneth Nwaezeigwe
+alignés : 51 ; confiance < 0.8 : 15
+accord détection ↔ OPL : 50/51 = 98.0%
+cases du bandeau ↔ OPL : 31/31
+  désaccord #1 0:04:36.13 Siwoo Jung essai 1 : RWR/R-R → OPL good, bandeau good
+  note : vague 1, round 2 : égalité à 260 kg entre Patrik Tomko, Dominic Boss → ordre observé
+  note : vague 2, round 1 : égalité à 305 kg entre Bjarne Dücker, Jonathan Celis → ordre observé
+  note : vague 2, round 3 : égalité à 302.5 kg entre Kenneth Nwaezeigwe, Samuel Forsberg, Jacob Slump → ordre observé
+  note : vague 2, round 3 : égalité à 315 kg entre Matthew Henry #1, Alexander Örn Kárason → ordre observé
+  note : vague 1, round 1 : égalité à 245 kg entre Patrik Tomko, Siwoo Jung → ordre NON observé (tirage inconnu), choisi par l'alignement : Siwoo Jung, Patrik Tomko
+  note : vague 1, round 1 : égalité à 250 kg entre Dominic Boss, Martynas Norkus → ordre NON observé (tirage inconnu), choisi par l'alignement : Dominic Boss, Martynas Norkus
+  note : vague 1, round 2 : égalité à 295 kg entre Erik Mata, Hynek Fránek, Rodrigo Jamar Santanna → ordre NON observé (tirage inconnu), choisi par l'alignement : Erik Mata, Rodrigo Jamar Santanna, Hynek Fránek
+  note : vague 1, round 3 : égalité à 275 kg entre Patrik Tomko, Vitor de Paula → ordre NON observé (tirage inconnu), choisi par l'alignement : Vitor de Paula, Patrik Tomko
+  note : vague 2, round 1 : égalité à 275 kg entre Matthew Henry #1, Kenneth Nwaezeigwe → ordre NON observé (tirage inconnu), choisi par l'alignement : Kenneth Nwaezeigwe, Matthew Henry #1
+trous : [6, 10, 19] []
+→ data/annotations/videos/wxxHK8ndIvc/aligned.csv, data/annotations/videos/wxxHK8ndIvc/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wxxHK8ndIvc.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/clips.csv
+wxxHK8ndIvc_sq_001  0:04:11.13 → 0:04:35.13  (24.0 s, pre)
+wxxHK8ndIvc_sq_002  0:05:10.38 → 0:05:34.38  (24.0 s, pre)
+wxxHK8ndIvc_sq_003  0:05:57.28 → 0:06:21.28  (24.0 s, pre)
+wxxHK8ndIvc_sq_004  0:06:38.73 → 0:07:01.33  (22.6 s, apres_volet_replay)  [début repoussé de 1.4 s (apres volet replay)]
+wxxHK8ndIvc_sq_005  0:07:28.50 → 0:07:52.50  (24.0 s, pre)
+wxxHK8ndIvc_sq_006  0:08:23.18 → 0:08:47.18  (24.0 s, pre)
+wxxHK8ndIvc_sq_007  0:09:08.23 → 0:09:32.23  (24.0 s, pre)
+wxxHK8ndIvc_sq_008  0:10:02.38 → 0:10:26.38  (24.0 s, pre)
+wxxHK8ndIvc_sq_009  0:10:47.73 → 0:11:11.73  (24.0 s, pre)
+wxxHK8ndIvc_sq_010  0:11:55.10 → 0:12:19.10  (24.0 s, pre)
+wxxHK8ndIvc_sq_011  0:12:59.48 → 0:13:23.48  (24.0 s, pre)
+wxxHK8ndIvc_sq_012  0:13:50.98 → 0:14:14.98  (24.0 s, pre)
+wxxHK8ndIvc_sq_013  0:14:40.73 → 0:15:04.73  (24.0 s, pre)
+wxxHK8ndIvc_sq_014  0:15:26.53 → 0:15:50.53  (24.0 s, pre)
+wxxHK8ndIvc_sq_015  0:16:20.38 → 0:16:44.38  (24.0 s, pre)
+wxxHK8ndIvc_sq_016  0:17:24.10 → 0:17:48.10  (24.0 s, pre)
+wxxHK8ndIvc_sq_017  0:18:12.78 → 0:18:36.78  (24.0 s, pre)
+wxxHK8ndIvc_sq_018  0:19:02.98 → 0:19:26.98  (24.0 s, pre)
+wxxHK8ndIvc_sq_019  0:20:03.33 → 0:20:27.33  (24.0 s, pre)
+wxxHK8ndIvc_sq_020  0:21:12.10 → 0:21:36.10  (24.0 s, pre)
+wxxHK8ndIvc_sq_021  0:22:07.93 → 0:22:31.93  (24.0 s, pre)
+wxxHK8ndIvc_sq_022  0:22:51.13 → 0:23:15.13  (24.0 s, pre)
+wxxHK8ndIvc_sq_023  0:23:51.60 → 0:24:15.60  (24.0 s, pre)
+wxxHK8ndIvc_sq_024  0:24:45.13 → 0:25:09.13  (24.0 s, pre)
+wxxHK8ndIvc_sq_025  0:25:41.88 → 0:26:05.88  (24.0 s, pre)
+wxxHK8ndIvc_sq_026  0:26:38.60 → 0:27:02.60  (24.0 s, pre)
+wxxHK8ndIvc_sq_027  0:27:36.60 → 0:28:00.60  (24.0 s, pre)
+wxxHK8ndIvc_sq_028  0:28:29.28 → 0:28:53.28  (24.0 s, pre)
+wxxHK8ndIvc_sq_029  0:29:27.90 → 0:29:51.90  (24.0 s, pre)
+wxxHK8ndIvc_sq_030  0:30:33.10 → 0:30:57.10  (24.0 s, pre)
+wxxHK8ndIvc_sq_031  0:31:35.18 → 0:31:59.18  (24.0 s, pre)
+wxxHK8ndIvc_sq_032  0:32:20.13 → 0:32:41.93  (21.8 s, apres_volet_replay)  [début repoussé de 2.2 s (apres volet replay)]
+wxxHK8ndIvc_sq_033  0:33:03.33 → 0:33:27.33  (24.0 s, pre)
+wxxHK8ndIvc_sq_034  0:34:11.60 → 0:34:35.60  (24.0 s, pre)
+wxxHK8ndIvc_sq_035  0:34:59.98 → 0:35:23.98  (24.0 s, pre)
+wxxHK8ndIvc_sq_036  0:36:01.78 → 0:36:25.78  (24.0 s, pre)
+wxxHK8ndIvc_sq_037  0:36:56.03 → 0:37:20.03  (24.0 s, pre)
+wxxHK8ndIvc_sq_038  0:38:00.30 → 0:38:24.30  (24.0 s, pre)
+wxxHK8ndIvc_sq_039  0:39:03.90 → 0:39:27.90  (24.0 s, pre)
+wxxHK8ndIvc_sq_040  0:39:49.63 → 0:40:13.63  (24.0 s, pre)
+wxxHK8ndIvc_sq_041  0:40:52.18 → 0:41:16.18  (24.0 s, pre)
+wxxHK8ndIvc_sq_042  0:41:45.90 → 0:42:09.90  (24.0 s, pre)
+wxxHK8ndIvc_sq_043  0:42:49.00 → 0:43:13.00  (24.0 s, pre)
+wxxHK8ndIvc_sq_044  0:43:43.38 → 0:44:07.38  (24.0 s, pre)
+wxxHK8ndIvc_sq_045  0:44:59.78 → 0:45:23.78  (24.0 s, pre)
+wxxHK8ndIvc_sq_046  0:46:08.80 → 0:46:32.80  (24.0 s, pre)
+wxxHK8ndIvc_sq_047  0:46:54.03 → 0:47:13.43  (19.4 s, apres_volet_replay)  [début repoussé de 4.6 s (apres volet replay)]
+wxxHK8ndIvc_sq_048  0:47:44.08 → 0:48:08.08  (24.0 s, pre)
+wxxHK8ndIvc_sq_049  0:48:53.43 → 0:49:17.43  (24.0 s, pre)
+wxxHK8ndIvc_sq_050  0:50:02.08 → 0:50:26.08  (24.0 s, pre)
+wxxHK8ndIvc_sq_051  0:50:49.60 → 0:51:13.60  (24.0 s, pre)
+wxxHK8ndIvc_sq_052  0:51:52.13 → 0:52:16.13  (24.0 s, pre)
+wxxHK8ndIvc_sq_053  0:52:55.53 → 0:53:19.53  (24.0 s, pre)
+wxxHK8ndIvc_sq_054  0:54:08.38 → 0:54:32.38  (24.0 s, pre)
+→ data/annotations/videos/wxxHK8ndIvc/clips.csv (54 clips, 21.5 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wxxHK8ndIvc/squats.csv
+51 clips → data/annotations/videos/wxxHK8ndIvc/squats.csv
+result : {'good': 48, 'no_lift': 3}  (refusés : 3/51 = 6%)
+reason : {'none': 48, 'autre_faute_ou_essai_non_termine': 2, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.000

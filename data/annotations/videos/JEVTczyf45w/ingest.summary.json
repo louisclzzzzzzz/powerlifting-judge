@@ -1,0 +1,97 @@
+{
+  "video_id": "JEVTczyf45w",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "F 63 Open",
+  "section": {
+    "n_all": 182,
+    "n_squat": 60,
+    "squat_first_t": 264.267,
+    "squat_last_t": 3611.033,
+    "next_section_t": 4299.533
+  },
+  "aligned_agreement": {
+    "agree": 38,
+    "total": 41,
+    "rate": 0.9268,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 2
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "n_low_confidence": 36,
+  "unmatched_detections": [
+    3,
+    5,
+    6,
+    7,
+    10,
+    11,
+    14,
+    17,
+    18,
+    19,
+    21,
+    24,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    43
+  ],
+  "disagreements": [
+    {
+      "det_id": 15,
+      "t_verdict_hms": "0:17:35.47",
+      "athlete": "Mary Dunning",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 30,
+      "t_verdict_hms": "0:30:31.87",
+      "athlete": "Yiqian Zhou",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": "YYY",
+      "opl_result": "good",
+      "banner_result": ""
+    },
+    {
+      "det_id": 36,
+      "t_verdict_hms": "0:36:13.50",
+      "athlete": "Judith Edith Torres",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 41,
+  "results": {
+    "good": 29,
+    "no_lift": 12
+  },
+  "lights": {
+    "WWW": 26,
+    "RRR": 8,
+    "WRW": 2,
+    "RWW": 1,
+    "RWR": 1,
+    "RRW": 1,
+    "WWR": 1,
+    "WRR": 1
+  }
+}

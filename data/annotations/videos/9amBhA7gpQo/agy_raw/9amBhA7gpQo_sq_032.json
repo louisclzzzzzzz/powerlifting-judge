@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_032",
+  "model": "gemini-4-neon-medium",
+  "seconds": 51.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8ef10d6a-d559-4a3d-8301-7de41d5eae8d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre des supports vers 12 s, se met en place et se stabilise debout, puis entame sa descente vers 19,5 s. Il atteint le point le plus bas du squat vers 21,0 s et remonte seul jusqu'à revenir debout, genoux verrouillés, vers 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.5}\n",
+    "duration_seconds": 49.074532,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre des supports vers 12 s, se met en place et se stabilise debout, puis entame sa descente vers 19,5 s. Il atteint le point le plus bas du squat vers 21,0 s et remonte seul jusqu'à revenir debout, genoux verrouillés, vers 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7541,
+      "output_tokens": 5727,
+      "thinking_tokens": 5321,
+      "cache_read_tokens": 22860,
+      "total_tokens": 13268
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre des supports vers 12 s, se met en place et se stabilise debout, puis entame sa descente vers 19,5 s. Il atteint le point le plus bas du squat vers 21,0 s et remonte seul jusqu'à revenir debout, genoux verrouillés, vers 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.5
+  }
+}

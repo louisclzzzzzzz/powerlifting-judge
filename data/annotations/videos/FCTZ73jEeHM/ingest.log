@@ -1,0 +1,125 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 120 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/opl_squats_120.csv
+5 athlètes, 15 essais → data/annotations/videos/FCTZ73jEeHM/opl_squats_120.csv
+résultats : {'good': 10, 'no_lift': 5}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 120+ --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/opl_squats_120+.csv
+7 athlètes, 21 essais → data/annotations/videos/FCTZ73jEeHM/opl_squats_120+.csv
+résultats : {'good': 13, 'no_lift': 8}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/FCTZ73jEeHM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+19495 frames lues, 104 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/FCTZ73jEeHM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/banners_ocr.csv
+#1 0:02:58.53 'JASON ANDERSON' essai 1 @ 247.5 [current,empty,empty]
+#2 0:04:57.77 'JASON WONG' essai 1 @ 270.0 [current,empty,empty]
+#3 0:05:49.17 'PAUL DOHERTY' essai 1 @ 275.0 [current,empty,empty]
+#4 0:06:57.30 'DIDZIS BERZINS' essai 1 @ 275.0 [current,empty,empty]
+#5 0:07:50.17 'MATTHEW LUCAS' essai 1 @ 275.0 [current,empty,empty]
+#6 0:08:48.57 'REECE SMITH' essai 1 @ 280.0 [current,empty,empty]
+#7 0:09:44.37 'KIMMO MATILAINEN' essai 1 @ 282.5 [current,empty,empty]
+#8 0:11:06.53 'AKIRA NAKAJIMA' essai 1 @ 285.0 [current,empty,empty]
+#9 0:12:16.20 'RUBEN MARTINEZ' essai 1 @ 287.5 [current,empty,empty]
+#10 0:13:37.60 'TARAS TARASENKO' essai 1 @ 290.0 [current,empty,empty]
+#11 0:14:46.17 'JARI SAARIO' essai 1 @ 290.0 [current,empty,empty]
+#12 0:16:06.13 'MICHAEL TUCHSCHERER' essai 1 @ 302.5 [current,empty,empty]
+#13 0:17:06.73 'JASON ANDERSON' essai 2 @ 260.0 [good,current,empty]
+#14 0:17:58.27 'MATTHEW LUCAS' essai 2 @ 275.0 [empty,current,empty]
+#15 0:19:05.53 'JASON WONG' essai 2 @ 285.0 [good,current,empty]
+#16 0:19:52.83 'PAUL DOHERTY' essai 2 @ 285.0 [good,current,empty]
+#18 0:21:50.30 'TARAS TARASENKO' essai 2 @ 290.0 [no_lift,current,empty]
+#19 0:22:45.83 'KIMMO MATILAINEN' essai 2 @ 295.0 [good,current,empty]
+#20 0:23:49.43 'REECE SMITH' essai 2 @ 300.0 [no_lift,current,empty]
+#21 0:25:03.73 'AKIRA NAKAJIMA' essai 2 @ 300.0 [no_lift,current,empty]
+#22 0:26:00.30 'JARI SAARIO' essai 2 @ 302.5 [good,current,empty]
+#23 0:27:14.70 'RUBEN MARTINEZ' essai 2 @ 305.0 [good,current,empty]
+#24 0:28:30.93 'MICHAEL TUCHSCHERER' essai 2 @ 320.0 [good,current,empty]
+#25 0:29:35.90 'JASON ANDERSON' essai 3 @ 270.0 [good,good,current]
+#26 0:30:47.00 'JASON WONG' essai 3 @ 290.0 [good,good,current]
+#27 0:31:32.53 'PAUL DOHERTY' essai 3 @ 290.0 [good,good,current]
+#29 0:33:30.20 'MATTHEW LUCAS' essai 3 @ 295.0 [empty,good,current]
+#30 0:34:42.50 'TARAS TARASENKO' essai 3 @ 302.5 [no_lift,good,current]
+#31 0:36:05.90 'RUBEN MARTINEZ' essai 3 @ 305.0 [good,no_lift,current]
+#32 0:37:09.27 'KIMMO MATILAINEN' essai 3 @ 305.0 [good,good,current]
+#33 0:38:04.97 'JARI SAARIO' essai 3 @ 307.5 [good,good,current]
+#34 0:39:09.33 'REECE SMITH' essai 3 @ 310.0 [no_lift,good,current]
+#35 0:40:28.73 'AKIRA NAKAJIMA' essai 3 @ 312.5 [no_lift,good,current]
+#36 0:41:49.80 'MICHAEL TUCHSCHERER' essai 3 @ 330.0 [good,good,current]
+#37 0:43:13.63 'JASON ANDERSON' essai 1 @ 142.5 [current,empty,empty]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/banners_ocr.csv (35/37 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/aligned.csv --video-url https://www.youtube.com/watch?v=FCTZ73jEeHM
+vagues : [12] athlètes → 36 essais OPL attendus ; 37 verdicts détectés
+  vague 1 : Jason Anderson, Jason Wong, Paul Doherty, Didzis Bērziņš, Matthew Lucas #1, Reece Smith, Kimmo Matilainen, Akira Nakajima, Rubén Martínez Hoyo, Taras Tarasenko #1, Jari Saario, Michael Tuchscherer
+alignés : 36 ; confiance < 0.8 : 3
+accord détection ↔ OPL : 35/36 = 97.2%
+cases du bandeau ↔ OPL : 21/21
+  désaccord #31 0:36:05.90 Rubén Martínez Hoyo essai 3 : RRR/nan → OPL good, bandeau ∅
+  note : vague 1, round 1 : égalité à 275 kg entre Paul Doherty, Didzis Bērziņš, Matthew Lucas #1 → ordre observé
+  note : vague 1, round 1 : égalité à 290 kg entre Taras Tarasenko #1, Jari Saario → ordre observé
+  note : vague 1, round 2 : égalité à 300 kg entre Reece Smith, Akira Nakajima → ordre observé
+  note : vague 1, round 3 : égalité à 290 kg entre Jason Wong, Paul Doherty → ordre observé
+  note : vague 1, round 3 : égalité à 305 kg entre Rubén Martínez Hoyo, Kimmo Matilainen → ordre observé
+  note : vague 1, round 2 : égalité à 285 kg entre Jason Wong, Paul Doherty, Didzis Bērziņš → ordre NON observé (tirage inconnu), choisi par l'alignement : Jason Wong, Paul Doherty, Didzis Bērziņš
+trous : [37] []
+→ data/annotations/videos/FCTZ73jEeHM/aligned.csv, data/annotations/videos/FCTZ73jEeHM/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/FCTZ73jEeHM.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/clips.csv
+FCTZ73jEeHM_sq_001  0:02:33.53 → 0:02:57.53  (24.0 s, pre)
+FCTZ73jEeHM_sq_002  0:04:32.78 → 0:04:56.78  (24.0 s, pre)
+FCTZ73jEeHM_sq_003  0:05:24.18 → 0:05:48.18  (24.0 s, pre)
+FCTZ73jEeHM_sq_004  0:06:32.30 → 0:06:56.30  (24.0 s, pre)
+FCTZ73jEeHM_sq_005  0:07:25.18 → 0:07:49.18  (24.0 s, pre)
+FCTZ73jEeHM_sq_006  0:08:23.58 → 0:08:47.58  (24.0 s, pre)
+FCTZ73jEeHM_sq_007  0:09:19.38 → 0:09:43.38  (24.0 s, pre)
+FCTZ73jEeHM_sq_008  0:10:41.53 → 0:11:05.53  (24.0 s, pre)
+FCTZ73jEeHM_sq_009  0:11:51.20 → 0:12:15.20  (24.0 s, pre)
+FCTZ73jEeHM_sq_010  0:13:12.60 → 0:13:36.60  (24.0 s, pre)
+FCTZ73jEeHM_sq_011  0:14:21.18 → 0:14:45.18  (24.0 s, pre)
+FCTZ73jEeHM_sq_012  0:15:41.13 → 0:16:05.13  (24.0 s, pre)
+FCTZ73jEeHM_sq_013  0:16:41.73 → 0:17:05.73  (24.0 s, pre)
+FCTZ73jEeHM_sq_014  0:17:33.28 → 0:17:57.28  (24.0 s, pre)
+FCTZ73jEeHM_sq_015  0:18:40.53 → 0:19:04.53  (24.0 s, pre)
+FCTZ73jEeHM_sq_016  0:19:27.83 → 0:19:51.83  (24.0 s, pre)
+FCTZ73jEeHM_sq_017  0:20:32.93 → 0:20:56.93  (24.0 s, pre)
+FCTZ73jEeHM_sq_018  0:21:25.30 → 0:21:49.30  (24.0 s, pre)
+FCTZ73jEeHM_sq_019  0:22:20.83 → 0:22:44.83  (24.0 s, pre)
+FCTZ73jEeHM_sq_020  0:23:24.43 → 0:23:48.43  (24.0 s, pre)
+FCTZ73jEeHM_sq_021  0:24:38.73 → 0:25:02.73  (24.0 s, pre)
+FCTZ73jEeHM_sq_022  0:25:35.30 → 0:25:59.30  (24.0 s, pre)
+FCTZ73jEeHM_sq_023  0:26:49.70 → 0:27:13.70  (24.0 s, pre)
+FCTZ73jEeHM_sq_024  0:28:05.93 → 0:28:29.93  (24.0 s, pre)
+FCTZ73jEeHM_sq_025  0:29:10.90 → 0:29:34.90  (24.0 s, pre)
+FCTZ73jEeHM_sq_026  0:30:22.00 → 0:30:46.00  (24.0 s, pre)
+FCTZ73jEeHM_sq_027  0:31:07.53 → 0:31:31.53  (24.0 s, pre)
+FCTZ73jEeHM_sq_028  0:32:07.98 → 0:32:31.98  (24.0 s, pre)
+FCTZ73jEeHM_sq_029  0:33:05.20 → 0:33:29.20  (24.0 s, pre)
+FCTZ73jEeHM_sq_030  0:34:17.50 → 0:34:41.50  (24.0 s, pre)
+FCTZ73jEeHM_sq_031  0:35:40.90 → 0:36:04.90  (24.0 s, pre)
+FCTZ73jEeHM_sq_032  0:36:44.28 → 0:37:08.28  (24.0 s, pre)
+FCTZ73jEeHM_sq_033  0:37:39.98 → 0:38:03.98  (24.0 s, pre)
+FCTZ73jEeHM_sq_034  0:38:44.33 → 0:39:08.33  (24.0 s, pre)
+FCTZ73jEeHM_sq_035  0:40:03.73 → 0:40:27.73  (24.0 s, pre)
+FCTZ73jEeHM_sq_036  0:41:24.80 → 0:41:48.80  (24.0 s, pre)
+FCTZ73jEeHM_sq_037  0:42:48.63 → 0:43:12.63  (24.0 s, pre)
+→ data/annotations/videos/FCTZ73jEeHM/clips.csv (37 clips, 14.8 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/FCTZ73jEeHM/squats.csv
+36 clips → data/annotations/videos/FCTZ73jEeHM/squats.csv
+result : {'good': 23, 'no_lift': 13}  (refusés : 13/36 = 36%)
+reason : {'none': 23, 'autre_faute_ou_essai_non_termine': 7, 'profondeur_insuffisante': 4, 'verrouillage_ou_remontee|autre_faute_ou_essai_non_termine': 1, 'verrouillage_ou_remontee': 1}
+confidence min : 0.300

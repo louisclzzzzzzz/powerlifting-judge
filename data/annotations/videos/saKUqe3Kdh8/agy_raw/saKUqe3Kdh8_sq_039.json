@@ -1,0 +1,71 @@
+{
+  "clip_id": "saKUqe3Kdh8_sq_039",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "72b15d07-28f6-4e28-a516-a50245f53e15",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 10,5 s, se met en place puis entame sa descente à 19,0 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage complet des genoux à 22,0 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":19}\n",
+    "duration_seconds": 18.407027,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 10,5 s, se met en place puis entame sa descente à 19,0 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage complet des genoux à 22,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18645,
+      "output_tokens": 3113,
+      "thinking_tokens": 2719,
+      "cache_read_tokens": 13177,
+      "total_tokens": 21758
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 10,5 s, se met en place puis entame sa descente à 19,0 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage complet des genoux à 22,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 19
+  }
+}

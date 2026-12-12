@@ -1,0 +1,86 @@
+{
+  "n_detected": 55,
+  "n_opl_attempts_group": 57,
+  "n_aligned": 55,
+  "n_low_confidence": 10,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 55,
+    "rate": 0.9818,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 35,
+    "total": 37
+  },
+  "disagreements": [
+    {
+      "det_id": 36.0,
+      "t_verdict_hms": "1:04:44.67",
+      "athlete": "Lorenzo Poletto",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Richard Flaum",
+      "Douglas Graham",
+      "Barry Lilley",
+      "Ken Levine",
+      "Juán José Ortín Caballé",
+      "Russ Marr",
+      "John Terragni",
+      "Barry Patchett"
+    ],
+    [
+      "Frank Tucker",
+      "Lorenzo Poletto",
+      "Allen Profitt",
+      "Michael Bitting",
+      "Phil Rosenstern",
+      "Dave Schneider #1",
+      "Robert Moore #13",
+      "Valeriy Stepanenko",
+      "Edmond Ims",
+      "Roger Gedye",
+      "Michael Lobb"
+    ]
+  ],
+  "not_in_video": [
+    "Venkata Sankara Rao Desaraju"
+  ],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 100 kg entre Barry Lilley, Barry Patchett → ordre observé",
+    "vague 1, round 2 : égalité à 160 kg entre John Terragni, Russ Marr → ordre observé",
+    "vague 1, round 3 : égalité à 160 kg entre John Terragni, Russ Marr → ordre observé",
+    "vague 2, round 1 : égalité à 115 kg entre Lorenzo Poletto, Allen Profitt → ordre observé",
+    "vague 2, round 2 : égalité à 125 kg entre Lorenzo Poletto, Allen Profitt → ordre observé",
+    "vague 2, round 3 : égalité à 177.5 kg entre Robert Moore #13, Valeriy Stepanenko → ordre observé",
+    "vague 2, round 1 : égalité à 170 kg entre Valeriy Stepanenko, Michael Lobb → ordre NON observé (tirage inconnu), choisi par l'alignement : Valeriy Stepanenko, Michael Lobb",
+    "vague 2, round 2 : égalité à 175 kg entre Dave Schneider #1, Robert Moore #13 → ordre NON observé (tirage inconnu), choisi par l'alignement : Robert Moore #13, Dave Schneider #1"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Michael Lobb",
+      "attempt": 1
+    },
+    {
+      "athlete": "Valeriy Stepanenko",
+      "attempt": 2
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "SaqKhl6U1s4_sq_039",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "5d0583ba-a3f3-445a-bd61-643f707cf9b9",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (William Ball) se place sous la barre, sort du rack et se stabilise debout, puis descend en squat à partir de 19,0 s, atteint le point le plus bas à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":19}\n",
+    "duration_seconds": 17.854332,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (William Ball) se place sous la barre, sort du rack et se stabilise debout, puis descend en squat à partir de 19,0 s, atteint le point le plus bas à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18585,
+      "output_tokens": 2805,
+      "thinking_tokens": 2407,
+      "cache_read_tokens": 13165,
+      "total_tokens": 21390
+    }
+  },
+  "answer": {
+    "description": "L'athlète (William Ball) se place sous la barre, sort du rack et se stabilise debout, puis descend en squat à partir de 19,0 s, atteint le point le plus bas à 20,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 19
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": "kB-pq-8VMqM",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "F,M 76,120 Open",
+  "section": {
+    "n_all": 198,
+    "n_squat": 67,
+    "squat_first_t": 237.6,
+    "squat_last_t": 4338.033,
+    "next_section_t": 4873.2
+  },
+  "aligned_agreement": {
+    "agree": 58,
+    "total": 59,
+    "rate": 0.9831,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 54,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 4
+      }
+    }
+  },
+  "n_low_confidence": 13,
+  "unmatched_detections": [
+    9.0,
+    21.0,
+    31.0,
+    43.0,
+    53.0,
+    63.0,
+    66.0,
+    67.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 47.0,
+      "t_verdict_hms": "0:51:10.27",
+      "athlete": "Víctor Vázquez Hernández-Carrillo",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 59,
+  "results": {
+    "good": 54,
+    "no_lift": 5
+  },
+  "lights": {
+    "WWW": 47,
+    "WWR": 7,
+    "RRR": 3,
+    "RWR": 1,
+    "RWW": 1
+  }
+}

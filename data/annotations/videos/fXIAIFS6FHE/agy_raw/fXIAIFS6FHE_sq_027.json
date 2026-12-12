@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_027",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0f09bebe-2174-4e1f-9280-b1f91a79a9b6",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place et se stabilise jusqu'à 20,5 s où elle entame sa descente jusqu'au point le plus bas à 22,0 s. Elle reste bloquée en bas et ne parvient pas à remonter, les suiveurs reprenant la barre vers 23,0 s.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 17.89437,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place et se stabilise jusqu'à 20,5 s où elle entame sa descente jusqu'au point le plus bas à 22,0 s. Elle reste bloquée en bas et ne parvient pas à remonter, les suiveurs reprenant la barre vers 23,0 s.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18371,
+      "output_tokens": 2445,
+      "thinking_tokens": 2040,
+      "cache_read_tokens": 13168,
+      "total_tokens": 20816
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place et se stabilise jusqu'à 20,5 s où elle entame sa descente jusqu'au point le plus bas à 22,0 s. Elle reste bloquée en bas et ne parvient pas à remonter, les suiveurs reprenant la barre vers 23,0 s.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

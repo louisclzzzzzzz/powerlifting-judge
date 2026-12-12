@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_062",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b0d7940d-9764-4657-a763-42f44b605d19",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule et se stabilise debout jusqu'à t=17.0s, puis entame sa descente jusqu'au point le plus bas vers t=19.5s. Il remonte ensuite seul et verrouille les genoux en position debout à t=22.5s avant de s'avancer pour reposer la barre.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":22.5,\"t_move_start\":17}\n",
+    "duration_seconds": 15.618628,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule et se stabilise debout jusqu'à t=17.0s, puis entame sa descente jusqu'au point le plus bas vers t=19.5s. Il remonte ensuite seul et verrouille les genoux en position debout à t=22.5s avant de s'avancer pour reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 22.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18522,
+      "output_tokens": 2821,
+      "thinking_tokens": 2411,
+      "cache_read_tokens": 13173,
+      "total_tokens": 21343
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule et se stabilise debout jusqu'à t=17.0s, puis entame sa descente jusqu'au point le plus bas vers t=19.5s. Il remonte ensuite seul et verrouille les genoux en position debout à t=22.5s avant de s'avancer pour reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 22.5,
+    "t_move_start": 17
+  }
+}

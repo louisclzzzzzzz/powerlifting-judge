@@ -1,0 +1,182 @@
+{
+  "run": "vjepa2_probe__vitl",
+  "model": "facebook/vjepa2-vitl-fpc64-256",
+  "n_clips": 30,
+  "n_athletes": 17,
+  "class_balance_official": {
+    "good": 15,
+    "no_lift": 15
+  },
+  "class_balance_lights": {
+    "good": 19,
+    "no_lift": 11
+  },
+  "cv": "leave-one-athlete-out",
+  "Cs": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "results": [
+    {
+      "target": "official",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 1.0,
+      "recall_good": 0.0
+    },
+    {
+      "target": "official",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.533,
+      "balanced_accuracy": 0.533,
+      "auc": 0.582,
+      "recall_no_lift": 0.533,
+      "recall_good": 0.533
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8,
+      "auc": 0.853,
+      "recall_no_lift": 0.8,
+      "recall_good": 0.8
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8,
+      "auc": 0.871,
+      "recall_no_lift": 0.733,
+      "recall_good": 0.867
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8,
+      "auc": 0.884,
+      "recall_no_lift": 0.733,
+      "recall_good": 0.867
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.733,
+      "balanced_accuracy": 0.733,
+      "auc": 0.858,
+      "recall_no_lift": 0.733,
+      "recall_good": 0.733
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.767,
+      "balanced_accuracy": 0.767,
+      "auc": 0.862,
+      "recall_no_lift": 0.733,
+      "recall_good": 0.8
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.767,
+      "balanced_accuracy": 0.767,
+      "auc": 0.862,
+      "recall_no_lift": 0.733,
+      "recall_good": 0.8
+    },
+    {
+      "target": "lights_majority",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.633,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 0.0,
+      "recall_good": 1.0
+    },
+    {
+      "target": "lights_majority",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.608,
+      "auc": 0.608,
+      "recall_no_lift": 0.636,
+      "recall_good": 0.579
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.83,
+      "auc": 0.852,
+      "recall_no_lift": 0.818,
+      "recall_good": 0.842
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.83,
+      "auc": 0.885,
+      "recall_no_lift": 0.818,
+      "recall_good": 0.842
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.9,
+      "balanced_accuracy": 0.883,
+      "auc": 0.89,
+      "recall_no_lift": 0.818,
+      "recall_good": 0.947
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.792,
+      "auc": 0.833,
+      "recall_no_lift": 0.636,
+      "recall_good": 0.947
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.792,
+      "auc": 0.861,
+      "recall_no_lift": 0.636,
+      "recall_good": 0.947
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.792,
+      "auc": 0.876,
+      "recall_no_lift": 0.636,
+      "recall_good": 0.947
+    }
+  ]
+}

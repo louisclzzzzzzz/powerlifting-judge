@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_051",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 33.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e534da43-b331-489e-a276-3bf51cfcb5f8",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète entre sur le plateau, déracke la barre, recule et se stabilise debout avant d'amorcer sa descente à 18,5 s jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reracker la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 32.003993,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète entre sur le plateau, déracke la barre, recule et se stabilise debout avant d'amorcer sa descente à 18,5 s jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reracker la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18622,
+      "output_tokens": 3248,
+      "thinking_tokens": 2838,
+      "cache_read_tokens": 13167,
+      "total_tokens": 21870
+    }
+  },
+  "answer": {
+    "description": "L'athlète entre sur le plateau, déracke la barre, recule et se stabilise debout avant d'amorcer sa descente à 18,5 s jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de reracker la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

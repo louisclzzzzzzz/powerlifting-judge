@@ -1,0 +1,39 @@
+cv,features,C,accuracy,balanced_accuracy,auc,recall_no_lift,recall_good
+none,rule_depth,,0.518,0.574,0.574,0.671,0.477
+none,rule_not_finished,,0.758,0.553,0.553,0.196,0.91
+none,rule_downward,,0.79,0.59,0.59,0.243,0.937
+none,rule_no_lift,,0.49,0.612,0.612,0.825,0.399
+athlete,pose_logreg,0.01,0.685,0.646,0.69,0.579,0.714
+athlete,pose_logreg,0.1,0.68,0.647,0.689,0.589,0.705
+athlete,pose_logreg,1.0,0.679,0.647,0.688,0.591,0.703
+athlete,vjepa2_vitl_mean,0.01,0.789,0.738,0.8,0.65,0.827
+athlete,vjepa2_vitl_mean,0.1,0.798,0.742,0.806,0.645,0.839
+athlete,vjepa2_vitl_mean,1.0,0.798,0.73,0.795,0.61,0.849
+athlete,"mean(pose, vjepa2_vitl)",0.1,0.793,0.735,0.813,0.634,0.836
+athlete,stack(pose + logit vjepa2_vitl),0.01,0.764,0.74,0.815,0.697,0.783
+athlete,stack(pose + logit vjepa2_vitl),0.1,0.76,0.74,0.815,0.704,0.775
+athlete,stack(pose + logit vjepa2_vitl),1.0,0.759,0.739,0.814,0.704,0.774
+athlete,vjepa2_vitl-crop_mean,0.01,0.783,0.735,0.812,0.65,0.819
+athlete,vjepa2_vitl-crop_mean,0.1,0.79,0.736,0.805,0.641,0.831
+athlete,vjepa2_vitl-crop_mean,1.0,0.778,0.716,0.787,0.608,0.824
+athlete,"mean(pose, vjepa2_vitl-crop)",0.1,0.798,0.742,0.807,0.645,0.839
+athlete,stack(pose + logit vjepa2_vitl-crop),0.01,0.767,0.74,0.811,0.693,0.787
+athlete,stack(pose + logit vjepa2_vitl-crop),0.1,0.763,0.74,0.811,0.7,0.781
+athlete,stack(pose + logit vjepa2_vitl-crop),1.0,0.764,0.743,0.811,0.704,0.781
+broadcast,pose_logreg,0.01,0.679,0.628,0.676,0.539,0.717
+broadcast,pose_logreg,0.1,0.683,0.631,0.67,0.541,0.721
+broadcast,pose_logreg,1.0,0.68,0.628,0.669,0.537,0.719
+broadcast,vjepa2_vitl_mean,0.01,0.69,0.684,0.717,0.674,0.695
+broadcast,vjepa2_vitl_mean,0.1,0.669,0.653,0.701,0.626,0.68
+broadcast,vjepa2_vitl_mean,1.0,0.684,0.657,0.704,0.61,0.705
+broadcast,"mean(pose, vjepa2_vitl)",0.1,0.682,0.67,0.735,0.648,0.692
+broadcast,stack(pose + logit vjepa2_vitl),0.01,0.672,0.662,0.723,0.645,0.679
+broadcast,stack(pose + logit vjepa2_vitl),0.1,0.66,0.663,0.719,0.667,0.659
+broadcast,stack(pose + logit vjepa2_vitl),1.0,0.66,0.663,0.718,0.669,0.657
+broadcast,vjepa2_vitl-crop_mean,0.01,0.737,0.709,0.775,0.66,0.758
+broadcast,vjepa2_vitl-crop_mean,0.1,0.69,0.689,0.764,0.686,0.692
+broadcast,vjepa2_vitl-crop_mean,1.0,0.665,0.677,0.748,0.697,0.656
+broadcast,"mean(pose, vjepa2_vitl-crop)",0.1,0.713,0.707,0.775,0.695,0.718
+broadcast,stack(pose + logit vjepa2_vitl-crop),0.01,0.694,0.698,0.768,0.704,0.691
+broadcast,stack(pose + logit vjepa2_vitl-crop),0.1,0.685,0.698,0.763,0.719,0.676
+broadcast,stack(pose + logit vjepa2_vitl-crop),1.0,0.682,0.698,0.76,0.726,0.67

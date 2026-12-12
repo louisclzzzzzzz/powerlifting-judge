@@ -1,0 +1,71 @@
+{
+  "clip_id": "CNDv4MzYW7c_sq_049",
+  "model": "gemini-4-neon-medium",
+  "seconds": 48.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0508b9b8-cd07-4195-a968-2119306726ea",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 12 s, recule pour se placer et amorce sa descente à 17,0 s jusqu'au point bas à 18,5 s. Lors de la remontée, elle reste bloquée à mi-hauteur entre 19,5 s et 20,5 s puis redescend légèrement à 21,0 s, moment où les suiveurs saisissent la barre pour l'aider à la remonter et à la reposer sur le rack.\",\"essai_termine\":false,\"t_bottom\":18.5,\"t_move_end\":21,\"t_move_start\":17}\n",
+    "duration_seconds": 46.795656,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 12 s, recule pour se placer et amorce sa descente à 17,0 s jusqu'au point bas à 18,5 s. Lors de la remontée, elle reste bloquée à mi-hauteur entre 19,5 s et 20,5 s puis redescend légèrement à 21,0 s, moment où les suiveurs saisissent la barre pour l'aider à la remonter et à la reposer sur le rack.",
+      "essai_termine": false,
+      "t_bottom": 18.5,
+      "t_move_end": 21,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7716,
+      "output_tokens": 4794,
+      "thinking_tokens": 4360,
+      "cache_read_tokens": 22860,
+      "total_tokens": 12510
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 12 s, recule pour se placer et amorce sa descente à 17,0 s jusqu'au point bas à 18,5 s. Lors de la remontée, elle reste bloquée à mi-hauteur entre 19,5 s et 20,5 s puis redescend légèrement à 21,0 s, moment où les suiveurs saisissent la barre pour l'aider à la remonter et à la reposer sur le rack.",
+    "essai_termine": false,
+    "t_bottom": 18.5,
+    "t_move_end": 21,
+    "t_move_start": 17
+  }
+}

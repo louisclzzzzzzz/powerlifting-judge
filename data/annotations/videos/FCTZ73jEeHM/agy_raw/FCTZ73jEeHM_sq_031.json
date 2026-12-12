@@ -1,0 +1,71 @@
+{
+  "clip_id": "FCTZ73jEeHM_sq_031",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 25.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "38924592-cbf1-4fd0-bace-f26e04d684cb",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète passe sous la barre à 5,5 s, la sort du rack vers 7,0 s et recule pour se placer jusqu'à environ 11,5 s. Il reste ensuite immobile debout avec la barre sur le dos de 12,0 s à 21,0 s sans jamais amorcer de descente en squat, puis avance vers 21,5 s–22,5 s pour reposer la barre sur le rack à 23,0 s–23,5 s.\",\"essai_termine\":false,\"t_bottom\":null,\"t_move_end\":null,\"t_move_start\":null}\n",
+    "duration_seconds": 23.232637,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète passe sous la barre à 5,5 s, la sort du rack vers 7,0 s et recule pour se placer jusqu'à environ 11,5 s. Il reste ensuite immobile debout avec la barre sur le dos de 12,0 s à 21,0 s sans jamais amorcer de descente en squat, puis avance vers 21,5 s–22,5 s pour reposer la barre sur le rack à 23,0 s–23,5 s.",
+      "essai_termine": false,
+      "t_bottom": null,
+      "t_move_end": null,
+      "t_move_start": null
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18583,
+      "output_tokens": 4238,
+      "thinking_tokens": 3801,
+      "cache_read_tokens": 13159,
+      "total_tokens": 22821
+    }
+  },
+  "answer": {
+    "description": "L'athlète passe sous la barre à 5,5 s, la sort du rack vers 7,0 s et recule pour se placer jusqu'à environ 11,5 s. Il reste ensuite immobile debout avec la barre sur le dos de 12,0 s à 21,0 s sans jamais amorcer de descente en squat, puis avance vers 21,5 s–22,5 s pour reposer la barre sur le rack à 23,0 s–23,5 s.",
+    "essai_termine": false,
+    "t_bottom": null,
+    "t_move_end": null,
+    "t_move_start": null
+  }
+}

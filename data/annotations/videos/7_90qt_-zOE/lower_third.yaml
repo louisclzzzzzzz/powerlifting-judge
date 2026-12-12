@@ -1,0 +1,70 @@
+video_id: 7_90qt_-zOE
+anchor:
+  template_video: data/raw/7_90qt_-zOE.mp4
+  ref_time: 1745.0
+  rect_xyxy:
+  - 674
+  - 671
+  - 758
+  - 691
+  match_min: 0.8
+  search_xyxy:
+  - 60
+  - 540
+  - 1000
+  - 720
+fields:
+  rank:
+  - -569
+  - -108
+  - -234
+  - -86
+  country:
+  - -549
+  - -68
+  - -494
+  - -44
+  name:
+  - -439
+  - -61
+  - -244
+  - -38
+  slot1:
+  - -437
+  - -30
+  - -371
+  - -7
+  slot2:
+  - -337
+  - -30
+  - -272
+  - -7
+  slot3:
+  - -237
+  - -30
+  - -171
+  - -7
+  best:
+  - -9
+  - -30
+  - 56
+  - -7
+slot_colors:
+  good:
+  - 40
+  - 85
+  no_lift:
+  - - 0
+    - 10
+  - - 165
+    - 180
+  best:
+  - 15
+  - 35
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

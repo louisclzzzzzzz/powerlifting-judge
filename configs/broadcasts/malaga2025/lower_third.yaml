@@ -1,0 +1,82 @@
+# Bandeau d'athlète de la retransmission EPF Malaga 2025 (Europe Open Classic).
+# Géométrie mesurée sur kB-pq-8VMqM à 20:28 (Zuzanna Mazur, 2e essai) :
+#
+#   -76kg          RANK 15 to 3                          00:45
+#   [POL][drapeau] Zuzanna
+#                  Mazur
+#   [180.0 vert] [192.5 blanc] [ ]                    [180.0 jaune]
+#   [logo] ................................... MALAGA 2025   <- bande d'ancrage
+#
+# Le logo en bas à gauche change (ESN, VisitMalta…) : l'ancre commence après lui, en x = 200.
+#
+# Champs en pixels, relatifs au coin haut-gauche de l'ancre (200, 672).
+video_id: kB-pq-8VMqM
+anchor:
+  template_video: data/raw/kB-pq-8VMqM.mp4
+  ref_time: 1228.0
+  rect_xyxy:
+  - 200
+  - 672
+  - 765
+  - 690
+  match_min: 0.8   # vrais bandeaux : 0,96-0,97 ; bandeau en fondu ou décor : 0,55-0,63
+  search_xyxy:
+  - 0
+  - 540
+  - 820
+  - 720
+fields:
+  rank:
+  - 120
+  - -107
+  - 250
+  - -87
+  country:
+  - -78
+  - -72
+  - -22
+  - -42
+  name:
+  - 29
+  - -75
+  - 360
+  - -39
+  slot1:
+  - 37
+  - -32
+  - 102
+  - -6
+  slot2:
+  - 134
+  - -32
+  - 199
+  - -6
+  slot3:
+  - 231
+  - -32
+  - 296
+  - -6
+  best:
+  - 465
+  - -32
+  - 530
+  - -6
+slot_colors:
+  good:
+  - 40
+  - 85
+  no_lift:
+  - - 0
+    - 10
+  - - 165
+    - 180
+  best:
+  - 15
+  - 35
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

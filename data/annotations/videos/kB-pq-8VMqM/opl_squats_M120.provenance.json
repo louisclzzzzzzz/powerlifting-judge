@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "1af1d7a341092e5cc9b5bc8b0775978a37a125dd",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/1af1d7a341092e5cc9b5bc8b0775978a37a125dd/meet-data/epf/2506/entries.csv",
+      "sha256": "f6912ed47e5cbb41f7248296eee5b44c9a1369cffb30de586aa3f496b3509456"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/1af1d7a341092e5cc9b5bc8b0775978a37a125dd/meet-data/epf/2506/meet.csv",
+      "sha256": "a4762e99752e9e207b2f572c1e1317e8cbf38824c2226b5d62f843f780699464"
+    }
+  },
+  "meet": {
+    "Federation": "EPF",
+    "Date": "2025-03-18",
+    "MeetCountry": "Spain",
+    "MeetState": "",
+    "MeetTown": "Malaga",
+    "MeetName": "European Open Classic Powerlifting Championship"
+  },
+  "retrieved_utc": "2026-12-09T01:11:40+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "120",
+    "division": "Open",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 19,
+  "n_attempts": 57,
+  "consistency_issues": []
+}

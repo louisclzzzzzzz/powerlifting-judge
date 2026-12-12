@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_040",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "aded6c97-cae4-4475-9595-c73142a5a6d9",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke et recule pour se placer. Elle commence sa descente vers 19,0 s, atteint le point le plus bas à 20,5 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23.5,\"t_move_start\":19}\n",
+    "duration_seconds": 17.893513,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke et recule pour se placer. Elle commence sa descente vers 19,0 s, atteint le point le plus bas à 20,5 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18676,
+      "output_tokens": 3361,
+      "thinking_tokens": 2962,
+      "cache_read_tokens": 13159,
+      "total_tokens": 22037
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke et recule pour se placer. Elle commence sa descente vers 19,0 s, atteint le point le plus bas à 20,5 s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19
+  }
+}

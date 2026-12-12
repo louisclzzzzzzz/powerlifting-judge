@@ -1,0 +1,130 @@
+{
+ "tout": {
+  "n": 1490,
+  "n_profondeur": 363,
+  "auc_tout": 0.621,
+  "profil": {
+   "n": 497,
+   "n_profondeur": 126,
+   "frontalite": [
+    0.48,
+    0.76
+   ],
+   "auc": 0.58
+  },
+  "trois-quarts": {
+   "n": 496,
+   "n_profondeur": 122,
+   "frontalite": [
+    0.76,
+    0.88
+   ],
+   "auc": 0.636
+  },
+  "face": {
+   "n": 497,
+   "n_profondeur": 115,
+   "frontalite": [
+    0.88,
+    1.47
+   ],
+   "auc": 0.659
+  }
+ },
+ "chemnitz2025": {
+  "n": 361,
+  "n_profondeur": 97,
+  "auc_tout": 0.596,
+  "profil": {
+   "n": 121,
+   "n_profondeur": 26,
+   "frontalite": [
+    0.6,
+    0.78
+   ],
+   "auc": 0.64
+  },
+  "trois-quarts": {
+   "n": 120,
+   "n_profondeur": 35,
+   "frontalite": [
+    0.78,
+    0.9
+   ],
+   "auc": 0.636
+  },
+  "face": {
+   "n": 120,
+   "n_profondeur": 36,
+   "frontalite": [
+    0.9,
+    1.28
+   ],
+   "auc": 0.561
+  }
+ },
+ "druskininkai2026": {
+  "n": 420,
+  "n_profondeur": 88,
+  "auc_tout": 0.661,
+  "profil": {
+   "n": 140,
+   "n_profondeur": 28,
+   "frontalite": [
+    0.62,
+    0.79
+   ],
+   "auc": 0.714
+  },
+  "trois-quarts": {
+   "n": 140,
+   "n_profondeur": 32,
+   "frontalite": [
+    0.79,
+    0.88
+   ],
+   "auc": 0.685
+  },
+  "face": {
+   "n": 140,
+   "n_profondeur": 28,
+   "frontalite": [
+    0.88,
+    1.47
+   ],
+   "auc": 0.603
+  }
+ },
+ "reno2026": {
+  "n": 709,
+  "n_profondeur": 178,
+  "auc_tout": 0.672,
+  "profil": {
+   "n": 237,
+   "n_profondeur": 67,
+   "frontalite": [
+    0.48,
+    0.72
+   ],
+   "auc": 0.616
+  },
+  "trois-quarts": {
+   "n": 236,
+   "n_profondeur": 60,
+   "frontalite": [
+    0.72,
+    0.87
+   ],
+   "auc": 0.626
+  },
+  "face": {
+   "n": 236,
+   "n_profondeur": 51,
+   "frontalite": [
+    0.87,
+    1.24
+   ],
+   "auc": 0.794
+  }
+ }
+}

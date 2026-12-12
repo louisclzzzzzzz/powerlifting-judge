@@ -78,7 +78,10 @@ class BannerReader:
     def __init__(self, cfg: dict, video: Path):
         self.cfg = cfg
         a = cfg["anchor"]
-        ref = grab(video, a["ref_time"])
+        # Le gabarit d'ancrage peut venir d'une autre vidéo de la même retransmission
+        # (`template_video`, chemin relatif à la racine) : la bande est identique d'une session à l'autre.
+        tpl_video = ROOT / a["template_video"] if a.get("template_video") else video
+        ref = grab(tpl_video, a["ref_time"])
         x0, y0, x1, y1 = a["rect_xyxy"]
         self.tpl = cv2.cvtColor(ref[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY)
         self.search = a["search_xyxy"]
@@ -96,6 +99,13 @@ class BannerReader:
         _, mx, _, loc = cv2.minMaxLoc(r)
         return float(mx), loc            # loc relatif à la zone de recherche
 
+    def fits(self, loc, shape) -> bool:
+        """Tous les champs tiennent dans la zone de recherche, pour cette position d'ancre."""
+        ax, ay = loc
+        h, w = shape[:2]
+        return all(ax + x0 >= 0 and ay + y0 >= 0 and ax + x1 <= w and ay + y1 <= h
+                   for x0, y0, x1, y1 in self.cfg["fields"].values())
+
     def field(self, region: np.ndarray, loc, name: str) -> np.ndarray:
         x0, y0, x1, y1 = self.cfg["fields"][name]
         ax, ay = loc
@@ -110,11 +120,21 @@ class BannerReader:
         hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
         # V minimal : sur fond quasi noir, la saturation HSV est instable (ex. (5,0,0) → S=255)
         sat = (hsv[..., 1] >= self.sc["min_sat"]) & (hsv[..., 2] >= self.sc["min_val"])
+        # Fond coloré du bandeau (ex. bleu à Velika Gorica 2024) : ses pixels ne comptent pas
+        # comme couleur de case. Option absente = comportement d'avant (Malaga, Chemnitz…).
+        bg = self.sc.get("background_hue")
+        if bg:
+            h = hsv[..., 0]
+            for lo, hi in (bg if isinstance(bg[0], list) else [bg]):
+                sat &= ~((h >= lo) & (h <= hi))
         white = (hsv[..., 1] < 70) & (hsv[..., 2] > 160)
         if sat.mean() >= self.sc["min_colored_frac"]:
-            hue = float(np.median(hsv[..., 0][sat]))
-            for state in ("good", "no_lift", "best"):
-                if self._hue_in(hue, self.sc[state]):
+            # médiane avec décalage de 20 : le rouge (0-10 et 165-179) ne se coupe plus en deux
+            hue = float((np.median((hsv[..., 0][sat].astype(int) + 20) % 180) - 20) % 180)
+            # `current` (option) : essai en cours écrit en couleur (jaune au Commonwealth 2026)
+            # au lieu de blanc. Les clés absentes sont ignorées.
+            for state in ("good", "no_lift", "best", "current"):
+                if state in self.sc and self._hue_in(hue, self.sc[state]):
                     return state
             return "?"
         return "current" if white.mean() >= self.sc["min_text_frac"] else "empty"
@@ -127,7 +147,10 @@ class BannerReader:
         for k in (1, 2, 3):
             img = self.field(region, loc, f"slot{k}")
             state = self.slot_state(img)
-            txt = "" if state == "empty" else tesseract(img, whitelist="0123456789.")
+            # `slot_ocr_mode: otsu` (option) : charges écrites en couleur sur fond sombre
+            # (Commonwealth 2026) ; par défaut, texte blanc.
+            txt = "" if state == "empty" else tesseract(img, mode=self.cfg.get("slot_ocr_mode", "white"),
+                                                         whitelist="0123456789.")
             out[f"slot{k}_state"], out[f"slot{k}_load"] = state, parse_load(txt)
         best = self.field(region, loc, "best")
         out["best_load"] = parse_load(tesseract(best, mode="otsu", whitelist="0123456789."))
@@ -181,7 +204,9 @@ def find_banner(reader: BannerReader, video: Path, t0: float, t1: float, fps: fl
     hits = []
     for t, region in iter_crops(video, reader.crop, t0, t1, fps):
         score, loc = reader.locate(region)
-        if score >= reader.match_min:
+        # Une correspondance dont un champ sort de la zone de recherche est fausse (ex. un autre
+        # logo SBD sur un plateau ou un t-shirt, Malte 2024) : on l'écarte au lieu de lire du vide.
+        if score >= reader.match_min and reader.fits(loc, region.shape):
             hits.append((t, score, loc, region.copy()))
     if not hits:
         return [], 0

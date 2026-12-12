@@ -1,0 +1,120 @@
+{
+  "n_detected": 51,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 51,
+  "n_low_confidence": 2,
+  "verdict_agreement": {
+    "agree": 46,
+    "total": 51,
+    "rate": 0.902,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 35,
+        "opl_no_lift": 5
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 33,
+    "total": 33
+  },
+  "disagreements": [
+    {
+      "det_id": 13,
+      "t_verdict_hms": "0:15:47.80",
+      "athlete": "Rubeni Karkusashvili",
+      "attempt": 2,
+      "lights": "WRW",
+      "cards": "-Y-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 35,
+      "t_verdict_hms": "0:38:03.40",
+      "athlete": "Mohamed Sahad",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": "-B-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 42,
+      "t_verdict_hms": "0:45:19.17",
+      "athlete": "Abdul Majeed Sulayman",
+      "attempt": 2,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 43,
+      "t_verdict_hms": "0:46:36.17",
+      "athlete": "Mohamed Sahad",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": "B--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:47:42.20",
+      "athlete": "Heath Graham",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Simon Raw",
+      "Mark Stell",
+      "Tom Thoma",
+      "Rubeni Karkusashvili",
+      "Helgi Sigurðsson",
+      "Krisztián Cseszkó",
+      "Joseph Penco",
+      "Māris Juzups",
+      "Ayuto Motoki"
+    ],
+    [
+      "Daniele Pola",
+      "Laurits Enemark Due",
+      "Heath Graham",
+      "Jonah Wiendieck",
+      "Abdul Majeed Sulayman",
+      "Baruch Sekenofsky",
+      "Jesper Vogelius",
+      "Mohamed Sahad"
+    ]
+  ],
+  "not_in_video": [
+    "Antoine de Rohden",
+    "Ashton Rouska",
+    "Etienne El Chaer",
+    "Joseph McDonald #1",
+    "Joshua Ngoka",
+    "Lucas Wiseman",
+    "Rondel Hunte",
+    "Taras Melnichuk"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 250 kg entre Mark Stell, Tom Thoma → ordre observé",
+    "vague 1, round 1 : égalité à 280 kg entre Helgi Sigurðsson, Krisztián Cseszkó, Joseph Penco → ordre observé",
+    "vague 2, round 1 : égalité à 295 kg entre Laurits Enemark Due, Heath Graham → ordre observé",
+    "vague 2, round 1 : égalité à 330 kg entre Abdul Majeed Sulayman, Baruch Sekenofsky, Jesper Vogelius → ordre observé",
+    "vague 2, round 3 : égalité à 325 kg entre Laurits Enemark Due, Daniele Pola → ordre observé",
+    "vague 1, round 3 : égalité à 305 kg entre Krisztián Cseszkó, Joseph Penco → ordre NON observé (tirage inconnu), choisi par l'alignement : Krisztián Cseszkó, Joseph Penco"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

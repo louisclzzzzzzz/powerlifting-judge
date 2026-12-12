@@ -1,0 +1,71 @@
+{
+  "clip_id": "E5yr-3fF8KM_sq_034",
+  "model": "gemini-4-neon-medium",
+  "seconds": 69.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "fa49afbb-d6f9-48d7-b743-29b3ccb9ba1a",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 8,5 s, se met en place puis amorce sa descente vers 17,5 s. Elle marque un temps d'arrêt en position basse entre 18,5 s et 20,0 s avant d'atteindre son point le plus bas à 20,5 s, puis remonte seule jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22,\"t_move_start\":17.5}\n",
+    "duration_seconds": 66.634789,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 8,5 s, se met en place puis amorce sa descente vers 17,5 s. Elle marque un temps d'arrêt en position basse entre 18,5 s et 20,0 s avant d'atteindre son point le plus bas à 20,5 s, puis remonte seule jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7494,
+      "output_tokens": 7878,
+      "thinking_tokens": 7437,
+      "cache_read_tokens": 22848,
+      "total_tokens": 15372
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 8,5 s, se met en place puis amorce sa descente vers 17,5 s. Elle marque un temps d'arrêt en position basse entre 18,5 s et 20,0 s avant d'atteindre son point le plus bas à 20,5 s, puis remonte seule jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22,
+    "t_move_start": 17.5
+  }
+}

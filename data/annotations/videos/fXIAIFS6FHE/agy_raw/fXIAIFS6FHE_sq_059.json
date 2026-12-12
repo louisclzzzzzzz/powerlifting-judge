@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_059",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "07e6b74d-9644-4dca-96da-d82adbf76ff3",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et entame sa descente vers 18,5 s jusqu'au point le plus bas à 19,5 s. Elle reste bloquée dans la phase de remontée entre 20,0 s et 22,0 s, moment où les suiveurs interviennent pour reprendre la barre.\",\"essai_termine\":false,\"t_bottom\":19.5,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 20.439551,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et entame sa descente vers 18,5 s jusqu'au point le plus bas à 19,5 s. Elle reste bloquée dans la phase de remontée entre 20,0 s et 22,0 s, moment où les suiveurs interviennent pour reprendre la barre.",
+      "essai_termine": false,
+      "t_bottom": 19.5,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31884,
+      "output_tokens": 3507,
+      "thinking_tokens": 3106,
+      "cache_read_tokens": 0,
+      "total_tokens": 35391
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et entame sa descente vers 18,5 s jusqu'au point le plus bas à 19,5 s. Elle reste bloquée dans la phase de remontée entre 20,0 s et 22,0 s, moment où les suiveurs interviennent pour reprendre la barre.",
+    "essai_termine": false,
+    "t_bottom": 19.5,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ukzMorOT9g_sq_039",
+  "model": "gemini-4-neon-medium",
+  "seconds": 68.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "62245dda-3996-4b87-9232-37552262a64a",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après s'être placée sous la barre et l'avoir sortie du rack vers 11,5 s, l'athlète commence sa descente vers 19,5 s et atteint le point le plus bas à 22,0 s. Bloquée en bas du squat, elle ne remonte pas seule et les trois suiveurs reprennent la barre pour la remonter jusqu'à la position debout à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 66.804583,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après s'être placée sous la barre et l'avoir sortie du rack vers 11,5 s, l'athlète commence sa descente vers 19,5 s et atteint le point le plus bas à 22,0 s. Bloquée en bas du squat, elle ne remonte pas seule et les trois suiveurs reprennent la barre pour la remonter jusqu'à la position debout à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7498,
+      "output_tokens": 7556,
+      "thinking_tokens": 7121,
+      "cache_read_tokens": 22863,
+      "total_tokens": 15054
+    }
+  },
+  "answer": {
+    "description": "Après s'être placée sous la barre et l'avoir sortie du rack vers 11,5 s, l'athlète commence sa descente vers 19,5 s et atteint le point le plus bas à 22,0 s. Bloquée en bas du squat, elle ne remonte pas seule et les trois suiveurs reprennent la barre pour la remonter jusqu'à la position debout à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 19.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "ob8CMXwB5IA_sq_004",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 25.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ff2d1465-d548-41e0-8aee-8c7bf45f566f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 10,0 s, stabilise sa position debout, puis commence à descendre à 18,5 s. Elle atteint le point le plus bas de sa flexion à 20,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.5}\n",
+    "duration_seconds": 21.954687,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 10,0 s, stabilise sa position debout, puis commence à descendre à 18,5 s. Elle atteint le point le plus bas de sa flexion à 20,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18566,
+      "output_tokens": 3304,
+      "thinking_tokens": 2899,
+      "cache_read_tokens": 13158,
+      "total_tokens": 21870
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 10,0 s, stabilise sa position debout, puis commence à descendre à 18,5 s. Elle atteint le point le plus bas de sa flexion à 20,0 s et remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.5
+  }
+}

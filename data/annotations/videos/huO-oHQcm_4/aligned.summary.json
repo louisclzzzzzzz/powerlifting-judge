@@ -1,0 +1,97 @@
+{
+  "n_detected": 57,
+  "n_opl_attempts_group": 57,
+  "n_aligned": 57,
+  "n_low_confidence": 26,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 57,
+    "rate": 0.9474,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 48,
+        "opl_no_lift": 3
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 38,
+    "total": 38
+  },
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "0:35:15.87",
+      "athlete": "Jimmy De Jesus",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 31,
+      "t_verdict_hms": "0:39:45.60",
+      "athlete": "Makoto Sakagami",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 40,
+      "t_verdict_hms": "0:49:49.33",
+      "athlete": "Axel Raymond",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Tommy Johansson",
+      "Alejandro Morales",
+      "Jimmy De Jesus",
+      "Craig Strong",
+      "Eduardo Carneiro de Assis",
+      "Jeroen Winnen",
+      "Julien Razananjariny",
+      "Jaime Velasquez",
+      "Simon Gee #1",
+      "Kiril Valchanov",
+      "Makoto Sakagami",
+      "Steve Cormier #1"
+    ],
+    [
+      "Mārtiņš Lielups",
+      "Tsuyoshi Hidaka",
+      "Liam Snusher",
+      "Axel Raymond",
+      "Jussi Harmaala",
+      "Robin Vis",
+      "Nathan Kulas"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 252.5 kg entre Jussi Harmaala, Robin Vis → ordre observé",
+    "vague 2, round 2 : égalité à 267.5 kg entre Axel Raymond, Robin Vis → ordre observé",
+    "vague 1, round 1 : égalité à 245 kg entre Simon Gee #1, Jaime Velasquez → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Simon Gee #1",
+    "vague 1, round 1 : égalité à 250 kg entre Kiril Valchanov, Makoto Sakagami, Steve Cormier #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Kiril Valchanov, Makoto Sakagami, Steve Cormier #1",
+    "vague 1, round 2 : égalité à 230 kg entre Eduardo Carneiro de Assis, Jeroen Winnen → ordre NON observé (tirage inconnu), choisi par l'alignement : Eduardo Carneiro de Assis, Jeroen Winnen",
+    "vague 1, round 2 : égalité à 250 kg entre Julien Razananjariny, Makoto Sakagami → ordre NON observé (tirage inconnu), choisi par l'alignement : Makoto Sakagami, Julien Razananjariny",
+    "vague 1, round 2 : égalité à 262.5 kg entre Jaime Velasquez, Steve Cormier #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Steve Cormier #1",
+    "vague 1, round 3 : égalité à 235 kg entre Eduardo Carneiro de Assis, Jeroen Winnen → ordre NON observé (tirage inconnu), choisi par l'alignement : Eduardo Carneiro de Assis, Jeroen Winnen",
+    "vague 1, round 3 : égalité à 272.5 kg entre Simon Gee #1, Jaime Velasquez, Steve Cormier #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Steve Cormier #1, Simon Gee #1",
+    "vague 2, round 2 : égalité à 252.5 kg entre Tsuyoshi Hidaka, Liam Snusher → ordre NON observé (tirage inconnu), choisi par l'alignement : Tsuyoshi Hidaka, Liam Snusher"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

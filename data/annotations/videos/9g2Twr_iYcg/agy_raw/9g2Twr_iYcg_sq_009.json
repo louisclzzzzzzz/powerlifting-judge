@@ -1,0 +1,71 @@
+{
+  "clip_id": "9g2Twr_iYcg_sq_009",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d2b36f2a-e17d-4f92-b255-6ab85a85f3c8",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après une séquence en coulisses, la vidéo montre l'athlète sur le plateau qui se stabilise debout avec la barre, commence sa descente à 18,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à verrouiller les genoux à 22,0 s avant de reposer la barre sur les supports.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":22,\"t_move_start\":18}\n",
+    "duration_seconds": 18.450313,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après une séquence en coulisses, la vidéo montre l'athlète sur le plateau qui se stabilise debout avec la barre, commence sa descente à 18,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à verrouiller les genoux à 22,0 s avant de reposer la barre sur les supports.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 22,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18607,
+      "output_tokens": 3245,
+      "thinking_tokens": 2831,
+      "cache_read_tokens": 13179,
+      "total_tokens": 21852
+    }
+  },
+  "answer": {
+    "description": "Après une séquence en coulisses, la vidéo montre l'athlète sur le plateau qui se stabilise debout avec la barre, commence sa descente à 18,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à verrouiller les genoux à 22,0 s avant de reposer la barre sur les supports.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 22,
+    "t_move_start": 18
+  }
+}

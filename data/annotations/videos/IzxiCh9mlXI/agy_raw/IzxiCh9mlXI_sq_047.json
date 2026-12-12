@@ -1,0 +1,71 @@
+{
+  "clip_id": "IzxiCh9mlXI_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "fb458b76-1876-4706-91c1-cff4df24c45b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre des supports entre 12,0 s et 14,0 s, se stabilise debout, puis amorce sa descente vers 19,0 s. Elle atteint le point le plus bas vers 20,5 s et remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23.5,\"t_move_start\":19}\n",
+    "duration_seconds": 20.314886,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre des supports entre 12,0 s et 14,0 s, se stabilise debout, puis amorce sa descente vers 19,0 s. Elle atteint le point le plus bas vers 20,5 s et remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18251,
+      "output_tokens": 3875,
+      "thinking_tokens": 3457,
+      "cache_read_tokens": 13167,
+      "total_tokens": 22126
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre des supports entre 12,0 s et 14,0 s, se stabilise debout, puis amorce sa descente vers 19,0 s. Elle atteint le point le plus bas vers 20,5 s et remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19
+  }
+}

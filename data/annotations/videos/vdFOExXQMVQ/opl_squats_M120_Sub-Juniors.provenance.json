@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "f95363e0039a79de380702a8fee5001901c01872",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/f95363e0039a79de380702a8fee5001901c01872/meet-data/ipf/2407/entries.csv",
+      "sha256": "46ee738954ec633298e282338a8bf7bb297bb17c45feb6bff044560d5af60a03"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/f95363e0039a79de380702a8fee5001901c01872/meet-data/ipf/2407/meet.csv",
+      "sha256": "54374d9fc1675d2339c6b5bf084e3839ca71e156ad5731cb00125e1411ab7540"
+    }
+  },
+  "meet": {
+    "Federation": "IPF",
+    "Date": "2024-08-28",
+    "MeetCountry": "Malta",
+    "MeetState": "",
+    "MeetTown": "St. Paul's Bay",
+    "MeetName": "World Junior and Sub-Juniors Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-09T21:05:58+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "120",
+    "division": "Sub-Juniors",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 6,
+  "n_attempts": 18,
+  "consistency_issues": []
+}

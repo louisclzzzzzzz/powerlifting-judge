@@ -1,0 +1,290 @@
+$ src.opl_results --meet epf/2403 --sex F --weight-class 84 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/opl_squats_F84.csv
+9 athlètes, 27 essais → data/annotations/videos/EfFKTdSTrMc/opl_squats_F84.csv
+résultats : {'good': 25, 'no_lift': 2}
+source : opl-data raw @ 61e098dc542d8005a0a3684e982fceb856f25de3
+incohérences : aucune
+$ src.opl_results --meet epf/2403 --sex F --weight-class 84+ --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/opl_squats_F84+.csv
+7 athlètes, 21 essais → data/annotations/videos/EfFKTdSTrMc/opl_squats_F84+.csv
+résultats : {'good': 20, 'no_lift': 1}
+source : opl-data raw @ 61e098dc542d8005a0a3684e982fceb856f25de3
+incohérences : aucune
+$ src.opl_results --meet epf/2403 --sex M --weight-class 120+ --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/opl_squats_M120+.csv
+6 athlètes, 18 essais → data/annotations/videos/EfFKTdSTrMc/opl_squats_M120+.csv
+résultats : {'good': 13, 'no_lift': 5}
+source : opl-data raw @ 61e098dc542d8005a0a3684e982fceb856f25de3
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/EfFKTdSTrMc.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/croatia2024/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+  … 3:49:59.50
+  … 3:59:59.50
+  … 4:09:59.50
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+[h264 @ 0xc64cd5c00] mmco: unref short failure
+31171 frames lues, 195 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/EfFKTdSTrMc.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/banners_ocr.csv
+#  1 0:04:34.63  CRO | IVANCIC | essai 1 @ 135.0 | curr:135.0 empt:- empt:-
+#  2 0:05:33.23  SPAI | ZAMORA FERRUS | essai 1 @ 165.0 | curr:165.0 empt:- empt:-
+#  3 0:06:21.13  DEN | KRONBORG HAAR | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+#  4 0:07:13.67  ITAL | PALMA | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+#  5 0:08:09.13  AUS | SULLIVAN | essai 1 @ 172.5 | curr:172.5 empt:- empt:-
+#  6 0:09:07.67  DEN | JOERGENSEN | essai 1 @ 172.5 | curr:172.5 empt:- empt:-
+#  7 0:10:13.67  IREL | O'REILLY | essai 1 @ 182.5 | curr:182.5 empt:- empt:-
+#  8 0:11:18.17  GRE | IZOBOD0-JOHN | essai 1 @ 200.0 | curr:200.0 empt:- empt:-
+#  9 0:12:13.67  GRE | AZARIAH | essai 1 @ 207.5 | curr:207.5 empt:- empt:-
+# 10 0:13:12.17  CRO | IVANCIC | essai 2 @ 140.0 | good:135.0 curr:140.0 empt:-
+# 11 0:14:10.67  SPAI | ZAMORA FERRUS | essai 2 @ 175.0 | good:165.0 curr:175.0 empt:-
+# 12 0:14:58.67  DEN | KRONBORG HAAR | essai 2 @ 77.5 | good:170.0 curr:77.5 empt:-
+# 13 0:15:46.67  ITAL | PALMA | essai 2 @ 177.5 | good:170.0 curr:177.5 empt:-
+# 14 0:16:43.67  AUS | SULLIVAN | essai 2 @ 180.0 | good:172.5 curr:180.0 empt:-
+# 15 0:17:40.27  DEN | JOERGENSEN | essai 2 @ 180.0 | good:172.5 curr:180.0 empt:-
+# 16 0:18:41.87  IREL | O'REILLY | essai 2 @ 192.5 | good:182.5 curr:192.5 empt:-
+# 17 0:19:45.13  GRE | IZOBOD0-JOHN | essai 2 @ 212.5 | good:200.0 curr:212.5 empt:-
+# 18 0:20:45.20  GRE | AZARIAH | essai 2 @ 217.6 | good:207.5 curr:217.6 empt:-
+# 19 0:21:43.70  CRO | IVANCIC | essai 3 @ 142.5 | good:135.0 good:140.0 curr:142.5
+# 20 0:22:40.67  SPAI | ZAMORA FERRUS | essai 3 @ 77.5 | good:165.0 good:175.0 curr:77.5
+# 21 0:23:36.17  DEN | KRONBORG HAAR | essai 3 @ 182.5 | good:170.0 good:74.0 curr:182.5
+# 22 0:24:34.67  DEN | JOERGENSEN | essai 3 @ 182.5 | good:172.5 good:180.0 curr:182.5
+# 23 0:25:30.17  ITAL | PALMA | essai 3 @ 182.5 | good:170.0 good:177.5 curr:182.5
+# 24 0:26:30.17  AUS | SULLIVAN | essai 3 @ 185.0 | good:172.5 good:180.0 curr:185.0
+# 25 0:27:35.80  IREL | O'REILLY | essai 3 @ 197.6 | good:182.5 good:192.5 curr:197.6
+# 26 0:28:42.13  GRE | IZ0BOD0-JOHN | essai 3 @ 215.0 | good:200.0 good:212.5 curr:215.0
+# 27 0:29:39.13   | D, aS => 7B) mad | essai 2 @ None | empt:- curr:- empt:-  [charge de l'essai en cours illisible ; case d'un essai précédent ni verte ni rouge ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 28 0:31:30.17  HUN | LOVAS | essai 1 @ 165.0 | curr:165.0 empt:- empt:-
+# 29 0:32:36.17  ICEL | MATTHIASDOTTIR | essai 1 @ 182.5 | curr:182.5 empt:- empt:-
+# 30 0:33:36.17  GRE | CAVALIER-HIRTH | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+# 31 0:34:33.17  AUS | GIERLINGER | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 32 0:35:27.70  SWE | HJALLE | essai 1 @ 205.0 | curr:205.0 empt:- empt:-
+# 33 0:36:41.20  BEL |  | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+# 34 0:37:49.70  FRA | MIERGER | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+# 35 0:38:58.67  HUN | LOVAS | essai 2 @ 172.5 | good:165.0 curr:172.5 empt:-
+# 36 0:40:04.70  ICEL | MATTHIASDOTTIR | essai 2 @ 190.0 | good:182.5 curr:190.0 empt:-
+# 37 0:41:13.67  GRE | CAVALIER-HIRTH | essai 2 @ 197.5 | good:190.0 curr:197.5 empt:-
+# 38 0:42:19.93  AUS | GIERLINGER | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-
+# 39 0:43:18.20  SWE | HJALLE | essai 2 @ 217.5 | good:205.0 curr:217.5 empt:-
+# 40 0:44:33.20  FRA | MIERGER | essai 2 @ 247.5 | good:235.0 curr:247.5 empt:-
+# 41 0:45:49.70  BEL |  | essai 2 @ 255.0 | good:235.0 curr:255.0 empt:-
+# 42 0:46:51.17  HUN | LOVAS | essai 3 @ 177.5 | good:165.0 good:172.5 curr:177.5
+# 43 0:47:52.70  ICEL | MATTHIASDOTTIR | essai 3 @ 190.0 | good:182.5 no_l:190.0 curr:190.0
+# 44 0:48:54.20  GRE | CAVALIER-HIRTH | essai 3 @ 207.5 | good:190.0 good:197.4 curr:207.5
+# 45 0:49:52.70  AUS | GIERLINGER | essai 3 @ 210.0 | good:195.0 good:205.0 curr:210.0
+# 46 0:50:51.83  SWE | HJALLE | essai 3 @ 222.5 | good:205.0 good:217.5 curr:222.5
+# 47 0:52:10.70  FRA | MIERGER | essai 3 @ 292.5 | good:235.0 good:247.5 curr:292.5
+# 48 0:53:36.20  BEL | MULUH | essai 3 @ 275.0 | good:235.0 good:255.0 curr:275.0
+# 49 0:55:28.73  SLOV | KORCOK | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 50 0:56:51.23  DEN | SIMONSEN | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+# 51 0:58:03.40  BEL | RINGOOT | essai 1 @ 310.0 | curr:310.0 empt:- empt:-
+# 52 0:59:25.70  ICEL | OTTARSSON | essai 1 @ 315.0 | curr:315.0 empt:- empt:-
+# 53 1:00:31.73  SPAI | RICO MARTIN | essai 1 @ 350.0 | curr:350.0 empt:- empt:-
+# 54 1:01:39.20  GEO | SAMKHARADZE | essai 1 @ 400.0 | curr:400.0 empt:- empt:-
+# 55 1:03:01.80  SLON | KORCOK | essai 2 @ 300.0 | no_l:300.0 curr:300.0 empt:-
+# 56 1:04:34.17  DEN | SIMONSEN | essai 2 @ 320.0 | good:305.0 curr:320.0 empt:-
+# 57 1:05:47.77  BEL | RINGOOT | essai 2 @ 322.5 | good:310.0 curr:322.5 empt:-
+# 58 1:07:12.20  ICEL | OTTARSSON | essai 2 @ 325.0 | good:315.0 curr:325.0 empt:-
+# 59 1:08:18.23  SPAI | RICO MARTIN | essai 2 @ 365.0 | good:350.0 curr:365.0 empt:-
+# 60 1:09:25.70  GEO | SAMKHARADZE | essai 2 @ 415.0 | good:400.0 curr:415.0 empt:-
+# 61 1:10:52.10  SLON | KORCOK | essai 3 @ 300.0 | no_l:300.0 no_l:300.0 curr:300.0
+# 62 1:12:13.73  ICEL | OTTARSSON | essai 3 @ 325.0 | good:315.0 no_l:325.0 curr:325.0
+# 63 1:13:54.23  DEN | SIMONSEN | essai 3 @ 327.5 | good:305.0 good:320.0 curr:327.5
+# 64 1:15:09.20  BEL | RINGOOT | essai 3 @ 330.0 | good:310.0 good:322.5 curr:330.0
+# 65 1:16:35.23  SPAI | RICO MARTIN | essai 3 @ 370.0 | good:350.0 good:365.0 curr:370.0
+# 66 1:18:12.77  GEO | SAMKHARADZE | essai 3 @ 430.0 | good:400.0 good:415.0 curr:430.0
+→ data/annotations/videos/EfFKTdSTrMc/banners_ocr.csv  (66/66 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/aligned.csv --video-url https://www.youtube.com/watch?v=EfFKTdSTrMc
+vagues : [6, 7, 4] athlètes → 51 essais OPL attendus ; 66 verdicts détectés
+  vague 1 : Jelena Ivančić, Anna Kronborg Haar, Bianca Sullivan, Katja Jørgensen, Erholove Izobodo-John, Ziana Azariah
+  vague 2 : Mónika Lovas, Þorbjörg Matthíasdóttir, Victoria Cavalier-Hirth, Stefanie Gierlinger, Matilda Hjälle, Amélie Mierger, Sonita Muluh
+  vague 3 : Martin Simonsen, Steve Ringoot, Thorsteinn Ottarsson, Temur Samkharadze
+alignés : 51 ; confiance < 0.8 : 22
+accord détection ↔ OPL : 51/51 = 100.0%
+cases du bandeau ↔ OPL : 33/33
+  note : vague 1, round 1 : égalité à 172.5 kg entre Bianca Sullivan, Katja Jørgensen → ordre observé
+  note : vague 1, round 2 : égalité à 180 kg entre Bianca Sullivan, Katja Jørgensen → ordre observé
+  note : vague 1, round 3 : égalité à 182.5 kg entre Anna Kronborg Haar, Katja Jørgensen → ordre observé
+  note : vague 2, round 1 : égalité à 235 kg entre Amélie Mierger, Sonita Muluh → ordre NON observé (tirage inconnu), choisi par l'alignement : Sonita Muluh, Amélie Mierger
+trous : [2, 4, 7, 11, 13, 16, 20, 23, 25, 49, 53, 55, 59, 61, 65] []
+→ data/annotations/videos/EfFKTdSTrMc/aligned.csv, data/annotations/videos/EfFKTdSTrMc/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/EfFKTdSTrMc.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/croatia2024/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/clips.csv
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0x9eec61f80] mmco: unref short failure
+    Last message repeated 1 times
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xba8c55f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+[h264 @ 0xa65845f80] mmco: unref short failure
+EfFKTdSTrMc_sq_001  0:04:09.63 → 0:04:33.63  (24.0 s, pre)
+EfFKTdSTrMc_sq_002  0:05:08.23 → 0:05:32.23  (24.0 s, pre)
+EfFKTdSTrMc_sq_003  0:05:56.13 → 0:06:20.13  (24.0 s, pre)
+EfFKTdSTrMc_sq_004  0:06:48.68 → 0:07:12.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_005  0:07:44.13 → 0:08:08.13  (24.0 s, pre)
+EfFKTdSTrMc_sq_006  0:08:42.68 → 0:09:06.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_007  0:09:48.68 → 0:10:12.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_008  0:10:53.18 → 0:11:17.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_009  0:11:48.68 → 0:12:12.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_010  0:12:47.18 → 0:13:11.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_011  0:13:45.68 → 0:14:09.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_012  0:14:33.68 → 0:14:57.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_013  0:15:21.68 → 0:15:45.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_014  0:16:18.68 → 0:16:42.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_015  0:17:15.28 → 0:17:39.28  (24.0 s, pre)
+EfFKTdSTrMc_sq_016  0:18:16.88 → 0:18:40.88  (24.0 s, pre)
+EfFKTdSTrMc_sq_017  0:19:20.13 → 0:19:44.13  (24.0 s, pre)
+EfFKTdSTrMc_sq_018  0:20:20.20 → 0:20:44.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_019  0:21:18.70 → 0:21:42.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_020  0:22:15.68 → 0:22:39.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_021  0:23:11.18 → 0:23:35.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_022  0:24:09.68 → 0:24:33.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_023  0:25:05.18 → 0:25:29.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_024  0:26:05.18 → 0:26:29.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_025  0:27:10.80 → 0:27:34.80  (24.0 s, pre)
+EfFKTdSTrMc_sq_026  0:28:17.13 → 0:28:41.13  (24.0 s, pre)
+EfFKTdSTrMc_sq_027  0:29:14.13 → 0:29:38.13  (24.0 s, pre)
+EfFKTdSTrMc_sq_028  0:31:05.18 → 0:31:29.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_029  0:32:11.18 → 0:32:35.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_030  0:33:11.18 → 0:33:35.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_031  0:34:08.18 → 0:34:32.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_032  0:35:02.70 → 0:35:26.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_033  0:36:16.20 → 0:36:40.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_034  0:37:24.70 → 0:37:48.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_035  0:38:33.68 → 0:38:57.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_036  0:39:39.70 → 0:40:03.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_037  0:40:48.68 → 0:41:12.68  (24.0 s, pre)
+EfFKTdSTrMc_sq_038  0:41:54.93 → 0:42:18.93  (24.0 s, pre)
+EfFKTdSTrMc_sq_039  0:42:53.20 → 0:43:17.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_040  0:44:08.20 → 0:44:32.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_041  0:45:24.70 → 0:45:48.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_042  0:46:26.18 → 0:46:50.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_043  0:47:27.70 → 0:47:51.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_044  0:48:29.20 → 0:48:53.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_045  0:49:27.70 → 0:49:51.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_046  0:50:26.83 → 0:50:50.83  (24.0 s, pre)
+EfFKTdSTrMc_sq_047  0:51:45.70 → 0:52:09.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_048  0:53:11.20 → 0:53:35.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_049  0:55:03.73 → 0:55:27.73  (24.0 s, pre)
+EfFKTdSTrMc_sq_050  0:56:26.23 → 0:56:50.23  (24.0 s, pre)
+EfFKTdSTrMc_sq_051  0:57:38.40 → 0:58:02.40  (24.0 s, pre)
+EfFKTdSTrMc_sq_052  0:59:00.70 → 0:59:24.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_053  1:00:06.73 → 1:00:30.73  (24.0 s, pre)
+EfFKTdSTrMc_sq_054  1:01:14.20 → 1:01:38.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_055  1:02:36.80 → 1:03:00.80  (24.0 s, pre)
+EfFKTdSTrMc_sq_056  1:04:09.18 → 1:04:33.18  (24.0 s, pre)
+EfFKTdSTrMc_sq_057  1:05:22.78 → 1:05:46.78  (24.0 s, pre)
+EfFKTdSTrMc_sq_058  1:06:47.20 → 1:07:11.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_059  1:07:53.23 → 1:08:17.23  (24.0 s, pre)
+EfFKTdSTrMc_sq_060  1:09:00.70 → 1:09:24.70  (24.0 s, pre)
+EfFKTdSTrMc_sq_061  1:10:27.10 → 1:10:51.10  (24.0 s, pre)
+EfFKTdSTrMc_sq_062  1:11:48.73 → 1:12:12.73  (24.0 s, pre)
+EfFKTdSTrMc_sq_063  1:13:29.23 → 1:13:53.23  (24.0 s, pre)
+EfFKTdSTrMc_sq_064  1:14:44.20 → 1:15:08.20  (24.0 s, pre)
+EfFKTdSTrMc_sq_065  1:16:10.23 → 1:16:34.23  (24.0 s, pre)
+EfFKTdSTrMc_sq_066  1:17:47.78 → 1:18:11.78  (24.0 s, pre)
+→ data/annotations/videos/EfFKTdSTrMc/clips.csv (66 clips, 26.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/EfFKTdSTrMc/squats.csv
+51 clips → data/annotations/videos/EfFKTdSTrMc/squats.csv
+result : {'good': 46, 'no_lift': 5}  (refusés : 5/51 = 10%)
+reason : {'none': 46, 'autre_faute_ou_essai_non_termine': 4, 'profondeur_insuffisante': 1}
+confidence min : 0.123

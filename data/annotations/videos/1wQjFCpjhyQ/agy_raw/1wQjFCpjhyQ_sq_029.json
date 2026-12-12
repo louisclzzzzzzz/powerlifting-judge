@@ -1,0 +1,71 @@
+{
+  "clip_id": "1wQjFCpjhyQ_sq_029",
+  "model": "gemini-4-neon-medium",
+  "seconds": 60.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "aff77e29-157b-48af-ab6e-34a0f7fea272",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après s'être placée sous la barre et l'avoir sortie des chandelles, l'athlète entame sa descente vers 13,5 s et atteint le point le plus bas à 15,0 s. Elle remonte lentement mais entièrement seule jusqu'à revenir debout, genoux verrouillés à 18,5 s, puis avance à partir de 19,0 s pour reposer la barre sur le rack.\",\"essai_termine\":true,\"t_bottom\":15,\"t_move_end\":18.5,\"t_move_start\":13.5}\n",
+    "duration_seconds": 58.248418,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après s'être placée sous la barre et l'avoir sortie des chandelles, l'athlète entame sa descente vers 13,5 s et atteint le point le plus bas à 15,0 s. Elle remonte lentement mais entièrement seule jusqu'à revenir debout, genoux verrouillés à 18,5 s, puis avance à partir de 19,0 s pour reposer la barre sur le rack.",
+      "essai_termine": true,
+      "t_bottom": 15,
+      "t_move_end": 18.5,
+      "t_move_start": 13.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7530,
+      "output_tokens": 6219,
+      "thinking_tokens": 5790,
+      "cache_read_tokens": 22851,
+      "total_tokens": 13749
+    }
+  },
+  "answer": {
+    "description": "Après s'être placée sous la barre et l'avoir sortie des chandelles, l'athlète entame sa descente vers 13,5 s et atteint le point le plus bas à 15,0 s. Elle remonte lentement mais entièrement seule jusqu'à revenir debout, genoux verrouillés à 18,5 s, puis avance à partir de 19,0 s pour reposer la barre sur le rack.",
+    "essai_termine": true,
+    "t_bottom": 15,
+    "t_move_end": 18.5,
+    "t_move_start": 13.5
+  }
+}

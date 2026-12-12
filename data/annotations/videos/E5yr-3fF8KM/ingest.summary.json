@@ -1,0 +1,44 @@
+{
+  "video_id": "E5yr-3fF8KM",
+  "broadcast": "chemnitz2025",
+  "meet": "ipf/2503",
+  "category": "F 47 Open",
+  "section": {
+    "n_all": 98,
+    "n_squat": 35,
+    "squat_first_t": 339.333,
+    "squat_last_t": 2326.267,
+    "next_section_t": 3577.133
+  },
+  "aligned_agreement": {
+    "agree": 35,
+    "total": 35,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "n_low_confidence": 1,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 35,
+  "results": {
+    "good": 28,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 25,
+    "RRR": 6,
+    "WWR": 1,
+    "WRW": 1,
+    "RWR": 1,
+    "RWW": 1
+  }
+}

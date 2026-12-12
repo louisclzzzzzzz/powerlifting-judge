@@ -1,0 +1,71 @@
+{
+  "clip_id": "KmJs0mtZOEM_sq_003",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 157.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "f806f541-e335-4a38-825f-f55febe91b68",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et se stabilise debout jusqu'à environ 20,0 s, puis descend en squat jusqu'au point le plus bas à 21,5 s. Il remonte ensuite seul et verrouille les genoux en position debout à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20}\n",
+    "duration_seconds": 155.717498,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et se stabilise debout jusqu'à environ 20,0 s, puis descend en squat jusqu'au point le plus bas à 21,5 s. Il remonte ensuite seul et verrouille les genoux en position debout à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31727,
+      "output_tokens": 2935,
+      "thinking_tokens": 2536,
+      "cache_read_tokens": 0,
+      "total_tokens": 34662
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et se stabilise debout jusqu'à environ 20,0 s, puis descend en squat jusqu'au point le plus bas à 21,5 s. Il remonte ensuite seul et verrouille les genoux en position debout à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20
+  }
+}

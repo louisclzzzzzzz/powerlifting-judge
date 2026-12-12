@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_054",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e99097ff-c1b5-4271-93d4-be06fd53a5f3",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 10,5 s, se stabilise debout jusqu'à 18,5 s, entame sa descente jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul pour verrouiller les genoux à 22,5 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.5}\n",
+    "duration_seconds": 17.057025,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 10,5 s, se stabilise debout jusqu'à 18,5 s, entame sa descente jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul pour verrouiller les genoux à 22,5 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31428,
+      "output_tokens": 1947,
+      "thinking_tokens": 1550,
+      "cache_read_tokens": 0,
+      "total_tokens": 33375
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 10,5 s, se stabilise debout jusqu'à 18,5 s, entame sa descente jusqu'au point le plus bas à 20,0 s, puis remonte complètement seul pour verrouiller les genoux à 22,5 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.5
+  }
+}

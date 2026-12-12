@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_032",
+  "model": "gemini-4-neon-medium",
+  "seconds": 43.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d8ec6752-5a61-4f5f-9575-feea41de27c9",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Jacob Slump) sort la barre du rack vers 12 s, recule et se stabilise debout avant d'entamer sa descente à 18,0 s. Il atteint le point le plus bas de son squat à 19,5 s puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 21,0 s.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":21,\"t_move_start\":18}\n",
+    "duration_seconds": 41.324949,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Jacob Slump) sort la barre du rack vers 12 s, recule et se stabilise debout avant d'entamer sa descente à 18,0 s. Il atteint le point le plus bas de son squat à 19,5 s puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 21,0 s.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 21,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7542,
+      "output_tokens": 4425,
+      "thinking_tokens": 4014,
+      "cache_read_tokens": 22851,
+      "total_tokens": 11967
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Jacob Slump) sort la barre du rack vers 12 s, recule et se stabilise debout avant d'entamer sa descente à 18,0 s. Il atteint le point le plus bas de son squat à 19,5 s puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 21,0 s.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 21,
+    "t_move_start": 18
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_057",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "85461c9a-a26f-48d9-90ad-f8e6d3bb2a20",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke pendant un plan de coupe sur un entraîneur et le public, puis amorce sa descente vers 19,0 s. Il atteint le point le plus bas vers 21,5 s–22,0 s, reste bloqué en bas sans parvenir à remonter, et les suiveurs reprennent la barre à 23,0 s–23,5 s.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 22.942335,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke pendant un plan de coupe sur un entraîneur et le public, puis amorce sa descente vers 19,0 s. Il atteint le point le plus bas vers 21,5 s–22,0 s, reste bloqué en bas sans parvenir à remonter, et les suiveurs reprennent la barre à 23,0 s–23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18654,
+      "output_tokens": 3236,
+      "thinking_tokens": 2807,
+      "cache_read_tokens": 13174,
+      "total_tokens": 21890
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke pendant un plan de coupe sur un entraîneur et le public, puis amorce sa descente vers 19,0 s. Il atteint le point le plus bas vers 21,5 s–22,0 s, reste bloqué en bas sans parvenir à remonter, et les suiveurs reprennent la barre à 23,0 s–23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

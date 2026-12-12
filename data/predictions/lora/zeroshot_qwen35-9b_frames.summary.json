@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "all": {
+      "n": 30,
+      "invalid": 0,
+      "accuracy_official": 0.5,
+      "balanced_accuracy_official": 0.5,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.0
+      },
+      "accuracy_lights": 0.633,
+      "balanced_accuracy_lights": 0.5,
+      "fault_accuracy_no_lift": 0.0
+    },
+    "without_reversed": {
+      "n": 26,
+      "invalid": 0,
+      "accuracy_official": 0.577,
+      "balanced_accuracy_official": 0.5,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.0
+      },
+      "accuracy_lights": 0.577,
+      "balanced_accuracy_lights": 0.5,
+      "fault_accuracy_no_lift": 0.0
+    }
+  }
+}

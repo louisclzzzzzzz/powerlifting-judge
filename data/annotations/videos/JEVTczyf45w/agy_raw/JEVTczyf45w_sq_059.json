@@ -1,0 +1,71 @@
+{
+  "clip_id": "JEVTczyf45w_sq_059",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 45.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "1f2b329d-ed03-4a6a-8ad0-eda3d95ffbd1",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et entame sa descente après 20,5 s pour atteindre le point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à 22,5 s, puis redescend à 23,0 s où les suiveurs reprennent la barre.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 43.129479,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et entame sa descente après 20,5 s pour atteindre le point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à 22,5 s, puis redescend à 23,0 s où les suiveurs reprennent la barre.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18538,
+      "output_tokens": 3200,
+      "thinking_tokens": 2795,
+      "cache_read_tokens": 13156,
+      "total_tokens": 21738
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et entame sa descente après 20,5 s pour atteindre le point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à 22,5 s, puis redescend à 23,0 s où les suiveurs reprennent la barre.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

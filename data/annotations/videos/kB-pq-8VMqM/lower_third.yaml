@@ -1,0 +1,70 @@
+video_id: kB-pq-8VMqM
+anchor:
+  template_video: data/raw/kB-pq-8VMqM.mp4
+  ref_time: 1228.0
+  rect_xyxy:
+  - 105
+  - 672
+  - 765
+  - 690
+  search_xyxy:
+  - 0
+  - 540
+  - 820
+  - 720
+  match_min: 0.8
+fields:
+  rank:
+  - 215
+  - -107
+  - 345
+  - -87
+  country:
+  - 17
+  - -72
+  - 73
+  - -42
+  name:
+  - 124
+  - -75
+  - 455
+  - -39
+  slot1:
+  - 132
+  - -32
+  - 197
+  - -6
+  slot2:
+  - 229
+  - -32
+  - 294
+  - -6
+  slot3:
+  - 326
+  - -32
+  - 391
+  - -6
+  best:
+  - 560
+  - -32
+  - 625
+  - -6
+slot_colors:
+  good:
+  - 40
+  - 85
+  no_lift:
+  - - 0
+    - 10
+  - - 165
+    - 180
+  best:
+  - 15
+  - 35
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

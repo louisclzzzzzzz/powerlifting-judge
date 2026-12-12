@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_023",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e6a1b153-e9d9-4640-bd8e-1f88db85636f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète passe sous la barre entre 4,0 s et 5,5 s, la déracke et se tient debout à 6,0 s et 6,5 s avant de descendre en squat à partir de 6,5 s. Elle atteint le point le plus bas à 7,0 s, puis l'image reste figée dans cette position basse jusqu'à la fin de la vidéo (23,5 s) sans remontée.\",\"essai_termine\":false,\"t_bottom\":7,\"t_move_end\":7,\"t_move_start\":6.5}\n",
+    "duration_seconds": 16.783481,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète passe sous la barre entre 4,0 s et 5,5 s, la déracke et se tient debout à 6,0 s et 6,5 s avant de descendre en squat à partir de 6,5 s. Elle atteint le point le plus bas à 7,0 s, puis l'image reste figée dans cette position basse jusqu'à la fin de la vidéo (23,5 s) sans remontée.",
+      "essai_termine": false,
+      "t_bottom": 7,
+      "t_move_end": 7,
+      "t_move_start": 6.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18581,
+      "output_tokens": 3472,
+      "thinking_tokens": 3047,
+      "cache_read_tokens": 13170,
+      "total_tokens": 22053
+    }
+  },
+  "answer": {
+    "description": "L'athlète passe sous la barre entre 4,0 s et 5,5 s, la déracke et se tient debout à 6,0 s et 6,5 s avant de descendre en squat à partir de 6,5 s. Elle atteint le point le plus bas à 7,0 s, puis l'image reste figée dans cette position basse jusqu'à la fin de la vidéo (23,5 s) sans remontée.",
+    "essai_termine": false,
+    "t_bottom": 7,
+    "t_move_end": 7,
+    "t_move_start": 6.5
+  }
+}

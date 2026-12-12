@@ -1,0 +1,60 @@
+{
+  "clip_id": "c3miZsS-l68_sq_037",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 2.0,
+  "n_sheets": 4,
+  "stderr": "error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 142h50m37s.\nAGY_ERROR: {\"short_error\":\"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 142h50m37s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"error_code\":429,\"code_kind\":\"http\",\"retryable\":true,\"error_id\":\"b4ce34b3-e6f5-4390-9714-879ed3c3e61c-2\"}\n",
+  "agy": {
+    "conversation_id": "d0815496-454f-45ac-90e1-8caabc9c9757",
+    "status": "ERROR",
+    "response": "",
+    "error": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 142h50m37s.",
+    "duration_seconds": 0.079306,
+    "num_turns": 1,
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "total_tokens": 0
+    },
+    "finished_reason": "error"
+  },
+  "answer": null
+}

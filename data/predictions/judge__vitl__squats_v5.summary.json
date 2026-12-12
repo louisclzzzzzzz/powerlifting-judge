@@ -1,0 +1,387 @@
+{
+  "run": "judge__vitl__squats_v5",
+  "vjepa": "vitl",
+  "C": 0.1,
+  "n": 1927,
+  "class_balance": {
+    "good": 1514,
+    "no_lift": 413
+  },
+  "faults": {
+    "remontee": 168,
+    "profondeur": 147,
+    "inconnu/mêlé": 98
+  },
+  "results": [
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "vjepa",
+      "n": 1927,
+      "accuracy": 0.792,
+      "balanced_accuracy": 0.733,
+      "auc": 0.802,
+      "recall_no_lift": 0.63,
+      "recall_good": 0.837,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.84,
+          "balanced_accuracy": 0.814,
+          "auc": 0.871,
+          "recall_no_lift": 0.761,
+          "recall_good": 0.866
+        },
+        "croatia2024": {
+          "accuracy": 0.913,
+          "balanced_accuracy": 0.776,
+          "auc": 0.693,
+          "recall_no_lift": 0.6,
+          "recall_good": 0.951
+        },
+        "druskininkai2026": {
+          "accuracy": 0.794,
+          "balanced_accuracy": 0.697,
+          "auc": 0.77,
+          "recall_no_lift": 0.54,
+          "recall_good": 0.853
+        },
+        "malaga2025": {
+          "accuracy": 0.845,
+          "balanced_accuracy": 0.679,
+          "auc": 0.718,
+          "recall_no_lift": 0.462,
+          "recall_good": 0.897
+        },
+        "reno2026": {
+          "accuracy": 0.747,
+          "balanced_accuracy": 0.698,
+          "auc": 0.767,
+          "recall_no_lift": 0.606,
+          "recall_good": 0.79
+        },
+        "tartu2023": {
+          "accuracy": 0.931,
+          "balanced_accuracy": 0.731,
+          "auc": 0.815,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.963
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "squelette",
+      "n": 1927,
+      "accuracy": 0.678,
+      "balanced_accuracy": 0.643,
+      "auc": 0.686,
+      "recall_no_lift": 0.584,
+      "recall_good": 0.703,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.711,
+          "balanced_accuracy": 0.684,
+          "auc": 0.699,
+          "recall_no_lift": 0.628,
+          "recall_good": 0.739
+        },
+        "croatia2024": {
+          "accuracy": 0.609,
+          "balanced_accuracy": 0.693,
+          "auc": 0.712,
+          "recall_no_lift": 0.8,
+          "recall_good": 0.585
+        },
+        "druskininkai2026": {
+          "accuracy": 0.602,
+          "balanced_accuracy": 0.653,
+          "auc": 0.709,
+          "recall_no_lift": 0.736,
+          "recall_good": 0.571
+        },
+        "malaga2025": {
+          "accuracy": 0.782,
+          "balanced_accuracy": 0.643,
+          "auc": 0.672,
+          "recall_no_lift": 0.462,
+          "recall_good": 0.825
+        },
+        "reno2026": {
+          "accuracy": 0.692,
+          "balanced_accuracy": 0.622,
+          "auc": 0.691,
+          "recall_no_lift": 0.492,
+          "recall_good": 0.752
+        },
+        "tartu2023": {
+          "accuracy": 0.69,
+          "balanced_accuracy": 0.602,
+          "auc": 0.648,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.704
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "juge (moyenne)",
+      "n": 1927,
+      "accuracy": 0.794,
+      "balanced_accuracy": 0.735,
+      "auc": 0.81,
+      "recall_no_lift": 0.632,
+      "recall_good": 0.838,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.84,
+          "balanced_accuracy": 0.805,
+          "auc": 0.878,
+          "recall_no_lift": 0.735,
+          "recall_good": 0.875
+        },
+        "croatia2024": {
+          "accuracy": 0.913,
+          "balanced_accuracy": 0.776,
+          "auc": 0.722,
+          "recall_no_lift": 0.6,
+          "recall_good": 0.951
+        },
+        "druskininkai2026": {
+          "accuracy": 0.768,
+          "balanced_accuracy": 0.707,
+          "auc": 0.776,
+          "recall_no_lift": 0.609,
+          "recall_good": 0.805
+        },
+        "malaga2025": {
+          "accuracy": 0.864,
+          "balanced_accuracy": 0.69,
+          "auc": 0.778,
+          "recall_no_lift": 0.462,
+          "recall_good": 0.918
+        },
+        "reno2026": {
+          "accuracy": 0.764,
+          "balanced_accuracy": 0.705,
+          "auc": 0.781,
+          "recall_no_lift": 0.596,
+          "recall_good": 0.815
+        },
+        "tartu2023": {
+          "accuracy": 0.897,
+          "balanced_accuracy": 0.713,
+          "auc": 0.778,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.926
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "vjepa",
+      "n": 1927,
+      "accuracy": 0.632,
+      "balanced_accuracy": 0.62,
+      "auc": 0.673,
+      "recall_no_lift": 0.598,
+      "recall_good": 0.641,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.511,
+          "balanced_accuracy": 0.629,
+          "auc": 0.798,
+          "recall_no_lift": 0.867,
+          "recall_good": 0.392
+        },
+        "croatia2024": {
+          "accuracy": 0.913,
+          "balanced_accuracy": 0.688,
+          "auc": 0.756,
+          "recall_no_lift": 0.4,
+          "recall_good": 0.976
+        },
+        "druskininkai2026": {
+          "accuracy": 0.777,
+          "balanced_accuracy": 0.655,
+          "auc": 0.687,
+          "recall_no_lift": 0.46,
+          "recall_good": 0.851
+        },
+        "malaga2025": {
+          "accuracy": 0.873,
+          "balanced_accuracy": 0.661,
+          "auc": 0.682,
+          "recall_no_lift": 0.385,
+          "recall_good": 0.938
+        },
+        "reno2026": {
+          "accuracy": 0.561,
+          "balanced_accuracy": 0.548,
+          "auc": 0.628,
+          "recall_no_lift": 0.523,
+          "recall_good": 0.573
+        },
+        "tartu2023": {
+          "accuracy": 0.862,
+          "balanced_accuracy": 0.694,
+          "auc": 0.815,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.889
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "squelette",
+      "n": 1927,
+      "accuracy": 0.674,
+      "balanced_accuracy": 0.624,
+      "auc": 0.666,
+      "recall_no_lift": 0.535,
+      "recall_good": 0.712,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.736,
+          "balanced_accuracy": 0.685,
+          "auc": 0.7,
+          "recall_no_lift": 0.584,
+          "recall_good": 0.786
+        },
+        "croatia2024": {
+          "accuracy": 0.609,
+          "balanced_accuracy": 0.693,
+          "auc": 0.717,
+          "recall_no_lift": 0.8,
+          "recall_good": 0.585
+        },
+        "druskininkai2026": {
+          "accuracy": 0.487,
+          "balanced_accuracy": 0.596,
+          "auc": 0.69,
+          "recall_no_lift": 0.77,
+          "recall_good": 0.421
+        },
+        "malaga2025": {
+          "accuracy": 0.773,
+          "balanced_accuracy": 0.638,
+          "auc": 0.673,
+          "recall_no_lift": 0.462,
+          "recall_good": 0.814
+        },
+        "reno2026": {
+          "accuracy": 0.735,
+          "balanced_accuracy": 0.618,
+          "auc": 0.703,
+          "recall_no_lift": 0.399,
+          "recall_good": 0.837
+        },
+        "tartu2023": {
+          "accuracy": 0.69,
+          "balanced_accuracy": 0.602,
+          "auc": 0.667,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.704
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "juge (moyenne)",
+      "n": 1927,
+      "accuracy": 0.639,
+      "balanced_accuracy": 0.629,
+      "auc": 0.698,
+      "recall_no_lift": 0.61,
+      "recall_good": 0.647,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.524,
+          "balanced_accuracy": 0.632,
+          "auc": 0.781,
+          "recall_no_lift": 0.85,
+          "recall_good": 0.415
+        },
+        "croatia2024": {
+          "accuracy": 0.935,
+          "balanced_accuracy": 0.788,
+          "auc": 0.741,
+          "recall_no_lift": 0.6,
+          "recall_good": 0.976
+        },
+        "druskininkai2026": {
+          "accuracy": 0.766,
+          "balanced_accuracy": 0.679,
+          "auc": 0.718,
+          "recall_no_lift": 0.54,
+          "recall_good": 0.819
+        },
+        "malaga2025": {
+          "accuracy": 0.873,
+          "balanced_accuracy": 0.661,
+          "auc": 0.724,
+          "recall_no_lift": 0.385,
+          "recall_good": 0.938
+        },
+        "reno2026": {
+          "accuracy": 0.576,
+          "balanced_accuracy": 0.556,
+          "auc": 0.653,
+          "recall_no_lift": 0.518,
+          "recall_good": 0.593
+        },
+        "tartu2023": {
+          "accuracy": 0.862,
+          "balanced_accuracy": 0.694,
+          "auc": 0.759,
+          "recall_no_lift": 0.5,
+          "recall_good": 0.889
+        }
+      }
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "vjepa",
+      "n": 315,
+      "accuracy": 0.921,
+      "balanced_accuracy": 0.92,
+      "auc": 0.967,
+      "recall_no_lift": 0.918,
+      "recall_good": 0.923
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "squelette",
+      "n": 315,
+      "accuracy": 0.794,
+      "balanced_accuracy": 0.798,
+      "auc": 0.844,
+      "recall_no_lift": 0.864,
+      "recall_good": 0.732
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "juge (moyenne)",
+      "n": 315,
+      "accuracy": 0.921,
+      "balanced_accuracy": 0.922,
+      "auc": 0.968,
+      "recall_no_lift": 0.946,
+      "recall_good": 0.899
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "aucune (mesure brute)",
+      "modele": "profondeur mesurée seule",
+      "n": 315,
+      "auc": 0.64
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_004",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6d3e0767-6dae-4b7e-86e7-06ba1c33ae0d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place en position de départ puis amorce sa descente après t=18.5s (visiblement engagée à t=19.0s), atteint le point le plus bas à t=20.0s et remonte complètement seule jusqu'au verrouillage des genoux à t=22.5s avant l'intervention des suiveurs pour reposer la barre à t=23.5s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 16.768641,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place en position de départ puis amorce sa descente après t=18.5s (visiblement engagée à t=19.0s), atteint le point le plus bas à t=20.0s et remonte complètement seule jusqu'au verrouillage des genoux à t=22.5s avant l'intervention des suiveurs pour reposer la barre à t=23.5s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18572,
+      "output_tokens": 2643,
+      "thinking_tokens": 2211,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21215
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place en position de départ puis amorce sa descente après t=18.5s (visiblement engagée à t=19.0s), atteint le point le plus bas à t=20.0s et remonte complètement seule jusqu'au verrouillage des genoux à t=22.5s avant l'intervention des suiveurs pour reposer la barre à t=23.5s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

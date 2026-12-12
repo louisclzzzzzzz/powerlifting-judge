@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_043",
+  "model": "gemini-4-neon-medium",
+  "seconds": 44.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "927255bc-28c4-42ea-b693-9af68fcba19f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente vers 19,5 s jusqu'au point le plus bas à 21,0 s. Elle amorce la remontée puis bloque à mi-hauteur entre 22,0 s et 23,0 s avant de redescendre, et les trois pareurs reprennent la barre à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 42.195866,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente vers 19,5 s jusqu'au point le plus bas à 21,0 s. Elle amorce la remontée puis bloque à mi-hauteur entre 22,0 s et 23,0 s avant de redescendre, et les trois pareurs reprennent la barre à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7430,
+      "output_tokens": 4264,
+      "thinking_tokens": 3845,
+      "cache_read_tokens": 22842,
+      "total_tokens": 11694
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule et se stabilise debout avant d'entamer sa descente vers 19,5 s jusqu'au point le plus bas à 21,0 s. Elle amorce la remontée puis bloque à mi-hauteur entre 22,0 s et 23,0 s avant de redescendre, et les trois pareurs reprennent la barre à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 19.5
+  }
+}

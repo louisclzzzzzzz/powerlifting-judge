@@ -1,0 +1,104 @@
+{
+  "n_detected": 69,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 62,
+  "n_low_confidence": 18,
+  "verdict_agreement": {
+    "agree": 61,
+    "total": 62,
+    "rate": 0.9839,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 39,
+    "total": 40
+  },
+  "disagreements": [
+    {
+      "det_id": 64.0,
+      "t_verdict_hms": "1:21:10.17",
+      "athlete": "Matteo Marzolla",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Daniel Duke #1",
+      "Marin Milikić",
+      "Alexandros Kinanis",
+      "Jaco Jacobsz",
+      "Arturo Axel Arredondo Carrasco",
+      "Benjamin Sacco",
+      "Bernardo Ibañez Pawahton",
+      "Ding Kai Tan",
+      "Winston Ang"
+    ],
+    [
+      "Abdallah Mohamed",
+      "Jonathan Akagha",
+      "Adrian Świerczyński",
+      "Hung Phan",
+      "Uroš Pihler",
+      "Jonathan Celis",
+      "Matteo Marzolla",
+      "Tomáš Schránil",
+      "Ayuto Motoki",
+      "Fares Sboui",
+      "Timo Jakobi",
+      "Vít Okrouhlý"
+    ]
+  ],
+  "not_in_video": [
+    "Anatolii Novopismennyi",
+    "Anthony McNaughton",
+    "Corentin Clément",
+    "Emil Norling",
+    "Erik Mata",
+    "Jacob Slump",
+    "Keenan Lee",
+    "Minhyoung Lee",
+    "Nicolás Urioste",
+    "Regin SGA Stergakis",
+    "Sanchez Dillon",
+    "Vladimir Mbassi",
+    "Walter Cariazo"
+  ],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 300 kg entre Tomáš Schránil, Ayuto Motoki → ordre observé",
+    "vague 2, round 2 : égalité à 297.5 kg entre Hung Phan, Uroš Pihler → ordre observé",
+    "vague 2, round 2 : égalité à 300 kg entre Tomáš Schránil, Adrian Świerczyński → ordre observé",
+    "vague 2, round 3 : égalité à 292.5 kg entre Jonathan Akagha, Abdallah Mohamed → ordre observé",
+    "vague 1, round 1 : égalité à 240 kg entre Daniel Duke #1, Ding Kai Tan → ordre NON observé (tirage inconnu), choisi par l'alignement : Ding Kai Tan, Daniel Duke #1",
+    "vague 1, round 1 : égalité à 280 kg entre Bernardo Ibañez Pawahton, Winston Ang → ordre NON observé (tirage inconnu), choisi par l'alignement : Winston Ang, Bernardo Ibañez Pawahton",
+    "vague 1, round 3 : égalité à 285 kg entre Arturo Axel Arredondo Carrasco, Jaco Jacobsz → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaco Jacobsz, Arturo Axel Arredondo Carrasco",
+    "vague 2, round 3 : égalité à 330 kg entre Ayuto Motoki, Fares Sboui → ordre NON observé (tirage inconnu), choisi par l'alignement : Ayuto Motoki, Fares Sboui"
+  ],
+  "unmatched_detections": [
+    15.0,
+    20.0,
+    25.0,
+    29.0,
+    39.0,
+    48.0,
+    63.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Adrian Świerczyński",
+      "attempt": 3.0
+    }
+  ]
+}

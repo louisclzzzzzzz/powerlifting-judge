@@ -1,0 +1,73 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Gintaras Variakojis",
+      "Eero Ruokoski",
+      "Ajay Mulhern",
+      "Ivan Gabaldon Saez",
+      "Odysseas Markou",
+      "Finn O'Farrell",
+      "Ryan Musto",
+      "Trevor Klein",
+      "Pavel Benda",
+      "Jakub Naguszewski"
+    ],
+    [
+      "Najeeb Alkooheji",
+      "Benjamin Parraguez",
+      "Samuel St-Pierre",
+      "Josh Berriman",
+      "Joshua Ngoka",
+      "Temur Samkharadze",
+      "Mohammed Abousinan",
+      "Bjorn Andre Sutterud Westbye"
+    ]
+  ],
+  "not_in_video": [
+    "Guan-Ting Ke",
+    "Kristiaan Ten"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 220 kg entre Gintaras Variakojis, Eero Ruokoski → ordre observé",
+    "vague 1, round 1 : égalité à 270 kg entre Finn O'Farrell, Ryan Musto, Trevor Klein → ordre observé",
+    "vague 1, round 1 : égalité à 280 kg entre Pavel Benda, Jakub Naguszewski → ordre observé",
+    "vague 1, round 2 : égalité à 295 kg entre Pavel Benda, Jakub Naguszewski → ordre observé",
+    "vague 1, round 3 : égalité à 240 kg entre Gintaras Variakojis, Eero Ruokoski → ordre observé",
+    "vague 1, round 3 : égalité à 302.5 kg entre Pavel Benda, Jakub Naguszewski → ordre observé",
+    "vague 2, round 1 : égalité à 340 kg entre Joshua Ngoka, Temur Samkharadze → ordre observé",
+    "vague 2, round 3 : égalité à 390 kg entre Bjorn Andre Sutterud Westbye, Temur Samkharadze → ordre observé"
+  ],
+  "unmatched_detections": [
+    11,
+    22,
+    33,
+    37,
+    46,
+    56
+  ],
+  "unmatched_opl": []
+}

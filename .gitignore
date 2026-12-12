@@ -39,3 +39,10 @@ __pycache__/
 
 # Graphe de connaissances généré localement (graphify)
 graphify-out/
+models/
+data/predictions/*.jsonl
+data/features/
+data/lora/
+
+# Journaux d'exécution des files (volumineux, régénérés)
+logs/

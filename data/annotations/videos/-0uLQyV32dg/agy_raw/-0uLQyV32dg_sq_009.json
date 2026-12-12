@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_009",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "14f1876d-295f-49b8-923e-8edaf85f9e49",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule et stabilise sa position avant d'entamer la descente vers 17,0 s. Elle atteint le point le plus bas vers 20,5 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":17}\n",
+    "duration_seconds": 15.393135000000001,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule et stabilise sa position avant d'entamer la descente vers 17,0 s. Elle atteint le point le plus bas vers 20,5 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 8610,
+      "output_tokens": 2564,
+      "thinking_tokens": 2161,
+      "cache_read_tokens": 22876,
+      "total_tokens": 11174
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule et stabilise sa position avant d'entamer la descente vers 17,0 s. Elle atteint le point le plus bas vers 20,5 s, puis remonte complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 17
+  }
+}

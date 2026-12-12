@@ -1,0 +1,69 @@
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: 7_90qt_-zOE
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1126
+- 648
+- 107
+- 38
+crop_xywh:
+- 1120
+- 642
+- 120
+- 50
+lights_center_xy:
+- - 1151.1
+  - 666.4
+- - 1179.8
+  - 666.4
+- - 1208.6
+  - 666.3
+light_radius_px: 10.4
+card_band:
+  y: 680.5     # rectangle du carton : y 678-683 ; le disque finit à 676,8
+  half_h: 2
+card_dot_dx_observed:
+- -25.0
+- -0.1
+- -0.1
+- 0.1
+# EPF 2026 (Malte) : carton = rectangle centré sous le disque (rouge ou jaune vus le 9 déc.),
+# comme Malaga 2025, Tartu 2023 et Croatie 2024. La couleur seule décide.
+card_slots_dx:
+  red: 0.0
+  blue: 0.0
+  yellow: 0.0
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 270.0
+  - 727.0
+  - 981.0
+  - 1787.0
+  n_dot_samples: 4
+  created_utc: '2026-12-09T20:43:33+00:00'
+validated: false

@@ -1,0 +1,71 @@
+{
+  "clip_id": "FaOpagHT7-M_sq_012",
+  "model": "gemini-4-neon-medium",
+  "seconds": 48.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "633c6986-fc14-4e48-93b2-7f0cd87efc08",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète ajuste sa ceinture, se place sous la barre, la déracke et se stabilise debout sur le plateau. Il amorce sa descente vers 20,5 s, atteint le point le plus bas à 22,0 s, puis remonte complètement seul pour revenir debout, genoux verrouillés, à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":20.5}\n",
+    "duration_seconds": 46.683109,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète ajuste sa ceinture, se place sous la barre, la déracke et se stabilise debout sur le plateau. Il amorce sa descente vers 20,5 s, atteint le point le plus bas à 22,0 s, puis remonte complètement seul pour revenir debout, genoux verrouillés, à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7497,
+      "output_tokens": 3879,
+      "thinking_tokens": 3475,
+      "cache_read_tokens": 22854,
+      "total_tokens": 11376
+    }
+  },
+  "answer": {
+    "description": "L'athlète ajuste sa ceinture, se place sous la barre, la déracke et se stabilise debout sur le plateau. Il amorce sa descente vers 20,5 s, atteint le point le plus bas à 22,0 s, puis remonte complètement seul pour revenir debout, genoux verrouillés, à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 20.5
+  }
+}

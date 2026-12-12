@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_011",
+  "model": "gemini-4-neon-medium",
+  "seconds": 49.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "25354e36-f8b9-463f-9d6b-b38c5aa097b9",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après s'être installé sous la barre, l'avoir sortie des chandelles et s'être stabilisé debout, l'athlète entame sa descente vers 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à revenir debout genoux verrouillés à 21,5 s. Il maintient brièvement la position avant de reposer la barre sur les chandelles entre 22,5 s et 23,5 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":21.5,\"t_move_start\":17}\n",
+    "duration_seconds": 47.32989,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après s'être installé sous la barre, l'avoir sortie des chandelles et s'être stabilisé debout, l'athlète entame sa descente vers 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à revenir debout genoux verrouillés à 21,5 s. Il maintient brièvement la position avant de reposer la barre sur les chandelles entre 22,5 s et 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 21.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7521,
+      "output_tokens": 4915,
+      "thinking_tokens": 4474,
+      "cache_read_tokens": 22881,
+      "total_tokens": 12436
+    }
+  },
+  "answer": {
+    "description": "Après s'être installé sous la barre, l'avoir sortie des chandelles et s'être stabilisé debout, l'athlète entame sa descente vers 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte seul jusqu'à revenir debout genoux verrouillés à 21,5 s. Il maintient brièvement la position avant de reposer la barre sur les chandelles entre 22,5 s et 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 21.5,
+    "t_move_start": 17
+  }
+}

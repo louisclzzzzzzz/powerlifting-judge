@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_015",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.9,
+  "n_sheets": 3,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "5d585a86-4812-4286-bf55-7500d3adff09",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke et se stabilise debout jusqu'à t=8,0 s, puis amorce la descente jusqu'au point le plus bas à t=10,0 s. Elle remonte ensuite complètement seule jusqu'à revenir debout autour de t=12,5 s avant de reposer la barre sur les supports entre t=13,0 s et t=13,5 s.\",\"essai_termine\":true,\"t_bottom\":10,\"t_move_end\":12.5,\"t_move_start\":8}\n",
+    "duration_seconds": 16.935108,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke et se stabilise debout jusqu'à t=8,0 s, puis amorce la descente jusqu'au point le plus bas à t=10,0 s. Elle remonte ensuite complètement seule jusqu'à revenir debout autour de t=12,5 s avant de reposer la barre sur les supports entre t=13,0 s et t=13,5 s.",
+      "essai_termine": true,
+      "t_bottom": 10,
+      "t_move_end": 12.5,
+      "t_move_start": 8
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 17360,
+      "output_tokens": 2611,
+      "thinking_tokens": 2263,
+      "cache_read_tokens": 13162,
+      "total_tokens": 19971
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke et se stabilise debout jusqu'à t=8,0 s, puis amorce la descente jusqu'au point le plus bas à t=10,0 s. Elle remonte ensuite complètement seule jusqu'à revenir debout autour de t=12,5 s avant de reposer la barre sur les supports entre t=13,0 s et t=13,5 s.",
+    "essai_termine": true,
+    "t_bottom": 10,
+    "t_move_end": 12.5,
+    "t_move_start": 8
+  }
+}

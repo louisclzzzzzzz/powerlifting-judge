@@ -1,0 +1,59 @@
+{
+  "n_detected": 35,
+  "n_opl_attempts_group": 36,
+  "n_aligned": 35,
+  "n_low_confidence": 1,
+  "verdict_agreement": {
+    "agree": 35,
+    "total": 35,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 24,
+    "total": 24
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Joanne Clarke",
+      "Theodora Boumpouka",
+      "Maria Farrugia",
+      "Suhana Voskuilen",
+      "Madelein Canto",
+      "Alhanouf Altamimi",
+      "Heather Connor",
+      "Annalisa Motta",
+      "Vicky Kijumnuayporn",
+      "Anežka Miková",
+      "Tiffany Chapon",
+      "Simone Lai"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 117.5 kg entre Suhana Voskuilen, Madelein Canto → ordre observé",
+    "vague 1, round 1 : égalité à 135 kg entre Heather Connor, Annalisa Motta, Vicky Kijumnuayporn → ordre observé",
+    "vague 1, round 2 : égalité à 125 kg entre Alhanouf Altamimi, Madelein Canto → ordre observé",
+    "vague 1, round 2 : égalité à 140 kg entre Simone Lai, Annalisa Motta → ordre observé",
+    "vague 1, round 2 : égalité à 142.5 kg entre Heather Connor, Vicky Kijumnuayporn → ordre observé",
+    "vague 1, round 3 : égalité à 127.5 kg entre Alhanouf Altamimi, Suhana Voskuilen, Madelein Canto → ordre observé",
+    "vague 1, round 3 : égalité à 145 kg entre Simone Lai, Vicky Kijumnuayporn → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Simone Lai",
+      "attempt": 1
+    }
+  ]
+}

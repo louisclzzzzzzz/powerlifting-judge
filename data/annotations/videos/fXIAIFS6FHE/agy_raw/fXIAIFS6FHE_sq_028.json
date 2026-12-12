@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_028",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 33.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "c93a5d3b-1fa5-4765-a365-8aef04ec04fe",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 12,5 s, recule pour se placer puis commence sa descente après 18,5 s, atteint le point le plus bas à 20,5 s et remonte seule après un passage difficile autour de 22,0 s pour revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 31.230015,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 12,5 s, recule pour se placer puis commence sa descente après 18,5 s, atteint le point le plus bas à 20,5 s et remonte seule après un passage difficile autour de 22,0 s pour revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18333,
+      "output_tokens": 3358,
+      "thinking_tokens": 2947,
+      "cache_read_tokens": 13161,
+      "total_tokens": 21691
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 12,5 s, recule pour se placer puis commence sa descente après 18,5 s, atteint le point le plus bas à 20,5 s et remonte seule après un passage difficile autour de 22,0 s pour revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

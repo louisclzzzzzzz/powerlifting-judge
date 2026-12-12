@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "d667ea8daa20b655ef5583a043cf78d1c911d65b",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/d667ea8daa20b655ef5583a043cf78d1c911d65b/meet-data/ipf/2503/entries.csv",
+      "sha256": "ab438dbfbe1cf0340cda5ac2fb66f4504474596b7a0457336264ab3a04f06b60"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/d667ea8daa20b655ef5583a043cf78d1c911d65b/meet-data/ipf/2503/meet.csv",
+      "sha256": "2947420c0e0147461a0ff649e435187d3bf813fd5e417aee25cc686dc332dc50"
+    }
+  },
+  "meet": {
+    "Federation": "IPF",
+    "Date": "2025-06-08",
+    "MeetCountry": "Germany",
+    "MeetState": "",
+    "MeetTown": "Chemnitz",
+    "MeetName": "World Classic Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-07T22:05:14+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "57",
+    "division": "Open",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 33,
+  "n_attempts": 99,
+  "consistency_issues": []
+}

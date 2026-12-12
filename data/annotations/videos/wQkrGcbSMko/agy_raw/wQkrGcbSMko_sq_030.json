@@ -1,0 +1,71 @@
+{
+  "clip_id": "wQkrGcbSMko_sq_030",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "2b1a0915-5943-4d7b-bbe2-d2cc594158ee",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule pour se placer et attend immobile jusqu'à environ 18,2 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte ensuite seul sans intervention des suiveurs et verrouille les genoux en position debout à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.2}\n",
+    "duration_seconds": 18.473599,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule pour se placer et attend immobile jusqu'à environ 18,2 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte ensuite seul sans intervention des suiveurs et verrouille les genoux en position debout à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18679,
+      "output_tokens": 3571,
+      "thinking_tokens": 3163,
+      "cache_read_tokens": 13165,
+      "total_tokens": 22250
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule pour se placer et attend immobile jusqu'à environ 18,2 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte ensuite seul sans intervention des suiveurs et verrouille les genoux en position debout à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.2
+  }
+}

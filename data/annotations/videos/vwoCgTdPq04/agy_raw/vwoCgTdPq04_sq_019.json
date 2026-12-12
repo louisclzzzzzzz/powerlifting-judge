@@ -1,0 +1,71 @@
+{
+  "clip_id": "vwoCgTdPq04_sq_019",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 23.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "025aa467-9fa5-4461-b2bd-27a619ee74f2",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, recule pour se placer et stabilise sa position debout. Elle commence à descendre juste après 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte complètement seule jusqu'à être debout, genoux verrouillés, à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":22.5,\"t_move_start\":17}\n",
+    "duration_seconds": 21.125456,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, recule pour se placer et stabilise sa position debout. Elle commence à descendre juste après 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte complètement seule jusqu'à être debout, genoux verrouillés, à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 22.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18577,
+      "output_tokens": 3532,
+      "thinking_tokens": 3134,
+      "cache_read_tokens": 13162,
+      "total_tokens": 22109
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, recule pour se placer et stabilise sa position debout. Elle commence à descendre juste après 17,0 s, atteint le point le plus bas à 19,0 s, puis remonte complètement seule jusqu'à être debout, genoux verrouillés, à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 22.5,
+    "t_move_start": 17
+  }
+}

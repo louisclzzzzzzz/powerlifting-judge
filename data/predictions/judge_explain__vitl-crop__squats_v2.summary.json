@@ -1,0 +1,8 @@
+{
+  "n": 60,
+  "verdict_accuracy": 0.75,
+  "explanation_consistent": 0.9166666666666666,
+  "n_nolift_detected_known_fault": 20,
+  "fault_accuracy": 0.9,
+  "seconds_mean": 3.7350000000000003
+}

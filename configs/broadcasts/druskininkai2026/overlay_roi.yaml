@@ -1,0 +1,77 @@
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: QVjeY204Pxc
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1127
+- 652
+- 95
+- 39
+crop_xywh:
+- 1121
+- 646
+- 108
+- 52
+lights_center_xy:
+- - 1142.1
+  - 667.4
+- - 1173.5
+  - 667.5
+- - 1204.9
+  - 667.4
+light_radius_px: 13.1
+card_band:
+  y: 682.8
+  half_h: 4
+card_dot_dx_observed:
+- -9.6
+- -9.5
+- -9.5
+- -9.4
+- -9.1
+- -0.6
+- -0.1
+- 0.1
+- 0.1
+- 0.1
+card_slots_dx:
+  red: -9.3
+  blue: 0.9
+  yellow: 11.1
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 667.0
+  - 713.0
+  - 912.0
+  - 968.0
+  - 1072.0
+  - 1345.0
+  - 1446.0
+  n_dot_samples: 10
+  created_utc: '2026-12-07T22:25:05+00:00'
+validated: true
+validated_by: revue visuelle de data/frames/calibration/roi_zoom_grid.png (11 timestamps, WWW/WRR/WRW/WWR/RWW, points rouges dx -9), 2026-12-07

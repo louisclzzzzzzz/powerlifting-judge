@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_049",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "5919d951-a195-4c93-a9bf-08bb3bcfe2c2",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se stabilise debout puis entame sa descente vers 19,0 s et atteint le point le plus bas du squat à 21,5 s. Elle ne parvient pas à remonter et les suiveurs reprennent la barre à 22,5 s pour la reposer sur le rack.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 18.565359,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se stabilise debout puis entame sa descente vers 19,0 s et atteint le point le plus bas du squat à 21,5 s. Elle ne parvient pas à remonter et les suiveurs reprennent la barre à 22,5 s pour la reposer sur le rack.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31478,
+      "output_tokens": 2613,
+      "thinking_tokens": 2215,
+      "cache_read_tokens": 0,
+      "total_tokens": 34091
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se stabilise debout puis entame sa descente vers 19,0 s et atteint le point le plus bas du squat à 21,5 s. Elle ne parvient pas à remonter et les suiveurs reprennent la barre à 22,5 s pour la reposer sur le rack.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

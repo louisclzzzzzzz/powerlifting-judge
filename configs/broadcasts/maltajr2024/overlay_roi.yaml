@@ -1,0 +1,69 @@
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: vdFOExXQMVQ
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1093
+- 636
+- 116
+- 42
+crop_xywh:
+- 1087
+- 630
+- 128
+- 54
+lights_center_xy:
+- - 1109.1
+  - 653.8
+- - 1149.3
+  - 653.9
+- - 1189.3
+  - 653.8
+light_radius_px: 14.4
+card_band:
+  y: 674.0     # rectangle du carton : y 671-678 ; le disque finit à 668,2
+  half_h: 3
+card_dot_dx_observed:
+- -0.3
+- -0.2
+# IPF SJr/Jr 2024 (Malte) : carton = rectangle centré sous le disque (rouge ou bleu vus le 9 déc.).
+# La couleur seule décide, comme aux retransmissions EPF.
+card_slots_dx:
+  red: 0.0
+  blue: 0.0
+  yellow: 0.0
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 996.0
+  - 1144.0
+  - 1655.0
+  - 1750.0
+  - 2361.0
+  - 3023.0
+  n_dot_samples: 2
+  created_utc: '2026-12-09T20:48:04+00:00'
+validated: false

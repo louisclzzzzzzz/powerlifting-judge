@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_025",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b3cfb9d3-b92e-4422-a405-c287ae5de59c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place et commence sa descente à 18,5 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée et les suiveurs reprennent la barre à 22,0 s.\",\"essai_termine\":false,\"t_bottom\":19.5,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 17.372881,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place et commence sa descente à 18,5 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée et les suiveurs reprennent la barre à 22,0 s.",
+      "essai_termine": false,
+      "t_bottom": 19.5,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18309,
+      "output_tokens": 2608,
+      "thinking_tokens": 2216,
+      "cache_read_tokens": 13161,
+      "total_tokens": 20917
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place et commence sa descente à 18,5 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée et les suiveurs reprennent la barre à 22,0 s.",
+    "essai_termine": false,
+    "t_bottom": 19.5,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

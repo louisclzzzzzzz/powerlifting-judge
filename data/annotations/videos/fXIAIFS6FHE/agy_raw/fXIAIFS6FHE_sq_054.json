@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_054",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 23.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "19690a9b-5e77-4d31-98ab-bd55e14d5973",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre et ajuste son placement jusqu'au signal de l'arbitre vers 17,0 s. Elle commence à descendre vers 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.5}\n",
+    "duration_seconds": 21.124048,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre et ajuste son placement jusqu'au signal de l'arbitre vers 17,0 s. Elle commence à descendre vers 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18371,
+      "output_tokens": 2707,
+      "thinking_tokens": 2310,
+      "cache_read_tokens": 13165,
+      "total_tokens": 21078
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre et ajuste son placement jusqu'au signal de l'arbitre vers 17,0 s. Elle commence à descendre vers 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.5
+  }
+}

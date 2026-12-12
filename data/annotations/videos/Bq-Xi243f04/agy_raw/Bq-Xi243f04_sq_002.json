@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_002",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "5fdcd3f8-1631-4ae8-828b-363b913d813d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke et se positionne, puis entame sa descente à 18,0 s pour atteindre le point le plus bas à 20,0 s. Il remonte ensuite seul jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18}\n",
+    "duration_seconds": 17.401315,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke et se positionne, puis entame sa descente à 18,0 s pour atteindre le point le plus bas à 20,0 s. Il remonte ensuite seul jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18653,
+      "output_tokens": 3282,
+      "thinking_tokens": 2879,
+      "cache_read_tokens": 13165,
+      "total_tokens": 21935
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke et se positionne, puis entame sa descente à 18,0 s pour atteindre le point le plus bas à 20,0 s. Il remonte ensuite seul jusqu'à la position debout genoux verrouillés à 22,0 s avant de reposer la barre sur le rack.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18
+  }
+}

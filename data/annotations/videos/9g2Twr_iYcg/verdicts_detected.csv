@@ -1,0 +1,14 @@
+det_id,t_verdict,t_verdict_hms,t_onset,t_offset,duration_s,n_frames,lights,lights_agreement,cards,cards_agreement,card_dx,decision,notes,badge_text,thumbnail
+1,60.933,0:01:00.93,61.0,65.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_001_00060.93.png
+2,151.367,0:02:31.37,151.5,156.0,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH,data/frames/verdicts/9g2Twr_iYcg/verdict_002_00151.37.png
+3,200.6,0:03:20.60,200.5,205.0,4.5,10,WWR,1.0,,1.0,,good,,GOOD LIFT / YELLOW CARD,data/frames/verdicts/9g2Twr_iYcg/verdict_003_00200.60.png
+4,247.933,0:04:07.93,248.0,252.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_004_00247.93.png
+5,300.733,0:05:00.73,300.5,305.0,4.5,10,RRW,1.0,,1.0,,no_lift,,NO LIFT / NOT DEEP ENOUGH,data/frames/verdicts/9g2Twr_iYcg/verdict_005_00300.73.png
+6,365.733,0:06:05.73,365.5,370.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_006_00365.73.png
+7,448.867,0:07:28.87,449.0,453.5,4.5,9,WWR,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/9g2Twr_iYcg/verdict_007_00448.87.png
+8,524.433,0:08:44.43,524.5,529.0,4.5,10,WWR,1.0,,1.0,,good,,GOOD LIFT / NOT DEEP ENOUGH,data/frames/verdicts/9g2Twr_iYcg/verdict_008_00524.43.png
+9,575.767,0:09:35.77,576.0,580.0,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_009_00575.77.png
+10,622.933,0:10:22.93,623.0,627.5,4.5,10,RRR,1.0,,1.0,,no_lift,,NO LIFT / YELLOW CARD,data/frames/verdicts/9g2Twr_iYcg/verdict_010_00622.93.png
+11,669.7,0:11:09.70,669.5,674.0,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_011_00669.70.png
+12,736.933,0:12:16.93,737.0,741.5,4.5,10,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_012_00736.93.png
+13,815.267,0:13:35.27,815.5,819.5,4.0,9,WWW,1.0,,1.0,,good,,GOOD LIFT,data/frames/verdicts/9g2Twr_iYcg/verdict_013_00815.27.png

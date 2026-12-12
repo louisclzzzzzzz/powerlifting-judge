@@ -1,0 +1,71 @@
+{
+  "clip_id": "FaOpagHT7-M_sq_027",
+  "model": "gemini-4-neon-medium",
+  "seconds": 48.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "342974b5-eb65-4005-807e-6bb60e616266",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack entre 12,0 s et 13,5 s, se stabilise debout puis entame sa descente à 21,0 s. Il atteint le point le plus bas vers 22,5 s, ne parvient pas à remonter seul et les suiveurs interviennent pour reprendre la barre vers 23,0 s.\",\"essai_termine\":false,\"t_bottom\":22.5,\"t_move_end\":23,\"t_move_start\":21}\n",
+    "duration_seconds": 46.613106,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack entre 12,0 s et 13,5 s, se stabilise debout puis entame sa descente à 21,0 s. Il atteint le point le plus bas vers 22,5 s, ne parvient pas à remonter seul et les suiveurs interviennent pour reprendre la barre vers 23,0 s.",
+      "essai_termine": false,
+      "t_bottom": 22.5,
+      "t_move_end": 23,
+      "t_move_start": 21
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7497,
+      "output_tokens": 5585,
+      "thinking_tokens": 5174,
+      "cache_read_tokens": 22870,
+      "total_tokens": 13082
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack entre 12,0 s et 13,5 s, se stabilise debout puis entame sa descente à 21,0 s. Il atteint le point le plus bas vers 22,5 s, ne parvient pas à remonter seul et les suiveurs interviennent pour reprendre la barre vers 23,0 s.",
+    "essai_termine": false,
+    "t_bottom": 22.5,
+    "t_move_end": 23,
+    "t_move_start": 21
+  }
+}

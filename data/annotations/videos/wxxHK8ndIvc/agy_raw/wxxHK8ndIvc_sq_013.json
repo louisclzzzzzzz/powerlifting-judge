@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_013",
+  "model": "gemini-4-neon-medium",
+  "seconds": 63.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "aca63ea1-91e6-4f25-ad14-3f771b3d15e5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 9,0 s, recule pour se stabiliser, puis amorce la descente du squat à 18,0 s jusqu'au point bas à 20,0 s. Il remonte complètement seul pour verrouiller les genoux à 21,5 s avant de reposer la barre sur les chandelles à partir de 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":21.5,\"t_move_start\":18}\n",
+    "duration_seconds": 61.206872,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 9,0 s, recule pour se stabiliser, puis amorce la descente du squat à 18,0 s jusqu'au point bas à 20,0 s. Il remonte complètement seul pour verrouiller les genoux à 21,5 s avant de reposer la barre sur les chandelles à partir de 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 21.5,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7216,
+      "output_tokens": 4873,
+      "thinking_tokens": 4461,
+      "cache_read_tokens": 22851,
+      "total_tokens": 12089
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 9,0 s, recule pour se stabiliser, puis amorce la descente du squat à 18,0 s jusqu'au point bas à 20,0 s. Il remonte complètement seul pour verrouiller les genoux à 21,5 s avant de reposer la barre sur les chandelles à partir de 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 21.5,
+    "t_move_start": 18
+  }
+}

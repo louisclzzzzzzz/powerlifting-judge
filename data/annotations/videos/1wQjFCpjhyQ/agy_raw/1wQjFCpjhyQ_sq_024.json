@@ -1,0 +1,71 @@
+{
+  "clip_id": "1wQjFCpjhyQ_sq_024",
+  "model": "gemini-4-neon-medium",
+  "seconds": 38.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "5923e348-f1f6-492e-ba40-395a8bdb408c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 10-11 s, se met en place puis entame sa descente à 18,0 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée au point de blocage entre 20,5 s et 23,0 s, avant de redescendre légèrement à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.\",\"essai_termine\":false,\"t_bottom\":19.5,\"t_move_end\":23.5,\"t_move_start\":18}\n",
+    "duration_seconds": 36.088467,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 10-11 s, se met en place puis entame sa descente à 18,0 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée au point de blocage entre 20,5 s et 23,0 s, avant de redescendre légèrement à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.",
+      "essai_termine": false,
+      "t_bottom": 19.5,
+      "t_move_end": 23.5,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7498,
+      "output_tokens": 3970,
+      "thinking_tokens": 3540,
+      "cache_read_tokens": 22864,
+      "total_tokens": 11468
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 10-11 s, se met en place puis entame sa descente à 18,0 s jusqu'au point le plus bas à 19,5 s. Elle amorce la remontée mais reste bloquée au point de blocage entre 20,5 s et 23,0 s, avant de redescendre légèrement à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.",
+    "essai_termine": false,
+    "t_bottom": 19.5,
+    "t_move_end": 23.5,
+    "t_move_start": 18
+  }
+}

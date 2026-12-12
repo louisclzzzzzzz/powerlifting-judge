@@ -1,0 +1,81 @@
+{
+  "n_detected": 66,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 63,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 62,
+    "total": 63,
+    "rate": 0.9841,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 46,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 16
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 41,
+    "total": 41
+  },
+  "disagreements": [
+    {
+      "det_id": 17,
+      "t_verdict_hms": "0:24:13.37",
+      "athlete": "Carlos Burgos",
+      "attempt": 2.0,
+      "lights": "RRW",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "flights": [
+    [
+      "David Gurvey",
+      "Jay Thompson",
+      "Yoshihisa Imai",
+      "Raymond Robinson",
+      "James Nahirniak",
+      "Michael Feldhaus",
+      "Carlos Burgos",
+      "Shoichi Watanabe",
+      "Joe McCullough",
+      "Michael Rodriguez #1"
+    ],
+    [
+      "Stéphan Latour",
+      "Hans-Erik Maack",
+      "Dumas Maugile",
+      "Eric Kupperstein",
+      "Stephen Varady",
+      "Seiji Harada",
+      "Grant Sugarman",
+      "Sandro D'Angelo",
+      "David Kent",
+      "Makoto Doi",
+      "Laddie Gibson"
+    ]
+  ],
+  "not_in_video": [
+    "Antonio Macía Pajarés"
+  ],
+  "tie_notes": [
+    "vague 1, round 3 : égalité à 165 kg entre Yoshihisa Imai, Jay Thompson → ordre observé",
+    "vague 2, round 2 : égalité à 180 kg entre Seiji Harada, Stephen Varady → ordre observé",
+    "vague 2, round 2 : égalité à 190 kg entre Laddie Gibson, Grant Sugarman → ordre observé",
+    "vague 2, round 3 : égalité à 182.5 kg entre Stephen Varady, Sandro D'Angelo → ordre observé",
+    "vague 2, round 3 : égalité à 200 kg entre Laddie Gibson, Grant Sugarman → ordre observé",
+    "vague 2, round 1 : égalité à 175 kg entre Grant Sugarman, Sandro D'Angelo, Laddie Gibson → ordre NON observé (tirage inconnu), choisi par l'alignement : Grant Sugarman, Sandro D'Angelo, Laddie Gibson"
+  ],
+  "unmatched_detections": [
+    37,
+    52,
+    64
+  ],
+  "unmatched_opl": []
+}

@@ -1,0 +1,66 @@
+{
+  "n_detected": 37,
+  "n_opl_attempts_group": 36,
+  "n_aligned": 36,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 35,
+    "total": 36,
+    "rate": 0.9722,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 22,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 21,
+    "total": 21
+  },
+  "disagreements": [
+    {
+      "det_id": 31,
+      "t_verdict_hms": "0:36:05.90",
+      "athlete": "Rubén Martínez Hoyo",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jason Anderson",
+      "Jason Wong",
+      "Paul Doherty",
+      "Didzis Bērziņš",
+      "Matthew Lucas #1",
+      "Reece Smith",
+      "Kimmo Matilainen",
+      "Akira Nakajima",
+      "Rubén Martínez Hoyo",
+      "Taras Tarasenko #1",
+      "Jari Saario",
+      "Michael Tuchscherer"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 275 kg entre Paul Doherty, Didzis Bērziņš, Matthew Lucas #1 → ordre observé",
+    "vague 1, round 1 : égalité à 290 kg entre Taras Tarasenko #1, Jari Saario → ordre observé",
+    "vague 1, round 2 : égalité à 300 kg entre Reece Smith, Akira Nakajima → ordre observé",
+    "vague 1, round 3 : égalité à 290 kg entre Jason Wong, Paul Doherty → ordre observé",
+    "vague 1, round 3 : égalité à 305 kg entre Rubén Martínez Hoyo, Kimmo Matilainen → ordre observé",
+    "vague 1, round 2 : égalité à 285 kg entre Jason Wong, Paul Doherty, Didzis Bērziņš → ordre NON observé (tirage inconnu), choisi par l'alignement : Jason Wong, Paul Doherty, Didzis Bērziņš"
+  ],
+  "unmatched_detections": [
+    37
+  ],
+  "unmatched_opl": []
+}

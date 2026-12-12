@@ -1,0 +1,19 @@
+source_url,det_id,t_verdict,t_verdict_hms,athlete,country,flight,attempt,load_kg,opl_result,banner_result,detected_decision,agree,lights,cards,ocr_country,ocr_name,ocr_attempt,ocr_load,name_score,confidence,candidates,notes
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Matteo Xaxa,Italy,1,1,155.0,good,good,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Bill Tenerelli,USA,1,1,175.0,good,good,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Brice Bourdeau,Canada,1,1,180.0,good,good,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Shawn Frasquillo,USA,1,1,180.0,good,good,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Tsunao Kudou,Japan,1,1,180.0,good,good,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,1.0,60.933,0:01:00.93,Iván Cancel,Puerto Rico,1,1,185.0,good,good,good,True,WWW,,,IVAN CANCEL,1.0,185.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,2.0,151.367,0:02:31.37,Matteo Xaxa,Italy,1,2,162.5,no_lift,no_lift,no_lift,True,RRR,,,MATTEO XAXA,2.0,162.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,3.0,200.6,0:03:20.60,Bill Tenerelli,USA,1,2,182.5,good,good,good,True,WWR,,,WILLIAM TENERELLI,2.0,182.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,4.0,247.933,0:04:07.93,Shawn Frasquillo,USA,1,2,187.5,good,good,good,True,WWW,,,SHAWN FRASQUILLO,2.0,187.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,5.0,300.733,0:05:00.73,Tsunao Kudou,Japan,1,2,190.0,no_lift,no_lift,no_lift,True,RRW,,,TSUNAO KUDOU,2.0,190.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,6.0,365.733,0:06:05.73,Brice Bourdeau,Canada,1,2,192.5,good,good,good,True,WWW,,,BRICE BOURDEAU,2.0,192.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,7.0,448.867,0:07:28.87,Iván Cancel,Puerto Rico,1,2,195.0,good,good,good,True,WWR,,,IVAN CANCEL,2.0,195.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,8.0,524.433,0:08:44.43,Matteo Xaxa,Italy,1,3,165.0,good,,good,True,WWR,,,MATTEO XAXA,3.0,165.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,9.0,575.767,0:09:35.77,Bill Tenerelli,USA,1,3,187.5,good,,good,True,WWW,,,WILLIAM TENERELLI,3.0,187.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,10.0,622.933,0:10:22.93,Tsunao Kudou,Japan,1,3,190.0,no_lift,,no_lift,True,RRR,,,TSUNAO KUDOU,3.0,190.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,11.0,669.7,0:11:09.70,Shawn Frasquillo,USA,1,3,192.5,good,,good,True,WWW,,,SHAWN FRASQUILLO,3.0,192.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,12.0,736.933,0:12:16.93,Brice Bourdeau,Canada,1,3,197.5,good,,good,True,WWW,,,BRICE BOURDEAU,3.0,197.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,13.0,815.267,0:13:35.27,Iván Cancel,Puerto Rico,1,3,200.0,good,,good,True,WWW,,,IVAN CANCEL,3.0,200.0,1.0,0.8,,pays non lu

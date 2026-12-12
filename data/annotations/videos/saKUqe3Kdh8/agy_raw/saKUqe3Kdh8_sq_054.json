@@ -1,0 +1,71 @@
+{
+  "clip_id": "saKUqe3Kdh8_sq_054",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "533918f5-8218-4ad8-a67f-f84b7296d82f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place, puis entame sa descente à 20,0 s pour atteindre le point le plus bas à 21,0 s. Il bloque lors de la remontée vers 22,5–23,0 s et les suiveurs reprennent la barre pour la remonter jusqu'à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 18.091472,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place, puis entame sa descente à 20,0 s pour atteindre le point le plus bas à 21,0 s. Il bloque lors de la remontée vers 22,5–23,0 s et les suiveurs reprennent la barre pour la remonter jusqu'à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18521,
+      "output_tokens": 3854,
+      "thinking_tokens": 3447,
+      "cache_read_tokens": 13171,
+      "total_tokens": 22375
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place, puis entame sa descente à 20,0 s pour atteindre le point le plus bas à 21,0 s. Il bloque lors de la remontée vers 22,5–23,0 s et les suiveurs reprennent la barre pour la remonter jusqu'à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

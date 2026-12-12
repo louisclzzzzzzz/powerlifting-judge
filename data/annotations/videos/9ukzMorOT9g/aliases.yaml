@@ -1,0 +1,10 @@
+# Athlètes affichées sous un autre nom que dans OpenPowerlifting (lu par src.align --aliases).
+# Chaque alias est justifié par des preuves indépendantes du nom.
+aliases:
+  MOLLY HENDRYX: "Molly Jones #1"
+justification:
+  MOLLY HENDRYX: >-
+    Même catégorie (F 63 Masters 1, USA). Le tableau des scores affiche 145.0 / 155.0 / 157.5 ;
+    OPL (ipf/2605) donne pour « Molly Jones #1 » 145.0 good, 155.0 no_lift, 157.5 good. Lumières
+    détectées : WWW, RRR, WRW, donc cohérentes. Aucune autre athlète de la catégorie n'a ces charges.
+    Vérifié le 2026-12-08.

@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_003",
+  "model": "gemini-4-neon-medium",
+  "seconds": 51.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6821481e-4b01-478c-93ab-dba34cffc48f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 8,0 s, recule pour se placer et reste immobile avant d'entamer sa descente après 17,5 s. Il atteint le point bas vers 19,0 s, remonte seul jusqu'à l'extension complète vers 21,0 s, puis ramène la barre dans le rack à partir de 22,5 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":21,\"t_move_start\":17.7}\n",
+    "duration_seconds": 49.56995,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 8,0 s, recule pour se placer et reste immobile avant d'entamer sa descente après 17,5 s. Il atteint le point bas vers 19,0 s, remonte seul jusqu'à l'extension complète vers 21,0 s, puis ramène la barre dans le rack à partir de 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 21,
+      "t_move_start": 17.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7523,
+      "output_tokens": 5008,
+      "thinking_tokens": 4596,
+      "cache_read_tokens": 22846,
+      "total_tokens": 12531
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 8,0 s, recule pour se placer et reste immobile avant d'entamer sa descente après 17,5 s. Il atteint le point bas vers 19,0 s, remonte seul jusqu'à l'extension complète vers 21,0 s, puis ramène la barre dans le rack à partir de 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 21,
+    "t_move_start": 17.7
+  }
+}

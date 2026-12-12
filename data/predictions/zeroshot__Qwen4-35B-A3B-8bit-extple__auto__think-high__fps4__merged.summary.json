@@ -1,0 +1,56 @@
+{
+  "run": "zeroshot__Qwen4-35B-A3B-8bit-extple__auto__think-high__fps4__merged",
+  "note": "5 clips tronqués à 4000 tokens relancés à 12000 (retry5)",
+  "metrics": {
+    "all": {
+      "n": 30,
+      "invalid": 0,
+      "accuracy_official": 0.533,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.067
+      },
+      "balanced_accuracy_official": 0.533,
+      "confusion_official": {
+        "good": {
+          "good": 15,
+          "no_lift": 14
+        },
+        "no_lift": {
+          "good": 0,
+          "no_lift": 1
+        }
+      },
+      "accuracy_vs_lights_majority": 0.667,
+      "fault_accuracy_on_no_lift": {
+        "n": 11,
+        "acc": 0.091
+      }
+    },
+    "validated": {
+      "n": 30,
+      "invalid": 0,
+      "accuracy_official": 0.533,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.067
+      },
+      "balanced_accuracy_official": 0.533,
+      "confusion_official": {
+        "good": {
+          "good": 15,
+          "no_lift": 14
+        },
+        "no_lift": {
+          "good": 0,
+          "no_lift": 1
+        }
+      },
+      "accuracy_vs_lights_majority": 0.667,
+      "fault_accuracy_on_no_lift": {
+        "n": 11,
+        "acc": 0.091
+      }
+    }
+  }
+}

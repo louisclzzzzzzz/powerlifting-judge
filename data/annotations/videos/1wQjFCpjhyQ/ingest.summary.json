@@ -1,0 +1,76 @@
+{
+  "video_id": "1wQjFCpjhyQ",
+  "category": "F 57 Open",
+  "section": {
+    "n_all": 216,
+    "n_squat": 72,
+    "squat_first_t": 461.367,
+    "squat_last_t": 4514.6,
+    "next_section_t": 5154.267
+  },
+  "aligned_agreement": {
+    "agree": 66,
+    "total": 69,
+    "rate": 0.9565,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 60,
+        "opl_no_lift": 3
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 15,
+  "unmatched_detections": [
+    41,
+    53,
+    64
+  ],
+  "disagreements": [
+    {
+      "det_id": 38,
+      "t_verdict_hms": "0:42:15.60",
+      "athlete": "Anastasia Njergeš Orčik",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:47:49.33",
+      "athlete": "Zhiyin Huang",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 67,
+      "t_verdict_hms": "1:10:30.23",
+      "athlete": "Zhiyin Huang",
+      "attempt": 3.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 69,
+  "results": {
+    "good": 60,
+    "no_lift": 9
+  },
+  "lights": {
+    "WWW": 52,
+    "WWR": 8,
+    "RRR": 6,
+    "RWW": 2,
+    "WRW": 1
+  }
+}

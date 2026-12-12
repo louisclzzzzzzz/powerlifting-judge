@@ -1,0 +1,71 @@
+{
+  "clip_id": "RjVXEY8lJvk_sq_034",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "de582fa5-383d-4db2-92e1-2098c01343b6",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre entre t=2.0s et t=3.5s, ajuste sa position jusqu'à t=18.5s, puis entame la descente à t=19.0s pour atteindre le point le plus bas vers t=20.5s. Elle ne parvient pas à remonter seule et les suiveurs reprennent la barre à partir de t=21.0s-21.5s pour la remonter et la reposer sur les chandelles vers t=23.0s.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 18.544026,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre entre t=2.0s et t=3.5s, ajuste sa position jusqu'à t=18.5s, puis entame la descente à t=19.0s pour atteindre le point le plus bas vers t=20.5s. Elle ne parvient pas à remonter seule et les suiveurs reprennent la barre à partir de t=21.0s-21.5s pour la remonter et la reposer sur les chandelles vers t=23.0s.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18652,
+      "output_tokens": 3285,
+      "thinking_tokens": 2838,
+      "cache_read_tokens": 13164,
+      "total_tokens": 21937
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre entre t=2.0s et t=3.5s, ajuste sa position jusqu'à t=18.5s, puis entame la descente à t=19.0s pour atteindre le point le plus bas vers t=20.5s. Elle ne parvient pas à remonter seule et les suiveurs reprennent la barre à partir de t=21.0s-21.5s pour la remonter et la reposer sur les chandelles vers t=23.0s.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_028",
+  "model": "gemini-4-neon-medium",
+  "seconds": 39.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "c6eaf9c7-8042-4e35-842b-0696a2c0a5eb",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Samuel Forsberg, AUS, 272,5 kg) sort la barre du rack vers 13,5–15,0 s, se met en place et attend le signal, puis amorce la descente du squat vers 20,5 s. Il atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":20.5}\n",
+    "duration_seconds": 37.730169,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Samuel Forsberg, AUS, 272,5 kg) sort la barre du rack vers 13,5–15,0 s, se met en place et attend le signal, puis amorce la descente du squat vers 20,5 s. Il atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7566,
+      "output_tokens": 3568,
+      "thinking_tokens": 3138,
+      "cache_read_tokens": 22857,
+      "total_tokens": 11134
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Samuel Forsberg, AUS, 272,5 kg) sort la barre du rack vers 13,5–15,0 s, se met en place et attend le signal, puis amorce la descente du squat vers 20,5 s. Il atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 20.5
+  }
+}

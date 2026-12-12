@@ -1,0 +1,17 @@
+target,features,C,accuracy,balanced_accuracy,auc,recall_no_lift,recall_good
+official,majority_class,,0.778,0.5,0.5,0.0,1.0
+official,segment_duration_only,1.0,0.535,0.524,0.552,0.505,0.544
+official,mean,0.01,0.781,0.666,0.728,0.458,0.873
+official,mean,0.1,0.786,0.659,0.735,0.431,0.888
+official,mean,1.0,0.8,0.678,0.738,0.458,0.897
+official,mean+max,0.01,0.785,0.655,0.728,0.421,0.889
+official,mean+max,0.1,0.795,0.655,0.722,0.403,0.908
+official,mean+max,1.0,0.8,0.656,0.719,0.398,0.914
+lights_majority,majority_class,,0.809,0.5,0.5,0.0,1.0
+lights_majority,segment_duration_only,1.0,0.599,0.561,0.565,0.5,0.623
+lights_majority,mean,0.01,0.805,0.688,0.763,0.5,0.877
+lights_majority,mean,0.1,0.813,0.714,0.77,0.554,0.874
+lights_majority,mean,1.0,0.813,0.722,0.773,0.575,0.869
+lights_majority,mean+max,0.01,0.813,0.698,0.764,0.511,0.884
+lights_majority,mean+max,0.1,0.814,0.7,0.76,0.516,0.884
+lights_majority,mean+max,1.0,0.811,0.696,0.759,0.511,0.882

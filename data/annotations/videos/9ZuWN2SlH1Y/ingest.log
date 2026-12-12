@@ -1,0 +1,179 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 47 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/opl_squats_47.csv
+1 athlètes, 3 essais → data/annotations/videos/9ZuWN2SlH1Y/opl_squats_47.csv
+résultats : {'good': 2, 'no_lift': 1}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 52 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/opl_squats_52.csv
+7 athlètes, 21 essais → data/annotations/videos/9ZuWN2SlH1Y/opl_squats_52.csv
+résultats : {'good': 16, 'no_lift': 5}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 57 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/opl_squats_57.csv
+5 athlètes, 15 essais → data/annotations/videos/9ZuWN2SlH1Y/opl_squats_57.csv
+résultats : {'good': 9, 'no_lift': 6}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 63 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/opl_squats_63.csv
+5 athlètes, 15 essais → data/annotations/videos/9ZuWN2SlH1Y/opl_squats_63.csv
+résultats : {'good': 14, 'no_lift': 1}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/9ZuWN2SlH1Y.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+25749 frames lues, 162 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/9ZuWN2SlH1Y.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/banners_ocr.csv
+#1 0:01:21.50 'KELLEY SHERWIN' essai 1 @ None [current,empty,empty]
+#2 0:02:04.93 'GERALDINE VERLAINE' essai 1 @ 82.5 [current,empty,empty]
+#3 0:03:09.50 'TONI VERNELLI' essai 1 @ 90.0 [current,empty,empty]
+#4 0:04:25.00 'ANGELINA LANE' essai 1 @ 100.0 [current,empty,empty]
+#5 0:05:21.47 'EVA BUXBOM' essai 1 @ 107.5 [current,empty,empty]
+#6 0:06:20.67 'NANAKO SATO' essai 1 @ 110.0 [current,empty,empty]
+#7 0:07:10.87 'LUISA ARIENTA' essai 1 @ 120.0 [current,empty,empty]
+#8 0:08:29.80 'SUZANNE HARTWIG-GARY' essai 1 @ 125.0 [current,empty,empty]
+#9 0:09:27.17 'KELLEY SHERWIN' essai 2 @ 87.5 [good,current,empty]
+#10 0:10:06.60 'GERALDINE VERLAINE' essai 2 @ 87.5 [good,current,empty]
+#11 0:11:13.90 'TONI VERNELLI' essai 2 @ 95.0 [good,current,empty]
+#12 0:12:19.57 'ANGELINA LANE' essai 2 @ 102.5 [good,current,empty]
+#13 0:13:15.57 'NANAKO SATO' essai 2 @ 110.0 [no_lift,current,empty]
+#14 0:14:18.90 'EVA BUXBOM' essai 2 @ 112.5 [good,current,empty]
+#15 0:15:18.17 'LUISA ARIENTA' essai 2 @ 130.0 [good,current,empty]
+#16 0:16:32.60 'SUZANNE HARTWIG-GARY' essai 2 @ 132.5 [good,current,empty]
+#17 0:17:37.63 'KELLEY SHERWIN' essai 3 @ 90.0 [good,good,current]
+#18 0:18:23.63 'GERALDINE VERLAINE' essai 3 @ 90.0 [good,good,current]
+#19 0:19:30.20 'TONI VERNELLI' essai 3 @ 97.5 [good,good,current]
+#20 0:20:44.37 'ANGELINA LANE' essai 3 @ 105.0 [good,good,current]
+#21 0:21:42.13 'EVA BUXBOM' essai 3 @ 115.0 [good,good,current]
+#22 0:22:40.97 'NANAKO SATO' essai 3 @ 115.0 [no_lift,good,current]
+#23 0:23:44.87 'LUISA ARIENTA' essai 3 @ 137.5 [good,good,current]
+#24 0:24:56.67 'SUZANNE HARTWIG-GARY' essai 3 @ 137.5 [good,good,current]
+#25 0:26:04.87 'JASMIN TREIMER' essai 1 @ 95.0 [current,empty,empty]
+#26 0:27:04.67 'MEGUMI KIYOTA' essai 1 @ 110.0 [current,empty,empty]
+#27 0:28:08.37 'MEGUMI KIYOTA' essai 1 @ 110.0 [current,empty,empty]
+#28 0:28:56.90 'HEATHER AYLES' essai 1 @ 110.0 [current,empty,empty]
+#29 0:29:41.27 'ELLINOR KEMPE' essai 1 @ 110.0 [current,empty,empty]
+#31 0:31:42.37 'LOUISE DE JONG' essai 1 @ 112.5 [current,empty,empty]
+#32 0:33:00.63 'EKTA VISHNOI' essai 1 @ 125.0 [current,empty,empty]
+#33 0:34:18.20 'JO ANN AITA' essai 1 @ 127.5 [current,empty,empty]
+#34 0:35:18.00 'ADA CHUYO' essai 1 @ 140.0 [current,empty,empty]
+#35 0:36:15.93 'JASMIN TREIMER' essai 2 @ 100.0 [good,current,empty]
+#36 0:37:05.47 'SABINE WITTENBURG' essai 2 @ 100.0 [good,current,empty]
+#37 0:37:54.73 'HEATHER AYLES' essai 2 @ 110.0 [no_lift,current,empty]
+#38 0:38:46.40 'ELLINOR KEMPE' essai 2 @ 115.0 [good,current,empty]
+#39 0:39:42.37 'KIMBERLY ELLIS' essai 2 @ 115.0 [good,current,empty]
+#40 0:40:42.27 'MEGUMI KIYOTA' essai 2 @ 120.0 [good,current,empty]
+#41 0:41:42.40 'LOUISE DE JONG' essai 2 @ 120.0 [good,current,empty]
+#42 0:43:05.00 'EKTA VISHNOI' essai 2 @ 130.0 [good,current,empty]
+#43 0:44:28.63 'JO ANN AITA' essai 2 @ 135.0 [good,current,empty]
+#44 0:45:30.30 'ADA CHUYO' essai 2 @ 145.0 [good,current,empty]
+#45 0:46:28.10 'JASMIN TREIMER' essai 3 @ 105.0 [good,good,current]
+#46 0:47:25.33 'SABINE WITTENBURG' essai 3 @ 105.0 [good,good,current]
+#47 0:48:16.43 'HEATHER AYLES' essai 3 @ 115.0 [no_lift,good,current]
+#48 0:48:56.03 'ELLINOR KEMPE' essai 3 @ 115.0 [good,no_lift,current]
+#49 0:49:56.93 'KIMBERLY ELLIS' essai 3 @ 120.0 [good,good,current]
+#50 0:51:04.70 'LOUISE DE JONG' essai 3 @ 122.5 [good,good,current]
+#51 0:52:21.60 'MEGUMI KIYOTA' essai 3 @ 125.0 [good,good,current]
+#52 0:53:31.13 'EKTA VISHNOI' essai 3 @ 132.5 [good,good,current]
+#53 0:55:14.43 'JO ANN AITA' essai 3 @ 137.5 [good,good,current]
+#54 0:56:23.33 'ADA CHUYO' essai 3 @ 150.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/banners_ocr.csv (53/54 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/aligned.csv --video-url https://www.youtube.com/watch?v=9ZuWN2SlH1Y
+vagues : [8, 10] athlètes → 54 essais OPL attendus ; 54 verdicts détectés
+  vague 1 : Kelley Sherwin, Géraldine Verlaine, Toni Vernelli, Angelina Lane, Eva Buxbom, Nanako Sato, Luisa Arienta, Suzanne Hartwig-Gary
+  vague 2 : Jasmin Treimer, Megumi Kiyota, Heather Ayles, Ellinor Kempe, Louise de Jong, Ekta Vishnoi, Jo Ann Aita, Ada Chuyo, Sabine Wittenburg, Kimberly Ellis #1
+alignés : 54 ; confiance < 0.8 : 3
+accord détection ↔ OPL : 54/54 = 100.0%
+cases du bandeau ↔ OPL : 36/36
+  note : vague 1, round 2 : égalité à 87.5 kg entre Kelley Sherwin, Géraldine Verlaine → ordre observé
+  note : vague 1, round 3 : égalité à 90 kg entre Kelley Sherwin, Géraldine Verlaine → ordre observé
+  note : vague 1, round 3 : égalité à 115 kg entre Eva Buxbom, Nanako Sato → ordre observé
+  note : vague 1, round 3 : égalité à 137.5 kg entre Luisa Arienta, Suzanne Hartwig-Gary → ordre observé
+  note : vague 2, round 2 : égalité à 100 kg entre Jasmin Treimer, Sabine Wittenburg → ordre observé
+  note : vague 2, round 2 : égalité à 115 kg entre Ellinor Kempe, Kimberly Ellis #1 → ordre observé
+  note : vague 2, round 2 : égalité à 120 kg entre Megumi Kiyota, Louise de Jong → ordre observé
+  note : vague 2, round 3 : égalité à 105 kg entre Jasmin Treimer, Sabine Wittenburg → ordre observé
+  note : vague 2, round 3 : égalité à 115 kg entre Heather Ayles, Ellinor Kempe → ordre observé
+  note : vague 2, round 1 : égalité à 95 kg entre Jasmin Treimer, Sabine Wittenburg → ordre NON observé (tirage inconnu), choisi par l'alignement : Jasmin Treimer, Sabine Wittenburg
+  note : vague 2, round 1 : égalité à 110 kg entre Megumi Kiyota, Heather Ayles, Ellinor Kempe, Kimberly Ellis #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Megumi Kiyota, Heather Ayles, Ellinor Kempe, Kimberly Ellis #1
+→ data/annotations/videos/9ZuWN2SlH1Y/aligned.csv, data/annotations/videos/9ZuWN2SlH1Y/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/9ZuWN2SlH1Y.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/clips.csv
+9ZuWN2SlH1Y_sq_001  0:00:56.50 → 0:01:20.50  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_002  0:01:39.93 → 0:02:03.93  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_003  0:02:44.50 → 0:03:08.50  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_004  0:04:00.00 → 0:04:24.00  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_005  0:04:56.48 → 0:05:20.48  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_006  0:05:55.68 → 0:06:19.68  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_007  0:06:45.88 → 0:07:09.88  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_008  0:08:04.80 → 0:08:28.80  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_009  0:09:02.18 → 0:09:26.18  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_010  0:09:41.60 → 0:10:05.60  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_011  0:10:48.90 → 0:11:12.90  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_012  0:11:54.58 → 0:12:18.58  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_013  0:12:50.58 → 0:13:14.58  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_014  0:13:53.90 → 0:14:17.90  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_015  0:14:53.18 → 0:15:17.18  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_016  0:16:07.60 → 0:16:31.60  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_017  0:17:12.63 → 0:17:36.63  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_018  0:17:58.63 → 0:18:22.63  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_019  0:19:05.20 → 0:19:29.20  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_020  0:20:19.38 → 0:20:43.38  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_021  0:21:17.13 → 0:21:41.13  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_022  0:22:15.98 → 0:22:39.98  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_023  0:23:19.88 → 0:23:43.88  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_024  0:24:31.68 → 0:24:55.68  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_025  0:25:39.88 → 0:26:03.88  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_026  0:26:39.68 → 0:27:03.68  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_027  0:27:43.38 → 0:28:07.38  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_028  0:28:31.90 → 0:28:55.90  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_029  0:29:16.28 → 0:29:40.28  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_030  0:30:17.70 → 0:30:41.70  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_031  0:31:17.38 → 0:31:41.38  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_032  0:32:35.63 → 0:32:59.63  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_033  0:33:53.20 → 0:34:17.20  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_034  0:34:53.00 → 0:35:17.00  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_035  0:35:50.93 → 0:36:14.93  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_036  0:36:40.48 → 0:37:04.48  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_037  0:37:29.73 → 0:37:53.73  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_038  0:38:21.40 → 0:38:45.40  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_039  0:39:17.38 → 0:39:41.38  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_040  0:40:17.28 → 0:40:41.28  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_041  0:41:17.40 → 0:41:41.40  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_042  0:42:40.00 → 0:43:04.00  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_043  0:44:03.63 → 0:44:27.63  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_044  0:45:05.30 → 0:45:29.30  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_045  0:46:03.10 → 0:46:27.10  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_046  0:47:00.33 → 0:47:24.33  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_047  0:47:51.43 → 0:48:15.43  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_048  0:48:31.03 → 0:48:55.03  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_049  0:49:31.93 → 0:49:55.93  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_050  0:50:39.70 → 0:51:03.70  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_051  0:51:56.60 → 0:52:20.60  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_052  0:53:06.13 → 0:53:30.13  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_053  0:54:49.43 → 0:55:13.43  (24.0 s, pre)
+9ZuWN2SlH1Y_sq_054  0:55:58.33 → 0:56:22.33  (24.0 s, pre)
+→ data/annotations/videos/9ZuWN2SlH1Y/clips.csv (54 clips, 21.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9ZuWN2SlH1Y/squats.csv
+54 clips → data/annotations/videos/9ZuWN2SlH1Y/squats.csv
+result : {'good': 41, 'no_lift': 13}  (refusés : 13/54 = 24%)
+reason : {'none': 41, 'profondeur_insuffisante': 7, 'autre_faute_ou_essai_non_termine': 6}
+confidence min : 0.284

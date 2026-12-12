@@ -1,0 +1,97 @@
+{
+  "video_id": "9amBhA7gpQo",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "M 120 Open",
+  "section": {
+    "n_all": 154,
+    "n_squat": 51,
+    "squat_first_t": 272.667,
+    "squat_last_t": 3274.633,
+    "next_section_t": 3944.5
+  },
+  "aligned_agreement": {
+    "agree": 46,
+    "total": 51,
+    "rate": 0.902,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 35,
+        "opl_no_lift": 5
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "n_low_confidence": 2,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 13,
+      "t_verdict_hms": "0:15:47.80",
+      "athlete": "Rubeni Karkusashvili",
+      "attempt": 2,
+      "lights": "WRW",
+      "cards": "-Y-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 35,
+      "t_verdict_hms": "0:38:03.40",
+      "athlete": "Mohamed Sahad",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": "-B-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 42,
+      "t_verdict_hms": "0:45:19.17",
+      "athlete": "Abdul Majeed Sulayman",
+      "attempt": 2,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 43,
+      "t_verdict_hms": "0:46:36.17",
+      "athlete": "Mohamed Sahad",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": "B--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:47:42.20",
+      "athlete": "Heath Graham",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 51,
+  "results": {
+    "good": 35,
+    "no_lift": 16
+  },
+  "lights": {
+    "WWW": 24,
+    "WRW": 6,
+    "RRR": 5,
+    "RWW": 5,
+    "WWR": 5,
+    "RRW": 4,
+    "RWR": 1,
+    "WRR": 1
+  }
+}

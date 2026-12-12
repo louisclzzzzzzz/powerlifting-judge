@@ -1,0 +1,75 @@
+{
+  "video_id": "huO-oHQcm_4",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 83,93 Masters 1",
+  "section": {
+    "n_all": 170,
+    "n_squat": 57,
+    "squat_first_t": 480.267,
+    "squat_last_t": 4109.667,
+    "next_section_t": 4777.833
+  },
+  "aligned_agreement": {
+    "agree": 54,
+    "total": 57,
+    "rate": 0.9474,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 48,
+        "opl_no_lift": 3
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 26,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "0:35:15.87",
+      "athlete": "Jimmy De Jesus",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 31,
+      "t_verdict_hms": "0:39:45.60",
+      "athlete": "Makoto Sakagami",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 40,
+      "t_verdict_hms": "0:49:49.33",
+      "athlete": "Axel Raymond",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 57,
+  "results": {
+    "good": 48,
+    "no_lift": 9
+  },
+  "lights": {
+    "WWW": 41,
+    "WRW": 6,
+    "RRR": 4,
+    "WRR": 2,
+    "WWR": 2,
+    "RWW": 2
+  }
+}

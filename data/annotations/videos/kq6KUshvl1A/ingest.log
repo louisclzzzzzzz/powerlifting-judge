@@ -1,0 +1,288 @@
+$ src.opl_results --meet ipf/2503 --sex M --weight-class 93 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/opl_squats_93.csv
+41 athlètes, 123 essais → data/annotations/videos/kq6KUshvl1A/opl_squats_93.csv
+résultats : {'good': 86, 'no_lift': 37}
+source : opl-data raw @ d667ea8daa20b655ef5583a043cf78d1c911d65b
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/kq6KUshvl1A.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+  … 3:49:59.50
+  … 3:59:59.50
+  … 4:09:59.50
+  … 4:19:59.50
+  … 4:29:59.50
+  … 4:39:59.50
+  … 4:49:59.50
+  … 4:59:59.50
+  … 5:09:59.50
+  … 5:19:59.50
+  … 5:29:59.50
+  … 5:39:59.50
+41057 frames lues, 297 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/kq6KUshvl1A.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/banners_ocr.csv
+#  1 0:12:09.10  VIR | Dennis | essai 1 @ 205.0 | curr:205.0 empt:- empt:-
+#  2 0:13:10.87  TPE | lee | essai 1 @ 207.5 | curr:207.5 empt:- empt:-
+#  3 0:14:03.33  CYP | efyitanoudis | essai 1 @ 210.0 | curr:210.0 empt:- empt:-
+#  4 0:14:54.60  HKG | Caw" | essai 1 @ 230.0 | curr:230.0 empt:- empt:-
+#  5 0:15:51.50  URU | Bay Carlos ereyra —_ | essai 1 @ 230.0 | curr:230.0 empt:- empt:-
+#  6 0:16:59.33  RSA | Shaw | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+#  7 0:18:04.53  KOR | eon eo | essai 1 @ 237.5 | curr:237.5 empt:- empt:-
+#  8 0:19:13.90  MLT | Pace | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+#  9 0:20:29.40  CRO | Biskac | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+# 10 0:21:38.37  RSA | Neu” — | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+# 11 0:22:49.47  ALG | Nous Ibrahim El Khalil Ouarl | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 12 0:24:06.97  VIR | Dennis | essai 2 @ 212.5 | good:205.0 curr:212.5 empt:-
+# 13 0:25:10.07  TPE | lee | essai 2 @ 220.0 | good:207.5 curr:220.0 empt:-
+# 14 0:25:58.27  CYP | efylianoudis | essai 2 @ 220.0 | good:210.0 curr:220.0 empt:-
+# 15 0:27:04.50  URU | Juan Carlos Pereyra | essai 2 @ 230.0 | no_l:230.0 curr:230.0 empt:-
+# 16 0:28:00.30  HKG | Tak Kan Law | essai 2 @ 247.5 | good:230.0 curr:247.5 empt:-
+# 17 0:29:00.77  KOR | Youngmin Seo | essai 2 @ 247.5 | good:237.5 curr:247.5 empt:-
+# 18 0:30:04.27  RSA | Jethro Shaw | essai 2 @ 247.5 | good:235.0 curr:247.5 empt:-
+# 19 0:31:19.70  MLT | lan Pace | essai 2 @ 255.0 | no_l:245.0 curr:255.0 empt:-
+# 20 0:32:16.77  RSA | Nkosinathi Ntuli | essai 2 @ 260.0 | good:250.0 curr:260.0 empt:-
+# 21 0:33:18.33  CRO | Leon Piskac | essai 2 @ 260.0 | good:245.0 curr:260.0 empt:-
+# 22 0:34:28.13  ALG | Aimene Ibrahim El Khalil Nouari | essai 2 @ 305.0 | good:290.0 curr:305.0 empt:-
+# 23 0:35:41.47  VIR | Alex . Dennis | essai 3 @ 217.5 | good:205.0 good:212.5 curr:217.5
+# 24 0:36:42.30  TPE | Wei-Te Lee | essai 3 @ 230.0 | good:207.5 good:229.0 curr:230.0
+# 25 0:37:38.90  CYP | Giorgos . Stylianoudis | essai 3 @ 230.0 | good:210.0 good:220.0 curr:230.0
+# 26 0:38:31.53  URU | Juan Carlos Pereyra | essai 3 @ 242.5 | no_l:230.0 good:230.0 curr:242.5
+# 27 0:39:42.40  KOR | Youngmin Seo | essai 3 @ 247.5 | good:237.5 no_l:247.5 curr:247.5
+# 28 0:40:58.90  RSA | Jethro Shaw | essai 3 @ 252.5 | good:235.0 good:247.5 curr:252.5
+# 29 0:41:55.37  HKG | Tak Kan Law | essai 3 @ 257.5 | good:230.0 good:247.5 curr:257.5
+# 30 0:42:55.70  RSA | Nkosinathi Ntulli | essai 3 @ 260.0 | good:250.0 no_l:260.0 curr:260.0
+# 31 0:44:06.50  MLT | lan Pace | essai 3 @ 260.0 | no_l:245.0 good:255.0 curr:260.0
+# 32 0:45:08.73  CRO | Leon Piskac | essai 3 @ 265.0 | good:245.0 good:260.0 curr:265.0
+# 33 0:46:26.70  ALG | Aimene Ibrahim El Khalil Nouari | essai 3 @ 312.5 | good:290.0 good:305.0 curr:312.5
+# 34 0:48:15.57  LBA | Mohammed, Alrefadi | essai 1 @ 200.0 | curr:200.0 empt:- empt:-
+# 35 0:49:24.57  BEL | Andrew . Rubinstein | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+# 36 0:50:25.97  MLT | Jurgen Dalli | essai 1 @ 240.0 | curr:240.0 empt:- empt:-
+# 37 0:51:33.00  ISL | Harrison Asena | essai 1 @ 242.5 | curr:242.5 empt:- empt:-
+# 38 0:52:46.93  NZL | Raffy Dio | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+# 39 0:53:34.67  BRA | Leonardo Hermisdorf | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+# 40 0:54:27.93  SGP | Mikaele Kise | essai 1 @ 257.5 | curr:257.5 empt:- empt:-
+# 41 0:55:24.73  CRO | Karlo Medugorac | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+# 42 0:56:17.77  CYP | Kyriakos | Michail | essai 1 @ 262.5 | curr:262.5 empt:- empt:-
+# 43 0:57:16.10  CZE | Miroslav Necas | essai 1 @ 265.0 | curr:265.0 empt:- empt:-
+# 44 0:58:28.60  JPN | Shimon Tsuruya | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+# 45 0:59:28.07  LBA | Mohammed, Alrefadi | essai 2 @ 240.0 | good:200.0 curr:240.0 empt:-
+# 46 1:00:43.80  BEL | Andrew . Rubinstein | essai 2 @ 250.0 | good:235.0 curr:250.0 empt:-
+# 47 1:01:47.27  ISL | Asen. sena | essai 2 @ 257.5 | good:242.5 curr:257.5 empt:-
+# 48 1:02:58.60  MLT | Dall | essai 2 @ 257.5 | good:240.0 curr:257.5 empt:-
+# 49 1:04:01.97  BRA | Norm ermisdorf | essai 2 @ 262.5 | good:250.0 curr:262.5 empt:-
+# 50 1:05:24.30  NZL | Bio | essai 2 @ 265.0 | good:250.0 curr:265.0 empt:-
+# 51 1:06:18.73  SGP | ee. ise | essai 2 @ 275.0 | good:257.5 curr:275.0 empt:-
+# 52 1:08:10.10  CZE | Necas ecas | essai 2 @ 280.0 | good:265.0 curr:280.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 53 1:09:06.80  CYP | Michail | essai 2 @ 282.5 | good:262.5 curr:282.5 empt:-
+# 54 1:10:36.13  JPN | your suruya | essai 2 @ 300.0 | good:285.0 curr:300.0 empt:-
+# 55 1:11:54.37  MLT | Dail | essai 3 @ 257.5 | good:240.0 no_l:257.5 curr:257.5
+# 56 1:13:07.93  BEL | Andrew . Rubinstein | essai 3 @ 260.0 | good:235.0 good:250.0 curr:260.0
+# 57 1:13:54.73  LBA | Alretadi _ | essai 3 @ 260.0 | good:200.0 good:240.0 curr:260.0
+# 58 1:14:56.40  BRA | Horm ermisdorf | | essai 3 @ 267.5 | good:250.0 no_l:262.5 curr:267.5
+# 59 1:16:15.73  NZL | Bio | essai 3 @ 270.0 | good:250.0 good:265.0 curr:270.0
+# 60 1:17:21.90  ISL | Asen. sena | essai 3 @ 270.0 | good:242.5 good:257.5 curr:270.0
+# 61 1:18:30.57  CRO | Medugorac I. | essai 3 @ 280.0 | good:260.0 no_l:277.5 curr:280.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 62 1:19:46.70  SGP | Rie. ise | essai 3 @ 285.0 | good:257.5 good:275.0 curr:285.0
+# 63 1:20:45.00  CZE | Necas ecas | essai 3 @ 290.0 | good:265.0 good:280.0 curr:290.0
+# 64 1:21:57.47  CYP | Michail | essai 3 @ 300.0 | good:262.5 no_l:282.5 curr:300.0
+# 65 1:23:15.97  JPN | eur suruya | essai 3 @ 305.0 | good:285.0 good:300.0 curr:305.0
+# 66 1:24:47.13  DEN | iss; Emil ssing | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+# 67 1:25:46.47  GER | Semih Ayguen | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+# 68 1:26:43.53  ISL | Karasc arason | essai 1 @ 260.0 | curr:260.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 69 1:27:50.53  AUT | Thomas Jost | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+# 70 1:28:42.70  LBN | EAs at Tarek | essai 1 @ 262.5 | curr:262.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 71 1:29:49.50  SGP | Alexander Wei Rui Ang | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+# 72 1:30:58.50  SVK | Bellak | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+# 73 1:31:52.57  IRL | Aaron Blackmore _ _ | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+# 74 1:32:42.03  IRL | Madden | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+# 75 1:33:44.97  AUS | Adam Jones | essai 1 @ 287.5 | curr:287.5 empt:- empt:-
+# 76 1:34:48.30  ITA | Edoardo oo Mazzucchielli | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 77 1:35:59.17  ALG | llyes Bentalha | essai 1 @ 325.0 | curr:325.0 empt:- empt:-
+# 78 1:37:04.57  DEN | Daniel Emil Ussing | essai 2 @ 257.5 | good:245.0 curr:257.5 empt:-
+# 79 1:38:26.27  AUT | Thomas Jost | essai 2 @ 270.0 | no_l:260.0 curr:270.0 empt:-
+# 80 1:39:42.33  SVK | Jakub Bellak | essai 2 @ 270.0 | no_l:270.0 curr:270.0 empt:-
+# 81 1:40:41.23  GER | Semih Ayguen | essai 2 @ 275.0 | good:260.0 curr:275.0 empt:-
+# 82 1:41:42.23  ISL | Alexander Karason | essai 2 @ 275.0 | no_l:260.0 curr:275.0 empt:-
+# 83 1:42:39.47  LBN | Mohamad Tarek El Assi | essai 2 @ 275.0 | good:262.5 curr:275.0 empt:-
+# 84 1:43:44.90  SGP | Alexander Wei Rui Ang | essai 2 @ 287.5 | good:270.0 curr:287.5 empt:-
+# 85 1:44:38.07  IRL | Aaron Blackmore | essai 2 @ 290.0 | good:275.0 curr:290.0 empt:-
+# 86 1:45:41.37  ITA | Edoardo oo Mazzucchielli | essai 2 @ 290.0 | no_l:290.0 curr:290.0 empt:-
+# 87 1:46:42.43  AUS | Adam Jones | essai 2 @ 295.0 | no_l:287.5 curr:295.0 empt:-
+# 88 1:47:32.90  IRL | Cian Madden | essai 2 @ 297.5 | good:280.0 curr:297.5 empt:-
+# 89 1:48:53.07  ALG | llyes Bentalha | essai 2 @ 342.5 | good:325.0 curr:342.5 empt:-
+# 90 1:50:11.03  DEN | Daniel Emil Ussing | essai 3 @ 262.5 | good:245.0 good:257.5 curr:262.5
+# 91 1:51:24.63  AUT | Thomas Jost | essai 3 @ 270.0 | no_l:260.0 no_l:270.0 curr:270.0
+# 92 1:52:27.53  LBN | Mohamad Tarek El Assi | essai 3 @ 280.0 | good:262.5 good:275.0 curr:280.0
+# 93 1:53:21.70  GER | Semih Ayguen | essai 3 @ 282.5 | good:260.0 good:275.0 curr:282.5
+# 94 1:54:27.73  ISL | Alexander Karason | essai 3 @ 285.0 | no_l:260.0 good:275.0 curr:285.0
+# 95 1:55:46.70  SVK | Jakub Bellak | essai 3 @ 285.0 | no_l:270.0 good:270.0 curr:285.0
+# 96 1:56:57.37  ITA | Edoardo ogee Mazzucchielli | essai 3 @ 290.0 | no_l:290.0 no_l:290.0 curr:290.0
+# 97 1:57:58.43  AUS | Adam Jones | essai 3 @ 295.0 | no_l:287.5 no_l:295.0 curr:295.0
+# 98 1:59:07.07  SGP | Alexander Wei Rui Ang | essai 3 @ 300.0 | good:270.0 good:287.5 curr:300.0
+# 99 2:00:15.13  IRL | Aaron Blackmore | essai 3 @ 305.0 | good:275.0 good:290.0 curr:305.0
+#100 2:01:01.47  IRL | Cian Madden | essai 3 @ 305.0 | good:280.0 good:297.5 curr:305.0
+#101 2:02:11.87  ALG | llyes Bentalha | essai 3 @ 342.5 | good:325.0 no_l:342.5 curr:342.5
+→ data/annotations/videos/kq6KUshvl1A/banners_ocr.csv  (101/101 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/aligned.csv --video-url https://www.youtube.com/watch?v=kq6KUshvl1A
+vagues : [11, 11, 11] athlètes → 99 essais OPL attendus ; 101 verdicts détectés
+  vague 1 : Alex Dennis, Wei-Te Lee, Tak Kan Law, Juan Pereyra #2, Jethro Shaw, Ian Pace, Leon Piskač, Nkosinathi Ntuli, Aimene Ibrahim El Khalil Nouari, Youngmin Seo, Giorgos Stylianoudis
+  vague 2 : Mohammed Alrefadi, Andrew Rubinstein, Jurgen Dalli, Harrison Asena Kidaha, Rafael Dio, Leonardo Hermisdorf Ferreira, Mikaele Kise, Karlo Međugorac, Kyriakos Michail, Miroslav Nečas, Shimon Tsuruya
+  vague 3 : Daniel Emil Ussing, Alexander Örn Kárason, Thomas Jost #1, Mohamad Tarek El Assi, Alexander Wei Rui Ang, Jakub Bellak, Aaron Blackmore, Cian Madden, Adam Jones #1, Edoardo Mazzucchielli, Ilyes Bentalha
+alignés : 98 ; confiance < 0.8 : 6
+accord détection ↔ OPL : 90/98 = 91.8%
+cases du bandeau ↔ OPL : 66/66
+  désaccord #26 0:38:31.53 Juan Pereyra #2 essai 3 : WWR/--R → OPL no_lift, bandeau ∅
+  désaccord #59 1:16:15.73 Rafael Dio essai 3 : RWW/R-- → OPL no_lift, bandeau ∅
+  désaccord #68 1:26:43.53 Alexander Örn Kárason essai 1 : WRW/-R- → OPL no_lift, bandeau no_lift
+  désaccord #72 1:30:58.50 Jakub Bellak essai 1 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #75 1:33:44.97 Adam Jones #1 essai 1 : RWW/R-- → OPL no_lift, bandeau no_lift
+  désaccord #84 1:43:44.90 Alexander Wei Rui Ang essai 2 : RWR/R-R → OPL good, bandeau good
+  désaccord #87 1:46:42.43 Adam Jones #1 essai 2 : WRW/-R- → OPL no_lift, bandeau no_lift
+  désaccord #92 1:52:27.53 Mohamad Tarek El Assi essai 3 : WWR/--R → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 245 kg entre Ian Pace, Leon Piskač → ordre observé
+  note : vague 1, round 2 : égalité à 220 kg entre Wei-Te Lee, Giorgos Stylianoudis → ordre observé
+  note : vague 1, round 2 : égalité à 247.5 kg entre Tak Kan Law, Youngmin Seo, Jethro Shaw → ordre observé
+  note : vague 1, round 2 : égalité à 260 kg entre Nkosinathi Ntuli, Leon Piskač → ordre observé
+  note : vague 1, round 3 : égalité à 230 kg entre Wei-Te Lee, Giorgos Stylianoudis → ordre observé
+  note : vague 1, round 3 : égalité à 260 kg entre Nkosinathi Ntuli, Ian Pace → ordre observé
+  note : vague 2, round 1 : égalité à 250 kg entre Rafael Dio, Leonardo Hermisdorf Ferreira → ordre observé
+  note : vague 2, round 2 : égalité à 257.5 kg entre Harrison Asena Kidaha, Jurgen Dalli → ordre observé
+  note : vague 2, round 3 : égalité à 270 kg entre Rafael Dio, Harrison Asena Kidaha → ordre observé
+  note : vague 3, round 1 : égalité à 260 kg entre Alexander Örn Kárason, Thomas Jost #1 → ordre observé
+  note : vague 3, round 1 : égalité à 270 kg entre Alexander Wei Rui Ang, Jakub Bellak → ordre observé
+  note : vague 3, round 2 : égalité à 270 kg entre Thomas Jost #1, Jakub Bellak → ordre observé
+  note : vague 3, round 2 : égalité à 275 kg entre Alexander Örn Kárason, Mohamad Tarek El Assi → ordre observé
+  note : vague 3, round 2 : égalité à 290 kg entre Aaron Blackmore, Edoardo Mazzucchielli → ordre observé
+  note : vague 3, round 3 : égalité à 285 kg entre Alexander Örn Kárason, Jakub Bellak → ordre observé
+  note : vague 3, round 3 : égalité à 305 kg entre Aaron Blackmore, Cian Madden → ordre observé
+  note : vague 1, round 1 : égalité à 230 kg entre Tak Kan Law, Juan Pereyra #2 → ordre NON observé (tirage inconnu), choisi par l'alignement : Tak Kan Law, Juan Pereyra #2
+  note : vague 2, round 3 : égalité à 260 kg entre Andrew Rubinstein, Mohammed Alrefadi → ordre NON observé (tirage inconnu), choisi par l'alignement : Andrew Rubinstein, Mohammed Alrefadi
+trous : [67.0, 81.0, 93.0] [{'athlete': 'Karlo Međugorac', 'attempt': 2.0}]
+→ data/annotations/videos/kq6KUshvl1A/aligned.csv, data/annotations/videos/kq6KUshvl1A/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/kq6KUshvl1A.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/clips.csv
+kq6KUshvl1A_sq_001  0:11:44.10 → 0:12:08.10  (24.0 s, pre)
+kq6KUshvl1A_sq_002  0:12:45.90 → 0:13:09.90  (24.0 s, pre)
+kq6KUshvl1A_sq_003  0:13:38.33 → 0:14:02.33  (24.0 s, pre)
+kq6KUshvl1A_sq_004  0:14:29.60 → 0:14:53.60  (24.0 s, pre)
+kq6KUshvl1A_sq_005  0:15:26.50 → 0:15:50.50  (24.0 s, pre)
+kq6KUshvl1A_sq_006  0:16:34.33 → 0:16:58.33  (24.0 s, pre)
+kq6KUshvl1A_sq_007  0:17:39.53 → 0:18:03.53  (24.0 s, pre)
+kq6KUshvl1A_sq_008  0:18:48.90 → 0:19:12.90  (24.0 s, pre)
+kq6KUshvl1A_sq_009  0:20:04.40 → 0:20:28.40  (24.0 s, pre)
+kq6KUshvl1A_sq_010  0:21:13.40 → 0:21:37.40  (24.0 s, pre)
+kq6KUshvl1A_sq_011  0:22:24.50 → 0:22:48.50  (24.0 s, pre)
+kq6KUshvl1A_sq_012  0:23:42.00 → 0:24:06.00  (24.0 s, pre)
+kq6KUshvl1A_sq_013  0:24:45.10 → 0:25:09.10  (24.0 s, pre)
+kq6KUshvl1A_sq_014  0:25:33.30 → 0:25:57.30  (24.0 s, pre)
+kq6KUshvl1A_sq_015  0:26:39.50 → 0:27:03.50  (24.0 s, pre)
+kq6KUshvl1A_sq_016  0:27:35.30 → 0:27:59.30  (24.0 s, pre)
+kq6KUshvl1A_sq_017  0:28:35.80 → 0:28:59.80  (24.0 s, pre)
+kq6KUshvl1A_sq_018  0:29:39.30 → 0:30:03.30  (24.0 s, pre)
+kq6KUshvl1A_sq_019  0:30:54.70 → 0:31:18.70  (24.0 s, pre)
+kq6KUshvl1A_sq_020  0:31:51.80 → 0:32:15.80  (24.0 s, pre)
+kq6KUshvl1A_sq_021  0:32:53.33 → 0:33:17.33  (24.0 s, pre)
+kq6KUshvl1A_sq_022  0:34:03.13 → 0:34:27.13  (24.0 s, pre)
+kq6KUshvl1A_sq_023  0:35:16.50 → 0:35:40.50  (24.0 s, pre)
+kq6KUshvl1A_sq_024  0:36:17.30 → 0:36:41.30  (24.0 s, pre)
+kq6KUshvl1A_sq_025  0:37:38.10 → 0:37:37.90  (-0.2 s, apres_volet_replay)  [début repoussé de 24.2 s (apres volet replay) ; clip court (-0.2 s) ; bornes décalées de +0 / +2 frame(s) ; 548117 frames au lieu de -6 ; panneau de verdict visible dans le clip à 1.0s, 1.5s, 2.0s ; volet de replay dans le clip à 10.9s, 60.5s, 72.9s, 131.1s, 143.9s, 207.1s, 220.5s, 263.7s, 276.7s, 324.5s, 336.1s, 394.7s, 408.5s, 457.5s, 469.1s, 536.7s, 645.5s, 655.7s, 713.9s, 726.3s, 774.7s, 787.5s, 842.7s, 855.3s, 915.9s, 928.3s, 964.1s, 977.5s, 1017.9s, 1030.1s, 1074.5s, 1086.5s, 1128.1s, 1139.3s, 1186.5s, 1197.9s, 1258.3s, 1269.9s, 1316.7s, 1326.1s, 1393.3s, 1406.3s, 1455.9s, 1468.3s, 1527.9s, 1540.9s, 1590.5s, 1602.9s, 1673.9s, 1685.5s, 1728.7s, 1740.3s, 1787.1s, 1798.9s, 1840.5s, 1851.7s, 1895.3s, 1906.3s, 1985.9s, 1995.3s, 2064.1s, 2076.1s, 2134.7s, 2147.9s, 2185.3s, 2196.9s, 2245.3s, 2258.3s, 2322.7s, 2336.1s, 2390.7s, 2403.1s, 2460.5s, 2472.5s, 2536.7s, 2546.7s, 2595.5s, 2604.7s, 2667.3s, 2678.5s, 2745.3s, 2758.9s, 2835.7s, 2845.9s, 2894.1s, 2905.9s, 2951.1s, 2962.5s, 3024.3s, 3072.3s, 3083.5s, 3138.3s, 3149.3s, 3205.9s, 3220.1s, 3261.1s, 3272.7s, 3310.9s, 3322.5s, 3371.9s, 3385.3s, 3436.9s, 3449.1s, 3506.5s, 3572.7s, 3586.5s, 3654.9s, 3667.9s, 3730.7s, 3743.1s, 3790.9s, 3801.7s, 3851.5s, 3862.7s, 3903.9s, 3914.3s, 3971.9s, 3986.5s, 4025.9s, 4038.1s, 4089.5s, 4101.9s, 4151.3s, 4165.5s, 4201.1s, 4214.1s, 4282.1s, 4360.3s, 4372.1s, 4434.7s, 4446.7s, 4497.1s, 4508.7s, 4549.7s, 4563.1s, 4617.5s, 4629.3s, 4694.3s, 4708.1s, 4765.9s, 4778.5s, 4829.9s, 4840.7s, 4894.9s, 4907.9s, 4963.7s, 4976.7s, 5010.1s, 5020.5s, 5079.9s, 5738.7s, 5748.7s, 5827.7s, 5837.5s, 5899.9s, 5908.7s, 5950.5s, 5960.5s, 6010.1s, 6020.1s, 6069.9s, 6078.7s, 6129.7s, 6140.3s, 6175.3s, 6186.9s, 6233.9s, 6244.1s, 6298.1s, 6309.3s, 6390.3s, 6399.7s, 6451.9s, 6461.9s, 6497.7s, 6509.3s, 6555.7s, 6563.9s, 6609.5s, 6617.1s, 6665.1s, 6674.5s, 6726.1s, 6736.1s, 6784.7s, 6794.5s, 6829.9s, 6841.7s, 6887.5s, 6898.3s, 6945.7s, 6955.3s, 7005.3s, 7015.1s, 7068.9s, 7079.9s, 7116.5s, 7127.1s, 7181.9s, 7192.1s, 7238.9s, 7249.9s, 7300.3s, 7310.3s, 7365.3s, 7376.5s, 7423.7s, 7437.1s, 7486.3s, 7496.7s, 7539.9s, 7550.5s, 7600.7s, 7612.3s, 7663.5s, 7673.9s, 7735.3s, 7746.1s, 7787.5s, 7800.5s, 7860.5s, 7872.9s, 7908.3s, 7918.1s, 7966.3s, 7978.1s, 8031.7s, 8044.1s, 8077.5s, 8091.7s, 8133.1s, 8143.1s, 8184.1s, 8195.9s, 8239.5s, 8252.3s, 8290.7s, 8339.5s, 8351.1s, 8397.5s, 8408.9s, 8439.7s, 8451.7s, 8512.9s, 8524.1s, 8579.5s, 8589.3s, 8628.5s, 8639.1s, 8672.5s, 8686.1s, 8730.7s, 8742.9s, 8785.9s, 8797.9s, 8842.9s, 8855.1s, 8892.3s, 8954.1s, 8966.9s, 9014.7s, 9027.9s, 9074.5s, 9087.3s, 9136.9s, 9147.7s, 9179.9s, 9191.5s, 9229.7s, 9241.1s, 9277.9s, 9289.9s, 9332.7s, 9345.5s, 9390.1s, 9402.3s, 9442.9s, 9455.7s, 9491.7s, 9550.3s, 9562.5s, 9611.3s, 9621.1s, 9671.1s, 9681.9s, 9715.9s, 9727.9s, 9764.5s, 9775.1s, 9817.1s, 9828.3s, 9870.5s, 9881.3s, 9930.5s, 9942.5s, 9976.5s, 9986.9s, 10037.9s, 10048.3s, 10088.3s, 10099.9s, 10151.1s, 10161.7s, 10209.1s, 10220.9s, 10274.1s, 10283.1s, 10315.5s, 10327.5s, 10369.1s, 10379.3s, 10426.1s, 10435.7s, 10467.7s, 10478.1s, 10522.1s, 10532.7s, 10577.7s, 10587.3s, 10614.5s, 10628.7s, 10676.7s, 10686.7s, 10733.3s, 10744.7s, 10796.9s, 10806.9s, 10865.3s, 10878.1s, 10918.7s, 10930.1s, 10979.7s, 10988.9s, 11021.9s, 11034.5s, 11078.1s, 11087.3s, 11119.7s, 11131.9s, 11177.5s, 11188.5s, 11216.7s, 11228.1s, 11276.5s, 11288.1s, 11335.9s, 11346.5s, 11390.9s, 11400.9s, 12029.5s, 12039.7s, 12081.7s, 12096.7s, 12129.1s, 12141.9s, 12170.7s, 12184.3s, 12212.7s, 12225.3s, 12262.5s, 12274.1s, 12306.9s, 12318.7s, 12352.1s, 12365.1s, 12406.7s, 12418.7s, 12467.5s, 12482.3s, 12540.5s, 12610.1s, 12623.1s, 12664.1s, 12673.1s, 12702.7s, 12713.9s, 12757.1s, 12767.9s, 12819.9s, 12833.3s, 12877.7s, 12888.3s, 12926.3s, 12941.1s, 13004.5s, 13018.3s, 13063.9s, 13077.9s, 13123.1s, 13138.3s, 13193.5s, 13261.9s, 13275.7s, 13321.9s, 13334.5s, 13369.1s, 13383.5s, 13433.3s, 13444.3s, 13494.5s, 13506.7s, 13570.7s, 13584.9s, 13653.5s, 13669.5s, 13710.9s, 13724.1s, 13773.7s, 13788.3s, 13867.9s, 13880.3s, 13954.3s, 14062.7s, 14074.9s, 14124.5s, 14136.3s, 14179.7s, 14190.3s, 14232.7s, 14244.7s, 14282.7s, 14294.3s, 14327.7s, 14338.9s, 14393.1s, 14405.3s, 14462.7s, 14474.7s, 14515.1s, 14527.9s, 14578.9s, 14591.7s, 14628.1s, 14637.7s, 14689.7s, 14701.3s, 14745.1s, 14755.7s, 14811.9s, 14822.1s, 14871.5s, 14883.9s, 14919.5s, 14931.3s, 14983.9s, 14996.1s, 15051.3s, 15063.5s, 15112.9s, 15124.5s, 15184.5s, 15196.3s, 15234.5s, 15243.5s, 15304.7s, 15317.3s, 15366.7s, 15377.3s, 15437.3s, 15446.9s, 15499.5s, 15509.5s, 15571.9s, 15584.1s, 15630.1s, 15640.5s, 15707.7s, 15719.1s, 15779.9s, 15792.3s, 15839.9s, 15850.7s, 15900.9s, 15911.1s, 15968.7s, 15980.3s, 16020.3s, 16034.1s, 16084.5s, 16097.7s, 16121.9s, 16133.7s, 16172.9s, 16185.7s, 16234.9s, 16248.5s, 16281.3s, 16294.1s, 16327.5s, 16339.9s, 16381.9s, 16395.5s, 16440.3s, 16453.1s, 16491.7s, 16505.1s, 16554.1s, 16695.1s, 16708.1s, 16753.7s, 16767.5s, 16812.5s, 16827.3s, 16871.3s, 16883.9s, 16934.5s, 16948.1s, 16999.3s, 17013.3s, 17044.7s, 17056.9s, 17106.5s, 17121.1s, 17169.5s, 17180.1s, 17223.9s, 17235.5s, 17317.1s, 17462.9s, 17473.9s, 17515.3s, 17527.1s, 17579.9s, 17591.5s, 17657.7s, 17671.1s, 17730.3s, 17742.9s, 17793.9s, 17807.9s, 17853.9s, 17867.1s, 17927.1s, 17939.9s, 17992.3s, 18007.7s, 18056.7s, 18070.3s, 18149.3s]
+kq6KUshvl1A_sq_026  0:38:06.53 → 0:38:30.53  (24.0 s, pre)
+kq6KUshvl1A_sq_027  0:39:17.40 → 0:39:41.40  (24.0 s, pre)
+kq6KUshvl1A_sq_028  0:40:33.90 → 0:40:57.90  (24.0 s, pre)
+kq6KUshvl1A_sq_029  0:41:30.40 → 0:41:54.40  (24.0 s, pre)
+kq6KUshvl1A_sq_030  0:42:30.70 → 0:42:54.70  (24.0 s, pre)
+kq6KUshvl1A_sq_031  0:43:41.50 → 0:44:05.50  (24.0 s, pre)
+kq6KUshvl1A_sq_032  0:44:43.73 → 0:45:07.73  (24.0 s, pre)
+kq6KUshvl1A_sq_033  0:46:01.70 → 0:46:25.70  (24.0 s, pre)
+kq6KUshvl1A_sq_034  0:47:50.60 → 0:48:14.60  (24.0 s, pre)
+kq6KUshvl1A_sq_035  0:48:59.60 → 0:49:23.60  (24.0 s, pre)
+kq6KUshvl1A_sq_036  0:50:01.00 → 0:50:25.00  (24.0 s, pre)
+kq6KUshvl1A_sq_037  0:51:08.00 → 0:51:32.00  (24.0 s, pre)
+kq6KUshvl1A_sq_038  0:52:21.93 → 0:52:45.93  (24.0 s, pre)
+kq6KUshvl1A_sq_039  0:53:09.70 → 0:53:33.70  (24.0 s, pre)
+kq6KUshvl1A_sq_040  0:54:02.93 → 0:54:26.93  (24.0 s, pre)
+kq6KUshvl1A_sq_041  0:54:59.73 → 0:55:23.73  (24.0 s, pre)
+kq6KUshvl1A_sq_042  0:55:52.80 → 0:56:16.80  (24.0 s, pre)
+kq6KUshvl1A_sq_043  0:56:51.10 → 0:57:15.10  (24.0 s, pre)
+kq6KUshvl1A_sq_044  0:58:03.60 → 0:58:27.60  (24.0 s, pre)
+kq6KUshvl1A_sq_045  0:59:03.10 → 0:59:27.10  (24.0 s, pre)
+kq6KUshvl1A_sq_046  1:00:18.80 → 1:00:42.80  (24.0 s, pre)
+kq6KUshvl1A_sq_047  1:01:22.30 → 1:01:46.30  (24.0 s, pre)
+kq6KUshvl1A_sq_048  1:02:33.60 → 1:02:57.60  (24.0 s, pre)
+kq6KUshvl1A_sq_049  1:03:37.00 → 1:04:01.00  (24.0 s, pre)
+kq6KUshvl1A_sq_050  1:04:59.30 → 1:05:23.30  (24.0 s, pre)
+kq6KUshvl1A_sq_051  1:05:53.73 → 1:06:17.73  (24.0 s, pre)
+kq6KUshvl1A_sq_052  1:07:45.10 → 1:08:09.10  (24.0 s, pre)
+kq6KUshvl1A_sq_053  1:08:41.80 → 1:09:05.80  (24.0 s, pre)
+kq6KUshvl1A_sq_054  1:10:11.13 → 1:10:35.13  (24.0 s, pre)
+kq6KUshvl1A_sq_055  1:11:29.40 → 1:11:53.40  (24.0 s, pre)
+kq6KUshvl1A_sq_056  1:12:42.93 → 1:13:06.93  (24.0 s, pre)
+kq6KUshvl1A_sq_057  1:13:29.73 → 1:13:53.73  (24.0 s, pre)
+kq6KUshvl1A_sq_058  1:14:31.40 → 1:14:55.40  (24.0 s, pre)
+kq6KUshvl1A_sq_059  1:15:50.73 → 1:16:14.73  (24.0 s, pre)
+kq6KUshvl1A_sq_060  1:16:56.90 → 1:17:20.90  (24.0 s, pre)
+kq6KUshvl1A_sq_061  1:18:05.60 → 1:18:29.60  (24.0 s, pre)
+kq6KUshvl1A_sq_062  1:19:21.70 → 1:19:45.70  (24.0 s, pre)
+kq6KUshvl1A_sq_063  1:20:20.00 → 1:20:44.00  (24.0 s, pre)
+kq6KUshvl1A_sq_064  1:21:32.50 → 1:21:56.50  (24.0 s, pre)
+kq6KUshvl1A_sq_065  1:22:51.00 → 1:23:15.00  (24.0 s, pre)
+kq6KUshvl1A_sq_066  1:24:22.13 → 1:24:46.13  (24.0 s, pre)
+kq6KUshvl1A_sq_067  1:25:21.50 → 1:25:45.50  (24.0 s, pre)
+kq6KUshvl1A_sq_068  1:26:18.53 → 1:26:42.53  (24.0 s, pre)
+kq6KUshvl1A_sq_069  1:27:25.53 → 1:27:49.53  (24.0 s, pre)
+kq6KUshvl1A_sq_070  1:28:17.70 → 1:28:41.70  (24.0 s, pre)
+kq6KUshvl1A_sq_071  1:29:24.50 → 1:29:48.50  (24.0 s, pre)
+kq6KUshvl1A_sq_072  1:30:33.50 → 1:30:57.50  (24.0 s, pre)
+kq6KUshvl1A_sq_073  1:31:27.60 → 1:31:51.60  (24.0 s, pre)
+kq6KUshvl1A_sq_074  1:32:17.03 → 1:32:41.03  (24.0 s, pre)
+kq6KUshvl1A_sq_075  1:33:20.00 → 1:33:44.00  (24.0 s, pre)
+kq6KUshvl1A_sq_076  1:34:23.30 → 1:34:47.30  (24.0 s, pre)
+kq6KUshvl1A_sq_077  1:35:34.20 → 1:35:58.20  (24.0 s, pre)
+kq6KUshvl1A_sq_078  1:36:39.60 → 1:37:03.60  (24.0 s, pre)
+kq6KUshvl1A_sq_079  1:38:01.30 → 1:38:25.30  (24.0 s, pre)
+kq6KUshvl1A_sq_080  1:39:17.33 → 1:39:41.33  (24.0 s, pre)
+kq6KUshvl1A_sq_081  1:40:16.23 → 1:40:40.23  (24.0 s, pre)
+kq6KUshvl1A_sq_082  1:41:17.23 → 1:41:41.23  (24.0 s, pre)
+kq6KUshvl1A_sq_083  1:42:14.50 → 1:42:38.50  (24.0 s, pre)
+kq6KUshvl1A_sq_084  1:43:19.90 → 1:43:43.90  (24.0 s, pre)
+kq6KUshvl1A_sq_085  1:44:13.10 → 1:44:37.10  (24.0 s, pre)
+kq6KUshvl1A_sq_086  1:45:16.40 → 1:45:40.40  (24.0 s, pre)
+kq6KUshvl1A_sq_087  1:46:17.43 → 1:46:41.43  (24.0 s, pre)
+kq6KUshvl1A_sq_088  1:47:07.90 → 1:47:31.90  (24.0 s, pre)
+kq6KUshvl1A_sq_089  1:48:28.10 → 1:48:52.10  (24.0 s, pre)
+kq6KUshvl1A_sq_090  1:49:46.03 → 1:50:10.03  (24.0 s, pre)
+kq6KUshvl1A_sq_091  1:50:59.63 → 1:51:23.63  (24.0 s, pre)
+kq6KUshvl1A_sq_092  1:52:02.53 → 1:52:26.53  (24.0 s, pre)
+kq6KUshvl1A_sq_093  1:52:56.70 → 1:53:20.70  (24.0 s, pre)
+kq6KUshvl1A_sq_094  1:54:02.73 → 1:54:26.73  (24.0 s, pre)
+kq6KUshvl1A_sq_095  1:55:21.70 → 1:55:45.70  (24.0 s, pre)
+kq6KUshvl1A_sq_096  1:56:32.40 → 1:56:56.40  (24.0 s, pre)
+kq6KUshvl1A_sq_097  1:57:33.43 → 1:57:57.43  (24.0 s, pre)
+kq6KUshvl1A_sq_098  1:58:42.10 → 1:59:06.10  (24.0 s, pre)
+kq6KUshvl1A_sq_099  1:59:50.13 → 2:00:14.13  (24.0 s, pre)
+kq6KUshvl1A_sq_100  2:00:36.50 → 2:01:00.50  (24.0 s, pre)
+kq6KUshvl1A_sq_101  2:01:46.90 → 2:02:10.90  (24.0 s, pre)
+→ data/annotations/videos/kq6KUshvl1A/clips.csv (101 clips, 40.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/kq6KUshvl1A/squats.csv
+98 clips → data/annotations/videos/kq6KUshvl1A/squats.csv
+result : {'good': 65, 'no_lift': 33}  (refusés : 33/98 = 34%)
+reason : {'none': 65, 'autre_faute_ou_essai_non_termine': 15, 'profondeur_insuffisante': 10, 'unknown': 7, 'autre_faute_ou_essai_non_termine|verrouillage_ou_remontee': 1}
+confidence min : 0.750

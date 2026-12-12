@@ -1,0 +1,51 @@
+{
+  "video_id": "vdFOExXQMVQ",
+  "broadcast": "maltajr2024",
+  "meet": "ipf/2407",
+  "category": "M,M,M 120,120+,120+ Sub-Juniors,Sub-Juniors,Juniors",
+  "section": {
+    "n_all": 178,
+    "n_squat": 60,
+    "squat_first_t": 218.333,
+    "squat_last_t": 3544.533,
+    "next_section_t": 4185.7
+  },
+  "aligned_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [
+    11,
+    22,
+    33,
+    37,
+    46,
+    56
+  ],
+  "disagreements": [],
+  "n_clips": 54,
+  "results": {
+    "good": 47,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 42,
+    "RRR": 3,
+    "WRR": 3,
+    "RWW": 3,
+    "WRW": 2,
+    "RWR": 1
+  }
+}

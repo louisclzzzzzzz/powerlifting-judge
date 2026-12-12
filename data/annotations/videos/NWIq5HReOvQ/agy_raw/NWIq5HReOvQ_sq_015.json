@@ -1,0 +1,71 @@
+{
+  "clip_id": "NWIq5HReOvQ_sq_015",
+  "model": "gemini-4-neon-medium",
+  "seconds": 32.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "97ab1fe0-f2c7-496a-98f2-63f3dc1e747d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Zeyue Wu) déracke la barre vers 7,5–8,0 s, recule pour se placer, puis entame la descente en squat à 15,0 s jusqu'au point le plus bas à 16,5 s. Il remonte complètement seul jusqu'à la position debout genoux verrouillés à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.\",\"essai_termine\":true,\"t_bottom\":16.5,\"t_move_end\":18.5,\"t_move_start\":15}\n",
+    "duration_seconds": 29.956438,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Zeyue Wu) déracke la barre vers 7,5–8,0 s, recule pour se placer, puis entame la descente en squat à 15,0 s jusqu'au point le plus bas à 16,5 s. Il remonte complètement seul jusqu'à la position debout genoux verrouillés à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.",
+      "essai_termine": true,
+      "t_bottom": 16.5,
+      "t_move_end": 18.5,
+      "t_move_start": 15
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7483,
+      "output_tokens": 2981,
+      "thinking_tokens": 2551,
+      "cache_read_tokens": 22855,
+      "total_tokens": 10464
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Zeyue Wu) déracke la barre vers 7,5–8,0 s, recule pour se placer, puis entame la descente en squat à 15,0 s jusqu'au point le plus bas à 16,5 s. Il remonte complètement seul jusqu'à la position debout genoux verrouillés à 18,5 s, avant de reposer la barre sur le rack à partir de 19,5 s.",
+    "essai_termine": true,
+    "t_bottom": 16.5,
+    "t_move_end": 18.5,
+    "t_move_start": 15
+  }
+}

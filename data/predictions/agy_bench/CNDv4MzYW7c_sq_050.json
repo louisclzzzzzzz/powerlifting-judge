@@ -1,0 +1,71 @@
+{
+  "clip_id": "CNDv4MzYW7c_sq_050",
+  "model": "gemini-4-neon-medium",
+  "seconds": 42.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "dff4302e-e7be-4a4d-a1ae-1a7c7da87f74",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, recule et commence sa descente vers 18,5 s jusqu'au point le plus bas à 20,0 s. Elle amorce la remontée mais reste bloquée au point dur vers 21,5 s–22,0 s, instant où les suiveurs reprennent la barre pour la remonter et la reposer sur les chandelles.\",\"essai_termine\":false,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 40.776149,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, recule et commence sa descente vers 18,5 s jusqu'au point le plus bas à 20,0 s. Elle amorce la remontée mais reste bloquée au point dur vers 21,5 s–22,0 s, instant où les suiveurs reprennent la barre pour la remonter et la reposer sur les chandelles.",
+      "essai_termine": false,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7529,
+      "output_tokens": 4087,
+      "thinking_tokens": 3666,
+      "cache_read_tokens": 22860,
+      "total_tokens": 11616
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, recule et commence sa descente vers 18,5 s jusqu'au point le plus bas à 20,0 s. Elle amorce la remontée mais reste bloquée au point dur vers 21,5 s–22,0 s, instant où les suiveurs reprennent la barre pour la remonter et la reposer sur les chandelles.",
+    "essai_termine": false,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

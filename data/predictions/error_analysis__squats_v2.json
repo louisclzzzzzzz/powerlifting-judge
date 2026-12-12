@@ -1,0 +1,176 @@
+{
+ "modele": "fusion imbriquée squelette + vitl-crop",
+ "n": 1715,
+ "seuil_0.5__cv_athlete": {
+  "tous": {
+   "faux_refus": 0.209,
+   "n_valides": 1331,
+   "rappel_profondeur": "0.44 (58/132)",
+   "rappel_remontee": "0.94 (147/157)",
+   "rappel_inconnu/mêlé": "0.53 (50/95)"
+  },
+  "chemnitz2025": {
+   "faux_refus": 0.206,
+   "n_valides": 335,
+   "rappel_profondeur": "0.46 (13/28)",
+   "rappel_remontee": "0.93 (54/58)",
+   "rappel_inconnu/mêlé": "0.52 (14/27)"
+  },
+  "druskininkai2026": {
+   "faux_refus": 0.219,
+   "n_valides": 375,
+   "rappel_profondeur": "0.46 (13/28)",
+   "rappel_remontee": "0.97 (36/37)",
+   "rappel_inconnu/mêlé": "0.50 (11/22)"
+  },
+  "reno2026": {
+   "faux_refus": 0.205,
+   "n_valides": 621,
+   "rappel_profondeur": "0.42 (32/76)",
+   "rappel_remontee": "0.92 (57/62)",
+   "rappel_inconnu/mêlé": "0.54 (25/46)"
+  }
+ },
+ "seuil_0.5__cv_broadcast": {
+  "tous": {
+   "faux_refus": 0.337,
+   "n_valides": 1331,
+   "rappel_profondeur": "0.59 (78/132)",
+   "rappel_remontee": "0.94 (148/157)",
+   "rappel_inconnu/mêlé": "0.53 (50/95)"
+  },
+  "chemnitz2025": {
+   "faux_refus": 0.358,
+   "n_valides": 335,
+   "rappel_profondeur": "0.57 (16/28)",
+   "rappel_remontee": "0.95 (55/58)",
+   "rappel_inconnu/mêlé": "0.63 (17/27)"
+  },
+  "druskininkai2026": {
+   "faux_refus": 0.181,
+   "n_valides": 375,
+   "rappel_profondeur": "0.29 (8/28)",
+   "rappel_remontee": "0.95 (35/37)",
+   "rappel_inconnu/mêlé": "0.45 (10/22)"
+  },
+  "reno2026": {
+   "faux_refus": 0.42,
+   "n_valides": 621,
+   "rappel_profondeur": "0.71 (54/76)",
+   "rappel_remontee": "0.94 (58/62)",
+   "rappel_inconnu/mêlé": "0.50 (23/46)"
+  }
+ },
+ "zone_incertain": [
+  {
+   "part_visee": 0.0,
+   "cv": "athlete",
+   "seuil_bas": 0.5,
+   "seuil_haut": 0.5,
+   "part_humain": 0.0,
+   "erreurs_auto": 0.237,
+   "refus_valides_a_tort": 0.209,
+   "refus_manques": 0.336,
+   "refus_vus_par_humain": 0.0
+  },
+  {
+   "part_visee": 0.0,
+   "cv": "broadcast",
+   "seuil_bas": 0.5,
+   "seuil_haut": 0.5,
+   "part_humain": 0.0,
+   "erreurs_auto": 0.325,
+   "refus_valides_a_tort": 0.337,
+   "refus_manques": 0.281,
+   "refus_vus_par_humain": 0.0
+  },
+  {
+   "part_visee": 0.2,
+   "cv": "athlete",
+   "seuil_bas": 0.447,
+   "seuil_haut": 0.595,
+   "part_humain": 0.201,
+   "erreurs_auto": 0.176,
+   "refus_valides_a_tort": 0.111,
+   "refus_manques": 0.242,
+   "refus_vus_par_humain": 0.201
+  },
+  {
+   "part_visee": 0.2,
+   "cv": "broadcast",
+   "seuil_bas": 0.447,
+   "seuil_haut": 0.595,
+   "part_humain": 0.209,
+   "erreurs_auto": 0.284,
+   "refus_valides_a_tort": 0.22,
+   "refus_manques": 0.24,
+   "refus_vus_par_humain": 0.161
+  },
+  {
+   "part_visee": 0.3,
+   "cv": "athlete",
+   "seuil_bas": 0.426,
+   "seuil_haut": 0.653,
+   "part_humain": 0.3,
+   "erreurs_auto": 0.137,
+   "refus_valides_a_tort": 0.064,
+   "refus_manques": 0.208,
+   "refus_vus_par_humain": 0.294
+  },
+  {
+   "part_visee": 0.3,
+   "cv": "broadcast",
+   "seuil_bas": 0.426,
+   "seuil_haut": 0.653,
+   "part_humain": 0.313,
+   "erreurs_auto": 0.233,
+   "refus_valides_a_tort": 0.144,
+   "refus_manques": 0.214,
+   "refus_vus_par_humain": 0.24
+  },
+  {
+   "part_visee": 0.4,
+   "cv": "athlete",
+   "seuil_bas": 0.402,
+   "seuil_haut": 0.718,
+   "part_humain": 0.4,
+   "erreurs_auto": 0.108,
+   "refus_valides_a_tort": 0.032,
+   "refus_manques": 0.18,
+   "refus_vus_par_humain": 0.435
+  },
+  {
+   "part_visee": 0.4,
+   "cv": "broadcast",
+   "seuil_bas": 0.402,
+   "seuil_haut": 0.718,
+   "part_humain": 0.407,
+   "erreurs_auto": 0.192,
+   "refus_valides_a_tort": 0.093,
+   "refus_manques": 0.185,
+   "refus_vus_par_humain": 0.354
+  },
+  {
+   "part_visee": 0.5,
+   "cv": "athlete",
+   "seuil_bas": 0.378,
+   "seuil_haut": 0.805,
+   "part_humain": 0.5,
+   "erreurs_auto": 0.085,
+   "refus_valides_a_tort": 0.008,
+   "refus_manques": 0.161,
+   "refus_vus_par_humain": 0.594
+  },
+  {
+   "part_visee": 0.5,
+   "cv": "broadcast",
+   "seuil_bas": 0.378,
+   "seuil_haut": 0.805,
+   "part_humain": 0.522,
+   "erreurs_auto": 0.141,
+   "refus_valides_a_tort": 0.041,
+   "refus_manques": 0.161,
+   "refus_vus_par_humain": 0.544
+  }
+ ]
+}

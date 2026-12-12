@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_035",
+  "model": "gemini-4-neon-medium",
+  "seconds": 41.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "dcecf1ca-85b3-4664-a21b-18ca144414ed",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 13,5 s, se met en place puis entame sa descente à 20,5 s pour atteindre le point le plus bas à 21,5 s. Il remonte ensuite seul sans intervention des suiveurs et revient debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 39.513151,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 13,5 s, se met en place puis entame sa descente à 20,5 s pour atteindre le point le plus bas à 21,5 s. Il remonte ensuite seul sans intervention des suiveurs et revient debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7522,
+      "output_tokens": 3830,
+      "thinking_tokens": 3423,
+      "cache_read_tokens": 22840,
+      "total_tokens": 11352
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 13,5 s, se met en place puis entame sa descente à 20,5 s pour atteindre le point le plus bas à 21,5 s. Il remonte ensuite seul sans intervention des suiveurs et revient debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

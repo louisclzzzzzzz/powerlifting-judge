@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_041",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "63a485c1-c8a9-4bb9-8875-7ffbc1cd0787",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et commence sa descente à 17,0 s. Elle atteint le point le plus bas vers 19,0 s, lutte longuement à la remontée et verrouille complètement les genoux debout seule à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":23.5,\"t_move_start\":17}\n",
+    "duration_seconds": 17.931428,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et commence sa descente à 17,0 s. Elle atteint le point le plus bas vers 19,0 s, lutte longuement à la remontée et verrouille complètement les genoux debout seule à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 23.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18853,
+      "output_tokens": 3469,
+      "thinking_tokens": 3074,
+      "cache_read_tokens": 13165,
+      "total_tokens": 22322
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et commence sa descente à 17,0 s. Elle atteint le point le plus bas vers 19,0 s, lutte longuement à la remontée et verrouille complètement les genoux debout seule à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 23.5,
+    "t_move_start": 17
+  }
+}

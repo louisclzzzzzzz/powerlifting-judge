@@ -1,0 +1,65 @@
+{
+  "n_detected": 48,
+  "n_opl_attempts_group": 42,
+  "n_aligned": 42,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 42,
+    "total": 42,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 31,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 28,
+    "total": 28
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Andy Liddle",
+      "Warren Kikuchi",
+      "Tomonori Hanaoka",
+      "Kazuyuki Komobuchi",
+      "Dirk Verbruggen",
+      "Richard Brink",
+      "Jean-Sébastien Rhéaume"
+    ],
+    [
+      "Martin Wedel",
+      "Johny Paelinck",
+      "Shun Kwok",
+      "Seth Stohlmann",
+      "Bernie McGurk",
+      "Donald Bigham",
+      "Marko Forsell"
+    ]
+  ],
+  "not_in_video": [
+    "Ron Brinker",
+    "Ruben Serfaty"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 172.5 kg entre Dirk Verbruggen, Richard Brink → ordre observé",
+    "vague 1, round 2 : égalité à 182.5 kg entre Dirk Verbruggen, Richard Brink → ordre observé",
+    "vague 2, round 1 : égalité à 190 kg entre Seth Stohlmann, Bernie McGurk → ordre observé",
+    "vague 2, round 1 : égalité à 200 kg entre Donald Bigham, Marko Forsell → ordre observé"
+  ],
+  "unmatched_detections": [
+    5,
+    13,
+    22,
+    26,
+    34,
+    42
+  ],
+  "unmatched_opl": []
+}

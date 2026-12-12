@@ -1,0 +1,71 @@
+{
+  "clip_id": "c3miZsS-l68_sq_012",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "a03d1af1-8510-4eae-b6f0-3375e70d67f5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Tony Nikkel, 250 kg) déracke la barre vers 5,0 s, recule pour se placer et se stabilise jusqu'à 18,0 s. Il amorce sa descente vers 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de commencer à reracker à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 16.013966,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Tony Nikkel, 250 kg) déracke la barre vers 5,0 s, recule pour se placer et se stabilise jusqu'à 18,0 s. Il amorce sa descente vers 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de commencer à reracker à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18469,
+      "output_tokens": 2881,
+      "thinking_tokens": 2443,
+      "cache_read_tokens": 13170,
+      "total_tokens": 21350
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Tony Nikkel, 250 kg) déracke la barre vers 5,0 s, recule pour se placer et se stabilise jusqu'à 18,0 s. Il amorce sa descente vers 18,5 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seul jusqu'au verrouillage des genoux à 22,0 s avant de commencer à reracker à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

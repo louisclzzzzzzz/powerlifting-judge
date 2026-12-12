@@ -1,0 +1,84 @@
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: EfFKTdSTrMc
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1093
+- 655
+- 116
+- 44
+crop_xywh:
+- 1087
+- 649
+- 128
+- 56
+lights_center_xy:
+- - 1109.1
+  - 670.6
+- - 1149.1
+  - 670.3
+- - 1189.2
+  - 670.7
+light_radius_px: 14.2
+card_band:
+  y: 689.5
+  half_h: 4
+card_dot_dx_observed:
+- -0.3
+- 0.1
+- 0.3
+- 0.4
+- 0.4
+- 0.4
+- 0.4
+- 0.5
+- 0.6
+- 0.6
+- 0.6
+- 0.6
+- 0.7
+- 0.7
+- 0.7
+- 18.8
+# EPF (comme Malaga 2025 et Tartu 2023) : carton = rectangle centré sous le disque, quelle que
+# soit sa couleur (dx mesuré : -0 à +1 px). La couleur seule décide.
+card_slots_dx:
+  red: 0.0
+  blue: 0.0
+  yellow: 0.0
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 2406.0
+  - 4034.0
+  - 4512.0
+  - 4698.0
+  - 6530.0
+  - 384.0
+  - 490.0
+  n_dot_samples: 16
+  created_utc: '2026-12-09T09:21:00+00:00'
+validated: false

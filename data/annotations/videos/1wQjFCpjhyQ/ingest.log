@@ -1,0 +1,236 @@
+$ src.opl_results --meet ipf/2503 --sex F --weight-class 57 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/opl_squats.csv
+33 athlètes, 99 essais → data/annotations/videos/1wQjFCpjhyQ/opl_squats.csv
+résultats : {'good': 85, 'no_lift': 14}
+source : opl-data raw @ d667ea8daa20b655ef5583a043cf78d1c911d65b
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/1wQjFCpjhyQ.mp4 scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+  … 3:49:59.50
+27680 frames lues, 216 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/1wQjFCpjhyQ.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/banners_ocr.csv
+#  1 0:07:41.37  THA | Nutnicha ; Sangsathien | essai 1 @ 117.5 | curr:117.5 empt:- empt:-
+#  2 0:08:34.60  bandeau non trouvé
+#  3 0:09:24.53  CYP | Christoforou | essai 1 @ 125.0 | curr:125.0 empt:- empt:-
+#  4 0:10:33.77  bandeau non trouvé
+#  5 0:11:30.60  SUI | uk Wandeler | essai 1 @ 130.0 | curr:130.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  6 0:12:22.87  bandeau non trouvé
+#  7 0:13:18.17  bandeau non trouvé
+#  8 0:14:11.60  JPN | Rasai | essai 1 @ 132.5 | curr:132.5 empt:- empt:-
+#  9 0:15:04.60  BEL | Coinne | essai 1 @ 132.5 | curr:132.5 empt:- empt:-
+# 10 0:15:44.07  BRA | Coelho | essai 1 @ 132.5 | curr:132.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 11 0:16:38.37  CZE | aterina Balasova | essai 1 @ 135.0 | curr:135.0 empt:- empt:-
+# 12 0:17:45.57  QAT | Ree eenan | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+# 13 0:18:42.33  bandeau non trouvé
+# 14 0:19:25.60  CYP | Christoforou | essai 2 @ 130.0 | good:125.0 curr:130.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:20:17.20  bandeau non trouvé
+# 16 0:21:19.87  SUI | uk Wandeler | essai 2 @ 135.0 | good:130.0 curr:135.0 empt:-
+# 17 0:22:14.77  CZE | Bedle kova | essai 2 @ 137.5 | good:130.0 curr:137.5 empt:-
+# 18 0:23:15.37  bandeau non trouvé
+# 19 0:24:11.07  SUI | Anna. Henzi | essai 2 @ 137.5 | good:130.0 curr:137.5 empt:-
+# 20 0:25:05.03  IRL | Amelia Crook | essai 2 @ 137.5 | good:130.0 curr:137.5 empt:-
+# 21 0:26:02.87  BEL | Zoe | Coinne | essai 2 @ 140.0 | good:132.5 curr:140.0 empt:-
+# 22 0:26:44.53  BRA | Mariana Coelho | essai 2 @ 140.0 | good:132.5 curr:140.0 empt:-
+# 23 0:27:38.37  CZE | Katerina Balasova | essai 2 @ 142.5 | good:135.0 curr:142.5 empt:-
+# 24 0:28:37.40  QAT | Lauren Keenan | essai 2 @ 155.0 | good:150.0 curr:155.0 empt:-
+# 25 0:29:40.03  THA | Nutnicha . Sangsathien | essai 3 @ 130.0 | good:117.5 good:125.0 curr:130.0
+# 26 0:30:42.87  SUI | Anouk Wandeler | essai 3 @ 135.0 | good:130.0 no_l:135.0 curr:135.0
+# 27 0:31:34.80  SGP | Michelle Lee | essai 3 @ 135.0 | good:122.5 good:130.0 curr:135.0
+# 28 0:32:29.83  JPN | Kanan | Kasai | essai 3 @ 140.0 | good:132.5 good:137.5 curr:140.0
+# 29 0:33:09.17  CYP | Olga . Christoforou | essai 3 @ 140.0 | good:125.0 good:130.0 curr:140.0
+# 30 0:34:02.37  CZE | Kristyna Bed lekova | essai 3 @ 142.5 | good:130.0 good:137.5 curr:142.5
+# 31 0:35:07.37  SUI | Anna. Henzi | essai 3 @ 142.5 | good:130.0 good:137.5 curr:142.5
+# 32 0:36:02.40  IRL | Amelia Crook | essai 3 @ 142.5 | good:130.0 good:137.5 curr:142.5
+# 33 0:37:02.83  BEL | Zoe | Coinne | essai 3 @ 142.5 | good:132.5 good:140.0 curr:142.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 34 0:38:00.07  CZE | Katerina Balasova | essai 3 @ 147.5 | good:135.0 good:142.5 curr:147.5
+# 35 0:38:50.13  BRA | Mariana Coelho | essai 3 @ 147.5 | good:132.5 good:140.0 curr:147.5
+# 36 0:39:47.20  QAT | Lauren Keenan | essai 3 @ 155.0 | good:150.0 no_l:155.0 curr:155.0
+# 37 0:41:17.47  ISL | Drifa Rikardsdottir | essai 1 @ 127.5 | curr:127.5 empt:- empt:-
+# 38 0:42:15.60  SRB | Anastasia Njerges Orcik | essai 1 @ 137.5 | curr:137.5 empt:- empt:-
+# 39 0:43:07.77  DEN | Mathilde Oestergaard | essai 1 @ 140.0 | curr:140.0 empt:- empt:-
+# 40 0:44:14.93  JPN | Fuka Kondo | essai 1 @ 142.5 | curr:142.5 empt:- empt:-
+# 41 0:45:21.20  NZL | Dana Ye-Lee | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+# 42 0:46:20.17  SLO | Katja | Babic | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+# 43 0:47:03.97  CAN | Amelie Picher-Plante | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+# 44 0:47:49.33  CHN | Zhiyin Huang | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+# 45 0:48:43.80  LBN | Khairallah | essai 1 @ 152.5 | curr:152.5 empt:- empt:-
+# 46 0:49:33.53  GER | Jacqueline Ulrich | essai 1 @ 152.5 | curr:152.5 empt:- empt:-
+# 47 0:50:28.83  KUW | Mariam Alhaddad | essai 1 @ 155.0 | curr:155.0 empt:- empt:-
+# 48 0:51:24.87  ITA | Elena Zuccaro | essai 1 @ 157.5 | curr:157.5 empt:- empt:-
+# 49 0:52:28.13  ISL | Drifa . Rikardsdottir | essai 2 @ 135.0 | good:127.5 curr:135.0 empt:-
+# 50 0:53:27.63  SRB | Anastasia Njerges Orcik | essai 2 @ 137.5 | no_l:137.5 curr:137.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 51 0:54:27.23  DEN | Mathilde Oestergaard | essai 2 @ 147.5 | good:140.0 curr:147.5 empt:-
+# 52 0:55:36.57  JPN | Fuka Kondo | essai 2 @ 150.0 | good:142.5 curr:150.0 empt:-
+# 53 0:56:38.07  NZL | Dana Ye-Lee | essai 2 @ 150.0 | good:145.0 curr:150.0 empt:-
+# 54 0:57:20.80  CHN | Zhiyin Huang | essai 2 @ 150.0 | no_l:150.0 curr:150.0 empt:-
+# 55 0:58:17.20  SLO | Katja | Babic | essai 2 @ 152.5 | good:145.0 curr:152.5 empt:-
+# 56 0:59:12.67  LBN | Khiairallah | essai 2 @ 157.5 | good:152.5 curr:157.5 empt:-
+# 57 1:00:00.37  bandeau non trouvé
+# 58 1:00:50.40  CAN | Ameli Picher-Plante | essai 2 @ 160.0 | good:150.0 curr:160.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 59 1:01:44.87  KUM | Alhaddad | essai 2 @ 162.5 | good:155.0 curr:162.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 60 1:02:57.17  ITA | rate uccaro | essai 2 @ 165.0 | good:157.5 curr:165.0 empt:-  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 61 1:04:14.93  ISL | Rikardsdottir | essai 3 @ 140.0 | good:127.5 good:135.0 curr:140.0
+# 62 1:05:17.80  SRB | Nierges Orcik | essai 3 @ 142.5 | no_l:137.5 good:137.5 curr:142.5
+# 63 1:06:16.53  DEN | Oeste estergaard | essai 3 @ 152.5 | good:140.0 good:147.5 curr:152.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 64 1:07:19.13  bandeau non trouvé
+# 65 1:08:37.97  JPN | Kondo | essai 3 @ 155.0 | good:142.5 good:150.0 curr:155.0
+# 66 1:09:28.33  bandeau non trouvé
+# 67 1:10:30.23  bandeau non trouvé
+# 68 1:11:20.43  CAN | Ameli Picher-Plante | essai 3 @ 162.5 | good:150.0 good:160.0 curr:162.5
+# 69 1:12:08.73  LBN | Khairallah | essai 3 @ 162.5 | good:152.5 good:157.5 curr:162.5
+# 70 1:12:58.37  bandeau non trouvé
+# 71 1:14:02.73  KUW | Alhaddad | essai 3 @ 165.0 | good:155.0 good:162.5 curr:165.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 72 1:15:14.60  ITA | rate uccaro | essai 3 @ 170.0 | good:157.5 good:165.0 curr:170.0
+→ data/annotations/videos/1wQjFCpjhyQ/banners_ocr.csv  (60/72 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/aligned.csv --video-url https://www.youtube.com/watch?v=1wQjFCpjhyQ
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 408, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 239, in main
+    ids = identify(banners, athletes)
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 132, in identify
+    scored = sorted(((name_sim(variants, r.athlete), country_match(str(b.get("country") or ""), r.country), r.athlete)
+                     for r in athletes.itertuples()), reverse=True)
+TypeError: '<' not supported between instances of 'NoneType' and 'float'
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/aligned.csv --video-url https://www.youtube.com/watch?v=1wQjFCpjhyQ
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 408, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 239, in main
+    ids = identify(banners, athletes)
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/align.py", line 132, in identify
+    scored = sorted(((name_sim(variants, r.athlete), country_match(str(b.get("country") or ""), r.country), r.athlete)
+                     for r in athletes.itertuples()), reverse=True)
+TypeError: '<' not supported between instances of 'NoneType' and 'float'
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/aligned.csv --video-url https://www.youtube.com/watch?v=1wQjFCpjhyQ
+vagues : [12, 11] athlètes → 69 essais OPL attendus ; 72 verdicts détectés
+  vague 1 : Nutnicha Sangsathien, Olga Christoforou, Anouk Wandeler, Kanan Kasai, Zoé Coinne, Mariana Coelho da Silva, Kateřina Balášová, Lauren Keenan, Kristýna Bedleková, Anna Henzi, Amelia Crook, Michelle Lee
+  vague 2 : Drífa Ríkarðsdóttir, Anastasia Njergeš Orčik, Mathilde Østergaard, Fuka Kondo, Katja Babič, Amélie Picher-Plante, Zhiyin Huang, Joya Khairallah, Jacqueline Ulrich, Mariam Alhaddad, Elena Zuccaro
+alignés : 69 ; confiance < 0.8 : 15
+accord détection ↔ OPL : 66/69 = 95.7%
+cases du bandeau ↔ OPL : 42/42
+  désaccord #38 0:42:15.60 Anastasia Njergeš Orčik essai 1 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #44 0:47:49.33 Zhiyin Huang essai 1 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #67 1:10:30.23 Zhiyin Huang essai 3 : WWW/--- → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 132.5 kg entre Kanan Kasai, Zoé Coinne, Mariana Coelho da Silva → ordre observé
+  note : vague 1, round 2 : égalité à 140 kg entre Zoé Coinne, Mariana Coelho da Silva → ordre observé
+  note : vague 1, round 3 : égalité à 135 kg entre Anouk Wandeler, Michelle Lee → ordre observé
+  note : vague 1, round 3 : égalité à 140 kg entre Kanan Kasai, Olga Christoforou → ordre observé
+  note : vague 1, round 3 : égalité à 142.5 kg entre Kristýna Bedleková, Anna Henzi, Amelia Crook, Zoé Coinne → ordre observé
+  note : vague 1, round 3 : égalité à 147.5 kg entre Kateřina Balášová, Mariana Coelho da Silva → ordre observé
+  note : vague 2, round 1 : égalité à 150 kg entre Amélie Picher-Plante, Zhiyin Huang → ordre observé
+  note : vague 2, round 1 : égalité à 152.5 kg entre Joya Khairallah, Jacqueline Ulrich → ordre observé
+  note : vague 2, round 2 : égalité à 150 kg entre Fuka Kondo, Zhiyin Huang → ordre observé
+  note : vague 1, round 1 : égalité à 130 kg entre Anouk Wandeler, Amelia Crook, Anna Henzi, Kristýna Bedleková → ordre NON observé (tirage inconnu), choisi par l'alignement : Amelia Crook, Anouk Wandeler, Anna Henzi, Kristýna Bedleková
+  note : vague 1, round 2 : égalité à 130 kg entre Olga Christoforou, Michelle Lee → ordre NON observé (tirage inconnu), choisi par l'alignement : Olga Christoforou, Michelle Lee
+  note : vague 1, round 2 : égalité à 137.5 kg entre Kristýna Bedleková, Anna Henzi, Amelia Crook, Kanan Kasai → ordre NON observé (tirage inconnu), choisi par l'alignement : Kristýna Bedleková, Kanan Kasai, Anna Henzi, Amelia Crook
+  note : vague 2, round 2 : égalité à 157.5 kg entre Joya Khairallah, Jacqueline Ulrich → ordre NON observé (tirage inconnu), choisi par l'alignement : Joya Khairallah, Jacqueline Ulrich
+  note : vague 2, round 3 : égalité à 157.5 kg entre Katja Babič, Zhiyin Huang → ordre NON observé (tirage inconnu), choisi par l'alignement : Katja Babič, Zhiyin Huang
+  note : vague 2, round 3 : égalité à 162.5 kg entre Amélie Picher-Plante, Joya Khairallah, Jacqueline Ulrich → ordre NON observé (tirage inconnu), choisi par l'alignement : Amélie Picher-Plante, Joya Khairallah, Jacqueline Ulrich
+trous : [41, 53, 64] []
+→ data/annotations/videos/1wQjFCpjhyQ/aligned.csv, data/annotations/videos/1wQjFCpjhyQ/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/1wQjFCpjhyQ.mp4 --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/clips.csv
+1wQjFCpjhyQ_sq_001  0:07:16.40 → 0:07:40.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_002  0:08:09.60 → 0:08:33.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_003  0:08:59.53 → 0:09:23.53  (24.0 s, pre)
+1wQjFCpjhyQ_sq_004  0:10:08.80 → 0:10:32.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_005  0:11:05.60 → 0:11:29.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_006  0:11:57.90 → 0:12:21.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_007  0:12:53.20 → 0:13:17.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_008  0:13:46.60 → 0:14:10.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_009  0:14:39.60 → 0:15:03.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_010  0:15:24.90 → 0:15:43.10  (18.2 s, apres_volet_replay)  [début repoussé de 5.8 s (apres volet replay)]
+1wQjFCpjhyQ_sq_011  0:16:13.40 → 0:16:37.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_012  0:17:20.60 → 0:17:44.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_013  0:18:17.33 → 0:18:41.33  (24.0 s, pre)
+1wQjFCpjhyQ_sq_014  0:19:03.60 → 0:19:24.60  (21.0 s, apres_volet_replay)  [début repoussé de 3.0 s (apres volet replay)]
+1wQjFCpjhyQ_sq_015  0:19:52.20 → 0:20:16.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_016  0:20:54.90 → 0:21:18.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_017  0:21:49.80 → 0:22:13.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_018  0:22:50.40 → 0:23:14.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_019  0:23:46.10 → 0:24:10.10  (24.0 s, pre)
+1wQjFCpjhyQ_sq_020  0:24:40.03 → 0:25:04.03  (24.0 s, pre)
+1wQjFCpjhyQ_sq_021  0:25:37.90 → 0:26:01.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_022  0:26:23.93 → 0:26:43.53  (19.6 s, apres_volet_replay)  [début repoussé de 4.4 s (apres volet replay)]
+1wQjFCpjhyQ_sq_023  0:27:13.40 → 0:27:37.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_024  0:28:12.40 → 0:28:36.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_025  0:29:15.03 → 0:29:39.03  (24.0 s, pre)
+1wQjFCpjhyQ_sq_026  0:30:17.90 → 0:30:41.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_027  0:31:09.80 → 0:31:33.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_028  0:32:04.83 → 0:32:28.83  (24.0 s, pre)
+1wQjFCpjhyQ_sq_029  0:32:47.80 → 0:33:08.20  (20.4 s, apres_volet_replay)  [début repoussé de 3.6 s (apres volet replay)]
+1wQjFCpjhyQ_sq_030  0:33:37.40 → 0:34:01.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_031  0:34:42.40 → 0:35:06.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_032  0:35:37.40 → 0:36:01.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_033  0:36:37.83 → 0:37:01.83  (24.0 s, pre)
+1wQjFCpjhyQ_sq_034  0:37:35.10 → 0:37:59.10  (24.0 s, pre)
+1wQjFCpjhyQ_sq_035  0:38:25.13 → 0:38:49.13  (24.0 s, pre)
+1wQjFCpjhyQ_sq_036  0:39:22.20 → 0:39:46.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_037  0:40:52.50 → 0:41:16.50  (24.0 s, pre)
+1wQjFCpjhyQ_sq_038  0:41:50.60 → 0:42:14.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_039  0:42:42.80 → 0:43:06.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_040  0:43:49.93 → 0:44:13.93  (24.0 s, pre)
+1wQjFCpjhyQ_sq_041  0:44:56.20 → 0:45:20.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_042  0:45:55.20 → 0:46:19.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_043  0:46:40.00 → 0:47:03.00  (23.0 s, apres_volet_replay)  [début repoussé de 1.0 s (apres volet replay)]
+1wQjFCpjhyQ_sq_044  0:47:24.33 → 0:47:48.33  (24.0 s, pre)
+1wQjFCpjhyQ_sq_045  0:48:18.80 → 0:48:42.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_046  0:49:08.53 → 0:49:32.53  (24.0 s, pre)
+1wQjFCpjhyQ_sq_047  0:50:03.83 → 0:50:27.83  (24.0 s, pre)
+1wQjFCpjhyQ_sq_048  0:50:59.90 → 0:51:23.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_049  0:52:03.13 → 0:52:27.13  (24.0 s, pre)
+1wQjFCpjhyQ_sq_050  0:53:02.63 → 0:53:26.63  (24.0 s, pre)
+1wQjFCpjhyQ_sq_051  0:54:02.23 → 0:54:26.23  (24.0 s, pre)
+1wQjFCpjhyQ_sq_052  0:55:11.60 → 0:55:35.60  (24.0 s, pre)
+1wQjFCpjhyQ_sq_053  0:56:13.10 → 0:56:37.10  (24.0 s, pre)
+1wQjFCpjhyQ_sq_054  0:56:57.80 → 0:57:19.80  (22.0 s, apres_volet_replay)  [début repoussé de 2.0 s (apres volet replay)]
+1wQjFCpjhyQ_sq_055  0:57:52.20 → 0:58:16.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_056  0:58:47.70 → 0:59:11.70  (24.0 s, pre)
+1wQjFCpjhyQ_sq_057  0:59:35.40 → 0:59:59.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_058  1:00:25.40 → 1:00:49.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_059  1:01:19.90 → 1:01:43.90  (24.0 s, pre)
+1wQjFCpjhyQ_sq_060  1:02:32.20 → 1:02:56.20  (24.0 s, pre)
+1wQjFCpjhyQ_sq_061  1:03:49.93 → 1:04:13.93  (24.0 s, pre)
+1wQjFCpjhyQ_sq_062  1:04:52.80 → 1:05:16.80  (24.0 s, pre)
+1wQjFCpjhyQ_sq_063  1:05:51.53 → 1:06:15.53  (24.0 s, pre)
+1wQjFCpjhyQ_sq_064  1:06:54.13 → 1:07:18.13  (24.0 s, pre)
+1wQjFCpjhyQ_sq_065  1:08:13.00 → 1:08:37.00  (24.0 s, pre)
+1wQjFCpjhyQ_sq_066  1:09:03.33 → 1:09:27.33  (24.0 s, pre)
+1wQjFCpjhyQ_sq_067  1:10:05.23 → 1:10:29.23  (24.0 s, pre)
+1wQjFCpjhyQ_sq_068  1:10:55.43 → 1:11:19.43  (24.0 s, pre)
+1wQjFCpjhyQ_sq_069  1:11:43.73 → 1:12:07.73  (24.0 s, pre)
+1wQjFCpjhyQ_sq_070  1:12:33.40 → 1:12:57.40  (24.0 s, pre)
+1wQjFCpjhyQ_sq_071  1:13:37.73 → 1:14:01.73  (24.0 s, pre)
+1wQjFCpjhyQ_sq_072  1:14:49.60 → 1:15:13.60  (24.0 s, pre)
+→ data/annotations/videos/1wQjFCpjhyQ/clips.csv (72 clips, 28.5 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/aligned.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/1wQjFCpjhyQ/squats.csv
+69 clips → data/annotations/videos/1wQjFCpjhyQ/squats.csv
+result : {'good': 60, 'no_lift': 9}  (refusés : 9/69 = 13%)
+reason : {'none': 60, 'autre_faute_ou_essai_non_termine': 4, 'unknown': 3, 'verrouillage_ou_remontee': 1, 'profondeur_insuffisante': 1}
+confidence min : 0.300

@@ -1,0 +1,66 @@
+{
+  "video_id": "c3miZsS-l68",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 105,120,120+ Masters 2",
+  "section": {
+    "n_all": 167,
+    "n_squat": 58,
+    "squat_first_t": 52.333,
+    "squat_last_t": 4186.3,
+    "next_section_t": 4842.967
+  },
+  "aligned_agreement": {
+    "agree": 56,
+    "total": 58,
+    "rate": 0.9655,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 39,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 17
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 46.0,
+      "t_verdict_hms": "0:56:05.27",
+      "athlete": "Sean Manders",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 48.0,
+      "t_verdict_hms": "0:58:49.83",
+      "athlete": "Daniel Velazquez",
+      "attempt": 3,
+      "lights": "RRW",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 58,
+  "results": {
+    "good": 40,
+    "no_lift": 18
+  },
+  "lights": {
+    "WWW": 30,
+    "RWW": 9,
+    "RRR": 9,
+    "RRW": 4,
+    "WRR": 3,
+    "RWR": 2,
+    "WRW": 1
+  }
+}

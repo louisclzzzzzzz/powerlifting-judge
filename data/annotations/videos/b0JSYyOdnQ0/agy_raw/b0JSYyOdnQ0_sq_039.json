@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_039",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0a66bcf3-ddd3-465c-a04f-92ced7a235ac",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 12.0s, se place et attend debout jusqu'à 19.5s. Il commence sa descente vers 20.0s, atteint le point le plus bas à 21.0s, remonte partiellement jusqu'à 21.5s puis reste bloqué au point de collage vers 22.0s-22.5s, moment où les suiveurs interviennent pour reprendre la barre (essai non terminé à la fin de l'extrait à 23.5s).\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":20}\n",
+    "duration_seconds": 17.87082,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 12.0s, se place et attend debout jusqu'à 19.5s. Il commence sa descente vers 20.0s, atteint le point le plus bas à 21.0s, remonte partiellement jusqu'à 21.5s puis reste bloqué au point de collage vers 22.0s-22.5s, moment où les suiveurs interviennent pour reprendre la barre (essai non terminé à la fin de l'extrait à 23.5s).",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18302,
+      "output_tokens": 3003,
+      "thinking_tokens": 2553,
+      "cache_read_tokens": 13150,
+      "total_tokens": 21305
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 12.0s, se place et attend debout jusqu'à 19.5s. Il commence sa descente vers 20.0s, atteint le point le plus bas à 21.0s, remonte partiellement jusqu'à 21.5s puis reste bloqué au point de collage vers 22.0s-22.5s, moment où les suiveurs interviennent pour reprendre la barre (essai non terminé à la fin de l'extrait à 23.5s).",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 20
+  }
+}

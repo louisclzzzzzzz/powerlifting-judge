@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_026",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b5220c27-d53d-4594-a44b-ea5f8233b435",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place, puis entame sa descente vers 18,5 s jusqu'au point le plus bas à 20,5 s. Il amorce une légère remontée mais reste bloqué, et les suiveurs reprennent la barre vers 23,0 s pour mettre fin à l'essai.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 19.014564,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place, puis entame sa descente vers 18,5 s jusqu'au point le plus bas à 20,5 s. Il amorce une légère remontée mais reste bloqué, et les suiveurs reprennent la barre vers 23,0 s pour mettre fin à l'essai.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18583,
+      "output_tokens": 3495,
+      "thinking_tokens": 3088,
+      "cache_read_tokens": 13173,
+      "total_tokens": 22078
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place, puis entame sa descente vers 18,5 s jusqu'au point le plus bas à 20,5 s. Il amorce une légère remontée mais reste bloqué, et les suiveurs reprennent la barre vers 23,0 s pour mettre fin à l'essai.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

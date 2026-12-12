@@ -1,0 +1,128 @@
+$ src.opl_results --meet ipf/2503 --sex M --weight-class 74 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/opl_squats_74.csv
+23 athlètes, 69 essais → data/annotations/videos/NWIq5HReOvQ/opl_squats_74.csv
+résultats : {'good': 53, 'no_lift': 15, 'missing': 1}
+source : opl-data raw @ d667ea8daa20b655ef5583a043cf78d1c911d65b
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/NWIq5HReOvQ.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+21380 frames lues, 119 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/NWIq5HReOvQ.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/banners_ocr.csv
+#  1 0:13:25.67  TPE | Chien-Tang Liao | essai 1 @ 170.0 | curr:170.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  2 0:14:07.87  BRYN |  | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+#  3 0:15:04.73  FIN | Sami Siltala | essai 1 @ 180.0 | curr:180.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  4 0:15:52.07  POL | Dawid Blacha | essai 1 @ 185.0 | curr:185.0 empt:- empt:-
+#  5 0:16:28.37  CYP | loannis Savva | essai 1 @ 185.0 | curr:185.0 empt:- empt:-
+#  6 0:17:36.80  CRO | Luka | Babic | essai 1 @ 200.0 | curr:200.0 empt:- empt:-
+#  7 0:18:25.33  MLT | Shawn . Farrugia | essai 1 @ 202.5 | curr:202.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  8 0:19:27.60  bandeau non trouvé
+#  9 0:20:29.17  SUI | Adel . Al Lanqawi | essai 1 @ 215.0 | curr:215.0 empt:- empt:-  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 10 0:21:36.67  LBN | Rarout | essai 1 @ 220.0 | curr:220.0 empt:- empt:-
+# 11 0:22:37.63  URU | Bee . arquin | essai 1 @ 225.0 | curr:225.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 12 0:23:24.40  NZL | John Strachan | essai 1 @ 225.0 | curr:225.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 13 0:24:21.03  bandeau non trouvé
+# 14 0:26:04.37  TPE | (iso lao | essai 2 @ 180.0 | good:170.0 curr:180.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:26:47.03  CHN | Wu | essai 2 @ 180.0 | good:170.0 curr:180.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 16 0:27:37.60  FIN | Sltala | essai 2 @ 190.0 | good:180.0 curr:190.0 empt:-
+# 17 0:28:18.13  bandeau non trouvé
+# 18 0:29:13.63  bandeau non trouvé
+# 19 0:30:08.17  CRO | Babic | essai 2 @ 200.0 | no_l:200.0 curr:200.0 empt:-
+# 20 0:31:07.17  MLT | per ; arrugia | essai 2 @ 217.5 | good:202.5 curr:217.5 empt:-  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 21 0:32:10.07  SUI | Al Lanqawi | essai 2 @ 222.5 | good:215.0 curr:222.5 empt:-
+# 22 0:33:14.07  SUI | Alain Jost | essai 2 @ 225.0 | good:210.0 curr:225.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 23 0:34:31.80  LBN | Rarout | essai 2 @ 230.0 | good:220.0 curr:230.0 empt:-
+# 24 0:35:20.33  NZL | John Strachan | essai 2 @ 235.0 | good:225.0 curr:235.0 empt:-
+# 25 0:36:19.27  URU | Boe . arquin | essai 2 @ 240.0 | good:225.0 curr:240.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 26 0:38:11.77  SGP | pron | essai 2 @ 250.0 | good:235.0 curr:250.0 empt:-  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 27 0:39:13.40  TPE | iso lad | essai 3 @ 190.0 | good:170.0 no_l:180.0 curr:190.0
+# 28 0:39:57.00  CHN | Wu | essai 3 @ 192.5 | good:170.0 good:180.0 curr:192.5
+# 29 0:40:48.67  CYP | Cay avVva | essai 3 @ 195.0 | good:185.0 good:192.5 curr:195.0
+# 30 0:41:45.37  IL | Blacha . | essai 3 @ 205.0 | good:185.0 good:195.0 curr:205.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 31 0:42:40.93  CRO | Babic | essai 3 @ 205.0 | no_l:200.0 good:200.0 curr:205.0  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 32 0:43:53.27  SUI | Al Lanqawi | essai 3 @ 225.0 | good:215.0 good:222.5 curr:225.0  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 33 0:44:42.57  MLT | Per ; arrugia | essai 3 @ 230.0 | good:202.5 good:217.5 curr:230.0
+# 34 0:45:47.80  SUI | Alain Jost | essai 3 @ 232.5 | good:210.0 good:225.0 curr:232.5  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 35 0:47:09.77  LBN | Rarout | essai 3 @ 237.5 | good:220.0 good:230.0 curr:237.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 36 0:48:05.47  NZL | John Strachan | essai 3 @ 240.0 | good:225.0 good:235.0 curr:240.0  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 37 0:49:07.63  JPN | sw ; awashima | essai 3 @ 250.0 | good:235.0 good:245.0 curr:250.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 38 0:49:58.67  URU | Boe . arquin | essai 3 @ 250.0 | good:225.0 good:240.0 curr:250.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 39 0:50:49.40  SGP | pro | essai 3 @ 250.0 | good:235.0 no_l:250.0 curr:250.0
+→ data/annotations/videos/NWIq5HReOvQ/banners_ocr.csv  (35/39 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/aligned.csv --video-url https://www.youtube.com/watch?v=NWIq5HReOvQ
+vagues : [13] athlètes → 38 essais OPL attendus ; 39 verdicts détectés
+  vague 1 : Chien-Tang Liao, Sami Siltala, Dawid Blacha, Ioannis Savva, Luka Babić, Shawn Farrugia, Adel Al Lanqawi, Shiva Karout, Diego Barquin, John Strachan, Zeyue Wu, Alain Jost, Tatsuya Kawashima
+alignés : 38 ; confiance < 0.8 : 13
+accord détection ↔ OPL : 35/38 = 92.1%
+cases du bandeau ↔ OPL : 25/25
+  désaccord #1 0:13:25.67 Chien-Tang Liao essai 1 : RWR/R-B → OPL good, bandeau good
+  désaccord #14 0:26:04.37 Chien-Tang Liao essai 2 : WRW/-Y- → OPL no_lift, bandeau no_lift
+  désaccord #26 0:38:11.77 Tatsuya Kawashima essai 2 : RRR/RRR → OPL good, bandeau good
+  note : vague 1, round 1 : égalité à 185 kg entre Dawid Blacha, Ioannis Savva → ordre observé
+  note : vague 1, round 2 : égalité à 180 kg entre Chien-Tang Liao, Zeyue Wu → ordre observé
+  note : vague 1, round 3 : égalité à 205 kg entre Dawid Blacha, Luka Babić → ordre observé
+  note : vague 1, round 1 : égalité à 170 kg entre Chien-Tang Liao, Zeyue Wu → ordre NON observé (tirage inconnu), choisi par l'alignement : Chien-Tang Liao, Zeyue Wu
+  note : vague 1, round 1 : égalité à 225 kg entre John Strachan, Diego Barquin → ordre NON observé (tirage inconnu), choisi par l'alignement : Diego Barquin, John Strachan
+  note : vague 1, round 3 : égalité à 250 kg entre Tatsuya Kawashima, Diego Barquin → ordre NON observé (tirage inconnu), choisi par l'alignement : Tatsuya Kawashima, Diego Barquin
+trous : [39] []
+→ data/annotations/videos/NWIq5HReOvQ/aligned.csv, data/annotations/videos/NWIq5HReOvQ/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/NWIq5HReOvQ.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/clips.csv
+NWIq5HReOvQ_sq_001  0:13:00.70 → 0:13:24.70  (24.0 s, pre)
+NWIq5HReOvQ_sq_002  0:13:42.90 → 0:14:06.90  (24.0 s, pre)
+NWIq5HReOvQ_sq_003  0:14:39.73 → 0:15:03.73  (24.0 s, pre)
+NWIq5HReOvQ_sq_004  0:15:27.10 → 0:15:51.10  (24.0 s, pre)
+NWIq5HReOvQ_sq_005  0:16:10.60 → 0:16:27.40  (16.8 s, apres_volet_replay)  [début repoussé de 7.2 s (apres volet replay)]
+NWIq5HReOvQ_sq_006  0:17:11.80 → 0:17:35.80  (24.0 s, pre)
+NWIq5HReOvQ_sq_007  0:18:00.33 → 0:18:24.33  (24.0 s, pre)
+NWIq5HReOvQ_sq_008  0:19:02.60 → 0:19:26.60  (24.0 s, pre)
+NWIq5HReOvQ_sq_009  0:20:04.20 → 0:20:28.20  (24.0 s, pre)
+NWIq5HReOvQ_sq_010  0:21:11.70 → 0:21:35.70  (24.0 s, pre)
+NWIq5HReOvQ_sq_011  0:22:12.63 → 0:22:36.63  (24.0 s, pre)
+NWIq5HReOvQ_sq_012  0:22:59.40 → 0:23:23.40  (24.0 s, pre)
+NWIq5HReOvQ_sq_013  0:23:56.03 → 0:24:20.03  (24.0 s, pre)
+NWIq5HReOvQ_sq_014  0:25:39.40 → 0:26:03.40  (24.0 s, pre)
+NWIq5HReOvQ_sq_015  0:26:25.83 → 0:26:46.03  (20.2 s, apres_volet_replay)  [début repoussé de 3.8 s (apres volet replay)]
+NWIq5HReOvQ_sq_016  0:27:12.60 → 0:27:36.60  (24.0 s, pre)
+NWIq5HReOvQ_sq_017  0:27:57.13 → 0:28:17.13  (20.0 s, apres_volet_replay)  [début repoussé de 4.0 s (apres volet replay)]
+NWIq5HReOvQ_sq_018  0:28:48.63 → 0:29:12.63  (24.0 s, pre)
+NWIq5HReOvQ_sq_019  0:29:43.20 → 0:30:07.20  (24.0 s, pre)
+NWIq5HReOvQ_sq_020  0:30:42.20 → 0:31:06.20  (24.0 s, pre)
+NWIq5HReOvQ_sq_021  0:31:45.10 → 0:32:09.10  (24.0 s, pre)
+NWIq5HReOvQ_sq_022  0:32:49.10 → 0:33:13.10  (24.0 s, pre)
+NWIq5HReOvQ_sq_023  0:34:06.80 → 0:34:30.80  (24.0 s, pre)
+NWIq5HReOvQ_sq_024  0:34:55.33 → 0:35:19.33  (24.0 s, pre)
+NWIq5HReOvQ_sq_025  0:35:54.30 → 0:36:18.30  (24.0 s, pre)
+NWIq5HReOvQ_sq_026  0:37:46.80 → 0:38:10.80  (24.0 s, pre)
+NWIq5HReOvQ_sq_027  0:38:48.40 → 0:39:12.40  (24.0 s, pre)
+NWIq5HReOvQ_sq_028  0:39:33.00 → 0:39:56.00  (23.0 s, apres_volet_replay)  [début repoussé de 1.0 s (apres volet replay)]
+NWIq5HReOvQ_sq_029  0:40:23.70 → 0:40:47.70  (24.0 s, pre)
+NWIq5HReOvQ_sq_030  0:41:20.40 → 0:41:44.40  (24.0 s, pre)
+NWIq5HReOvQ_sq_031  0:42:15.93 → 0:42:39.93  (24.0 s, pre)
+NWIq5HReOvQ_sq_032  0:43:28.30 → 0:43:52.30  (24.0 s, pre)
+NWIq5HReOvQ_sq_033  0:44:17.60 → 0:44:41.60  (24.0 s, pre)
+NWIq5HReOvQ_sq_034  0:45:22.80 → 0:45:46.80  (24.0 s, pre)
+NWIq5HReOvQ_sq_035  0:46:44.80 → 0:47:08.80  (24.0 s, pre)
+NWIq5HReOvQ_sq_036  0:47:40.50 → 0:48:04.50  (24.0 s, pre)
+NWIq5HReOvQ_sq_037  0:48:42.63 → 0:49:06.63  (24.0 s, pre)
+NWIq5HReOvQ_sq_038  0:49:33.70 → 0:49:57.70  (24.0 s, pre)
+NWIq5HReOvQ_sq_039  0:50:24.40 → 0:50:48.40  (24.0 s, pre)
+→ data/annotations/videos/NWIq5HReOvQ/clips.csv (39 clips, 15.3 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/NWIq5HReOvQ/squats.csv
+38 clips → data/annotations/videos/NWIq5HReOvQ/squats.csv
+result : {'good': 32, 'no_lift': 6}  (refusés : 6/38 = 16%)
+reason : {'none': 32, 'autre_faute_ou_essai_non_termine': 3, 'autre_faute_ou_essai_non_termine|verrouillage_ou_remontee': 1, 'unknown': 1, 'profondeur_insuffisante': 1}
+confidence min : 0.200

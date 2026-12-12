@@ -1,0 +1,71 @@
+{
+  "clip_id": "FCTZ73jEeHM_sq_004",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "3be94086-f9ee-4de1-ab36-f0fba61bc654",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack et se met en position debout jusqu'à 16,5 s, puis descend en squat jusqu'au point le plus bas à 18,5 s. Il remonte ensuite seul sans assistance des suiveurs et verrouille les genoux en position debout à 22,0 s avant de raccrocher la barre.\",\"essai_termine\":true,\"t_bottom\":18.5,\"t_move_end\":22,\"t_move_start\":16.5}\n",
+    "duration_seconds": 16.873266,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack et se met en position debout jusqu'à 16,5 s, puis descend en squat jusqu'au point le plus bas à 18,5 s. Il remonte ensuite seul sans assistance des suiveurs et verrouille les genoux en position debout à 22,0 s avant de raccrocher la barre.",
+      "essai_termine": true,
+      "t_bottom": 18.5,
+      "t_move_end": 22,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18507,
+      "output_tokens": 2320,
+      "thinking_tokens": 1914,
+      "cache_read_tokens": 13153,
+      "total_tokens": 20827
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack et se met en position debout jusqu'à 16,5 s, puis descend en squat jusqu'au point le plus bas à 18,5 s. Il remonte ensuite seul sans assistance des suiveurs et verrouille les genoux en position debout à 22,0 s avant de raccrocher la barre.",
+    "essai_termine": true,
+    "t_bottom": 18.5,
+    "t_move_end": 22,
+    "t_move_start": 16.5
+  }
+}

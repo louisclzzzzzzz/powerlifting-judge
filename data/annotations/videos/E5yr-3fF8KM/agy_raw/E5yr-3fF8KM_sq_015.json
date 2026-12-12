@@ -1,0 +1,71 @@
+{
+  "clip_id": "E5yr-3fF8KM_sq_015",
+  "model": "gemini-4-neon-medium",
+  "seconds": 40.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "26466a67-013b-4f9b-9b18-ae6dae49a260",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la sort des chandelles vers 15,0 s et se stabilise debout avant d'entamer sa descente à 18,5 s. Elle atteint le point le plus bas à 20,0 s puis remonte seule, avec un passage lent entre 20,5 s et 21,0 s, jusqu'au verrouillage debout à 22,0 s avant d'amorcer le retour vers les chandelles à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 38.852296,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la sort des chandelles vers 15,0 s et se stabilise debout avant d'entamer sa descente à 18,5 s. Elle atteint le point le plus bas à 20,0 s puis remonte seule, avec un passage lent entre 20,5 s et 21,0 s, jusqu'au verrouillage debout à 22,0 s avant d'amorcer le retour vers les chandelles à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7471,
+      "output_tokens": 4587,
+      "thinking_tokens": 4150,
+      "cache_read_tokens": 22860,
+      "total_tokens": 12058
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la sort des chandelles vers 15,0 s et se stabilise debout avant d'entamer sa descente à 18,5 s. Elle atteint le point le plus bas à 20,0 s puis remonte seule, avec un passage lent entre 20,5 s et 21,0 s, jusqu'au verrouillage debout à 22,0 s avant d'amorcer le retour vers les chandelles à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

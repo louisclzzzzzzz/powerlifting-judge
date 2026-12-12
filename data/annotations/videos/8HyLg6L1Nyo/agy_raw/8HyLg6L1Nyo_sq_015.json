@@ -1,0 +1,71 @@
+{
+  "clip_id": "8HyLg6L1Nyo_sq_015",
+  "model": "gemini-4-neon-medium",
+  "seconds": 41.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ae884772-9069-4211-b22c-eb84f4452d22",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la sort du rack puis, après le signal du juge vers 15,0 s, entame sa descente vers 16,5 s jusqu'au point le plus bas à 18,0 s. Il effectue ensuite une remontée lente et exigeante, sans intervention des suiveurs, jusqu'au retour debout genoux verrouillés vers 22,0 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":18,\"t_move_end\":22,\"t_move_start\":16.5}\n",
+    "duration_seconds": 40.140347,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la sort du rack puis, après le signal du juge vers 15,0 s, entame sa descente vers 16,5 s jusqu'au point le plus bas à 18,0 s. Il effectue ensuite une remontée lente et exigeante, sans intervention des suiveurs, jusqu'au retour debout genoux verrouillés vers 22,0 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 18,
+      "t_move_end": 22,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7670,
+      "output_tokens": 4999,
+      "thinking_tokens": 4573,
+      "cache_read_tokens": 22869,
+      "total_tokens": 12669
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la sort du rack puis, après le signal du juge vers 15,0 s, entame sa descente vers 16,5 s jusqu'au point le plus bas à 18,0 s. Il effectue ensuite une remontée lente et exigeante, sans intervention des suiveurs, jusqu'au retour debout genoux verrouillés vers 22,0 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 18,
+    "t_move_end": 22,
+    "t_move_start": 16.5
+  }
+}

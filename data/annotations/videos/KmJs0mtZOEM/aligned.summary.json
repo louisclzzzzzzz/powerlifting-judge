@@ -1,0 +1,123 @@
+{
+  "n_detected": 51,
+  "n_opl_attempts_group": 48,
+  "n_aligned": 41,
+  "n_low_confidence": 50,
+  "verdict_agreement": {
+    "agree": 39,
+    "total": 41,
+    "rate": 0.9512,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 34,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 0,
+    "total": 0
+  },
+  "disagreements": [
+    {
+      "det_id": 15.0,
+      "t_verdict_hms": "0:18:14.73",
+      "athlete": "Antoine Garcia",
+      "attempt": 1.0,
+      "lights": "RRR",
+      "cards": "YYY",
+      "opl_result": "good",
+      "banner_result": ""
+    },
+    {
+      "det_id": 18.0,
+      "t_verdict_hms": "0:20:31.43",
+      "athlete": "Franklin León",
+      "attempt": 1.0,
+      "lights": "WRR",
+      "cards": "-RR",
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jose Flores #1",
+      "Ryo Imamura",
+      "Joenas Madera",
+      "Kemal Ergin",
+      "Iván Cancel Castro",
+      "Giorgi Gelashvili",
+      "Jacopo Santangelo",
+      "Ángel Cruz",
+      "Wei-Chen Huang",
+      "Yao-Wei You",
+      "Iván Campano Díaz",
+      "Michael Slabic",
+      "Kwaku Nyarko",
+      "Antoine Garcia",
+      "Yasutaka Takiyama",
+      "Franklin León"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 175 kg entre Joenas Madera, Kemal Ergin → ordre observé",
+    "vague 1, round 1 : égalité à 192.5 kg entre Giorgi Gelashvili, Wei-Chen Huang → ordre observé",
+    "vague 1, round 1 : égalité à 195 kg entre Jacopo Santangelo, Yao-Wei You → ordre observé",
+    "vague 1, round 1 : égalité à 212.5 kg entre Michael Slabic, Kwaku Nyarko → ordre observé",
+    "vague 1, round 1 : égalité à 220 kg entre Antoine Garcia, Yasutaka Takiyama → ordre observé",
+    "vague 1, round 2 : égalité à 187.5 kg entre Iván Cancel Castro, Joenas Madera → ordre NON observé (tirage inconnu), choisi par l'alignement : Iván Cancel Castro, Joenas Madera",
+    "vague 1, round 2 : égalité à 200 kg entre Jacopo Santangelo, Wei-Chen Huang → ordre NON observé (tirage inconnu), choisi par l'alignement : Jacopo Santangelo, Wei-Chen Huang",
+    "vague 1, round 2 : égalité à 225 kg entre Kwaku Nyarko, Michael Slabic → ordre NON observé (tirage inconnu), choisi par l'alignement : Michael Slabic, Kwaku Nyarko",
+    "vague 1, round 3 : égalité à 202.5 kg entre Giorgi Gelashvili, Jacopo Santangelo → ordre NON observé (tirage inconnu), choisi par l'alignement : Giorgi Gelashvili, Jacopo Santangelo",
+    "vague 1, round 3 : égalité à 210 kg entre Yao-Wei You, Ángel Cruz → ordre NON observé (tirage inconnu), choisi par l'alignement : Yao-Wei You, Ángel Cruz",
+    "vague 1, round 3 : égalité à 230 kg entre Franklin León, Kwaku Nyarko, Michael Slabic → ordre NON observé (tirage inconnu), choisi par l'alignement : Michael Slabic, Franklin León, Kwaku Nyarko"
+  ],
+  "unmatched_detections": [
+    9.0,
+    11.0,
+    12.0,
+    16.0,
+    19.0,
+    26.0,
+    27.0,
+    35.0,
+    37.0,
+    38.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Wei-Chen Huang",
+      "attempt": 1.0
+    },
+    {
+      "athlete": "Yao-Wei You",
+      "attempt": 1.0
+    },
+    {
+      "athlete": "Giorgi Gelashvili",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Ángel Cruz",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Yasutaka Takiyama",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Franklin León",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Ángel Cruz",
+      "attempt": 3.0
+    }
+  ]
+}

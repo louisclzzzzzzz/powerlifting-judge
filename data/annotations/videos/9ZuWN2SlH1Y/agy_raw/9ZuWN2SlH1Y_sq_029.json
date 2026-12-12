@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ZuWN2SlH1Y_sq_029",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 36.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "503809ab-ed7f-48b2-93d3-6574fad1f941",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et entame sa descente à 17,5 s jusqu'au point le plus bas à 18,5 s, puis commence à remonter. À 20,0 s, la caméra change d'angle alors qu'elle a encore les genoux fléchis et le buste penché, et l'image reste figée dans cette position jusqu'à la fin de l'extrait à 23,5 s sans qu'elle ne revienne debout genoux verrouillés.\",\"essai_termine\":false,\"t_bottom\":18.5,\"t_move_end\":20,\"t_move_start\":17.5}\n",
+    "duration_seconds": 34.214957,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et entame sa descente à 17,5 s jusqu'au point le plus bas à 18,5 s, puis commence à remonter. À 20,0 s, la caméra change d'angle alors qu'elle a encore les genoux fléchis et le buste penché, et l'image reste figée dans cette position jusqu'à la fin de l'extrait à 23,5 s sans qu'elle ne revienne debout genoux verrouillés.",
+      "essai_termine": false,
+      "t_bottom": 18.5,
+      "t_move_end": 20,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18563,
+      "output_tokens": 6542,
+      "thinking_tokens": 6091,
+      "cache_read_tokens": 13165,
+      "total_tokens": 25105
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et entame sa descente à 17,5 s jusqu'au point le plus bas à 18,5 s, puis commence à remonter. À 20,0 s, la caméra change d'angle alors qu'elle a encore les genoux fléchis et le buste penché, et l'image reste figée dans cette position jusqu'à la fin de l'extrait à 23,5 s sans qu'elle ne revienne debout genoux verrouillés.",
+    "essai_termine": false,
+    "t_bottom": 18.5,
+    "t_move_end": 20,
+    "t_move_start": 17.5
+  }
+}

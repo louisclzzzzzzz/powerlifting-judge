@@ -1,0 +1,55 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,276.133,0:04:36.13,True,237.63299999999998,250.13299999999998,0.561,6,NSSHSG,OS,,\ a Y,"""\ a ¦ \ * “il ¦ \ a ¦ \ a Y ¦ ad",no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+2,335.367,0:05:35.37,True,334.133,334.133,0.559,1,YYGGAF,OS,,"“ -""","“ -""",no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+3,382.267,0:06:22.27,True,380.867,380.867,0.559,1,NGD,OS,,Ny a Se ' ori,Ny a Se ' ori,?,,?,,empty,,,,"état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+4,422.333,0:07:02.33,True,421.267,421.267,0.55,1,QRWPIW,OS,,,,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+5,473.5,0:07:53.50,True,472.333,472.333,0.571,1,NGB,OS,,Ly ee ye \ y a,Ly ee ye \ y a,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+6,528.167,0:08:48.17,True,526.5,526.5,0.552,1,FRVMIW,OS,,\ vv © ({#g@,\ vv © ({#g@,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+7,573.233,0:09:33.23,True,549.167,558.667,0.958,6,CZE,Rank -1,,FRANEK,FRANEK,current,275.0,empty,,empty,,1.0,275.0,
+8,627.367,0:10:27.37,True,596.233,600.233,0.959,6,HUN,Rank - 1,,Mata ERIK,Mata ERIK,current,280.0,empty,,empty,,1.0,280.0,
+9,672.733,0:11:12.73,True,649.367,656.367,0.96,6,BRA,Rank -1,,Rodrigo SANT'ANNA,Rodrigo SANT'ANNA,current,287.5,empty,,empty,,1.0,287.5,
+10,740.1,0:12:20.10,True,698.733,702.733,0.959,6,KOR,Rank - 9,,,,no_lift,235.0,current,235.0,empty,,2.0,235.0,
+11,804.467,0:13:24.47,True,759.1,767.1,0.96,6,KOR,Rank 7-5,245.0,Siwoo JUNG,JUNG ¦ Siwoo JUNG,good,245.0,current,252.5,empty,,2.0,252.5,
+12,855.967,0:14:15.97,True,822.467,839.967,0.961,6,SVK,Rank 8-5,245.0,Patrik TOMKO,Patrik TOMKO,good,245.0,current,260.0,empty,,2.0,260.0,
+13,905.733,0:15:05.73,True,873.467,883.967,0.958,6,SUI,Rank 8-6,250.0,Dominic BOSS,Dominic BOSS,good,250.0,current,260.0,empty,,2.0,260.0,
+14,951.533,0:15:51.53,True,950.233,950.233,0.552,1,ETBPIWG,OS,,,,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+15,1005.367,0:16:45.37,True,970.533,982.033,0.961,6,BRA,Rank 5-4,260.0,Vitor DE PAULA,Vitor DE PAULA,good,260.0,current,270.0,empty,,2.0,270.0,
+16,1069.1,0:17:49.10,True,1025.367,1043.867,0.96,6,HUN,Rank 2-1,280.0,Mata ERIK,Mata ERIK,good,280.0,current,295.0,empty,,2.0,295.0,
+17,1117.767,0:18:37.77,True,1115.6,1116.1,0.552,2,ONSHBDWUPG,OS,,~ - ° 9 7,oN - ~J @ ¦ ~ - ° 9 7,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+18,1167.967,0:19:27.97,True,1136.767,1148.767,0.96,6,CZE,Rank 3-1,275.0,FRANEK,FRANEK,good,275.0,current,295.0,empty,,2.0,295.0,
+19,1228.333,0:20:28.33,True,1226.967,1226.967,0.552,1,BQR,OS,,‘ x — |,‘ x — |,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+20,1297.1,0:21:37.10,True,1247.833,1262.333,0.711,6,KOR,Rank 8,252.5,Siwoo JUNG,Siwoo JUNG,good,245.0,good,252.5,current,257.5,3.0,257.5,
+21,1352.933,0:22:32.93,True,1316.6,1324.6,0.775,6,SUI,Rank 7-5,260.0,Dominic BOSS,Boss [. ¦ Dominic BOSS,good,250.0,good,260.0,current,267.5,3.0,267.5,
+22,1396.133,0:23:16.13,True,1371.433,1378.433,0.724,6,LTU,Rank 6-5,265.0,NORKUS,NORKUS ¦ NORKUS :,good,250.0,good,265.0,current,270.0,3.0,270.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+23,1456.6,0:24:16.60,True,1455.633,1455.633,0.556,1,BDW,OS,,,,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+24,1510.133,0:25:10.13,True,1473.6,1480.6,0.71,6,SVK,Rank 7-5,260.0,Patrik TOMKO,Patrik TOMKO,good,245.0,good,260.0,current,275.0,3.0,275.0,
+25,1566.867,0:26:06.87,True,1529.633,1540.133,0.846,6,BRA,Rank 3 - 2,287.5,Rodrigo SANT'ANNA,Rodrigo SANT'ANNA,good,287.5,no_lift,295.0,current,295.0,3.0,295.0,
+26,1623.6,0:27:03.60,True,1584.867,1596.867,0.772,6,HUN,Rank 2-1,295.0,Mata ERIK,Mata ERIK,good,280.0,good,295.0,current,305.0,3.0,305.0,
+27,1681.6,0:28:01.60,True,1660.6,1660.6,0.55,1,,OS,,,,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+28,1734.267,0:28:54.27,True,1717.6,1725.6,0.959,6,AUS,Rank -6,,FORSBERG,EFORSBERG ¦ FORSBERG,current,272.5,empty,,empty,,1.0,272.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+29,1792.9,0:29:52.90,True,1776.767,1777.267,0.581,2,OO,a,,,,empty,,empty,,empty,,,,"essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+30,1858.1,0:30:58.10,True,1817.9,1825.9,0.961,6,IRL,Rank - 7,,Matthew HENRY,Matthew HENRY,current,275.0,empty,,empty,,1.0,275.0,
+31,1920.167,0:32:00.17,True,1883.1,1890.1,0.958,6,ISL,Rank - 4,,Alexander KARASON,Alexander KARASON,current,280.0,empty,,empty,,1.0,280.0,
+32,1962.933,0:32:42.93,True,1946.667,1954.167,0.96,6,NED,Rank - 4,,Jacob SLUMP,Jacob SLUMP,current,285.0,empty,,empty,,1.0,285.0,
+33,2008.333,0:33:28.33,True,1989.433,1994.433,0.959,6,BEL,Rank - 3,,HAMICH,HAMICH,current,295.0,empty,,empty,,1.0,295.0,
+34,2076.6,0:34:36.60,True,2034.833,2048.833,0.959,6,GER,Rank -3,,BUECKER,BUECKER,current,305.0,empty,,empty,,1.0,305.0,
+35,2124.967,0:35:24.97,True,2105.6,2113.1,0.997,6,BEL,Rank - 2,,CELIS,CELIS,current,305.0,empty,,empty,,1.0,305.0,
+36,2186.767,0:36:26.77,True,2158.967,2165.967,0.992,6,ALG,Rank - 1,,BENTALHA,BENTALHA,current,360.0,empty,,empty,,1.0,360.0,
+37,2241.033,0:37:21.03,True,2223.267,2227.767,0.996,6,AUS,Rank 14-7,272.5,FORSBERG,FORSBERG ¦ FORSBERG |,good,272.5,current,290.0,empty,,2.0,290.0,
+38,2305.3,0:38:25.30,True,2263.033,2279.533,0.995,6,IRL,Rank 12-7,275.0,NWAEZEIGWE,NWAEZEIGWE ¦ NWAEZEIGWE —,good,275.0,current,292.5,empty,,2.0,292.5,
+39,2368.9,0:39:28.90,True,2328.3,2342.3,0.996,6,IRL,Rank 14-6,275.0,HENRY,HENRY,good,275.0,current,295.0,empty,,2.0,295.0,
+40,2414.633,0:40:14.63,True,2391.4,2405.9,0.997,6,NED,Rank 11-6,285.0,S{UMP,SfUMP ¦ S{UMP ¦ {UMP,good,285.0,current,297.5,empty,,2.0,297.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+41,2477.167,0:41:17.17,True,2434.633,2446.133,0.996,6,ISL,Rank 12-6,280.0,KARASON,KARASON,good,280.0,current,302.5,empty,,2.0,302.5,
+42,2530.9,0:42:10.90,True,2501.167,2514.167,0.996,6,BEL,Rank 9 - 2,295.0,HAMICH,HAMICH,good,295.0,current,312.5,empty,,2.0,312.5,
+43,2594.0,0:43:14.00,True,2551.4,2572.4,0.996,6,GER,Rank 6-2,305.0,BUECKER,BUECKER,good,305.0,current,315.0,empty,,2.0,315.0,
+44,2648.367,0:44:08.37,True,2613.5,2627.0,0.996,6,BEL,Rank 5-2,305.0,CHS,CELIS ¦ CELS ¦ CHS,good,305.0,current,322.5,empty,,2.0,322.5,
+45,2724.767,0:45:24.77,True,2685.367,2685.367,0.551,1,EE,Be,,,,no_lift,25.0,empty,,empty,,,,"essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+46,2793.8,0:46:33.80,True,2756.767,2767.267,0.742,6,IRL,Rank 10-7,292.5,NWAEZEIGWE,NWAEZEIGWE,good,275.0,good,292.5,current,302.5,3.0,302.5,
+47,2834.433,0:47:14.43,True,2813.8,2821.3,0.743,6,AUS,Rank 11-8,290.0,FORSBERG,EORSBERG ¦ FORSBERG,good,272.5,good,290.0,current,302.5,3.0,302.5,
+48,2889.067,0:48:09.07,True,2857.433,2869.933,0.742,6,NED,Rank 10,297.5,éf{Ump,SfUMP ¦ éfUmMpP ¦ éf{Ump,good,285.0,good,297.5,current,302.5,3.0,302.5,
+49,2958.433,0:49:18.43,True,2911.067,2921.567,0.743,6,IRL,Rank 11-3,295.0,HENRY,HENRY,good,275.0,good,295.0,current,315.0,3.0,315.0,
+50,3027.067,0:50:27.07,True,2978.933,2993.933,0.743,6,ISL,Rank 10 - 4,302.5,KARASON,KARASON ¦ KARASON :,good,280.0,good,302.5,current,315.0,3.0,315.0,
+51,3074.6,0:51:14.60,True,3049.067,3057.067,0.757,6,BEL,Rank 6 - 3,312.5,HAMICH,HAMICH ¦ HAMICH ;,good,295.0,good,312.5,current,320.0,3.0,320.0,
+52,3137.133,0:52:17.13,True,3094.1,3109.6,0.744,6,GER,Rank 6 - 3,315.0,BUECKER,BUECKER,good,305.0,good,315.0,current,322.5,3.0,322.5,
+53,3200.533,0:53:20.53,True,3187.133,3187.133,0.553,1,FSRPW,OS,,~ UZ = ga,~ UZ = ga,no_lift,,?,,empty,,,,"état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+54,3273.367,0:54:33.37,True,3221.533,3240.033,0.744,6,ALG,Rank 1,377.5,BENTALHA,BENTALHA,good,360.0,good,377.5,current,382.5,3.0,382.5,

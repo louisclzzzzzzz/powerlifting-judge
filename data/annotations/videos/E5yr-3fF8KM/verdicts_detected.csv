@@ -1,0 +1,36 @@
+det_id,t_verdict,t_verdict_hms,t_onset,t_offset,duration_s,n_frames,lights,lights_agreement,cards,cards_agreement,card_dx,decision,notes,thumbnail
+1,339.333,0:05:39.33,339.5,345.5,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_001_00339.33.png
+2,387.1,0:06:27.10,387.0,393.0,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_002_00387.10.png
+3,456.8,0:07:36.80,457.0,463.5,6.5,14,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_003_00456.80.png
+4,507.7,0:08:27.70,507.5,515.5,8.0,17,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_004_00507.70.png
+5,553.167,0:09:13.17,553.0,560.0,7.0,15,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_005_00553.17.png
+6,604.567,0:10:04.57,604.5,610.5,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_006_00604.57.png
+7,713.5,0:11:53.50,713.5,720.0,6.5,14,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_007_00713.50.png
+8,771.1,0:12:51.10,771.0,774.5,3.5,8,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_008_00771.10.png
+9,819.933,0:13:39.93,820.0,826.0,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_009_00819.93.png
+10,877.2,0:14:37.20,877.0,882.0,5.0,11,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_010_00877.20.png
+11,940.267,0:15:40.27,940.5,945.5,5.0,11,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_011_00940.27.png
+12,1006.333,0:16:46.33,1006.5,1012.5,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_012_01006.33.png
+13,1051.1,0:17:31.10,1051.0,1055.0,4.0,9,RRR,1.0,YYY,1.0,+12|+13|+12,no_lift,,data/frames/verdicts/E5yr-3fF8KM/verdict_013_01051.10.png
+14,1106.8,0:18:26.80,1107.0,1112.5,5.5,12,RRR,1.0,YYY,0.9,+12|+13|+12,no_lift,"cartons variables {'Y(?Y)Y': 1, 'YYY': 9}",data/frames/verdicts/E5yr-3fF8KM/verdict_014_01106.80.png
+15,1157.467,0:19:17.47,1157.5,1163.0,5.5,12,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_015_01157.47.png
+16,1220.6,0:20:20.60,1220.5,1227.5,7.0,15,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_016_01220.60.png
+17,1269.067,0:21:09.07,1269.0,1273.5,4.5,10,WWR,1.0,--R,1.0,-|-|-10,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_017_01269.07.png
+18,1321.967,0:22:01.97,1322.0,1326.5,4.5,10,WRW,1.0,-R-,0.62,-|-10|-,good,"cartons variables {'-(R?)-': 3, '-R-': 5}",data/frames/verdicts/E5yr-3fF8KM/verdict_018_01321.97.png
+19,1377.5,0:22:57.50,1377.5,1383.0,5.5,12,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_019_01377.50.png
+20,1432.733,0:23:52.73,1432.5,1439.0,6.5,14,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_020_01432.73.png
+21,1493.133,0:24:53.13,1493.0,1498.5,5.5,12,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_021_01493.13.png
+22,1553.167,0:25:53.17,1553.0,1558.0,5.0,11,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_022_01553.17.png
+23,1638.133,0:27:18.13,1638.0,1640.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_023_01638.13.png
+24,1689.7,0:28:09.70,1689.5,1693.0,3.5,8,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_024_01689.70.png
+25,1744.4,0:29:04.40,1744.5,1752.5,8.0,17,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_025_01744.40.png
+26,1801.167,0:30:01.17,1801.0,1807.0,6.0,13,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_026_01801.17.png
+27,1861.6,0:31:01.60,1861.5,1868.0,6.5,14,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_027_01861.60.png
+28,1911.7,0:31:51.70,1911.5,1915.5,4.0,9,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_028_01911.70.png
+29,1955.867,0:32:35.87,1956.0,1962.0,6.0,13,RRR,1.0,Y(?Y)Y,0.64,"+12|+3,+13|+12",no_lift,"cartons variables {'Y(?Y)Y': 7, 'YY(?Y)': 4}; arbitre 2: couleur de carton indéterminée; arbitre 2: plusieurs points (?Y)",data/frames/verdicts/E5yr-3fF8KM/verdict_029_01955.87.png
+30,2017.533,0:33:37.53,2017.5,2021.5,4.0,9,RRR,1.0,YYY,1.0,+12|+13|+12,no_lift,,data/frames/verdicts/E5yr-3fF8KM/verdict_030_02017.53.png
+31,2065.567,0:34:25.57,2065.5,2069.0,3.5,8,RWR,1.0,R-R,1.0,-10|-|-10,no_lift,,data/frames/verdicts/E5yr-3fF8KM/verdict_031_02065.57.png
+32,2127.6,0:35:27.60,2127.5,2131.0,3.5,8,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_032_02127.60.png
+33,2183.467,0:36:23.47,2183.5,2189.0,5.5,12,RWW,1.0,R--,1.0,-10|-|-,good,,data/frames/verdicts/E5yr-3fF8KM/verdict_033_02183.47.png
+34,2240.8,0:37:20.80,2241.0,2245.5,4.5,10,RRR,1.0,Y(?Y)Y,0.5,"+12|+3,+13|+12",no_lift,"cartons variables {'Y(?Y)Y': 4, 'YYY': 4}; arbitre 2: couleur de carton indéterminée; arbitre 2: plusieurs points (?Y)",data/frames/verdicts/E5yr-3fF8KM/verdict_034_02240.80.png
+35,2326.267,0:38:46.27,2326.5,2332.0,5.5,12,RRR,1.0,Y(?Y)Y,0.7,"+12|+3,+13|+12",no_lift,"cartons variables {'(?Y)(?Y)Y': 1, 'Y(?Y)Y': 7, 'YYY': 2}; arbitre 2: couleur de carton indéterminée; arbitre 2: plusieurs points (?Y)",data/frames/verdicts/E5yr-3fF8KM/verdict_035_02326.27.png

@@ -1,0 +1,40 @@
+# Bandeau d'athlète de la retransmission « Sheffield 2025 Powerlifting Championships » (SBD, IPF, ipf/2501).
+# Géométrie mesurée sur Da29HBV-bZY (1280x720) à 25:32 (Karlina Tongotea, 1er squat 220),
+# vérifiée sur Jesus Olivares (squat 425) et Emil Krastev (développé couché 227.5) :
+#
+#   [76KG][drapeau] KARLINA TONGOTEA
+#   [logo SHF]  220 | 231 | 236          S 231
+#                                        B
+#                                        D
+#
+# Ancre : le logo SHF rose (65, 600)-(155, 668). Champs relatifs à son coin haut-gauche.
+# Les chiffres des essais sont sur fond sombre : vert = valide, rose-rouge (teinte ~168) = refusé,
+# blanc = essai en cours ou à venir. Les séparateurs roses (x = 250 et 345) sont hors des cases.
+# Pas de lumières d'arbitres à l'écran : verdicts à tirer du changement de couleur des cases
+# (non implémenté au 9 déc. 2026, voir JOURNAL.md).
+video_id: Da29HBV-bZY
+anchor:
+  template_video: data/raw/Da29HBV-bZY.mp4
+  ref_time: 1532.0
+  rect_xyxy: [65, 600, 155, 668]
+  match_min: 0.8   # à mesurer sur un scan (non mesuré)
+  search_xyxy: [0, 540, 600, 720]
+fields:
+  rank: [5, -45, 83, -7]        # ici la catégorie de poids (« 76KG ») : pas de rang affiché
+  country: [95, -33, 122, -17]  # drapeau seul : OCR vide (vérifié sur 4 images) → ignoré par align
+  name: [135, -38, 340, -14]
+  slot1: [105, 13, 178, 44]
+  slot2: [193, 13, 272, 44]
+  slot3: [288, 13, 370, 44]
+  best: [385, 4, 430, 18]       # meilleur squat (ligne S de la colonne S/B/D)
+slot_colors:
+  good: [40, 85]
+  no_lift: [[0, 10], [160, 180]]
+  best: [15, 35]
+  min_sat: 100
+  min_val: 120
+  min_colored_frac: 0.04        # chiffres colorés sur fond sombre : 0,15-0,27 mesuré (case entière colorée à Malaga)
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

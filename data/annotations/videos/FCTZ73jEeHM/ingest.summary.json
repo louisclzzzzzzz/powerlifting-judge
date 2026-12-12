@@ -1,0 +1,57 @@
+{
+  "video_id": "FCTZ73jEeHM",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 120,120+ Masters 1",
+  "section": {
+    "n_all": 104,
+    "n_squat": 37,
+    "squat_first_t": 178.533,
+    "squat_last_t": 2593.633,
+    "next_section_t": 3836.633
+  },
+  "aligned_agreement": {
+    "agree": 35,
+    "total": 36,
+    "rate": 0.9722,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 22,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "n_low_confidence": 3,
+  "unmatched_detections": [
+    37
+  ],
+  "disagreements": [
+    {
+      "det_id": 31,
+      "t_verdict_hms": "0:36:05.90",
+      "athlete": "Rubén Martínez Hoyo",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 36,
+  "results": {
+    "good": 23,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 12,
+    "RRR": 10,
+    "RWW": 7,
+    "WWR": 3,
+    "RWR": 3,
+    "RRW": 1
+  }
+}

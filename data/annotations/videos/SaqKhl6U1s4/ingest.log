@@ -1,0 +1,259 @@
+$ src.opl_results --meet ipf/2603 --sex M --weight-class 93 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/opl_squats_93.csv
+21 athlètes, 63 essais → data/annotations/videos/SaqKhl6U1s4/opl_squats_93.csv
+résultats : {'good': 46, 'no_lift': 14, 'missing': 3}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/SaqKhl6U1s4.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+25330 frames lues, 185 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/SaqKhl6U1s4.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/banners_ocr.csv
+#  1 0:04:58.07  LTU | Airidas KLIMKA | essai 1 @ 230.0 | curr:230.0 empt:- empt:-
+#  2 0:05:45.47  RSA | Bandile KHUZWAYO | essai 1 @ 230.0 | curr:230.0 empt:- empt:-
+#  3 0:06:33.83  HKG | Tak Kan DUNCAN LAW | essai 1 @ 237.5 | curr:237.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  4 0:07:33.00  LAT | Ricards HIBSFELDS | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+#  5 0:08:27.27  BEL | 7ABEAU | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+#  6 0:09:11.50  POL | Danyil HAPON | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+#  7 0:10:06.20  DEN | Daniel USSING | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+#  8 0:10:54.07  MEX | GONZALEZ | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+#  9 0:11:54.63  BRA | Guilherme GORTZ | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+# 10 0:13:00.20  KOR | CHOI | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+# 11 0:13:51.50  HKG | Tak Kan DUNCAN LAW | essai 2 @ 245.0 | no_l:237.5 curr:245.0 empt:-
+# 12 0:14:40.27  LTU | Airidas KLIMKA | essai 2 @ 245.0 | good:230.0 curr:245.0 empt:-
+# 13 0:15:35.63  RSA | Bandile KHUZWAYO | essai 2 @ 247.5 | good:230.0 curr:247.5 empt:-
+# 14 0:16:26.70  LAT | HiBSFELDs | essai 2 @ 257.5 | good:245.0 curr:257.5 empt:-
+# 15 0:17:11.03  MEX | CONZALEZ | essai 2 @ 260.0 | no_l:260.0 curr:260.0 empt:-
+# 16 0:18:05.43  BEL | ZKBEAU | essai 2 @ 260.0 | good:245.0 curr:260.0 empt:-
+# 17 0:18:50.97  POL | HAPON | essai 2 @ 260.0 | good:250.0 curr:260.0 empt:-
+# 18 0:19:44.97  DEN | USSiING | essai 2 @ 275.0 | no_l:260.0 curr:275.0 empt:-
+# 19 0:20:43.73  KOR | CHS | essai 2 @ 285.0 | good:270.0 curr:285.0 empt:-
+# 20 0:21:45.53  BRA | GORTZ | essai 2 @ 287.5 | good:270.0 curr:287.5 empt:-
+# 21 0:22:40.50  LTU | KLIMKA | essai 3 @ 245.0 | good:230.0 no_l:245.0 curr:245.0
+# 22 0:23:36.80  RSA | KAUzwayo | essai 3 @ 255.0 | good:230.0 good:247.5 curr:255.0
+# 23 0:24:23.50  HKG | BUNCAN LAW | essai 3 @ 260.0 | no_l:237.5 good:245.0 curr:260.0
+# 24 0:25:40.00  POL | HAPON | essai 3 @ 265.0 | good:250.0 good:260.0 curr:265.0
+# 25 0:26:28.03  LAT | HiBSFELDs | essai 3 @ 267.5 | good:245.0 good:257.5 curr:267.5
+# 26 0:27:25.10  BEL | 2RBEAU | essai 3 @ 267.5 | good:245.0 good:260.0 curr:267.5
+# 27 0:28:16.67  MEX | CONZALEZ | essai 3 @ 277.5 | no_l:260.0 good:260.0 curr:277.5
+# 28 0:29:15.60  DEN | USSING | essai 3 @ 282.5 | no_l:260.0 good:275.0 curr:282.5
+# 29 0:30:20.40  KOR | CHS | essai 3 @ 285.0 | good:270.0 no_l:285.0 curr:285.0
+# 30 0:31:29.90  BRA | GORTZ | essai 3 @ 295.0 | good:270.0 good:287.5 curr:295.0
+# 31 0:32:36.73  CAN | ANTwi | essai 1 @ 255.0 | curr:255.0 empt:- empt:-
+# 32 0:33:33.83  BRA | HERMISDORF | essai 1 @ 265.0 | curr:265.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 33 0:34:35.93  IRL | BLACKMORE | essai 1 @ 282.5 | curr:282.5 empt:- empt:-
+# 34 0:35:28.40  NED | VAN BEZOOVEN | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+# 35 0:36:20.03  NED | WORTEL | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+# 36 0:37:19.33  JPN | TSGRUYA | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 37 0:38:03.27  GBR | AVANDOKUN | essai 1 @ 292.5 | curr:292.5 empt:- empt:-
+# 38 0:38:53.77  BUL | KRASTEV | essai 1 @ 292.5 | curr:292.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 39 0:39:41.87  USA | BALL | essai 1 @ 312.5 | curr:312.5 empt:- empt:-
+# 40 0:40:42.50  ALG | NOUARI | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+# 41 0:41:54.17  CAN | ANT | essai 2 @ 270.0 | good:255.0 curr:270.0 empt:-
+# 42 0:42:50.83  BRA | HERMISDORF | essai 2 @ 280.0 | good:265.0 curr:280.0 empt:-
+# 43 0:43:54.13  JPN | TSURUYA | essai 2 @ 290.0 | no_l:290.0 curr:290.0 empt:-
+# 44 0:44:51.77  NED | John WORTEL | essai 2 @ 292.5 | good:285.0 curr:292.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 45 0:45:50.03  NED | Richard VAN BEZOOIJEN | essai 2 @ 297.5 | good:285.0 curr:297.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 46 0:46:44.07  IRL | BLACKMORE | essai 2 @ 297.5 | good:282.5 curr:297.5 empt:-
+# 47 0:47:35.37  BUL | KRASTEV | essai 2 @ 307.5 | good:292.5 curr:307.5 empt:-
+# 48 0:48:30.27  GBR | Christian AYANDOKUN | essai 2 @ 310.0 | good:292.5 curr:310.0 empt:-
+# 49 0:49:22.37  USA | William BALL | essai 2 @ 330.0 | good:312.5 curr:330.0 empt:-
+# 50 0:50:31.53  ALG | Aimene Ibrahim El Khalil NOUARI | essai 2 @ 335.0 | good:320.0 curr:335.0 empt:-
+# 51 0:51:44.27  CAN | Kwaku ANTWI | essai 3 @ 280.0 | good:255.0 good:270.0 curr:280.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 52 0:52:36.03  BRA | HERMISDORF | essai 3 @ 285.0 | good:265.0 good:280.0 curr:285.0
+# 53 0:53:39.83  JPN | Shimon TSURUYA | essai 3 @ 290.0 | no_l:290.0 no_l:290.0 curr:290.0
+# 54 0:54:35.37  NED | John WORTEL | essai 3 @ 292.5 | good:285.0 no_l:292.5 curr:292.5
+# 55 0:55:32.93  NED | Richard VAN BEZOOIJEN | essai 3 @ 305.0 | good:285.0 good:297.5 curr:305.0
+# 56 0:56:24.37  IRL | BLACKMORE | essai 3 @ 310.0 | good:282.5 good:297.5 curr:310.0
+# 57 0:57:27.17   |  | essai None @ None | empt:- empt:- empt:-  [essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 58 0:58:16.20  GBR | Christian AYANDOKUN | essai 3 @ 320.0 | good:292.5 good:310.0 curr:320.0
+# 59 0:59:17.30  USA | William BALL | essai 3 @ 335.0 | good:312.5 good:330.0 curr:335.0
+# 60 1:00:27.17  ALG | Aimene Ibrahim El Khalil NOUARI | essai 3 @ 337.5 | good:320.0 good:335.0 curr:337.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 61 1:00:35.77  bandeau non trouvé
+→ data/annotations/videos/SaqKhl6U1s4/banners_ocr.csv  (60/61 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/aligned.csv --video-url https://www.youtube.com/watch?v=SaqKhl6U1s4
+vagues : [10, 10] athlètes → 60 essais OPL attendus ; 61 verdicts détectés
+  vague 1 : Airidas Klimka, Bandile Khuzwayo, Duncan Law, Ricards Hibsfelds, Tom Zabeau, Danyil Hapon, Daniel Emil Ussing, José González Barba, Guilherme Gortz, Jun Won Choi
+  vague 2 : Kwaku Antwi, Leonardo Hermisdorf Ferreira, Aaron Blackmore, Richard van Bezooijen, John Wortel, Shimon Tsuruya, Christian Ayandokun, Emil Krastev, William Ball #2, Aimene Ibrahim El Khalil Nouari
+alignés : 60 ; confiance < 0.8 : 3
+accord détection ↔ OPL : 55/60 = 91.7%
+cases du bandeau ↔ OPL : 39/39
+  désaccord #3 0:06:33.83 Duncan Law essai 1 : RWW/R-- → OPL no_lift, bandeau no_lift
+  désaccord #7 0:10:06.20 Daniel Emil Ussing essai 1 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #10 0:13:00.20 Jun Won Choi essai 1 : RRW/RR- → OPL good, bandeau good
+  désaccord #36 0:37:19.33 Shimon Tsuruya essai 1 : RWW/R-- → OPL no_lift, bandeau no_lift
+  désaccord #44 0:44:51.77 John Wortel essai 2 : RWW/R-- → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 230 kg entre Airidas Klimka, Bandile Khuzwayo → ordre observé
+  note : vague 1, round 1 : égalité à 245 kg entre Ricards Hibsfelds, Tom Zabeau → ordre observé
+  note : vague 1, round 1 : égalité à 260 kg entre Daniel Emil Ussing, José González Barba → ordre observé
+  note : vague 1, round 1 : égalité à 270 kg entre Guilherme Gortz, Jun Won Choi → ordre observé
+  note : vague 1, round 2 : égalité à 245 kg entre Duncan Law, Airidas Klimka → ordre observé
+  note : vague 1, round 2 : égalité à 260 kg entre José González Barba, Tom Zabeau, Danyil Hapon → ordre observé
+  note : vague 1, round 3 : égalité à 267.5 kg entre Ricards Hibsfelds, Tom Zabeau → ordre observé
+  note : vague 2, round 1 : égalité à 285 kg entre Richard van Bezooijen, John Wortel → ordre observé
+  note : vague 2, round 2 : égalité à 297.5 kg entre Richard van Bezooijen, Aaron Blackmore → ordre observé
+  note : vague 2, round 1 : égalité à 292.5 kg entre Emil Krastev, Christian Ayandokun → ordre NON observé (tirage inconnu), choisi par l'alignement : Christian Ayandokun, Emil Krastev
+trous : [61] []
+→ data/annotations/videos/SaqKhl6U1s4/aligned.csv, data/annotations/videos/SaqKhl6U1s4/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/SaqKhl6U1s4.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/clips.csv
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/make_clips.py", line 327, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/make_clips.py", line 278, in main
+    wipes = find_wipes(args.video, max(lo, 0.0), t_end, wcfg)
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/make_clips.py", line 101, in find_wipes
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/louiscluzel/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-ss', '3635.000', '-i', '/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/SaqKhl6U1s4.mp4', '-t', '-0.233', '-vf', 'fps=5,scale=64:36', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-']' returned non-zero exit status 222.
+SaqKhl6U1s4_sq_001  0:04:33.08 → 0:04:57.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_002  0:05:20.48 → 0:05:44.48  (24.0 s, pre)
+SaqKhl6U1s4_sq_003  0:06:08.83 → 0:06:32.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_004  0:07:08.00 → 0:07:32.00  (24.0 s, pre)
+SaqKhl6U1s4_sq_005  0:08:02.28 → 0:08:26.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_006  0:08:46.50 → 0:09:10.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_007  0:09:41.20 → 0:10:05.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_008  0:10:29.08 → 0:10:53.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_009  0:11:29.63 → 0:11:53.63  (24.0 s, pre)
+SaqKhl6U1s4_sq_010  0:12:35.20 → 0:12:59.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_011  0:13:26.50 → 0:13:50.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_012  0:14:15.28 → 0:14:39.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_013  0:15:10.63 → 0:15:34.63  (24.0 s, pre)
+SaqKhl6U1s4_sq_014  0:16:01.70 → 0:16:25.70  (24.0 s, pre)
+SaqKhl6U1s4_sq_015  0:16:46.03 → 0:17:10.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_016  0:17:40.43 → 0:18:04.43  (24.0 s, pre)
+SaqKhl6U1s4_sq_017  0:18:25.98 → 0:18:49.98  (24.0 s, pre)
+SaqKhl6U1s4_sq_018  0:19:19.98 → 0:19:43.98  (24.0 s, pre)
+SaqKhl6U1s4_sq_019  0:20:18.73 → 0:20:42.73  (24.0 s, pre)
+SaqKhl6U1s4_sq_020  0:21:20.53 → 0:21:44.53  (24.0 s, pre)
+SaqKhl6U1s4_sq_021  0:22:15.50 → 0:22:39.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_022  0:23:11.80 → 0:23:35.80  (24.0 s, pre)
+SaqKhl6U1s4_sq_023  0:23:58.50 → 0:24:22.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_024  0:25:15.00 → 0:25:39.00  (24.0 s, pre)
+SaqKhl6U1s4_sq_025  0:26:03.03 → 0:26:27.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_026  0:27:00.10 → 0:27:24.10  (24.0 s, pre)
+SaqKhl6U1s4_sq_027  0:27:51.68 → 0:28:15.68  (24.0 s, pre)
+SaqKhl6U1s4_sq_028  0:28:50.60 → 0:29:14.60  (24.0 s, pre)
+SaqKhl6U1s4_sq_029  0:29:55.40 → 0:30:19.40  (24.0 s, pre)
+SaqKhl6U1s4_sq_030  0:31:04.90 → 0:31:28.90  (24.0 s, pre)
+SaqKhl6U1s4_sq_031  0:32:11.73 → 0:32:35.73  (24.0 s, pre)
+SaqKhl6U1s4_sq_032  0:33:08.83 → 0:33:32.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_033  0:34:10.93 → 0:34:34.93  (24.0 s, pre)
+SaqKhl6U1s4_sq_034  0:35:03.40 → 0:35:27.40  (24.0 s, pre)
+SaqKhl6U1s4_sq_035  0:35:55.03 → 0:36:19.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_036  0:36:54.33 → 0:37:18.33  (24.0 s, pre)
+SaqKhl6U1s4_sq_037  0:37:38.28 → 0:38:02.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_038  0:38:28.78 → 0:38:52.78  (24.0 s, pre)
+SaqKhl6U1s4_sq_039  0:39:16.88 → 0:39:40.88  (24.0 s, pre)
+SaqKhl6U1s4_sq_040  0:40:17.50 → 0:40:41.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_041  0:41:29.18 → 0:41:53.18  (24.0 s, pre)
+SaqKhl6U1s4_sq_042  0:42:25.83 → 0:42:49.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_043  0:43:29.13 → 0:43:53.13  (24.0 s, pre)
+SaqKhl6U1s4_sq_044  0:44:26.78 → 0:44:50.78  (24.0 s, pre)
+SaqKhl6U1s4_sq_045  0:45:25.03 → 0:45:49.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_046  0:46:19.08 → 0:46:43.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_047  0:47:10.38 → 0:47:34.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_048  0:48:05.28 → 0:48:29.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_049  0:48:57.38 → 0:49:21.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_050  0:50:06.53 → 0:50:30.53  (24.0 s, pre)
+SaqKhl6U1s4_sq_051  0:51:19.28 → 0:51:43.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_052  0:52:11.03 → 0:52:35.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_053  0:53:14.83 → 0:53:38.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_054  0:54:10.38 → 0:54:34.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_055  0:55:07.93 → 0:55:31.93  (24.0 s, pre)
+SaqKhl6U1s4_sq_056  0:55:59.38 → 0:56:23.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_057  0:57:02.18 → 0:57:26.18  (24.0 s, pre)
+SaqKhl6U1s4_sq_058  0:57:51.20 → 0:58:15.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_059  0:58:52.30 → 0:59:16.30  (24.0 s, pre)
+SaqKhl6U1s4_sq_060  1:00:02.18 → 1:00:26.18  (24.0 s, pre)
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/SaqKhl6U1s4.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/clips.csv
+SaqKhl6U1s4_sq_001  0:04:33.08 → 0:04:57.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_002  0:05:20.48 → 0:05:44.48  (24.0 s, pre)
+SaqKhl6U1s4_sq_003  0:06:08.83 → 0:06:32.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_004  0:07:08.00 → 0:07:32.00  (24.0 s, pre)
+SaqKhl6U1s4_sq_005  0:08:02.28 → 0:08:26.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_006  0:08:46.50 → 0:09:10.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_007  0:09:41.20 → 0:10:05.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_008  0:10:29.08 → 0:10:53.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_009  0:11:29.63 → 0:11:53.63  (24.0 s, pre)
+SaqKhl6U1s4_sq_010  0:12:35.20 → 0:12:59.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_011  0:13:26.50 → 0:13:50.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_012  0:14:15.28 → 0:14:39.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_013  0:15:10.63 → 0:15:34.63  (24.0 s, pre)
+SaqKhl6U1s4_sq_014  0:16:01.70 → 0:16:25.70  (24.0 s, pre)
+SaqKhl6U1s4_sq_015  0:16:46.03 → 0:17:10.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_016  0:17:40.43 → 0:18:04.43  (24.0 s, pre)
+SaqKhl6U1s4_sq_017  0:18:25.98 → 0:18:49.98  (24.0 s, pre)
+SaqKhl6U1s4_sq_018  0:19:19.98 → 0:19:43.98  (24.0 s, pre)
+SaqKhl6U1s4_sq_019  0:20:18.73 → 0:20:42.73  (24.0 s, pre)
+SaqKhl6U1s4_sq_020  0:21:20.53 → 0:21:44.53  (24.0 s, pre)
+SaqKhl6U1s4_sq_021  0:22:15.50 → 0:22:39.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_022  0:23:11.80 → 0:23:35.80  (24.0 s, pre)
+SaqKhl6U1s4_sq_023  0:23:58.50 → 0:24:22.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_024  0:25:15.00 → 0:25:39.00  (24.0 s, pre)
+SaqKhl6U1s4_sq_025  0:26:03.03 → 0:26:27.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_026  0:27:00.10 → 0:27:24.10  (24.0 s, pre)
+SaqKhl6U1s4_sq_027  0:27:51.68 → 0:28:15.68  (24.0 s, pre)
+SaqKhl6U1s4_sq_028  0:28:50.60 → 0:29:14.60  (24.0 s, pre)
+SaqKhl6U1s4_sq_029  0:29:55.40 → 0:30:19.40  (24.0 s, pre)
+SaqKhl6U1s4_sq_030  0:31:04.90 → 0:31:28.90  (24.0 s, pre)
+SaqKhl6U1s4_sq_031  0:32:11.73 → 0:32:35.73  (24.0 s, pre)
+SaqKhl6U1s4_sq_032  0:33:08.83 → 0:33:32.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_033  0:34:10.93 → 0:34:34.93  (24.0 s, pre)
+SaqKhl6U1s4_sq_034  0:35:03.40 → 0:35:27.40  (24.0 s, pre)
+SaqKhl6U1s4_sq_035  0:35:55.03 → 0:36:19.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_036  0:36:54.33 → 0:37:18.33  (24.0 s, pre)
+SaqKhl6U1s4_sq_037  0:37:38.28 → 0:38:02.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_038  0:38:28.78 → 0:38:52.78  (24.0 s, pre)
+SaqKhl6U1s4_sq_039  0:39:16.88 → 0:39:40.88  (24.0 s, pre)
+SaqKhl6U1s4_sq_040  0:40:17.50 → 0:40:41.50  (24.0 s, pre)
+SaqKhl6U1s4_sq_041  0:41:29.18 → 0:41:53.18  (24.0 s, pre)
+SaqKhl6U1s4_sq_042  0:42:25.83 → 0:42:49.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_043  0:43:29.13 → 0:43:53.13  (24.0 s, pre)
+SaqKhl6U1s4_sq_044  0:44:26.78 → 0:44:50.78  (24.0 s, pre)
+SaqKhl6U1s4_sq_045  0:45:25.03 → 0:45:49.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_046  0:46:19.08 → 0:46:43.08  (24.0 s, pre)
+SaqKhl6U1s4_sq_047  0:47:10.38 → 0:47:34.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_048  0:48:05.28 → 0:48:29.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_049  0:48:57.38 → 0:49:21.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_050  0:50:06.53 → 0:50:30.53  (24.0 s, pre)
+SaqKhl6U1s4_sq_051  0:51:19.28 → 0:51:43.28  (24.0 s, pre)
+SaqKhl6U1s4_sq_052  0:52:11.03 → 0:52:35.03  (24.0 s, pre)
+SaqKhl6U1s4_sq_053  0:53:14.83 → 0:53:38.83  (24.0 s, pre)
+SaqKhl6U1s4_sq_054  0:54:10.38 → 0:54:34.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_055  0:55:07.93 → 0:55:31.93  (24.0 s, pre)
+SaqKhl6U1s4_sq_056  0:55:59.38 → 0:56:23.38  (24.0 s, pre)
+SaqKhl6U1s4_sq_057  0:57:02.18 → 0:57:26.18  (24.0 s, pre)
+SaqKhl6U1s4_sq_058  0:57:51.20 → 0:58:15.20  (24.0 s, pre)
+SaqKhl6U1s4_sq_059  0:58:52.30 → 0:59:16.30  (24.0 s, pre)
+SaqKhl6U1s4_sq_060  1:00:02.18 → 1:00:26.18  (24.0 s, pre)
+  det 61 : fenêtre -0.23 s avant le verdict (apres_panneau_precedent), écarté
+→ data/annotations/videos/SaqKhl6U1s4/clips.csv (60 clips, 24.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/SaqKhl6U1s4/squats.csv
+60 clips → data/annotations/videos/SaqKhl6U1s4/squats.csv
+result : {'good': 46, 'no_lift': 14}  (refusés : 14/60 = 23%)
+reason : {'none': 46, 'profondeur_insuffisante': 6, 'unknown': 4, 'autre_faute_ou_essai_non_termine': 3, 'verrouillage_ou_remontee': 1}
+confidence min : 0.080

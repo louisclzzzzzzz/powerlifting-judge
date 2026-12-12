@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ffc8a6e8-8980-48b7-8728-b6d99c79ad8d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place et commence sa descente vers 20,0 s jusqu'au point le plus bas à 21,0 s. Il reste bloqué à la remontée entre 21,5 s et 23,0 s avant que les suiveurs ne reprennent la barre à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 20.310931,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place et commence sa descente vers 20,0 s jusqu'au point le plus bas à 21,0 s. Il reste bloqué à la remontée entre 21,5 s et 23,0 s avant que les suiveurs ne reprennent la barre à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18623,
+      "output_tokens": 4148,
+      "thinking_tokens": 3744,
+      "cache_read_tokens": 13165,
+      "total_tokens": 22771
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place et commence sa descente vers 20,0 s jusqu'au point le plus bas à 21,0 s. Il reste bloqué à la remontée entre 21,5 s et 23,0 s avant que les suiveurs ne reprennent la barre à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

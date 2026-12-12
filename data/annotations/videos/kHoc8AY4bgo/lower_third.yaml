@@ -1,0 +1,74 @@
+video_id: kHoc8AY4bgo
+anchor:
+  template_video: data/raw/kHoc8AY4bgo.mp4
+  ref_time: 3300.0
+  rect_xyxy:
+  - 70
+  - 615
+  - 175
+  - 680
+  match_min: 0.8
+  search_xyxy:
+  - 0
+  - 540
+  - 600
+  - 720
+fields:
+  rank:
+  - 2
+  - -39
+  - 56
+  - -16
+  country:
+  - -5
+  - -40
+  - -1
+  - -36
+  name:
+  - 63
+  - -39
+  - 310
+  - -15
+  slot1:
+  - 120
+  - 10
+  - 188
+  - 42
+  slot2:
+  - 192
+  - 10
+  - 260
+  - 42
+  slot3:
+  - 264
+  - 10
+  - 328
+  - 42
+  best:
+  - 358
+  - 5
+  - 402
+  - 23
+slot_colors:
+  good:
+  - 40
+  - 85
+  no_lift:
+  - - 0
+    - 10
+  - - 165
+    - 180
+  best:
+  - 200
+  - 200
+  current:
+  - 15
+  - 35
+  min_sat: 90
+  min_val: 100
+  min_colored_frac: 0.06
+  min_text_frac: 0.9
+slot_ocr_mode: otsu
+scan:
+  fps: 2
+  frames_per_banner: 6

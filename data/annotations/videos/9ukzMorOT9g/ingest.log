@@ -1,0 +1,587 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 57 --division Masters 1 --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats_57.csv
+10 athlètes, 30 essais → data/annotations/videos/9ukzMorOT9g/opl_squats_57.csv
+résultats : {'good': 23, 'no_lift': 7}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 63 --division Masters 1 --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats_63.csv
+11 athlètes, 33 essais → data/annotations/videos/9ukzMorOT9g/opl_squats_63.csv
+résultats : {'good': 24, 'no_lift': 9}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+23776 frames lues, 185 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv
+#1 0:11:11.77 'YUKI ARAI' essai 1 @ 85.0 [current,empty,empty]
+#2 0:12:00.37 'FABIOLA ALDANA OBREQUE' essai 1 @ 85.0 [current,empty,empty]
+#3 0:12:58.80 'KAZUYO SHINDO' essai 1 @ 102.5 [current,empty,empty]
+#4 0:13:53.07 'PATRIA JIMENEZ' essai 1 @ 117.5 [current,empty,empty]
+#5 0:14:32.17 'HELEN FRANK' essai 1 @ 117.5 [current,empty,empty]
+#6 0:15:14.70 'MAIKO OKAMOTO' essai 1 @ 117.5 [current,empty,empty]
+#7 0:16:15.63 'ELISE RUMMENS' essai 1 @ 127.5 [current,empty,empty]
+#8 0:17:00.67 'SHANEE CESARD' essai 1 @ 130.0 [current,empty,empty]
+#9 0:17:50.57 'EMMA DRACKFORD' essai 1 @ 135.0 [current,empty,empty]
+#10 0:18:47.20 'MARICELA CORTEZ' essai 1 @ 147.5 [current,empty,empty]
+#11 0:19:56.13 'YUKI ARAI' essai 2 @ 92.5 [good,current,empty]
+#12 0:20:44.93 'FABIOLA ALDANA OBREQUE' essai 2 @ 95.0 [good,current,empty]
+#13 0:21:36.30 'KAZUYO SHINDO' essai 2 @ 102.5 [empty,current,empty]
+#14 0:22:19.87 'MAIKO OKAMOTO' essai 2 @ 122.5 [good,current,empty]
+#15 0:23:07.13 'PATRIA JIMENEZ' essai 2 @ 125.0 [good,current,empty]
+#16 0:23:57.23 'HELEN FRANK' essai 2 @ 125.0 [good,current,empty]
+#17 0:24:52.10 'ELISE RUMMENS' essai 2 @ 135.0 [good,current,empty]
+#18 0:25:35.20 'SHANEE CESARD' essai 2 @ 140.0 [good,current,empty]
+#19 0:26:26.17 'EMMA DRACKFORD' essai 2 @ 140.0 [good,current,empty]
+#20 0:27:21.67 'MARICELA CORTEZ' essai 2 @ 152.5 [good,current,empty]
+#21 0:28:33.50 'YUKI ARAI' essai 3 @ 100.0 [good,good,current]
+#22 0:29:22.87 'FABIOLA ALDANA OBREQUE' essai 3 @ 102.5 [good,good,current]
+#23 0:30:22.80 'KAZUYO SHINDO' essai 3 @ 110.0 [empty,good,current]
+#24 0:31:11.30 'PATRIA JIMENEZ' essai 3 @ 127.5 [good,good,current]
+#25 0:31:59.63 'HELEN FRANK' essai 3 @ 127.5 [good,good,current]
+#26 0:32:43.67 'MAIKO OKAMOTO' essai 3 @ 127.5 [good,good,current]
+#28 0:34:30.63 'SHANEE CESARD' essai 3 @ 145.0 [good,good,current]
+#29 0:35:30.67 'EMMA DRACKFORD' essai 3 @ 145.0 [good,good,current]
+#30 0:36:22.50 'MARICELA CORTEZ' essai 3 @ 152.5 [good,empty,current]
+#31 0:37:36.83 'MARTHA RODRIGUEZ' essai 1 @ 110.0 [current,empty,empty]
+#32 0:38:40.17 'JESSICA KALLAGE-GOTZE' essai 1 @ 122.5 [current,empty,empty]
+#33 0:39:24.73 'MEAGHAN TROVATC' essai 1 @ 127.5 [current,empty,empty]
+#34 0:40:12.40 'GISELE BARBOSA LOURENC' essai 1 @ 127.5 [current,empty,empty]
+#36 0:41:54.20 'MORAYO AKINSANYA' essai 1 @ 137.5 [current,empty,empty]
+#37 0:42:52.63 'MOLLY HENDRYX' essai 1 @ 145.0 [current,empty,empty]
+#38 0:43:54.87 'HANNAH YARDY' essai 1 @ 145.0 [current,empty,empty]
+#39 0:44:46.63 'NATALY MARTINEZ ROSAS' essai 1 @ 150.0 [current,empty,empty]
+#40 0:45:55.40 'YVY LLAMBES' essai 1 @ 165.0 [current,empty,empty]
+#41 0:46:42.27 'SAHYURI LALIME' essai 1 @ 170.0 [current,empty,empty]
+#42 0:47:40.53 'MARTHA RODRIGUEZ' essai 2 @ 117.5 [good,current,empty]
+#43 0:48:30.80 'GISELE BARBOSA LOURENCC' essai 2 @ 127.5 [empty,current,empty]
+#44 0:49:26.60 'JESSICA KALLAGE-GOTZE' essai 2 @ 130.0 [good,current,empty]
+#45 0:50:08.53 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#46 0:50:54.27 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#47 0:51:50.87 'MORAYO AKINSANYA' essai 2 @ 147.5 [good,current,empty]
+#48 0:52:40.03 'NATALY MARTINEZ ROSAS' essai 2 @ 150.0 [empty,current,empty]
+#49 0:53:36.53 'MOLLY HENDRYX' essai 2 @ 155.0 [good,current,empty]
+#50 0:54:36.13 'HANNAH YARDY' essai 2 @ 155.0 [good,current,empty]
+#51 0:55:43.27 'YVY LLAMBES' essai 2 @ 175.0 [good,current,empty]
+#52 0:56:28.57 'SAHYURI LALIME' essai 2 @ 175.0 [empty,current,empty]
+#53 0:57:20.37 'MARTHA RODRIGUEZ' essai 3 @ 125.0 [good,good,current]
+#54 0:58:10.70 'GISELE BARBOSA LOURENC' essai 3 @ 127.5 [empty,empty,current]
+#55 0:59:04.17 'JESSICA KALLAGE-GOTZE' essai 3 @ 135.0 [good,good,current]
+#56 0:59:54.37 'MEAGHAN TROVATC' essai 3 @ 137.5 [good,good,current]
+#57 1:00:37.73 'CATHERINE WOODWARE' essai 3 @ 142.5 [good,good,current]
+#58 1:01:43.87 'NATALY MARTINEZ ROSAS' essai 3 @ 150.0 [empty,empty,current]
+#59 1:02:44.97 'MORAYO AKINSANYA' essai 3 @ 152.5 [good,good,current]
+#60 1:03:41.30 'MOLLY HENDRYX' essai 3 @ 157.5 [good,empty,current]
+#61 1:04:43.63 'HANNAH YARDY' essai 3 @ 160.0 [good,good,current]
+#62 1:05:37.07 'SAHYURI LALIME' essai 3 @ 175.0 [empty,empty,current]
+#63 1:06:46.50 'YVY LLAMBES' essai 3 @ 177.5 [good,good,current]
+→ /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv (61/63 lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --video-url https://www.youtube.com/watch?v=9ukzMorOT9g
+vagues : [1, 2] athlètes → 9 essais OPL attendus ; 63 verdicts détectés
+  vague 1 : Emma Drackford
+  vague 2 : Hannah Yardy, Catherine Woodward
+alignés : 9 ; confiance < 0.8 : 57
+accord détection ↔ OPL : 7/9 = 77.8%
+cases du bandeau ↔ OPL : 6/6
+  désaccord #34 0:40:12.40 Catherine Woodward essai 1 : RRR/nan → OPL good, bandeau good
+  désaccord #43 0:48:30.80 Catherine Woodward essai 2 : RRR/nan → OPL good, bandeau good
+trous : [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 33, 35, 36, 37, 39, 40, 41, 42, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 58, 59, 60, 62, 63] []
+→ data/annotations/videos/9ukzMorOT9g/aligned.csv, data/annotations/videos/9ukzMorOT9g/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips.csv
+9ukzMorOT9g_sq_001  0:10:46.78 → 0:11:10.78  (24.0 s, pre)
+9ukzMorOT9g_sq_002  0:11:35.38 → 0:11:59.38  (24.0 s, pre)
+9ukzMorOT9g_sq_003  0:12:33.80 → 0:12:57.80  (24.0 s, pre)
+9ukzMorOT9g_sq_004  0:13:28.08 → 0:13:52.08  (24.0 s, pre)
+9ukzMorOT9g_sq_005  0:14:07.18 → 0:14:31.18  (24.0 s, pre)
+9ukzMorOT9g_sq_006  0:14:49.70 → 0:15:13.70  (24.0 s, pre)
+9ukzMorOT9g_sq_007  0:15:50.63 → 0:16:14.63  (24.0 s, pre)
+9ukzMorOT9g_sq_008  0:16:35.68 → 0:16:59.68  (24.0 s, pre)
+9ukzMorOT9g_sq_009  0:17:25.58 → 0:17:49.58  (24.0 s, pre)
+9ukzMorOT9g_sq_010  0:18:22.20 → 0:18:46.20  (24.0 s, pre)
+9ukzMorOT9g_sq_011  0:19:31.13 → 0:19:55.13  (24.0 s, pre)
+9ukzMorOT9g_sq_012  0:20:19.93 → 0:20:43.93  (24.0 s, pre)
+9ukzMorOT9g_sq_013  0:21:11.30 → 0:21:35.30  (24.0 s, pre)
+9ukzMorOT9g_sq_014  0:21:54.88 → 0:22:18.88  (24.0 s, pre)
+9ukzMorOT9g_sq_015  0:22:42.13 → 0:23:06.13  (24.0 s, pre)
+9ukzMorOT9g_sq_016  0:23:32.23 → 0:23:56.23  (24.0 s, pre)
+9ukzMorOT9g_sq_017  0:24:27.10 → 0:24:51.10  (24.0 s, pre)
+9ukzMorOT9g_sq_018  0:25:10.20 → 0:25:34.20  (24.0 s, pre)
+9ukzMorOT9g_sq_019  0:26:01.18 → 0:26:25.18  (24.0 s, pre)
+9ukzMorOT9g_sq_020  0:26:56.68 → 0:27:20.68  (24.0 s, pre)
+9ukzMorOT9g_sq_021  0:28:08.50 → 0:28:32.50  (24.0 s, pre)
+9ukzMorOT9g_sq_022  0:28:57.88 → 0:29:21.88  (24.0 s, pre)
+9ukzMorOT9g_sq_023  0:29:57.80 → 0:30:21.80  (24.0 s, pre)
+9ukzMorOT9g_sq_024  0:30:46.30 → 0:31:10.30  (24.0 s, pre)
+9ukzMorOT9g_sq_025  0:31:34.63 → 0:31:58.63  (24.0 s, pre)
+9ukzMorOT9g_sq_026  0:32:18.68 → 0:32:42.68  (24.0 s, pre)
+9ukzMorOT9g_sq_027  0:33:16.13 → 0:33:40.13  (24.0 s, pre)
+9ukzMorOT9g_sq_028  0:34:05.63 → 0:34:29.63  (24.0 s, pre)
+9ukzMorOT9g_sq_029  0:35:05.68 → 0:35:29.68  (24.0 s, pre)
+9ukzMorOT9g_sq_030  0:35:57.50 → 0:36:21.50  (24.0 s, pre)
+9ukzMorOT9g_sq_031  0:37:11.83 → 0:37:35.83  (24.0 s, pre)
+9ukzMorOT9g_sq_032  0:38:15.18 → 0:38:39.18  (24.0 s, pre)
+9ukzMorOT9g_sq_033  0:38:59.73 → 0:39:23.73  (24.0 s, pre)
+9ukzMorOT9g_sq_034  0:39:47.40 → 0:40:11.40  (24.0 s, pre)
+9ukzMorOT9g_sq_035  0:40:33.20 → 0:40:57.20  (24.0 s, pre)
+9ukzMorOT9g_sq_036  0:41:29.20 → 0:41:53.20  (24.0 s, pre)
+9ukzMorOT9g_sq_037  0:42:27.63 → 0:42:51.63  (24.0 s, pre)
+9ukzMorOT9g_sq_038  0:43:29.88 → 0:43:53.88  (24.0 s, pre)
+9ukzMorOT9g_sq_039  0:44:21.63 → 0:44:45.63  (24.0 s, pre)
+9ukzMorOT9g_sq_040  0:45:30.40 → 0:45:54.40  (24.0 s, pre)
+9ukzMorOT9g_sq_041  0:46:17.28 → 0:46:41.28  (24.0 s, pre)
+9ukzMorOT9g_sq_042  0:47:15.53 → 0:47:39.53  (24.0 s, pre)
+9ukzMorOT9g_sq_043  0:48:05.80 → 0:48:29.80  (24.0 s, pre)
+9ukzMorOT9g_sq_044  0:49:01.60 → 0:49:25.60  (24.0 s, pre)
+9ukzMorOT9g_sq_045  0:49:43.53 → 0:50:07.53  (24.0 s, pre)
+9ukzMorOT9g_sq_046  0:50:29.28 → 0:50:53.28  (24.0 s, pre)
+9ukzMorOT9g_sq_047  0:51:25.88 → 0:51:49.88  (24.0 s, pre)
+9ukzMorOT9g_sq_048  0:52:15.03 → 0:52:39.03  (24.0 s, pre)
+9ukzMorOT9g_sq_049  0:53:11.53 → 0:53:35.53  (24.0 s, pre)
+9ukzMorOT9g_sq_050  0:54:11.13 → 0:54:35.13  (24.0 s, pre)
+9ukzMorOT9g_sq_051  0:55:18.28 → 0:55:42.28  (24.0 s, pre)
+9ukzMorOT9g_sq_052  0:56:03.58 → 0:56:27.58  (24.0 s, pre)
+9ukzMorOT9g_sq_053  0:56:55.38 → 0:57:19.38  (24.0 s, pre)
+9ukzMorOT9g_sq_054  0:57:45.70 → 0:58:09.70  (24.0 s, pre)
+9ukzMorOT9g_sq_055  0:58:39.18 → 0:59:03.18  (24.0 s, pre)
+9ukzMorOT9g_sq_056  0:59:29.38 → 0:59:53.38  (24.0 s, pre)
+9ukzMorOT9g_sq_057  1:00:12.73 → 1:00:36.73  (24.0 s, pre)
+9ukzMorOT9g_sq_058  1:01:18.88 → 1:01:42.88  (24.0 s, pre)
+9ukzMorOT9g_sq_059  1:02:19.98 → 1:02:43.98  (24.0 s, pre)
+9ukzMorOT9g_sq_060  1:03:16.30 → 1:03:40.30  (24.0 s, pre)
+9ukzMorOT9g_sq_061  1:04:18.63 → 1:04:42.63  (24.0 s, pre)
+9ukzMorOT9g_sq_062  1:05:12.08 → 1:05:36.08  (24.0 s, pre)
+9ukzMorOT9g_sq_063  1:06:21.50 → 1:06:45.50  (24.0 s, pre)
+→ data/annotations/videos/9ukzMorOT9g/clips.csv (63 clips, 25.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/squats.csv
+9 clips → data/annotations/videos/9ukzMorOT9g/squats.csv
+result : {'good': 7, 'no_lift': 2}  (refusés : 2/9 = 22%)
+reason : {'none': 7, 'unknown': 1, 'profondeur_insuffisante': 1}
+confidence min : 0.360
+$ src.read_scoreboard --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv
+#1 0:11:11.77 'YUKI ARAI' essai 1 @ 85.0 [current,empty,empty]
+#2 0:12:00.37 'FABIOLA ALDANA OBREQUE' essai 1 @ 85.0 [current,empty,empty]
+#3 0:12:58.80 'KAZUYO SHINDO' essai 1 @ 102.5 [current,empty,empty]
+#4 0:13:53.07 'PATRIA JIMENEZ' essai 1 @ 117.5 [current,empty,empty]
+#5 0:14:32.17 'HELEN FRANK' essai 1 @ 117.5 [current,empty,empty]
+#6 0:15:14.70 'MAIKO OKAMOTO' essai 1 @ 117.5 [current,empty,empty]
+#7 0:16:15.63 'ELISE RUMMENS' essai 1 @ 127.5 [current,empty,empty]
+#8 0:17:00.67 'SHANEE CESARD' essai 1 @ 130.0 [current,empty,empty]
+#9 0:17:50.57 'EMMA DRACKFORD' essai 1 @ 135.0 [current,empty,empty]
+#10 0:18:47.20 'MARICELA CORTEZ' essai 1 @ 147.5 [current,empty,empty]
+#11 0:19:56.13 'YUKI ARAI' essai 2 @ 92.5 [good,current,empty]
+#12 0:20:44.93 'FABIOLA ALDANA OBREQUE' essai 2 @ 95.0 [good,current,empty]
+#13 0:21:36.30 'KAZUYO SHINDO' essai 2 @ 102.5 [no_lift,current,empty]
+#14 0:22:19.87 'MAIKO OKAMOTO' essai 2 @ 122.5 [good,current,empty]
+#15 0:23:07.13 'PATRIA JIMENEZ' essai 2 @ 125.0 [good,current,empty]
+#16 0:23:57.23 'HELEN FRANK' essai 2 @ 125.0 [good,current,empty]
+#17 0:24:52.10 'ELISE RUMMENS' essai 2 @ 135.0 [good,current,empty]
+#18 0:25:35.20 'SHANEE CESARD' essai 2 @ 140.0 [good,current,empty]
+#19 0:26:26.17 'EMMA DRACKFORD' essai 2 @ 140.0 [good,current,empty]
+#20 0:27:21.67 'MARICELA CORTEZ' essai 2 @ 152.5 [good,current,empty]
+#21 0:28:33.50 'YUKI ARAI' essai 3 @ 100.0 [good,good,current]
+#22 0:29:22.87 'FABIOLA ALDANA OBREQUE' essai 3 @ 102.5 [good,good,current]
+#23 0:30:22.80 'KAZUYO SHINDO' essai 3 @ 110.0 [no_lift,good,current]
+#24 0:31:11.30 'PATRIA JIMENEZ' essai 3 @ 127.5 [good,good,current]
+#25 0:31:59.63 'HELEN FRANK' essai 3 @ 127.5 [good,good,current]
+#26 0:32:43.67 'MAIKO OKAMOTO' essai 3 @ 127.5 [good,good,current]
+#28 0:34:30.63 'SHANEE CESARD' essai 3 @ 145.0 [good,good,current]
+#29 0:35:30.67 'EMMA DRACKFORD' essai 3 @ 145.0 [good,good,current]
+#30 0:36:22.50 'MARICELA CORTEZ' essai 3 @ 152.5 [good,no_lift,current]
+#31 0:37:36.83 'MARTHA RODRIGUEZ' essai 1 @ 110.0 [current,empty,empty]
+#32 0:38:40.17 'JESSICA KALLAGE-GOTZE' essai 1 @ 122.5 [current,empty,empty]
+#33 0:39:24.73 'MEAGHAN TROVATC' essai 1 @ 127.5 [current,empty,empty]
+#34 0:40:12.40 'GISELE BARBOSA LOURENC' essai 1 @ 127.5 [current,empty,empty]
+#36 0:41:54.20 'MORAYO AKINSANYA' essai 1 @ 137.5 [current,empty,empty]
+#37 0:42:52.63 'MOLLY HENDRYX' essai 1 @ 145.0 [current,empty,empty]
+#38 0:43:54.87 'HANNAH YARDY' essai 1 @ 145.0 [current,empty,empty]
+#39 0:44:46.63 'NATALY MARTINEZ ROSAS' essai 1 @ 150.0 [current,empty,empty]
+#40 0:45:55.40 'YVY LLAMBES' essai 1 @ 165.0 [current,empty,empty]
+#41 0:46:42.27 'SAHYURI LALIME' essai 1 @ 170.0 [current,empty,empty]
+#42 0:47:40.53 'MARTHA RODRIGUEZ' essai 2 @ 117.5 [good,current,empty]
+#43 0:48:30.80 'GISELE BARBOSA LOURENCC' essai 2 @ 127.5 [no_lift,current,empty]
+#44 0:49:26.60 'JESSICA KALLAGE-GOTZE' essai 2 @ 130.0 [good,current,empty]
+#45 0:50:08.53 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#46 0:50:54.27 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#47 0:51:50.87 'MORAYO AKINSANYA' essai 2 @ 147.5 [good,current,empty]
+#48 0:52:40.03 'NATALY MARTINEZ ROSAS' essai 2 @ 150.0 [no_lift,current,empty]
+#49 0:53:36.53 'MOLLY HENDRYX' essai 2 @ 155.0 [good,current,empty]
+#50 0:54:36.13 'HANNAH YARDY' essai 2 @ 155.0 [good,current,empty]
+#51 0:55:43.27 'YVY LLAMBES' essai 2 @ 175.0 [good,current,empty]
+#52 0:56:28.57 'SAHYURI LALIME' essai 2 @ 175.0 [no_lift,current,empty]
+#53 0:57:20.37 'MARTHA RODRIGUEZ' essai 3 @ 125.0 [good,good,current]
+#54 0:58:10.70 'GISELE BARBOSA LOURENC' essai 3 @ 127.5 [no_lift,no_lift,current]
+#55 0:59:04.17 'JESSICA KALLAGE-GOTZE' essai 3 @ 135.0 [good,good,current]
+#56 0:59:54.37 'MEAGHAN TROVATC' essai 3 @ 137.5 [good,good,current]
+#57 1:00:37.73 'CATHERINE WOODWARE' essai 3 @ 142.5 [good,good,current]
+#58 1:01:43.87 'NATALY MARTINEZ ROSAS' essai 3 @ 150.0 [no_lift,no_lift,current]
+#59 1:02:44.97 'MORAYO AKINSANYA' essai 3 @ 152.5 [good,good,current]
+#60 1:03:41.30 'MOLLY HENDRYX' essai 3 @ 157.5 [good,no_lift,current]
+#61 1:04:43.63 'HANNAH YARDY' essai 3 @ 160.0 [good,good,current]
+#62 1:05:37.07 'SAHYURI LALIME' essai 3 @ 175.0 [no_lift,no_lift,current]
+#63 1:06:46.50 'YVY LLAMBES' essai 3 @ 177.5 [good,good,current]
+→ /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv (61/63 lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --video-url https://www.youtube.com/watch?v=9ukzMorOT9g
+vagues : [10, 10] athlètes → 60 essais OPL attendus ; 63 verdicts détectés
+  vague 1 : Yuki Arai, Fabiola Aldana Obreque, Kazuyo Shindo, Patria Jimenez, Helen Frank, Maiko Okamoto, Elise Rummens, Shanee Cesard, Emma Drackford, Maricela Cortez
+  vague 2 : Martha Rodriguez, Jessica Kallage-Götze, Meaghan Trovato, Gisele Barbosa Lourenço, Morayo Akinsanya, Hannah Yardy, Nataly Martinez Rosas, Yvy Llambes, Sahyuri Lalime, Catherine Woodward
+alignés : 60 ; confiance < 0.8 : 10
+accord détection ↔ OPL : 60/60 = 100.0%
+cases du bandeau ↔ OPL : 39/39
+  note : vague 1, round 1 : égalité à 85 kg entre Yuki Arai, Fabiola Aldana Obreque → ordre observé
+  note : vague 1, round 1 : égalité à 117.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 2 : égalité à 125 kg entre Patria Jimenez, Helen Frank → ordre observé
+  note : vague 1, round 2 : égalité à 140 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 1, round 3 : égalité à 127.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 3 : égalité à 145 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 2, round 2 : égalité à 175 kg entre Yvy Llambes, Sahyuri Lalime → ordre observé
+  note : vague 2, round 1 : égalité à 127.5 kg entre Gisele Barbosa Lourenço, Meaghan Trovato → ordre NON observé (tirage inconnu), choisi par l'alignement : Meaghan Trovato, Gisele Barbosa Lourenço
+trous : [37, 49, 60] []
+→ data/annotations/videos/9ukzMorOT9g/aligned.csv, data/annotations/videos/9ukzMorOT9g/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips.csv
+9ukzMorOT9g_sq_001  0:10:46.78 → 0:11:10.78  (24.0 s, pre)
+9ukzMorOT9g_sq_002  0:11:35.38 → 0:11:59.38  (24.0 s, pre)
+9ukzMorOT9g_sq_003  0:12:33.80 → 0:12:57.80  (24.0 s, pre)
+9ukzMorOT9g_sq_004  0:13:28.08 → 0:13:52.08  (24.0 s, pre)
+9ukzMorOT9g_sq_005  0:14:07.18 → 0:14:31.18  (24.0 s, pre)
+9ukzMorOT9g_sq_006  0:14:49.70 → 0:15:13.70  (24.0 s, pre)
+9ukzMorOT9g_sq_007  0:15:50.63 → 0:16:14.63  (24.0 s, pre)
+9ukzMorOT9g_sq_008  0:16:35.68 → 0:16:59.68  (24.0 s, pre)
+9ukzMorOT9g_sq_009  0:17:25.58 → 0:17:49.58  (24.0 s, pre)
+9ukzMorOT9g_sq_010  0:18:22.20 → 0:18:46.20  (24.0 s, pre)
+9ukzMorOT9g_sq_011  0:19:31.13 → 0:19:55.13  (24.0 s, pre)
+9ukzMorOT9g_sq_012  0:20:19.93 → 0:20:43.93  (24.0 s, pre)
+9ukzMorOT9g_sq_013  0:21:11.30 → 0:21:35.30  (24.0 s, pre)
+9ukzMorOT9g_sq_014  0:21:54.88 → 0:22:18.88  (24.0 s, pre)
+9ukzMorOT9g_sq_015  0:22:42.13 → 0:23:06.13  (24.0 s, pre)
+9ukzMorOT9g_sq_016  0:23:32.23 → 0:23:56.23  (24.0 s, pre)
+9ukzMorOT9g_sq_017  0:24:27.10 → 0:24:51.10  (24.0 s, pre)
+9ukzMorOT9g_sq_018  0:25:10.20 → 0:25:34.20  (24.0 s, pre)
+9ukzMorOT9g_sq_019  0:26:01.18 → 0:26:25.18  (24.0 s, pre)
+9ukzMorOT9g_sq_020  0:26:56.68 → 0:27:20.68  (24.0 s, pre)
+9ukzMorOT9g_sq_021  0:28:08.50 → 0:28:32.50  (24.0 s, pre)
+9ukzMorOT9g_sq_022  0:28:57.88 → 0:29:21.88  (24.0 s, pre)
+9ukzMorOT9g_sq_023  0:29:57.80 → 0:30:21.80  (24.0 s, pre)
+9ukzMorOT9g_sq_024  0:30:46.30 → 0:31:10.30  (24.0 s, pre)
+9ukzMorOT9g_sq_025  0:31:34.63 → 0:31:58.63  (24.0 s, pre)
+9ukzMorOT9g_sq_026  0:32:18.68 → 0:32:42.68  (24.0 s, pre)
+9ukzMorOT9g_sq_027  0:33:16.13 → 0:33:40.13  (24.0 s, pre)
+9ukzMorOT9g_sq_028  0:34:05.63 → 0:34:29.63  (24.0 s, pre)
+9ukzMorOT9g_sq_029  0:35:05.68 → 0:35:29.68  (24.0 s, pre)
+9ukzMorOT9g_sq_030  0:35:57.50 → 0:36:21.50  (24.0 s, pre)
+9ukzMorOT9g_sq_031  0:37:11.83 → 0:37:35.83  (24.0 s, pre)
+9ukzMorOT9g_sq_032  0:38:15.18 → 0:38:39.18  (24.0 s, pre)
+9ukzMorOT9g_sq_033  0:38:59.73 → 0:39:23.73  (24.0 s, pre)
+9ukzMorOT9g_sq_034  0:39:47.40 → 0:40:11.40  (24.0 s, pre)
+9ukzMorOT9g_sq_035  0:40:33.20 → 0:40:57.20  (24.0 s, pre)
+9ukzMorOT9g_sq_036  0:41:29.20 → 0:41:53.20  (24.0 s, pre)
+9ukzMorOT9g_sq_037  0:42:27.63 → 0:42:51.63  (24.0 s, pre)
+9ukzMorOT9g_sq_038  0:43:29.88 → 0:43:53.88  (24.0 s, pre)
+9ukzMorOT9g_sq_039  0:44:21.63 → 0:44:45.63  (24.0 s, pre)
+9ukzMorOT9g_sq_040  0:45:30.40 → 0:45:54.40  (24.0 s, pre)
+9ukzMorOT9g_sq_041  0:46:17.28 → 0:46:41.28  (24.0 s, pre)
+9ukzMorOT9g_sq_042  0:47:15.53 → 0:47:39.53  (24.0 s, pre)
+9ukzMorOT9g_sq_043  0:48:05.80 → 0:48:29.80  (24.0 s, pre)
+9ukzMorOT9g_sq_044  0:49:01.60 → 0:49:25.60  (24.0 s, pre)
+9ukzMorOT9g_sq_045  0:49:43.53 → 0:50:07.53  (24.0 s, pre)
+9ukzMorOT9g_sq_046  0:50:29.28 → 0:50:53.28  (24.0 s, pre)
+9ukzMorOT9g_sq_047  0:51:25.88 → 0:51:49.88  (24.0 s, pre)
+9ukzMorOT9g_sq_048  0:52:15.03 → 0:52:39.03  (24.0 s, pre)
+9ukzMorOT9g_sq_049  0:53:11.53 → 0:53:35.53  (24.0 s, pre)
+9ukzMorOT9g_sq_050  0:54:11.13 → 0:54:35.13  (24.0 s, pre)
+9ukzMorOT9g_sq_051  0:55:18.28 → 0:55:42.28  (24.0 s, pre)
+9ukzMorOT9g_sq_052  0:56:03.58 → 0:56:27.58  (24.0 s, pre)
+9ukzMorOT9g_sq_053  0:56:55.38 → 0:57:19.38  (24.0 s, pre)
+9ukzMorOT9g_sq_054  0:57:45.70 → 0:58:09.70  (24.0 s, pre)
+9ukzMorOT9g_sq_055  0:58:39.18 → 0:59:03.18  (24.0 s, pre)
+9ukzMorOT9g_sq_056  0:59:29.38 → 0:59:53.38  (24.0 s, pre)
+9ukzMorOT9g_sq_057  1:00:12.73 → 1:00:36.73  (24.0 s, pre)
+9ukzMorOT9g_sq_058  1:01:18.88 → 1:01:42.88  (24.0 s, pre)
+9ukzMorOT9g_sq_059  1:02:19.98 → 1:02:43.98  (24.0 s, pre)
+9ukzMorOT9g_sq_060  1:03:16.30 → 1:03:40.30  (24.0 s, pre)
+9ukzMorOT9g_sq_061  1:04:18.63 → 1:04:42.63  (24.0 s, pre)
+9ukzMorOT9g_sq_062  1:05:12.08 → 1:05:36.08  (24.0 s, pre)
+9ukzMorOT9g_sq_063  1:06:21.50 → 1:06:45.50  (24.0 s, pre)
+→ data/annotations/videos/9ukzMorOT9g/clips.csv (63 clips, 25.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/squats.csv
+60 clips → data/annotations/videos/9ukzMorOT9g/squats.csv
+result : {'good': 45, 'no_lift': 15}  (refusés : 15/60 = 25%)
+reason : {'none': 45, 'unknown': 7, 'profondeur_insuffisante': 4, 'profondeur_insuffisante|autre_faute_ou_essai_non_termine': 3, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.300
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --video-url https://www.youtube.com/watch?v=9ukzMorOT9g --aliases /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aliases.yaml
+vagues : [10, 11] athlètes → 63 essais OPL attendus ; 63 verdicts détectés
+  vague 1 : Yuki Arai, Fabiola Aldana Obreque, Kazuyo Shindo, Patria Jimenez, Helen Frank, Maiko Okamoto, Elise Rummens, Shanee Cesard, Emma Drackford, Maricela Cortez
+  vague 2 : Martha Rodriguez, Jessica Kallage-Götze, Meaghan Trovato, Gisele Barbosa Lourenço, Morayo Akinsanya, Molly Jones #1, Hannah Yardy, Nataly Martinez Rosas, Yvy Llambes, Sahyuri Lalime, Catherine Woodward
+alignés : 63 ; confiance < 0.8 : 7
+accord détection ↔ OPL : 63/63 = 100.0%
+cases du bandeau ↔ OPL : 41/41
+  note : vague 1, round 1 : égalité à 85 kg entre Yuki Arai, Fabiola Aldana Obreque → ordre observé
+  note : vague 1, round 1 : égalité à 117.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 2 : égalité à 125 kg entre Patria Jimenez, Helen Frank → ordre observé
+  note : vague 1, round 2 : égalité à 140 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 1, round 3 : égalité à 127.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 3 : égalité à 145 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 2, round 1 : égalité à 145 kg entre Molly Jones #1, Hannah Yardy → ordre observé
+  note : vague 2, round 2 : égalité à 155 kg entre Molly Jones #1, Hannah Yardy → ordre observé
+  note : vague 2, round 2 : égalité à 175 kg entre Yvy Llambes, Sahyuri Lalime → ordre observé
+  note : vague 2, round 1 : égalité à 127.5 kg entre Gisele Barbosa Lourenço, Meaghan Trovato → ordre NON observé (tirage inconnu), choisi par l'alignement : Meaghan Trovato, Gisele Barbosa Lourenço
+→ data/annotations/videos/9ukzMorOT9g/aligned.csv, data/annotations/videos/9ukzMorOT9g/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips.csv
+9ukzMorOT9g_sq_001  0:10:46.78 → 0:11:10.78  (24.0 s, pre)
+9ukzMorOT9g_sq_002  0:11:35.38 → 0:11:59.38  (24.0 s, pre)
+9ukzMorOT9g_sq_003  0:12:33.80 → 0:12:57.80  (24.0 s, pre)
+9ukzMorOT9g_sq_004  0:13:28.08 → 0:13:52.08  (24.0 s, pre)
+9ukzMorOT9g_sq_005  0:14:07.18 → 0:14:31.18  (24.0 s, pre)
+9ukzMorOT9g_sq_006  0:14:49.70 → 0:15:13.70  (24.0 s, pre)
+9ukzMorOT9g_sq_007  0:15:50.63 → 0:16:14.63  (24.0 s, pre)
+9ukzMorOT9g_sq_008  0:16:35.68 → 0:16:59.68  (24.0 s, pre)
+9ukzMorOT9g_sq_009  0:17:25.58 → 0:17:49.58  (24.0 s, pre)
+9ukzMorOT9g_sq_010  0:18:22.20 → 0:18:46.20  (24.0 s, pre)
+9ukzMorOT9g_sq_011  0:19:31.13 → 0:19:55.13  (24.0 s, pre)
+9ukzMorOT9g_sq_012  0:20:19.93 → 0:20:43.93  (24.0 s, pre)
+9ukzMorOT9g_sq_013  0:21:11.30 → 0:21:35.30  (24.0 s, pre)
+9ukzMorOT9g_sq_014  0:21:54.88 → 0:22:18.88  (24.0 s, pre)
+9ukzMorOT9g_sq_015  0:22:42.13 → 0:23:06.13  (24.0 s, pre)
+9ukzMorOT9g_sq_016  0:23:32.23 → 0:23:56.23  (24.0 s, pre)
+9ukzMorOT9g_sq_017  0:24:27.10 → 0:24:51.10  (24.0 s, pre)
+9ukzMorOT9g_sq_018  0:25:10.20 → 0:25:34.20  (24.0 s, pre)
+9ukzMorOT9g_sq_019  0:26:01.18 → 0:26:25.18  (24.0 s, pre)
+9ukzMorOT9g_sq_020  0:26:56.68 → 0:27:20.68  (24.0 s, pre)
+9ukzMorOT9g_sq_021  0:28:08.50 → 0:28:32.50  (24.0 s, pre)
+9ukzMorOT9g_sq_022  0:28:57.88 → 0:29:21.88  (24.0 s, pre)
+9ukzMorOT9g_sq_023  0:29:57.80 → 0:30:21.80  (24.0 s, pre)
+9ukzMorOT9g_sq_024  0:30:46.30 → 0:31:10.30  (24.0 s, pre)
+9ukzMorOT9g_sq_025  0:31:34.63 → 0:31:58.63  (24.0 s, pre)
+9ukzMorOT9g_sq_026  0:32:18.68 → 0:32:42.68  (24.0 s, pre)
+9ukzMorOT9g_sq_027  0:33:16.13 → 0:33:40.13  (24.0 s, pre)
+9ukzMorOT9g_sq_028  0:34:05.63 → 0:34:29.63  (24.0 s, pre)
+9ukzMorOT9g_sq_029  0:35:05.68 → 0:35:29.68  (24.0 s, pre)
+9ukzMorOT9g_sq_030  0:35:57.50 → 0:36:21.50  (24.0 s, pre)
+9ukzMorOT9g_sq_031  0:37:11.83 → 0:37:35.83  (24.0 s, pre)
+9ukzMorOT9g_sq_032  0:38:15.18 → 0:38:39.18  (24.0 s, pre)
+9ukzMorOT9g_sq_033  0:38:59.73 → 0:39:23.73  (24.0 s, pre)
+9ukzMorOT9g_sq_034  0:39:47.40 → 0:40:11.40  (24.0 s, pre)
+9ukzMorOT9g_sq_035  0:40:33.20 → 0:40:57.20  (24.0 s, pre)
+9ukzMorOT9g_sq_036  0:41:29.20 → 0:41:53.20  (24.0 s, pre)
+9ukzMorOT9g_sq_037  0:42:27.63 → 0:42:51.63  (24.0 s, pre)
+9ukzMorOT9g_sq_038  0:43:29.88 → 0:43:53.88  (24.0 s, pre)
+9ukzMorOT9g_sq_039  0:44:21.63 → 0:44:45.63  (24.0 s, pre)
+9ukzMorOT9g_sq_040  0:45:30.40 → 0:45:54.40  (24.0 s, pre)
+9ukzMorOT9g_sq_041  0:46:17.28 → 0:46:41.28  (24.0 s, pre)
+9ukzMorOT9g_sq_042  0:47:15.53 → 0:47:39.53  (24.0 s, pre)
+9ukzMorOT9g_sq_043  0:48:05.80 → 0:48:29.80  (24.0 s, pre)
+9ukzMorOT9g_sq_044  0:49:01.60 → 0:49:25.60  (24.0 s, pre)
+9ukzMorOT9g_sq_045  0:49:43.53 → 0:50:07.53  (24.0 s, pre)
+9ukzMorOT9g_sq_046  0:50:29.28 → 0:50:53.28  (24.0 s, pre)
+9ukzMorOT9g_sq_047  0:51:25.88 → 0:51:49.88  (24.0 s, pre)
+9ukzMorOT9g_sq_048  0:52:15.03 → 0:52:39.03  (24.0 s, pre)
+9ukzMorOT9g_sq_049  0:53:11.53 → 0:53:35.53  (24.0 s, pre)
+9ukzMorOT9g_sq_050  0:54:11.13 → 0:54:35.13  (24.0 s, pre)
+9ukzMorOT9g_sq_051  0:55:18.28 → 0:55:42.28  (24.0 s, pre)
+9ukzMorOT9g_sq_052  0:56:03.58 → 0:56:27.58  (24.0 s, pre)
+9ukzMorOT9g_sq_053  0:56:55.38 → 0:57:19.38  (24.0 s, pre)
+9ukzMorOT9g_sq_054  0:57:45.70 → 0:58:09.70  (24.0 s, pre)
+9ukzMorOT9g_sq_055  0:58:39.18 → 0:59:03.18  (24.0 s, pre)
+9ukzMorOT9g_sq_056  0:59:29.38 → 0:59:53.38  (24.0 s, pre)
+9ukzMorOT9g_sq_057  1:00:12.73 → 1:00:36.73  (24.0 s, pre)
+9ukzMorOT9g_sq_058  1:01:18.88 → 1:01:42.88  (24.0 s, pre)
+9ukzMorOT9g_sq_059  1:02:19.98 → 1:02:43.98  (24.0 s, pre)
+9ukzMorOT9g_sq_060  1:03:16.30 → 1:03:40.30  (24.0 s, pre)
+9ukzMorOT9g_sq_061  1:04:18.63 → 1:04:42.63  (24.0 s, pre)
+9ukzMorOT9g_sq_062  1:05:12.08 → 1:05:36.08  (24.0 s, pre)
+9ukzMorOT9g_sq_063  1:06:21.50 → 1:06:45.50  (24.0 s, pre)
+→ data/annotations/videos/9ukzMorOT9g/clips.csv (63 clips, 25.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/squats.csv
+63 clips → data/annotations/videos/9ukzMorOT9g/squats.csv
+result : {'good': 47, 'no_lift': 16}  (refusés : 16/63 = 25%)
+reason : {'none': 47, 'unknown': 7, 'profondeur_insuffisante': 5, 'profondeur_insuffisante|autre_faute_ou_essai_non_termine': 3, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.300
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+23776 frames lues, 187 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv
+#1 0:11:11.77 'YUKI ARAI' essai 1 @ 85.0 [current,empty,empty]
+#2 0:12:00.37 'FABIOLA ALDANA OBREQUE' essai 1 @ 85.0 [current,empty,empty]
+#3 0:12:58.80 'KAZUYO SHINDO' essai 1 @ 102.5 [current,empty,empty]
+#4 0:13:53.07 'PATRIA JIMENEZ' essai 1 @ 117.5 [current,empty,empty]
+#5 0:14:32.17 'HELEN FRANK' essai 1 @ 117.5 [current,empty,empty]
+#6 0:15:14.70 'MAIKO OKAMOTO' essai 1 @ 117.5 [current,empty,empty]
+#7 0:16:15.63 'ELISE RUMMENS' essai 1 @ 127.5 [current,empty,empty]
+#8 0:17:00.67 'SHANEE CESARD' essai 1 @ 130.0 [current,empty,empty]
+#9 0:17:50.57 'EMMA DRACKFORD' essai 1 @ 135.0 [current,empty,empty]
+#10 0:18:47.20 'MARICELA CORTEZ' essai 1 @ 147.5 [current,empty,empty]
+#11 0:19:56.13 'YUKI ARAI' essai 2 @ 92.5 [good,current,empty]
+#12 0:20:44.93 'FABIOLA ALDANA OBREQUE' essai 2 @ 95.0 [good,current,empty]
+#13 0:21:36.30 'KAZUYO SHINDO' essai 2 @ 102.5 [no_lift,current,empty]
+#14 0:22:19.87 'MAIKO OKAMOTO' essai 2 @ 122.5 [good,current,empty]
+#15 0:23:07.13 'PATRIA JIMENEZ' essai 2 @ 125.0 [good,current,empty]
+#16 0:23:57.23 'HELEN FRANK' essai 2 @ 125.0 [good,current,empty]
+#17 0:24:52.10 'ELISE RUMMENS' essai 2 @ 135.0 [good,current,empty]
+#18 0:25:35.20 'SHANEE CESARD' essai 2 @ 140.0 [good,current,empty]
+#19 0:26:26.17 'EMMA DRACKFORD' essai 2 @ 140.0 [good,current,empty]
+#20 0:27:21.67 'MARICELA CORTEZ' essai 2 @ 152.5 [good,current,empty]
+#21 0:28:33.50 'YUKI ARAI' essai 3 @ 100.0 [good,good,current]
+#22 0:29:22.87 'FABIOLA ALDANA OBREQUE' essai 3 @ 102.5 [good,good,current]
+#23 0:30:22.80 'KAZUYO SHINDO' essai 3 @ 110.0 [no_lift,good,current]
+#24 0:31:11.30 'PATRIA JIMENEZ' essai 3 @ 127.5 [good,good,current]
+#25 0:31:59.63 'HELEN FRANK' essai 3 @ 127.5 [good,good,current]
+#26 0:32:43.67 'MAIKO OKAMOTO' essai 3 @ 127.5 [good,good,current]
+#28 0:34:30.63 'SHANEE CESARD' essai 3 @ 145.0 [good,good,current]
+#29 0:35:30.67 'EMMA DRACKFORD' essai 3 @ 145.0 [good,good,current]
+#30 0:36:22.50 'MARICELA CORTEZ' essai 3 @ 152.5 [good,no_lift,current]
+#31 0:37:36.83 'MARTHA RODRIGUEZ' essai 1 @ 110.0 [current,empty,empty]
+#32 0:38:40.17 'JESSICA KALLAGE-GOTZE' essai 1 @ 122.5 [current,empty,empty]
+#33 0:39:24.73 'MEAGHAN TROVATC' essai 1 @ 127.5 [current,empty,empty]
+#34 0:40:12.40 'GISELE BARBOSA LOURENC' essai 1 @ 127.5 [current,empty,empty]
+#36 0:41:54.20 'MORAYO AKINSANYA' essai 1 @ 137.5 [current,empty,empty]
+#37 0:42:52.63 'MOLLY HENDRYX' essai 1 @ 145.0 [current,empty,empty]
+#38 0:43:54.87 'HANNAH YARDY' essai 1 @ 145.0 [current,empty,empty]
+#39 0:44:46.63 'NATALY MARTINEZ ROSAS' essai 1 @ 150.0 [current,empty,empty]
+#40 0:45:55.40 'YVY LLAMBES' essai 1 @ 165.0 [current,empty,empty]
+#41 0:46:42.27 'SAHYURI LALIME' essai 1 @ 170.0 [current,empty,empty]
+#42 0:47:40.53 'MARTHA RODRIGUEZ' essai 2 @ 117.5 [good,current,empty]
+#43 0:48:30.80 'GISELE BARBOSA LOURENCC' essai 2 @ 127.5 [no_lift,current,empty]
+#44 0:49:26.60 'JESSICA KALLAGE-GOTZE' essai 2 @ 130.0 [good,current,empty]
+#45 0:50:08.53 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#46 0:50:54.27 'MEAGHAN TROVATC' essai 2 @ 132.5 [good,current,empty]
+#47 0:51:50.87 'MORAYO AKINSANYA' essai 2 @ 147.5 [good,current,empty]
+#48 0:52:40.03 'NATALY MARTINEZ ROSAS' essai 2 @ 150.0 [no_lift,current,empty]
+#49 0:53:36.53 'MOLLY HENDRYX' essai 2 @ 155.0 [good,current,empty]
+#50 0:54:36.13 'HANNAH YARDY' essai 2 @ 155.0 [good,current,empty]
+#51 0:55:43.27 'YVY LLAMBES' essai 2 @ 175.0 [good,current,empty]
+#52 0:56:28.57 'SAHYURI LALIME' essai 2 @ 175.0 [no_lift,current,empty]
+#53 0:57:20.37 'MARTHA RODRIGUEZ' essai 3 @ 125.0 [good,good,current]
+#54 0:58:10.70 'GISELE BARBOSA LOURENC' essai 3 @ 127.5 [no_lift,no_lift,current]
+#55 0:59:04.17 'JESSICA KALLAGE-GOTZE' essai 3 @ 135.0 [good,good,current]
+#56 0:59:54.37 'MEAGHAN TROVATC' essai 3 @ 137.5 [good,good,current]
+#57 1:00:37.73 'CATHERINE WOODWARE' essai 3 @ 142.5 [good,good,current]
+#58 1:01:43.87 'NATALY MARTINEZ ROSAS' essai 3 @ 150.0 [no_lift,no_lift,current]
+#59 1:02:44.97 'MORAYO AKINSANYA' essai 3 @ 152.5 [good,good,current]
+#60 1:03:41.30 'MOLLY HENDRYX' essai 3 @ 157.5 [good,no_lift,current]
+#61 1:04:43.63 'HANNAH YARDY' essai 3 @ 160.0 [good,good,current]
+#62 1:05:37.07 'SAHYURI LALIME' essai 3 @ 175.0 [no_lift,no_lift,current]
+#63 1:06:46.50 'YVY LLAMBES' essai 3 @ 177.5 [good,good,current]
+→ /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv (61/63 lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --video-url https://www.youtube.com/watch?v=9ukzMorOT9g --aliases /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aliases.yaml
+vagues : [10, 11] athlètes → 63 essais OPL attendus ; 63 verdicts détectés
+  vague 1 : Yuki Arai, Fabiola Aldana Obreque, Kazuyo Shindo, Patria Jimenez, Helen Frank, Maiko Okamoto, Elise Rummens, Shanee Cesard, Emma Drackford, Maricela Cortez
+  vague 2 : Martha Rodriguez, Jessica Kallage-Götze, Meaghan Trovato, Gisele Barbosa Lourenço, Morayo Akinsanya, Molly Jones #1, Hannah Yardy, Nataly Martinez Rosas, Yvy Llambes, Sahyuri Lalime, Catherine Woodward
+alignés : 63 ; confiance < 0.8 : 7
+accord détection ↔ OPL : 63/63 = 100.0%
+cases du bandeau ↔ OPL : 41/41
+  note : vague 1, round 1 : égalité à 85 kg entre Yuki Arai, Fabiola Aldana Obreque → ordre observé
+  note : vague 1, round 1 : égalité à 117.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 2 : égalité à 125 kg entre Patria Jimenez, Helen Frank → ordre observé
+  note : vague 1, round 2 : égalité à 140 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 1, round 3 : égalité à 127.5 kg entre Patria Jimenez, Helen Frank, Maiko Okamoto → ordre observé
+  note : vague 1, round 3 : égalité à 145 kg entre Shanee Cesard, Emma Drackford → ordre observé
+  note : vague 2, round 1 : égalité à 145 kg entre Molly Jones #1, Hannah Yardy → ordre observé
+  note : vague 2, round 2 : égalité à 155 kg entre Molly Jones #1, Hannah Yardy → ordre observé
+  note : vague 2, round 2 : égalité à 175 kg entre Yvy Llambes, Sahyuri Lalime → ordre observé
+  note : vague 2, round 1 : égalité à 127.5 kg entre Gisele Barbosa Lourenço, Meaghan Trovato → ordre NON observé (tirage inconnu), choisi par l'alignement : Meaghan Trovato, Gisele Barbosa Lourenço
+→ data/annotations/videos/9ukzMorOT9g/aligned.csv, data/annotations/videos/9ukzMorOT9g/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9ukzMorOT9g.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips.csv
+9ukzMorOT9g_sq_001  0:10:46.78 → 0:11:10.78  (24.0 s, pre)
+9ukzMorOT9g_sq_002  0:11:35.38 → 0:11:59.38  (24.0 s, pre)
+9ukzMorOT9g_sq_003  0:12:33.80 → 0:12:57.80  (24.0 s, pre)
+9ukzMorOT9g_sq_004  0:13:28.08 → 0:13:52.08  (24.0 s, pre)
+9ukzMorOT9g_sq_005  0:14:07.18 → 0:14:31.18  (24.0 s, pre)
+9ukzMorOT9g_sq_006  0:14:49.70 → 0:15:13.70  (24.0 s, pre)
+9ukzMorOT9g_sq_007  0:15:50.63 → 0:16:14.63  (24.0 s, pre)
+9ukzMorOT9g_sq_008  0:16:35.68 → 0:16:59.68  (24.0 s, pre)
+9ukzMorOT9g_sq_009  0:17:25.58 → 0:17:49.58  (24.0 s, pre)
+9ukzMorOT9g_sq_010  0:18:22.20 → 0:18:46.20  (24.0 s, pre)
+9ukzMorOT9g_sq_011  0:19:31.13 → 0:19:55.13  (24.0 s, pre)
+9ukzMorOT9g_sq_012  0:20:19.93 → 0:20:43.93  (24.0 s, pre)
+9ukzMorOT9g_sq_013  0:21:11.30 → 0:21:35.30  (24.0 s, pre)
+9ukzMorOT9g_sq_014  0:21:54.88 → 0:22:18.88  (24.0 s, pre)
+9ukzMorOT9g_sq_015  0:22:42.13 → 0:23:06.13  (24.0 s, pre)
+9ukzMorOT9g_sq_016  0:23:32.23 → 0:23:56.23  (24.0 s, pre)
+9ukzMorOT9g_sq_017  0:24:27.10 → 0:24:51.10  (24.0 s, pre)
+9ukzMorOT9g_sq_018  0:25:10.20 → 0:25:34.20  (24.0 s, pre)
+9ukzMorOT9g_sq_019  0:26:01.18 → 0:26:25.18  (24.0 s, pre)
+9ukzMorOT9g_sq_020  0:26:56.68 → 0:27:20.68  (24.0 s, pre)
+9ukzMorOT9g_sq_021  0:28:08.50 → 0:28:32.50  (24.0 s, pre)
+9ukzMorOT9g_sq_022  0:28:57.88 → 0:29:21.88  (24.0 s, pre)
+9ukzMorOT9g_sq_023  0:29:57.80 → 0:30:21.80  (24.0 s, pre)
+9ukzMorOT9g_sq_024  0:30:46.30 → 0:31:10.30  (24.0 s, pre)
+9ukzMorOT9g_sq_025  0:31:34.63 → 0:31:58.63  (24.0 s, pre)
+9ukzMorOT9g_sq_026  0:32:18.68 → 0:32:42.68  (24.0 s, pre)
+9ukzMorOT9g_sq_027  0:33:16.13 → 0:33:40.13  (24.0 s, pre)
+9ukzMorOT9g_sq_028  0:34:05.63 → 0:34:29.63  (24.0 s, pre)
+9ukzMorOT9g_sq_029  0:35:05.68 → 0:35:29.68  (24.0 s, pre)
+9ukzMorOT9g_sq_030  0:35:57.50 → 0:36:21.50  (24.0 s, pre)
+9ukzMorOT9g_sq_031  0:37:11.83 → 0:37:35.83  (24.0 s, pre)
+9ukzMorOT9g_sq_032  0:38:15.18 → 0:38:39.18  (24.0 s, pre)
+9ukzMorOT9g_sq_033  0:38:59.73 → 0:39:23.73  (24.0 s, pre)
+9ukzMorOT9g_sq_034  0:39:47.40 → 0:40:11.40  (24.0 s, pre)
+9ukzMorOT9g_sq_035  0:40:33.20 → 0:40:57.20  (24.0 s, pre)
+9ukzMorOT9g_sq_036  0:41:29.20 → 0:41:53.20  (24.0 s, pre)
+9ukzMorOT9g_sq_037  0:42:27.63 → 0:42:51.63  (24.0 s, pre)
+9ukzMorOT9g_sq_038  0:43:29.88 → 0:43:53.88  (24.0 s, pre)
+9ukzMorOT9g_sq_039  0:44:21.63 → 0:44:45.63  (24.0 s, pre)
+9ukzMorOT9g_sq_040  0:45:30.40 → 0:45:54.40  (24.0 s, pre)
+9ukzMorOT9g_sq_041  0:46:17.28 → 0:46:41.28  (24.0 s, pre)
+9ukzMorOT9g_sq_042  0:47:15.53 → 0:47:39.53  (24.0 s, pre)
+9ukzMorOT9g_sq_043  0:48:05.80 → 0:48:29.80  (24.0 s, pre)
+9ukzMorOT9g_sq_044  0:49:01.60 → 0:49:25.60  (24.0 s, pre)
+9ukzMorOT9g_sq_045  0:49:43.53 → 0:50:07.53  (24.0 s, pre)
+9ukzMorOT9g_sq_046  0:50:29.28 → 0:50:53.28  (24.0 s, pre)
+9ukzMorOT9g_sq_047  0:51:25.88 → 0:51:49.88  (24.0 s, pre)
+9ukzMorOT9g_sq_048  0:52:15.03 → 0:52:39.03  (24.0 s, pre)
+9ukzMorOT9g_sq_049  0:53:11.53 → 0:53:35.53  (24.0 s, pre)
+9ukzMorOT9g_sq_050  0:54:11.13 → 0:54:35.13  (24.0 s, pre)
+9ukzMorOT9g_sq_051  0:55:18.28 → 0:55:42.28  (24.0 s, pre)
+9ukzMorOT9g_sq_052  0:56:03.58 → 0:56:27.58  (24.0 s, pre)
+9ukzMorOT9g_sq_053  0:56:55.38 → 0:57:19.38  (24.0 s, pre)
+9ukzMorOT9g_sq_054  0:57:45.70 → 0:58:09.70  (24.0 s, pre)
+9ukzMorOT9g_sq_055  0:58:39.18 → 0:59:03.18  (24.0 s, pre)
+9ukzMorOT9g_sq_056  0:59:29.38 → 0:59:53.38  (24.0 s, pre)
+9ukzMorOT9g_sq_057  1:00:12.73 → 1:00:36.73  (24.0 s, pre)
+9ukzMorOT9g_sq_058  1:01:18.88 → 1:01:42.88  (24.0 s, pre)
+9ukzMorOT9g_sq_059  1:02:19.98 → 1:02:43.98  (24.0 s, pre)
+9ukzMorOT9g_sq_060  1:03:16.30 → 1:03:40.30  (24.0 s, pre)
+9ukzMorOT9g_sq_061  1:04:18.63 → 1:04:42.63  (24.0 s, pre)
+9ukzMorOT9g_sq_062  1:05:12.08 → 1:05:36.08  (24.0 s, pre)
+9ukzMorOT9g_sq_063  1:06:21.50 → 1:06:45.50  (24.0 s, pre)
+→ data/annotations/videos/9ukzMorOT9g/clips.csv (63 clips, 25.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9ukzMorOT9g/squats.csv
+63 clips → data/annotations/videos/9ukzMorOT9g/squats.csv
+result : {'good': 47, 'no_lift': 16}  (refusés : 16/63 = 25%)
+reason : {'none': 47, 'profondeur_insuffisante': 8, 'autre_faute_ou_essai_non_termine': 5, 'verrouillage_ou_remontee': 2, 'profondeur_insuffisante|verrouillage_ou_remontee': 1}
+confidence min : 0.300

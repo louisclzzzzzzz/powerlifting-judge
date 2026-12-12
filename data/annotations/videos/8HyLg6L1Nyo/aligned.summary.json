@@ -1,0 +1,96 @@
+{
+  "n_detected": 44,
+  "n_opl_attempts_group": 36,
+  "n_aligned": 32,
+  "n_low_confidence": 21,
+  "verdict_agreement": {
+    "agree": 32,
+    "total": 32,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 26,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 21,
+    "total": 21
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Mateusz Marecki",
+      "Leonardo Cruz #1",
+      "Marats Damlamajans",
+      "Marius Pačerinskis",
+      "Lachlan Rickards",
+      "Chun-Chia Fan",
+      "Giorgi Maisuradze",
+      "Christos Konstantinou",
+      "Gintaras Blėdis"
+    ],
+    [
+      "Joshua Ola",
+      "Yacine Medjahed",
+      "Alberto Herraiz Francés"
+    ]
+  ],
+  "not_in_video": [
+    "Adel Al Lanqawi",
+    "Austin Perkins #1",
+    "Balthazar Bertrand",
+    "Cheong Cheng Wen",
+    "Clinton Lee #1",
+    "Jacob Lavoie",
+    "John Strachan",
+    "Karel Rada #2",
+    "Keyan Babaei-Somaghi",
+    "Luke Homer",
+    "Yu-Jui Cheng"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 215 kg entre Marius Pačerinskis, Lachlan Rickards → ordre observé",
+    "vague 1, round 2 : égalité à 220 kg entre Giorgi Maisuradze, Lachlan Rickards → ordre observé",
+    "vague 1, round 3 : égalité à 215 kg entre Marats Damlamajans, Mateusz Marecki → ordre observé",
+    "vague 1, round 3 : égalité à 235 kg entre Marius Pačerinskis, Gintaras Blėdis → ordre observé",
+    "vague 1, round 1 : égalité à 210 kg entre Gintaras Blėdis, Giorgi Maisuradze → ordre NON observé (tirage inconnu), choisi par l'alignement : Giorgi Maisuradze, Gintaras Blėdis"
+  ],
+  "unmatched_detections": [
+    25.0,
+    27.0,
+    28.0,
+    29.0,
+    31.0,
+    32.0,
+    33.0,
+    36.0,
+    38.0,
+    39.0,
+    40.0,
+    44.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Christos Konstantinou",
+      "attempt": 1.0
+    },
+    {
+      "athlete": "Chun-Chia Fan",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Chun-Chia Fan",
+      "attempt": 3.0
+    },
+    {
+      "athlete": "Christos Konstantinou",
+      "attempt": 3.0
+    }
+  ]
+}

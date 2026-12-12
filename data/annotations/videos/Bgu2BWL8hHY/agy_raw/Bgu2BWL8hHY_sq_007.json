@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_007",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "fd5043be-236f-46d6-a8d2-f3b6978226e5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se positionne et reste immobile debout avant de commencer la descente à 19,5 s. Elle atteint le bas du squat entre 20,5 s et 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 22.006664,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se positionne et reste immobile debout avant de commencer la descente à 19,5 s. Elle atteint le bas du squat entre 20,5 s et 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18908,
+      "output_tokens": 4605,
+      "thinking_tokens": 4196,
+      "cache_read_tokens": 13173,
+      "total_tokens": 23513
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se positionne et reste immobile debout avant de commencer la descente à 19,5 s. Elle atteint le bas du squat entre 20,5 s et 21,0 s, puis remonte complètement seule jusqu'au verrouillage des genoux à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22.5,
+    "t_move_start": 19.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "saKUqe3Kdh8_sq_029",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "120da8cc-9ee8-472a-9e16-da55dae15c28",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre puis attend debout le signal de départ ; elle entame sa descente peu après 16,0 s, atteint le point le plus bas vers 18,5 s, puis remonte lentement malgré un passage difficile avant de verrouiller complètement les genoux à 23,0 s sans intervention des suiveurs.\",\"essai_termine\":true,\"t_bottom\":18.5,\"t_move_end\":23,\"t_move_start\":16.2}\n",
+    "duration_seconds": 18.967202,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre puis attend debout le signal de départ ; elle entame sa descente peu après 16,0 s, atteint le point le plus bas vers 18,5 s, puis remonte lentement malgré un passage difficile avant de verrouiller complètement les genoux à 23,0 s sans intervention des suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 18.5,
+      "t_move_end": 23,
+      "t_move_start": 16.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18290,
+      "output_tokens": 3269,
+      "thinking_tokens": 2870,
+      "cache_read_tokens": 13153,
+      "total_tokens": 21559
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre puis attend debout le signal de départ ; elle entame sa descente peu après 16,0 s, atteint le point le plus bas vers 18,5 s, puis remonte lentement malgré un passage difficile avant de verrouiller complètement les genoux à 23,0 s sans intervention des suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 18.5,
+    "t_move_end": 23,
+    "t_move_start": 16.2
+  }
+}

@@ -1,0 +1,974 @@
+clip_id,athlete,result,lights,p_official__mean__C0.01,p_official__mean__C0.1,p_official__mean__C1,p_official__mean+max__C0.01,p_official__mean+max__C0.1,p_official__mean+max__C1,p_lights_majority__mean__C0.01,p_lights_majority__mean__C0.1,p_lights_majority__mean__C1,p_lights_majority__mean+max__C0.01,p_lights_majority__mean+max__C0.1,p_lights_majority__mean+max__C1,broadcast
+CNDv4MzYW7c_sq_001,Kristl Kannemeyer,good,WRW,0.67,0.512,0.127,0.737,0.844,0.926,0.663,0.416,0.036,0.719,0.701,0.642,chemnitz2025
+CNDv4MzYW7c_sq_002,Yuki Chang Yoke Ti,good,WWW,0.179,0.014,0.0,0.07,0.003,0.0,0.137,0.015,0.0,0.055,0.004,0.0,chemnitz2025
+CNDv4MzYW7c_sq_003,Monika Kulicka,good,WWW,0.571,0.351,0.165,0.443,0.304,0.188,0.458,0.184,0.027,0.375,0.227,0.128,chemnitz2025
+CNDv4MzYW7c_sq_004,Asya Chakarova,good,WWW,0.17,0.022,0.001,0.037,0.001,0.0,0.179,0.028,0.001,0.064,0.005,0.0,chemnitz2025
+CNDv4MzYW7c_sq_005,Matea Bumba,good,WWW,0.224,0.017,0.0,0.069,0.003,0.0,0.136,0.013,0.0,0.077,0.009,0.001,chemnitz2025
+CNDv4MzYW7c_sq_006,Rianna Graham,good,WWW,0.066,0.009,0.0,0.023,0.001,0.0,0.05,0.004,0.0,0.025,0.001,0.0,chemnitz2025
+CNDv4MzYW7c_sq_007,Reina Jimbo,good,WWW,0.211,0.054,0.004,0.05,0.002,0.0,0.234,0.061,0.004,0.052,0.002,0.0,chemnitz2025
+CNDv4MzYW7c_sq_008,Chandler Babb,good,WWR,0.364,0.22,0.054,0.479,0.555,0.648,0.169,0.025,0.001,0.14,0.028,0.004,chemnitz2025
+CNDv4MzYW7c_sq_012,Monika Kulicka,good,WWW,0.505,0.355,0.118,0.238,0.039,0.003,0.402,0.152,0.013,0.246,0.052,0.007,chemnitz2025
+CNDv4MzYW7c_sq_014,Matea Bumba,good,WRW,0.344,0.132,0.013,0.111,0.007,0.0,0.351,0.18,0.025,0.094,0.005,0.0,chemnitz2025
+CNDv4MzYW7c_sq_015,Reina Jimbo,no_lift,RRR,0.927,0.974,0.996,0.996,1.0,1.0,0.931,0.977,0.992,0.992,1.0,1.0,chemnitz2025
+CNDv4MzYW7c_sq_017,Kristl Kannemeyer,no_lift,WRR,0.554,0.561,0.629,0.812,0.945,0.991,0.48,0.364,0.218,0.704,0.84,0.934,chemnitz2025
+CNDv4MzYW7c_sq_018,Asya Chakarova,no_lift,RRR,0.952,0.998,1.0,0.987,0.999,1.0,0.949,0.996,1.0,0.992,1.0,1.0,chemnitz2025
+CNDv4MzYW7c_sq_019,Yuki Chang Yoke Ti,no_lift,RRR,0.952,0.97,0.976,0.94,0.96,0.985,0.928,0.922,0.89,0.963,0.986,0.995,chemnitz2025
+CNDv4MzYW7c_sq_025,Lucie Peterová,good,WWW,0.221,0.04,0.001,0.111,0.018,0.001,0.042,0.001,0.0,0.009,0.0,0.0,chemnitz2025
+CNDv4MzYW7c_sq_026,Yu Nomura,good,WRW,0.526,0.472,0.109,0.538,0.77,0.935,0.102,0.006,0.0,0.089,0.021,0.004,chemnitz2025
+CNDv4MzYW7c_sq_029,Jana Dutordoir,no_lift,WRW,0.22,0.062,0.004,0.104,0.009,0.001,0.156,0.021,0.001,0.06,0.002,0.0,chemnitz2025
+CNDv4MzYW7c_sq_032,Sabina Materek,good,WRW,0.42,0.499,0.342,0.73,0.87,0.915,0.249,0.063,0.003,0.557,0.665,0.709,chemnitz2025
+CNDv4MzYW7c_sq_035,Jana Dutordoir,good,WWR,0.112,0.011,0.0,0.042,0.004,0.0,0.079,0.003,0.0,0.027,0.002,0.0,chemnitz2025
+CNDv4MzYW7c_sq_037,Chiara Luraschi,no_lift,RRR,0.96,0.999,1.0,0.98,1.0,1.0,0.918,0.987,0.999,0.957,0.998,1.0,chemnitz2025
+CNDv4MzYW7c_sq_041,Sabina Materek,no_lift,RRR,0.967,0.998,1.0,0.979,0.999,1.0,0.892,0.962,0.993,0.929,0.986,0.998,chemnitz2025
+CNDv4MzYW7c_sq_042,Jordan Bright,no_lift,WRW,0.472,0.41,0.209,0.45,0.407,0.351,0.451,0.328,0.074,0.335,0.125,0.034,chemnitz2025
+CNDv4MzYW7c_sq_044,Jana Dutordoir,good,WRW,0.164,0.043,0.257,0.18,0.031,0.002,0.208,0.217,0.976,0.128,0.014,0.001,chemnitz2025
+CNDv4MzYW7c_sq_045,Yu Nomura,no_lift,RRR,0.908,0.96,0.994,0.955,0.988,0.999,0.9,0.915,0.928,0.949,0.986,0.998,chemnitz2025
+CNDv4MzYW7c_sq_046,Chiara Luraschi,no_lift,WWR,0.798,0.909,0.99,0.458,0.261,0.126,0.688,0.583,0.381,0.322,0.1,0.017,chemnitz2025
+CNDv4MzYW7c_sq_047,Kaya Goossens,no_lift,RRR,0.764,0.93,0.995,0.691,0.814,0.881,0.741,0.831,0.945,0.531,0.39,0.228,chemnitz2025
+CNDv4MzYW7c_sq_048,Raphaela Jungmann,no_lift,WRW,0.714,0.925,0.993,0.671,0.689,0.627,0.435,0.369,0.088,0.487,0.434,0.382,chemnitz2025
+CNDv4MzYW7c_sq_049,Melanie Wirtz,no_lift,RRR,0.886,0.976,0.999,0.955,0.991,0.999,0.855,0.969,0.999,0.889,0.969,0.995,chemnitz2025
+CNDv4MzYW7c_sq_050,Sabina Materek,no_lift,RRR,0.801,0.905,0.986,0.849,0.956,0.994,0.741,0.784,0.883,0.85,0.95,0.992,chemnitz2025
+CNDv4MzYW7c_sq_051,Jordan Bright,no_lift,RRR,0.884,0.953,0.992,0.469,0.108,0.011,0.797,0.952,0.996,0.446,0.321,0.25,chemnitz2025
+1wQjFCpjhyQ_sq_001,Nutnicha Sangsathien,good,WWW,0.098,0.009,0.0,0.067,0.01,0.001,0.18,0.018,0.0,0.141,0.043,0.011,chemnitz2025
+1wQjFCpjhyQ_sq_002,Michelle Lee,good,WWW,0.06,0.006,0.0,0.064,0.012,0.001,0.064,0.012,0.001,0.05,0.009,0.001,chemnitz2025
+1wQjFCpjhyQ_sq_003,Olga Christoforou,good,WWW,0.191,0.106,0.03,0.231,0.25,0.282,0.139,0.029,0.002,0.124,0.041,0.011,chemnitz2025
+1wQjFCpjhyQ_sq_004,Amelia Crook,good,WWW,0.473,0.698,0.931,0.462,0.571,0.69,0.157,0.078,0.024,0.111,0.06,0.029,chemnitz2025
+1wQjFCpjhyQ_sq_005,Anouk Wandeler,good,WWW,0.15,0.075,0.006,0.1,0.017,0.001,0.091,0.029,0.001,0.051,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_006,Anna Henzi,good,WWW,0.284,0.072,0.004,0.138,0.024,0.002,0.167,0.023,0.001,0.042,0.002,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_007,Kristýna Bedleková,good,WWW,0.457,0.159,0.003,0.373,0.28,0.231,0.265,0.048,0.001,0.366,0.422,0.514,chemnitz2025
+1wQjFCpjhyQ_sq_008,Kanan Kasai,good,WWW,0.053,0.015,0.004,0.028,0.002,0.0,0.062,0.029,0.006,0.029,0.002,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_009,Zoé Coinne,good,WWW,0.039,0.004,0.0,0.027,0.001,0.0,0.032,0.004,0.0,0.025,0.003,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_010,Mariana Coelho da Silva,good,WWW,0.049,0.002,0.0,0.007,0.0,0.0,0.03,0.001,0.0,0.002,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_011,Kateřina Balášová,good,WWW,0.417,0.578,0.897,0.306,0.071,0.004,0.415,0.292,0.246,0.147,0.008,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_012,Lauren Keenan,good,WWW,0.592,0.719,0.684,0.516,0.461,0.37,0.374,0.294,0.093,0.19,0.051,0.008,chemnitz2025
+1wQjFCpjhyQ_sq_013,Nutnicha Sangsathien,good,WWW,0.105,0.06,0.021,0.11,0.027,0.003,0.086,0.034,0.004,0.058,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_014,Olga Christoforou,good,WWW,0.064,0.01,0.0,0.04,0.005,0.0,0.065,0.01,0.0,0.038,0.003,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_015,Michelle Lee,good,WWW,0.069,0.004,0.0,0.017,0.0,0.0,0.047,0.003,0.0,0.006,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_016,Anouk Wandeler,no_lift,RRR,0.279,0.124,0.01,0.212,0.132,0.061,0.327,0.182,0.029,0.186,0.094,0.039,chemnitz2025
+1wQjFCpjhyQ_sq_017,Kristýna Bedleková,good,WWW,0.058,0.004,0.0,0.009,0.0,0.0,0.048,0.004,0.0,0.004,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_018,Kanan Kasai,good,WWW,0.438,0.401,0.412,0.569,0.643,0.715,0.662,0.688,0.663,0.74,0.838,0.879,chemnitz2025
+1wQjFCpjhyQ_sq_019,Anna Henzi,good,WWW,0.162,0.104,0.015,0.146,0.066,0.022,0.109,0.052,0.006,0.077,0.015,0.002,chemnitz2025
+1wQjFCpjhyQ_sq_020,Amelia Crook,good,WWW,0.135,0.003,0.0,0.069,0.003,0.0,0.039,0.0,0.0,0.021,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_021,Zoé Coinne,good,WWW,0.036,0.003,0.0,0.04,0.002,0.0,0.034,0.005,0.0,0.039,0.004,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_022,Mariana Coelho da Silva,good,WWW,0.058,0.004,0.0,0.015,0.0,0.0,0.037,0.002,0.0,0.011,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_023,Kateřina Balášová,good,WWW,0.203,0.017,0.0,0.396,0.171,0.037,0.146,0.012,0.0,0.293,0.09,0.013,chemnitz2025
+1wQjFCpjhyQ_sq_024,Lauren Keenan,no_lift,RRR,0.914,0.989,1.0,0.918,0.966,0.992,0.884,0.982,0.999,0.897,0.933,0.969,chemnitz2025
+1wQjFCpjhyQ_sq_025,Nutnicha Sangsathien,good,WWW,0.079,0.02,0.002,0.061,0.012,0.001,0.031,0.002,0.0,0.016,0.001,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_026,Anouk Wandeler,good,WWR,0.151,0.08,0.008,0.108,0.025,0.003,0.115,0.052,0.007,0.084,0.026,0.006,chemnitz2025
+1wQjFCpjhyQ_sq_027,Michelle Lee,good,WWW,0.191,0.087,0.019,0.087,0.011,0.001,0.159,0.083,0.027,0.057,0.005,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_028,Kanan Kasai,no_lift,RRR,0.923,0.978,0.998,0.987,1.0,1.0,0.937,0.979,0.997,0.994,1.0,1.0,chemnitz2025
+1wQjFCpjhyQ_sq_029,Olga Christoforou,no_lift,RRR,0.848,0.918,0.942,0.967,0.998,1.0,0.851,0.913,0.97,0.968,0.996,1.0,chemnitz2025
+1wQjFCpjhyQ_sq_030,Kristýna Bedleková,good,WWR,0.35,0.086,0.001,0.214,0.055,0.009,0.194,0.053,0.005,0.158,0.031,0.004,chemnitz2025
+1wQjFCpjhyQ_sq_031,Anna Henzi,good,WWW,0.117,0.053,0.011,0.106,0.021,0.002,0.072,0.021,0.003,0.063,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_032,Amelia Crook,good,WWW,0.448,0.041,0.001,0.439,0.178,0.057,0.199,0.009,0.0,0.201,0.038,0.005,chemnitz2025
+1wQjFCpjhyQ_sq_033,Zoé Coinne,good,WWW,0.301,0.129,0.004,0.174,0.014,0.0,0.359,0.219,0.014,0.279,0.082,0.012,chemnitz2025
+1wQjFCpjhyQ_sq_034,Kateřina Balášová,good,WRW,0.192,0.135,0.028,0.107,0.013,0.001,0.124,0.065,0.007,0.054,0.005,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_035,Mariana Coelho da Silva,good,WWW,0.349,0.176,0.02,0.167,0.02,0.001,0.261,0.103,0.015,0.134,0.012,0.001,chemnitz2025
+1wQjFCpjhyQ_sq_036,Lauren Keenan,good,WWW,0.169,0.118,0.049,0.154,0.11,0.065,0.219,0.51,0.66,0.222,0.379,0.508,chemnitz2025
+1wQjFCpjhyQ_sq_037,Drífa Ríkarðsdóttir,good,WWW,0.081,0.007,0.0,0.028,0.001,0.0,0.098,0.004,0.0,0.062,0.004,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_038,Anastasia Njergeš Orčik,no_lift,WWR,0.127,0.085,0.023,0.075,0.023,0.005,0.054,0.013,0.001,0.026,0.003,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_039,Mathilde Østergaard,good,WWW,0.093,0.021,0.001,0.06,0.008,0.001,0.094,0.009,0.0,0.059,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_040,Fuka Kondo,good,RWW,0.374,0.292,0.151,0.328,0.27,0.227,0.074,0.007,0.0,0.039,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_042,Katja Babič,good,WWW,0.185,0.041,0.001,0.17,0.027,0.001,0.163,0.069,0.01,0.113,0.018,0.002,chemnitz2025
+1wQjFCpjhyQ_sq_043,Amélie Picher-Plante,good,WWW,0.094,0.007,0.0,0.109,0.019,0.002,0.069,0.005,0.0,0.111,0.037,0.008,chemnitz2025
+1wQjFCpjhyQ_sq_044,Zhiyin Huang,no_lift,WWR,0.243,0.132,0.067,0.176,0.025,0.003,0.439,0.499,0.673,0.46,0.341,0.22,chemnitz2025
+1wQjFCpjhyQ_sq_045,Joya Khairallah,good,WWW,0.105,0.01,0.0,0.131,0.009,0.0,0.126,0.015,0.0,0.107,0.004,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_046,Jacqueline Ulrich,good,WWR,0.114,0.013,0.0,0.027,0.001,0.0,0.149,0.066,0.012,0.056,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_047,Mariam Alhaddad,good,WWW,0.074,0.005,0.0,0.062,0.008,0.0,0.12,0.022,0.001,0.098,0.019,0.002,chemnitz2025
+1wQjFCpjhyQ_sq_048,Elena Zuccaro,good,WWW,0.138,0.021,0.001,0.045,0.003,0.0,0.153,0.059,0.006,0.049,0.003,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_049,Drífa Ríkarðsdóttir,good,WWW,0.313,0.267,0.061,0.3,0.459,0.696,0.239,0.093,0.003,0.173,0.11,0.071,chemnitz2025
+1wQjFCpjhyQ_sq_050,Anastasia Njergeš Orčik,good,WWW,0.233,0.094,0.014,0.17,0.137,0.09,0.131,0.016,0.0,0.041,0.005,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_051,Mathilde Østergaard,good,WWW,0.265,0.26,0.183,0.55,0.724,0.822,0.186,0.158,0.17,0.415,0.486,0.563,chemnitz2025
+1wQjFCpjhyQ_sq_052,Fuka Kondo,good,WWW,0.104,0.015,0.001,0.058,0.004,0.0,0.135,0.031,0.005,0.113,0.02,0.003,chemnitz2025
+1wQjFCpjhyQ_sq_054,Zhiyin Huang,good,WWR,0.277,0.02,0.0,0.242,0.024,0.001,0.207,0.013,0.0,0.2,0.027,0.002,chemnitz2025
+1wQjFCpjhyQ_sq_055,Katja Babič,good,WWW,0.581,0.597,0.483,0.245,0.046,0.004,0.582,0.589,0.319,0.281,0.092,0.023,chemnitz2025
+1wQjFCpjhyQ_sq_056,Joya Khairallah,good,WWW,0.009,0.0,0.0,0.005,0.0,0.0,0.005,0.0,0.0,0.004,0.0,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_057,Jacqueline Ulrich,good,WWW,0.376,0.14,0.005,0.304,0.134,0.05,0.29,0.106,0.006,0.152,0.033,0.005,chemnitz2025
+1wQjFCpjhyQ_sq_058,Amélie Picher-Plante,good,WWW,0.192,0.023,0.0,0.064,0.005,0.0,0.17,0.014,0.0,0.04,0.002,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_060,Elena Zuccaro,good,WWW,0.258,0.133,0.022,0.481,0.681,0.867,0.252,0.128,0.018,0.328,0.277,0.212,chemnitz2025
+1wQjFCpjhyQ_sq_061,Drífa Ríkarðsdóttir,no_lift,RRR,0.954,0.995,1.0,0.982,0.999,1.0,0.93,0.983,0.999,0.903,0.942,0.972,chemnitz2025
+1wQjFCpjhyQ_sq_062,Anastasia Njergeš Orčik,good,WWW,0.368,0.185,0.02,0.167,0.018,0.001,0.327,0.145,0.014,0.172,0.025,0.002,chemnitz2025
+1wQjFCpjhyQ_sq_063,Mathilde Østergaard,good,WWW,0.184,0.05,0.007,0.122,0.024,0.004,0.125,0.029,0.007,0.113,0.038,0.014,chemnitz2025
+1wQjFCpjhyQ_sq_065,Fuka Kondo,good,WWW,0.192,0.043,0.005,0.152,0.037,0.005,0.187,0.042,0.002,0.135,0.028,0.003,chemnitz2025
+1wQjFCpjhyQ_sq_066,Katja Babič,good,WWR,0.692,0.894,0.988,0.495,0.274,0.095,0.619,0.803,0.899,0.444,0.234,0.068,chemnitz2025
+1wQjFCpjhyQ_sq_068,Amélie Picher-Plante,good,WWW,0.538,0.364,0.042,0.393,0.244,0.103,0.321,0.089,0.003,0.273,0.146,0.068,chemnitz2025
+1wQjFCpjhyQ_sq_069,Joya Khairallah,good,WWW,0.173,0.077,0.011,0.082,0.021,0.003,0.097,0.018,0.001,0.047,0.006,0.0,chemnitz2025
+1wQjFCpjhyQ_sq_070,Jacqueline Ulrich,no_lift,RRR,0.36,0.294,0.302,0.362,0.303,0.251,0.459,0.432,0.54,0.385,0.284,0.209,chemnitz2025
+1wQjFCpjhyQ_sq_071,Mariam Alhaddad,good,RWW,0.128,0.008,0.0,0.111,0.015,0.001,0.21,0.028,0.0,0.286,0.117,0.023,chemnitz2025
+1wQjFCpjhyQ_sq_072,Elena Zuccaro,good,WWR,0.453,0.15,0.029,0.364,0.176,0.097,0.575,0.373,0.144,0.414,0.141,0.035,chemnitz2025
+5A8hwM41emk_sq_001,Aušrinė Janulčikaitė,good,WWW,0.138,0.024,0.0,0.049,0.004,0.0,0.154,0.045,0.003,0.055,0.005,0.0,druskininkai2026
+5A8hwM41emk_sq_002,Catalina Pacce,good,WWW,0.213,0.129,0.024,0.235,0.177,0.074,0.106,0.031,0.002,0.052,0.007,0.0,druskininkai2026
+5A8hwM41emk_sq_003,Sanja Marina,no_lift,RRW,0.049,0.006,0.0,0.026,0.002,0.0,0.023,0.002,0.0,0.014,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_004,Amanda Seow,good,RWW,0.171,0.08,0.032,0.105,0.013,0.001,0.204,0.141,0.108,0.149,0.044,0.009,druskininkai2026
+5A8hwM41emk_sq_005,Deshawn Larrimore,good,WWW,0.011,0.001,0.0,0.007,0.0,0.0,0.006,0.0,0.0,0.002,0.0,0.0,druskininkai2026
+5A8hwM41emk_sq_006,Jayne Jones,good,WWW,0.249,0.069,0.004,0.294,0.161,0.094,0.107,0.008,0.0,0.062,0.004,0.0,druskininkai2026
+5A8hwM41emk_sq_007,Dainora Kairaitytė,good,WWW,0.169,0.091,0.024,0.088,0.008,0.0,0.176,0.112,0.043,0.078,0.012,0.001,druskininkai2026
+5A8hwM41emk_sq_008,Denise Günther,good,RWW,0.107,0.038,0.005,0.099,0.014,0.001,0.067,0.015,0.001,0.05,0.006,0.0,druskininkai2026
+5A8hwM41emk_sq_009,Catalina Pacce,good,WWW,0.44,0.148,0.003,0.337,0.162,0.1,0.381,0.168,0.02,0.428,0.454,0.616,druskininkai2026
+5A8hwM41emk_sq_010,Aušrinė Janulčikaitė,no_lift,RRR,0.633,0.702,0.787,0.508,0.208,0.039,0.571,0.617,0.614,0.441,0.2,0.051,druskininkai2026
+5A8hwM41emk_sq_011,Sanja Marina,good,WWW,0.072,0.012,0.0,0.044,0.004,0.0,0.027,0.003,0.0,0.014,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_012,Amanda Seow,good,WRW,0.127,0.028,0.003,0.097,0.013,0.001,0.075,0.008,0.001,0.038,0.002,0.0,druskininkai2026
+5A8hwM41emk_sq_013,Deshawn Larrimore,good,WWW,0.311,0.104,0.005,0.066,0.002,0.0,0.34,0.207,0.056,0.065,0.005,0.0,druskininkai2026
+5A8hwM41emk_sq_014,Jayne Jones,good,WWW,0.176,0.061,0.003,0.201,0.087,0.016,0.105,0.032,0.001,0.12,0.055,0.013,druskininkai2026
+5A8hwM41emk_sq_015,Dainora Kairaitytė,good,WWW,0.082,0.011,0.0,0.016,0.0,0.0,0.121,0.09,0.051,0.033,0.003,0.0,druskininkai2026
+5A8hwM41emk_sq_016,Denise Günther,no_lift,WWR,0.265,0.242,0.195,0.074,0.006,0.0,0.211,0.246,0.293,0.068,0.008,0.001,druskininkai2026
+5A8hwM41emk_sq_017,Aušrinė Janulčikaitė,no_lift,RRR,0.748,0.877,0.956,0.746,0.838,0.898,0.657,0.876,0.967,0.574,0.486,0.292,druskininkai2026
+5A8hwM41emk_sq_018,Catalina Pacce,good,WRW,0.475,0.366,0.134,0.268,0.117,0.028,0.415,0.339,0.249,0.146,0.033,0.004,druskininkai2026
+5A8hwM41emk_sq_019,Sanja Marina,no_lift,RRR,0.611,0.475,0.099,0.81,0.793,0.823,0.807,0.88,0.968,0.968,0.996,1.0,druskininkai2026
+5A8hwM41emk_sq_020,Deshawn Larrimore,good,WWW,0.356,0.346,0.158,0.218,0.084,0.025,0.164,0.096,0.028,0.069,0.005,0.0,druskininkai2026
+5A8hwM41emk_sq_021,Amanda Seow,good,WWW,0.05,0.005,0.0,0.021,0.001,0.0,0.027,0.003,0.0,0.01,0.0,0.0,druskininkai2026
+5A8hwM41emk_sq_022,Jayne Jones,good,WWW,0.224,0.044,0.001,0.222,0.093,0.025,0.096,0.008,0.0,0.069,0.007,0.0,druskininkai2026
+5A8hwM41emk_sq_023,Denise Günther,good,WWR,0.362,0.168,0.037,0.322,0.129,0.048,0.302,0.136,0.045,0.293,0.068,0.014,druskininkai2026
+5A8hwM41emk_sq_024,Dainora Kairaitytė,good,WWW,0.217,0.156,0.064,0.051,0.009,0.001,0.122,0.065,0.031,0.016,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_025,Acima Mabidikama,good,WWW,0.214,0.094,0.013,0.107,0.009,0.0,0.097,0.018,0.001,0.041,0.002,0.0,druskininkai2026
+5A8hwM41emk_sq_026,Clara Haulot,good,WWW,0.164,0.079,0.011,0.137,0.025,0.002,0.068,0.012,0.001,0.044,0.004,0.0,druskininkai2026
+5A8hwM41emk_sq_027,Hannah Altman,good,WWW,0.323,0.323,0.285,0.407,0.588,0.825,0.158,0.05,0.005,0.231,0.209,0.197,druskininkai2026
+5A8hwM41emk_sq_028,Caroline Skovlind,good,WWW,0.09,0.033,0.003,0.051,0.005,0.0,0.076,0.026,0.004,0.024,0.002,0.0,druskininkai2026
+5A8hwM41emk_sq_029,Kaya Goossens,good,WWW,0.491,0.54,0.339,0.36,0.26,0.129,0.417,0.418,0.365,0.312,0.223,0.106,druskininkai2026
+5A8hwM41emk_sq_030,Signe Elisabeth Belden Pavlovic,good,WWW,0.288,0.196,0.055,0.332,0.388,0.394,0.203,0.074,0.011,0.112,0.038,0.01,druskininkai2026
+5A8hwM41emk_sq_031,Shannon Huff,good,WWW,0.056,0.005,0.0,0.032,0.002,0.0,0.049,0.008,0.001,0.02,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_032,Andorina Bouchoux,good,WWW,0.081,0.006,0.0,0.062,0.007,0.0,0.07,0.006,0.0,0.047,0.004,0.0,druskininkai2026
+5A8hwM41emk_sq_033,Sabina Materek,good,WWW,0.461,0.804,0.959,0.238,0.125,0.033,0.365,0.611,0.773,0.254,0.121,0.026,druskininkai2026
+5A8hwM41emk_sq_034,Acima Mabidikama,good,WWW,0.304,0.162,0.026,0.056,0.003,0.0,0.255,0.16,0.039,0.032,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_035,Hannah Altman,good,WWW,0.312,0.228,0.126,0.429,0.595,0.71,0.184,0.069,0.007,0.191,0.095,0.024,druskininkai2026
+5A8hwM41emk_sq_036,Caroline Skovlind,good,WWW,0.212,0.196,0.063,0.163,0.065,0.012,0.317,0.519,0.637,0.214,0.161,0.079,druskininkai2026
+5A8hwM41emk_sq_037,Kaya Goossens,good,WWW,0.42,0.163,0.008,0.501,0.404,0.229,0.405,0.272,0.047,0.583,0.756,0.865,druskininkai2026
+5A8hwM41emk_sq_038,Signe Elisabeth Belden Pavlovic,no_lift,RRR,0.084,0.02,0.001,0.018,0.0,0.0,0.066,0.012,0.0,0.016,0.001,0.0,druskininkai2026
+5A8hwM41emk_sq_039,Shannon Huff,good,WWW,0.322,0.191,0.071,0.192,0.05,0.006,0.333,0.223,0.083,0.133,0.015,0.001,druskininkai2026
+5A8hwM41emk_sq_040,Sabina Materek,no_lift,RRR,0.928,0.992,1.0,0.955,0.996,1.0,0.961,0.997,1.0,0.976,0.997,1.0,druskininkai2026
+5A8hwM41emk_sq_041,Andorina Bouchoux,good,WWW,0.087,0.031,0.004,0.012,0.0,0.0,0.053,0.02,0.003,0.013,0.0,0.0,druskininkai2026
+5A8hwM41emk_sq_042,Acima Mabidikama,no_lift,RRR,0.801,0.858,0.983,0.788,0.781,0.835,0.872,0.924,0.981,0.879,0.937,0.984,druskininkai2026
+5A8hwM41emk_sq_043,Clara Haulot,no_lift,RRR,0.892,0.991,1.0,0.923,0.987,0.999,0.851,0.914,0.943,0.917,0.98,0.996,druskininkai2026
+5A8hwM41emk_sq_044,Hannah Altman,no_lift,RRW,0.418,0.429,0.279,0.361,0.446,0.593,0.373,0.236,0.051,0.269,0.112,0.026,druskininkai2026
+5A8hwM41emk_sq_045,Caroline Skovlind,no_lift,RRR,0.817,0.886,0.969,0.727,0.815,0.946,0.838,0.857,0.935,0.724,0.686,0.749,druskininkai2026
+5A8hwM41emk_sq_046,Signe Elisabeth Belden Pavlovic,good,WWW,0.039,0.005,0.0,0.011,0.001,0.0,0.021,0.003,0.0,0.005,0.0,0.0,druskininkai2026
+5A8hwM41emk_sq_047,Kaya Goossens,good,WRW,0.323,0.157,0.031,0.366,0.347,0.319,0.229,0.108,0.017,0.196,0.1,0.034,druskininkai2026
+5A8hwM41emk_sq_048,Sabina Materek,no_lift,RRR,0.918,0.991,1.0,0.933,0.989,0.999,0.935,0.994,1.0,0.983,0.999,1.0,druskininkai2026
+5A8hwM41emk_sq_049,Andorina Bouchoux,good,WWW,0.306,0.509,0.869,0.369,0.331,0.256,0.193,0.201,0.23,0.237,0.193,0.133,druskininkai2026
+5A8hwM41emk_sq_050,Shannon Huff,no_lift,RRR,0.972,0.996,1.0,0.978,0.998,1.0,0.983,0.999,1.0,0.978,0.996,0.999,druskininkai2026
+8HyLg6L1Nyo_sq_001,Mateusz Marecki,good,WWW,0.524,0.307,0.021,0.509,0.292,0.086,0.581,0.442,0.069,0.776,0.919,0.971,druskininkai2026
+8HyLg6L1Nyo_sq_002,Leonardo Cruz #1,good,WWW,0.513,0.52,0.62,0.383,0.216,0.075,0.532,0.493,0.516,0.359,0.247,0.148,druskininkai2026
+8HyLg6L1Nyo_sq_003,Marats Damlamajans,good,WWW,0.192,0.02,0.0,0.055,0.002,0.0,0.139,0.009,0.0,0.044,0.002,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_004,Giorgi Maisuradze,no_lift,RRR,0.04,0.006,0.001,0.008,0.0,0.0,0.036,0.004,0.0,0.007,0.0,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_005,Gintaras Blėdis,good,WWW,0.336,0.337,0.162,0.366,0.277,0.139,0.303,0.306,0.114,0.278,0.155,0.065,druskininkai2026
+8HyLg6L1Nyo_sq_006,Marius Pačerinskis,good,WRW,0.07,0.007,0.0,0.024,0.0,0.0,0.096,0.038,0.003,0.053,0.005,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_007,Lachlan Rickards,good,WWW,0.296,0.195,0.038,0.14,0.027,0.003,0.429,0.333,0.174,0.149,0.019,0.001,druskininkai2026
+8HyLg6L1Nyo_sq_008,Chun-Chia Fan,good,WWW,0.359,0.28,0.12,0.263,0.109,0.042,0.29,0.102,0.005,0.067,0.004,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_009,Mateusz Marecki,good,WWW,0.154,0.039,0.002,0.116,0.012,0.0,0.146,0.047,0.003,0.177,0.049,0.006,druskininkai2026
+8HyLg6L1Nyo_sq_010,Leonardo Cruz #1,good,WWW,0.231,0.057,0.004,0.043,0.001,0.0,0.223,0.037,0.001,0.042,0.002,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_011,Marats Damlamajans,good,WWW,0.205,0.076,0.01,0.19,0.06,0.013,0.233,0.09,0.015,0.277,0.159,0.079,druskininkai2026
+8HyLg6L1Nyo_sq_012,Giorgi Maisuradze,good,WWW,0.172,0.073,0.017,0.021,0.001,0.0,0.194,0.083,0.015,0.021,0.001,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_013,Lachlan Rickards,no_lift,RWR,0.145,0.153,0.146,0.288,0.314,0.299,0.174,0.164,0.086,0.263,0.199,0.115,druskininkai2026
+8HyLg6L1Nyo_sq_014,Gintaras Blėdis,good,WWW,0.495,0.682,0.621,0.36,0.315,0.272,0.425,0.527,0.294,0.191,0.07,0.022,druskininkai2026
+8HyLg6L1Nyo_sq_015,Marius Pačerinskis,good,RWW,0.328,0.071,0.004,0.592,0.746,0.903,0.394,0.1,0.008,0.588,0.593,0.577,druskininkai2026
+8HyLg6L1Nyo_sq_016,Christos Konstantinou,good,WWW,0.309,0.129,0.034,0.139,0.025,0.002,0.397,0.254,0.123,0.224,0.072,0.014,druskininkai2026
+8HyLg6L1Nyo_sq_017,Leonardo Cruz #1,no_lift,RRR,0.465,0.221,0.022,0.355,0.088,0.008,0.628,0.531,0.345,0.42,0.12,0.018,druskininkai2026
+8HyLg6L1Nyo_sq_018,Marats Damlamajans,good,WWW,0.101,0.006,0.0,0.038,0.001,0.0,0.1,0.007,0.0,0.022,0.0,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_019,Mateusz Marecki,good,WWW,0.404,0.167,0.029,0.164,0.008,0.0,0.427,0.21,0.074,0.226,0.026,0.002,druskininkai2026
+8HyLg6L1Nyo_sq_020,Lachlan Rickards,no_lift,WRR,0.445,0.376,0.137,0.431,0.309,0.128,0.551,0.672,0.759,0.448,0.305,0.161,druskininkai2026
+8HyLg6L1Nyo_sq_021,Giorgi Maisuradze,good,WWW,0.399,0.339,0.365,0.473,0.622,0.846,0.423,0.279,0.203,0.515,0.427,0.322,druskininkai2026
+8HyLg6L1Nyo_sq_022,Marius Pačerinskis,no_lift,RRR,0.908,0.982,0.999,0.987,0.999,1.0,0.951,0.994,1.0,0.992,1.0,1.0,druskininkai2026
+8HyLg6L1Nyo_sq_023,Gintaras Blėdis,good,WWW,0.188,0.026,0.0,0.078,0.01,0.001,0.231,0.048,0.002,0.115,0.022,0.003,druskininkai2026
+8HyLg6L1Nyo_sq_024,Joshua Ola,good,WWW,0.069,0.011,0.0,0.023,0.001,0.0,0.091,0.007,0.0,0.05,0.005,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_026,Alberto Herraiz Francés,good,WWW,0.155,0.05,0.002,0.038,0.001,0.0,0.136,0.023,0.0,0.042,0.001,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_030,Yacine Medjahed,good,WWW,0.351,0.276,0.15,0.158,0.067,0.032,0.345,0.282,0.169,0.121,0.037,0.01,druskininkai2026
+8HyLg6L1Nyo_sq_034,Joshua Ola,good,WWW,0.413,0.117,0.001,0.141,0.017,0.001,0.422,0.076,0.001,0.178,0.037,0.006,druskininkai2026
+8HyLg6L1Nyo_sq_035,Alberto Herraiz Francés,good,WWW,0.081,0.012,0.0,0.045,0.003,0.0,0.079,0.01,0.001,0.039,0.002,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_037,Yacine Medjahed,good,WWW,0.54,0.668,0.813,0.431,0.14,0.033,0.481,0.578,0.611,0.321,0.089,0.015,druskininkai2026
+8HyLg6L1Nyo_sq_041,Joshua Ola,good,WWW,0.262,0.111,0.029,0.06,0.001,0.0,0.194,0.039,0.004,0.043,0.001,0.0,druskininkai2026
+8HyLg6L1Nyo_sq_042,Alberto Herraiz Francés,good,WWW,0.44,0.192,0.028,0.2,0.024,0.001,0.427,0.151,0.029,0.289,0.087,0.02,druskininkai2026
+8HyLg6L1Nyo_sq_043,Yacine Medjahed,no_lift,RRR,0.652,0.827,0.978,0.899,0.994,1.0,0.678,0.701,0.836,0.894,0.989,1.0,druskininkai2026
+9amBhA7gpQo_sq_001,Simon Raw,good,WRW,0.277,0.385,0.454,0.276,0.219,0.17,0.191,0.277,0.353,0.159,0.086,0.039,druskininkai2026
+9amBhA7gpQo_sq_002,Mark Stell,good,WWW,0.048,0.004,0.0,0.017,0.0,0.0,0.048,0.007,0.0,0.024,0.002,0.0,druskininkai2026
+9amBhA7gpQo_sq_003,Tom Thoma,good,WWW,0.073,0.006,0.0,0.058,0.011,0.001,0.072,0.008,0.0,0.058,0.015,0.003,druskininkai2026
+9amBhA7gpQo_sq_004,Rubeni Karkusashvili,good,WWW,0.147,0.019,0.0,0.022,0.0,0.0,0.128,0.007,0.0,0.024,0.0,0.0,druskininkai2026
+9amBhA7gpQo_sq_005,Helgi Sigurðsson,good,WWW,0.341,0.058,0.001,0.222,0.048,0.006,0.374,0.107,0.006,0.297,0.118,0.033,druskininkai2026
+9amBhA7gpQo_sq_006,Krisztián Cseszkó,good,WRW,0.186,0.088,0.015,0.123,0.051,0.017,0.148,0.06,0.011,0.072,0.017,0.002,druskininkai2026
+9amBhA7gpQo_sq_007,Joseph Penco,good,WWW,0.464,0.595,0.808,0.625,0.758,0.887,0.426,0.439,0.339,0.563,0.589,0.615,druskininkai2026
+9amBhA7gpQo_sq_008,Māris Juzups,good,WWW,0.316,0.395,0.196,0.254,0.255,0.169,0.153,0.159,0.052,0.09,0.037,0.01,druskininkai2026
+9amBhA7gpQo_sq_009,Ayuto Motoki,good,WWW,0.408,0.857,0.996,0.479,0.657,0.695,0.305,0.808,0.995,0.219,0.179,0.1,druskininkai2026
+9amBhA7gpQo_sq_010,Simon Raw,no_lift,RRW,0.305,0.229,0.096,0.098,0.016,0.001,0.153,0.062,0.01,0.072,0.014,0.002,druskininkai2026
+9amBhA7gpQo_sq_011,Tom Thoma,good,WWW,0.15,0.034,0.003,0.091,0.017,0.002,0.107,0.02,0.001,0.092,0.029,0.006,druskininkai2026
+9amBhA7gpQo_sq_012,Mark Stell,no_lift,RRR,0.067,0.004,0.0,0.055,0.003,0.0,0.033,0.001,0.0,0.023,0.001,0.0,druskininkai2026
+9amBhA7gpQo_sq_013,Rubeni Karkusashvili,no_lift,WRW,0.274,0.135,0.042,0.289,0.135,0.028,0.204,0.066,0.007,0.307,0.171,0.059,druskininkai2026
+9amBhA7gpQo_sq_014,Joseph Penco,good,WWW,0.31,0.187,0.053,0.341,0.18,0.055,0.349,0.189,0.04,0.416,0.287,0.137,druskininkai2026
+9amBhA7gpQo_sq_015,Krisztián Cseszkó,good,RWW,0.157,0.014,0.0,0.069,0.002,0.0,0.123,0.01,0.0,0.034,0.0,0.0,druskininkai2026
+9amBhA7gpQo_sq_016,Helgi Sigurðsson,good,WWW,0.331,0.122,0.007,0.401,0.195,0.057,0.284,0.094,0.006,0.223,0.045,0.005,druskininkai2026
+9amBhA7gpQo_sq_017,Māris Juzups,no_lift,RRR,0.804,0.765,0.481,0.825,0.856,0.889,0.829,0.897,0.927,0.732,0.483,0.234,druskininkai2026
+9amBhA7gpQo_sq_018,Ayuto Motoki,good,WWW,0.367,0.398,0.322,0.401,0.38,0.302,0.2,0.138,0.048,0.147,0.029,0.003,druskininkai2026
+9amBhA7gpQo_sq_019,Simon Raw,no_lift,RRR,0.909,0.989,1.0,0.964,0.996,1.0,0.915,0.982,0.997,0.966,0.995,0.999,druskininkai2026
+9amBhA7gpQo_sq_020,Mark Stell,good,WWW,0.112,0.006,0.0,0.072,0.004,0.0,0.102,0.005,0.0,0.04,0.002,0.0,druskininkai2026
+9amBhA7gpQo_sq_021,Tom Thoma,good,WWR,0.718,0.527,0.285,0.833,0.932,0.988,0.742,0.638,0.424,0.867,0.949,0.988,druskininkai2026
+9amBhA7gpQo_sq_022,Rubeni Karkusashvili,no_lift,RWR,0.202,0.098,0.022,0.114,0.018,0.002,0.147,0.044,0.005,0.132,0.061,0.023,druskininkai2026
+9amBhA7gpQo_sq_023,Krisztián Cseszkó,good,WWW,0.599,0.801,0.972,0.313,0.154,0.075,0.682,0.955,0.998,0.58,0.732,0.848,druskininkai2026
+9amBhA7gpQo_sq_024,Joseph Penco,good,WWW,0.453,0.235,0.045,0.28,0.055,0.006,0.343,0.145,0.012,0.098,0.005,0.0,druskininkai2026
+9amBhA7gpQo_sq_025,Helgi Sigurðsson,good,WWW,0.563,0.447,0.24,0.685,0.845,0.94,0.446,0.258,0.066,0.436,0.265,0.123,druskininkai2026
+9amBhA7gpQo_sq_026,Māris Juzups,no_lift,RRR,0.939,0.992,1.0,0.904,0.966,0.991,0.914,0.982,0.999,0.885,0.93,0.959,druskininkai2026
+9amBhA7gpQo_sq_027,Ayuto Motoki,good,WWW,0.503,0.611,0.568,0.432,0.283,0.097,0.355,0.355,0.184,0.249,0.084,0.013,druskininkai2026
+9amBhA7gpQo_sq_028,Daniele Pola,good,WWW,0.417,0.492,0.711,0.356,0.273,0.214,0.189,0.075,0.011,0.166,0.053,0.013,druskininkai2026
+9amBhA7gpQo_sq_029,Laurits Enemark Due,good,RWW,0.346,0.24,0.051,0.244,0.108,0.032,0.28,0.208,0.053,0.148,0.041,0.007,druskininkai2026
+9amBhA7gpQo_sq_030,Heath Graham,no_lift,WRR,0.425,0.459,0.301,0.47,0.661,0.832,0.338,0.3,0.148,0.279,0.231,0.183,druskininkai2026
+9amBhA7gpQo_sq_031,Jonah Wiendieck,good,WWW,0.082,0.079,0.036,0.056,0.008,0.0,0.042,0.023,0.005,0.014,0.001,0.0,druskininkai2026
+9amBhA7gpQo_sq_032,Abdul Majeed Sulayman,good,WWW,0.539,0.346,0.066,0.483,0.231,0.055,0.627,0.649,0.431,0.539,0.316,0.094,druskininkai2026
+9amBhA7gpQo_sq_033,Baruch Sekenofsky,good,WWR,0.667,0.521,0.192,0.424,0.141,0.026,0.309,0.057,0.002,0.084,0.004,0.0,druskininkai2026
+9amBhA7gpQo_sq_034,Jesper Vogelius,good,WWW,0.318,0.243,0.066,0.16,0.021,0.001,0.185,0.13,0.04,0.065,0.007,0.0,druskininkai2026
+9amBhA7gpQo_sq_035,Mohamed Sahad,no_lift,WRW,0.799,0.971,0.999,0.652,0.765,0.897,0.585,0.828,0.967,0.387,0.241,0.149,druskininkai2026
+9amBhA7gpQo_sq_036,Heath Graham,good,WWW,0.717,0.82,0.949,0.516,0.427,0.303,0.734,0.918,0.986,0.575,0.656,0.767,druskininkai2026
+9amBhA7gpQo_sq_037,Daniele Pola,good,WWW,0.327,0.336,0.274,0.437,0.532,0.568,0.113,0.053,0.012,0.146,0.08,0.032,druskininkai2026
+9amBhA7gpQo_sq_038,Laurits Enemark Due,good,WWW,0.089,0.014,0.0,0.017,0.0,0.0,0.046,0.004,0.0,0.003,0.0,0.0,druskininkai2026
+9amBhA7gpQo_sq_039,Jonah Wiendieck,good,RWW,0.323,0.437,0.486,0.223,0.097,0.035,0.191,0.248,0.221,0.066,0.004,0.0,druskininkai2026
+9amBhA7gpQo_sq_040,Jesper Vogelius,good,WWW,0.53,0.764,0.954,0.623,0.677,0.676,0.209,0.303,0.465,0.108,0.017,0.002,druskininkai2026
+9amBhA7gpQo_sq_041,Baruch Sekenofsky,no_lift,RRW,0.469,0.232,0.026,0.317,0.076,0.008,0.092,0.005,0.0,0.03,0.001,0.0,druskininkai2026
+9amBhA7gpQo_sq_042,Abdul Majeed Sulayman,no_lift,WWR,0.672,0.751,0.833,0.649,0.677,0.652,0.604,0.681,0.627,0.604,0.68,0.674,druskininkai2026
+9amBhA7gpQo_sq_043,Mohamed Sahad,no_lift,RWW,0.799,0.899,0.898,0.933,0.996,1.0,0.632,0.809,0.847,0.918,0.996,1.0,druskininkai2026
+9amBhA7gpQo_sq_044,Heath Graham,no_lift,WRW,0.421,0.346,0.163,0.352,0.142,0.038,0.301,0.244,0.09,0.372,0.279,0.201,druskininkai2026
+9amBhA7gpQo_sq_045,Laurits Enemark Due,no_lift,RRW,0.516,0.231,0.029,0.444,0.133,0.024,0.474,0.189,0.025,0.41,0.122,0.02,druskininkai2026
+9amBhA7gpQo_sq_046,Daniele Pola,no_lift,RRR,0.983,1.0,1.0,0.986,1.0,1.0,0.957,0.996,1.0,0.926,0.982,0.998,druskininkai2026
+9amBhA7gpQo_sq_047,Jesper Vogelius,good,WWR,0.3,0.352,0.164,0.262,0.299,0.293,0.178,0.148,0.039,0.159,0.167,0.147,druskininkai2026
+9amBhA7gpQo_sq_048,Jonah Wiendieck,no_lift,RRW,0.732,0.955,0.992,0.805,0.954,0.991,0.512,0.876,0.947,0.485,0.69,0.787,druskininkai2026
+9amBhA7gpQo_sq_049,Baruch Sekenofsky,good,WWR,0.684,0.686,0.613,0.621,0.469,0.228,0.428,0.203,0.019,0.296,0.06,0.006,druskininkai2026
+9amBhA7gpQo_sq_050,Abdul Majeed Sulayman,good,WRW,0.428,0.285,0.073,0.15,0.021,0.001,0.284,0.113,0.008,0.098,0.012,0.001,druskininkai2026
+9amBhA7gpQo_sq_051,Mohamed Sahad,good,RWW,0.62,0.725,0.523,0.356,0.135,0.026,0.441,0.599,0.441,0.128,0.01,0.0,druskininkai2026
+9ukzMorOT9g_sq_001,Yuki Arai,good,WWW,0.509,0.538,0.472,0.497,0.571,0.66,0.48,0.332,0.091,0.353,0.121,0.026,reno2026
+9ukzMorOT9g_sq_002,Fabiola Aldana Obreque,good,WWW,0.439,0.383,0.148,0.357,0.131,0.019,0.494,0.567,0.643,0.32,0.093,0.014,reno2026
+9ukzMorOT9g_sq_003,Kazuyo Shindo,no_lift,RRW,0.182,0.057,0.037,0.142,0.028,0.003,0.168,0.013,0.0,0.124,0.01,0.0,reno2026
+9ukzMorOT9g_sq_005,Helen Frank,good,WWW,0.207,0.017,0.0,0.145,0.014,0.001,0.236,0.036,0.002,0.119,0.01,0.0,reno2026
+9ukzMorOT9g_sq_006,Maiko Okamoto,good,WRW,0.119,0.021,0.003,0.071,0.003,0.0,0.226,0.01,0.0,0.15,0.021,0.002,reno2026
+9ukzMorOT9g_sq_007,Elise Rummens,good,WRW,0.4,0.309,0.079,0.25,0.089,0.02,0.489,0.569,0.542,0.352,0.165,0.053,reno2026
+9ukzMorOT9g_sq_008,Shanee Cesard,good,WRW,0.322,0.119,0.015,0.341,0.207,0.106,0.39,0.186,0.038,0.482,0.433,0.344,reno2026
+9ukzMorOT9g_sq_009,Emma Drackford,good,WWW,0.299,0.095,0.008,0.173,0.023,0.002,0.353,0.115,0.007,0.223,0.035,0.003,reno2026
+9ukzMorOT9g_sq_010,Maricela Cortez,good,WRW,0.595,0.742,0.852,0.592,0.582,0.524,0.622,0.596,0.354,0.75,0.863,0.936,reno2026
+9ukzMorOT9g_sq_011,Yuki Arai,good,WWW,0.609,0.664,0.701,0.4,0.238,0.111,0.546,0.426,0.172,0.284,0.058,0.007,reno2026
+9ukzMorOT9g_sq_012,Fabiola Aldana Obreque,good,WWW,0.634,0.662,0.616,0.711,0.808,0.873,0.66,0.735,0.798,0.635,0.611,0.559,reno2026
+9ukzMorOT9g_sq_013,Kazuyo Shindo,good,WWW,0.275,0.071,0.02,0.216,0.056,0.008,0.28,0.033,0.001,0.207,0.025,0.002,reno2026
+9ukzMorOT9g_sq_014,Maiko Okamoto,good,WWW,0.291,0.137,0.016,0.224,0.061,0.011,0.248,0.102,0.018,0.137,0.025,0.003,reno2026
+9ukzMorOT9g_sq_015,Patria Jimenez,good,WRW,0.395,0.262,0.046,0.25,0.064,0.009,0.416,0.365,0.11,0.253,0.062,0.007,reno2026
+9ukzMorOT9g_sq_016,Helen Frank,good,WWW,0.344,0.211,0.169,0.242,0.035,0.002,0.368,0.256,0.245,0.297,0.086,0.016,reno2026
+9ukzMorOT9g_sq_017,Elise Rummens,good,WRW,0.286,0.132,0.013,0.161,0.047,0.01,0.394,0.25,0.056,0.217,0.06,0.014,reno2026
+9ukzMorOT9g_sq_018,Shanee Cesard,good,WWW,0.196,0.052,0.003,0.17,0.037,0.004,0.262,0.165,0.089,0.323,0.24,0.138,reno2026
+9ukzMorOT9g_sq_019,Emma Drackford,good,WWW,0.37,0.059,0.001,0.122,0.006,0.0,0.5,0.155,0.011,0.26,0.042,0.003,reno2026
+9ukzMorOT9g_sq_020,Maricela Cortez,no_lift,RRW,0.651,0.406,0.168,0.527,0.35,0.256,0.73,0.464,0.2,0.677,0.528,0.444,reno2026
+9ukzMorOT9g_sq_021,Yuki Arai,good,WRW,0.713,0.789,0.909,0.604,0.42,0.209,0.704,0.648,0.654,0.657,0.46,0.276,reno2026
+9ukzMorOT9g_sq_022,Fabiola Aldana Obreque,good,WWW,0.616,0.33,0.064,0.523,0.187,0.029,0.763,0.764,0.837,0.696,0.512,0.308,reno2026
+9ukzMorOT9g_sq_023,Kazuyo Shindo,no_lift,WRR,0.265,0.179,0.232,0.251,0.201,0.182,0.209,0.053,0.005,0.236,0.107,0.047,reno2026
+9ukzMorOT9g_sq_024,Patria Jimenez,good,WWW,0.39,0.396,0.337,0.432,0.528,0.644,0.431,0.562,0.704,0.474,0.605,0.75,reno2026
+9ukzMorOT9g_sq_025,Helen Frank,good,WWW,0.276,0.072,0.007,0.229,0.043,0.003,0.294,0.125,0.036,0.355,0.195,0.077,reno2026
+9ukzMorOT9g_sq_026,Maiko Okamoto,no_lift,RRR,0.808,0.834,0.928,0.974,0.997,1.0,0.808,0.787,0.845,0.959,0.994,1.0,reno2026
+9ukzMorOT9g_sq_027,Elise Rummens,no_lift,WRR,0.527,0.573,0.48,0.248,0.071,0.01,0.665,0.821,0.9,0.51,0.482,0.441,reno2026
+9ukzMorOT9g_sq_028,Shanee Cesard,no_lift,WRR,0.272,0.074,0.005,0.227,0.122,0.054,0.285,0.081,0.009,0.292,0.165,0.074,reno2026
+9ukzMorOT9g_sq_029,Emma Drackford,no_lift,RWR,0.845,0.863,0.958,0.742,0.475,0.189,0.866,0.86,0.936,0.573,0.094,0.005,reno2026
+9ukzMorOT9g_sq_030,Maricela Cortez,good,WWW,0.654,0.618,0.635,0.745,0.896,0.973,0.677,0.435,0.143,0.7,0.808,0.907,reno2026
+9ukzMorOT9g_sq_031,Martha Rodriguez,good,WWW,0.215,0.12,0.03,0.127,0.021,0.002,0.211,0.088,0.013,0.145,0.036,0.006,reno2026
+9ukzMorOT9g_sq_032,Jessica Kallage-Götze,good,WWW,0.214,0.028,0.0,0.158,0.028,0.003,0.386,0.162,0.01,0.271,0.11,0.03,reno2026
+9ukzMorOT9g_sq_033,Meaghan Trovato,good,WWW,0.293,0.127,0.022,0.108,0.008,0.0,0.316,0.153,0.05,0.106,0.011,0.001,reno2026
+9ukzMorOT9g_sq_034,Gisele Barbosa Lourenço,no_lift,RRR,0.94,0.992,1.0,0.991,1.0,1.0,0.948,0.991,1.0,0.989,1.0,1.0,reno2026
+9ukzMorOT9g_sq_035,Catherine Woodward,good,WWW,0.756,0.811,0.755,0.74,0.852,0.908,0.717,0.688,0.335,0.663,0.637,0.557,reno2026
+9ukzMorOT9g_sq_036,Morayo Akinsanya,good,WWW,0.26,0.205,0.176,0.195,0.054,0.007,0.299,0.284,0.187,0.197,0.049,0.005,reno2026
+9ukzMorOT9g_sq_037,Molly Jones #1,good,WWW,0.365,0.252,0.151,0.164,0.031,0.004,0.335,0.165,0.085,0.135,0.025,0.004,reno2026
+9ukzMorOT9g_sq_038,Hannah Yardy,good,WWW,0.497,0.382,0.278,0.398,0.137,0.025,0.561,0.373,0.112,0.495,0.215,0.05,reno2026
+9ukzMorOT9g_sq_039,Nataly Martinez Rosas,no_lift,RRR,0.903,0.965,0.983,0.909,0.975,0.996,0.929,0.98,0.997,0.93,0.98,0.996,reno2026
+9ukzMorOT9g_sq_040,Yvy Llambes,good,WWW,0.282,0.125,0.027,0.188,0.035,0.004,0.327,0.161,0.031,0.153,0.015,0.001,reno2026
+9ukzMorOT9g_sq_041,Sahyuri Lalime,no_lift,RRW,0.16,0.037,0.004,0.082,0.01,0.001,0.156,0.023,0.002,0.093,0.008,0.0,reno2026
+9ukzMorOT9g_sq_042,Martha Rodriguez,good,WWW,0.34,0.211,0.035,0.394,0.341,0.246,0.381,0.257,0.073,0.391,0.301,0.199,reno2026
+9ukzMorOT9g_sq_043,Gisele Barbosa Lourenço,no_lift,RRR,0.37,0.479,0.767,0.45,0.415,0.327,0.351,0.376,0.622,0.338,0.194,0.074,reno2026
+9ukzMorOT9g_sq_044,Jessica Kallage-Götze,good,WWW,0.117,0.008,0.0,0.023,0.0,0.0,0.215,0.076,0.006,0.053,0.004,0.0,reno2026
+9ukzMorOT9g_sq_045,Meaghan Trovato,good,WWW,0.565,0.326,0.046,0.243,0.031,0.002,0.584,0.362,0.143,0.268,0.055,0.007,reno2026
+9ukzMorOT9g_sq_046,Catherine Woodward,good,WWW,0.732,0.773,0.684,0.803,0.923,0.974,0.766,0.827,0.839,0.701,0.72,0.715,reno2026
+9ukzMorOT9g_sq_047,Morayo Akinsanya,good,WWW,0.502,0.476,0.336,0.508,0.461,0.312,0.584,0.673,0.474,0.56,0.545,0.448,reno2026
+9ukzMorOT9g_sq_048,Nataly Martinez Rosas,no_lift,RRR,0.91,0.894,0.705,0.977,0.998,1.0,0.968,0.99,0.998,0.991,1.0,1.0,reno2026
+9ukzMorOT9g_sq_049,Molly Jones #1,no_lift,RRR,0.444,0.596,0.579,0.434,0.613,0.826,0.321,0.215,0.061,0.239,0.202,0.192,reno2026
+9ukzMorOT9g_sq_050,Hannah Yardy,good,WRW,0.828,0.895,0.953,0.486,0.152,0.022,0.893,0.953,0.98,0.698,0.585,0.48,reno2026
+9ukzMorOT9g_sq_051,Yvy Llambes,good,WWW,0.47,0.279,0.069,0.371,0.19,0.062,0.502,0.293,0.046,0.28,0.051,0.005,reno2026
+9ukzMorOT9g_sq_052,Sahyuri Lalime,no_lift,WRR,0.259,0.197,0.124,0.198,0.084,0.029,0.219,0.095,0.018,0.169,0.034,0.005,reno2026
+9ukzMorOT9g_sq_053,Martha Rodriguez,no_lift,RRR,0.953,0.986,0.999,0.941,0.979,0.996,0.966,0.986,0.997,0.935,0.968,0.988,reno2026
+9ukzMorOT9g_sq_054,Gisele Barbosa Lourenço,good,WRW,0.42,0.481,0.568,0.409,0.423,0.423,0.403,0.442,0.454,0.362,0.265,0.157,reno2026
+9ukzMorOT9g_sq_055,Jessica Kallage-Götze,good,WWW,0.273,0.101,0.008,0.159,0.015,0.001,0.391,0.333,0.185,0.304,0.104,0.024,reno2026
+9ukzMorOT9g_sq_056,Meaghan Trovato,good,WWR,0.895,0.868,0.837,0.866,0.818,0.825,0.913,0.909,0.947,0.883,0.925,0.977,reno2026
+9ukzMorOT9g_sq_057,Catherine Woodward,good,WWW,0.76,0.64,0.217,0.801,0.765,0.666,0.763,0.665,0.232,0.608,0.297,0.07,reno2026
+9ukzMorOT9g_sq_058,Nataly Martinez Rosas,good,WWW,0.701,0.407,0.02,0.473,0.213,0.074,0.753,0.58,0.138,0.496,0.201,0.056,reno2026
+9ukzMorOT9g_sq_059,Morayo Akinsanya,good,WRW,0.394,0.19,0.017,0.404,0.299,0.179,0.505,0.475,0.138,0.513,0.412,0.267,reno2026
+9ukzMorOT9g_sq_060,Molly Jones #1,good,WRW,0.511,0.492,0.59,0.325,0.133,0.034,0.556,0.575,0.804,0.313,0.153,0.07,reno2026
+9ukzMorOT9g_sq_061,Hannah Yardy,no_lift,WRR,0.724,0.813,0.94,0.556,0.223,0.04,0.825,0.887,0.914,0.736,0.713,0.719,reno2026
+9ukzMorOT9g_sq_062,Sahyuri Lalime,good,WRW,0.139,0.029,0.001,0.094,0.01,0.0,0.139,0.022,0.001,0.076,0.006,0.0,reno2026
+9ukzMorOT9g_sq_063,Yvy Llambes,good,WWW,0.499,0.161,0.013,0.591,0.558,0.549,0.574,0.249,0.022,0.611,0.592,0.622,reno2026
+E5yr-3fF8KM_sq_001,Joanne Clarke,good,WWW,0.061,0.004,0.0,0.04,0.014,0.004,0.064,0.005,0.0,0.027,0.005,0.001,chemnitz2025
+E5yr-3fF8KM_sq_002,Theodora Boumpouka,good,WWW,0.034,0.002,0.0,0.03,0.006,0.001,0.024,0.0,0.0,0.022,0.002,0.0,chemnitz2025
+E5yr-3fF8KM_sq_003,Maria Farrugia,good,WWW,0.643,0.599,0.294,0.505,0.341,0.192,0.713,0.745,0.556,0.575,0.547,0.512,chemnitz2025
+E5yr-3fF8KM_sq_004,Suhana Voskuilen,good,WWW,0.158,0.015,0.0,0.036,0.003,0.0,0.213,0.019,0.0,0.031,0.002,0.0,chemnitz2025
+E5yr-3fF8KM_sq_005,Madelein Canto,good,WWW,0.165,0.011,0.0,0.146,0.029,0.003,0.117,0.02,0.0,0.055,0.011,0.001,chemnitz2025
+E5yr-3fF8KM_sq_006,Alhanouf Altamimi,good,WWW,0.125,0.018,0.0,0.033,0.001,0.0,0.15,0.038,0.004,0.026,0.001,0.0,chemnitz2025
+E5yr-3fF8KM_sq_007,Heather Connor,good,WWW,0.18,0.038,0.003,0.099,0.026,0.008,0.127,0.01,0.0,0.06,0.007,0.001,chemnitz2025
+E5yr-3fF8KM_sq_008,Annalisa Motta,good,WWW,0.098,0.008,0.0,0.107,0.029,0.005,0.099,0.009,0.0,0.127,0.06,0.017,chemnitz2025
+E5yr-3fF8KM_sq_009,Vicky Kijumnuayporn,good,WWW,0.315,0.282,0.829,0.281,0.112,0.031,0.089,0.023,0.006,0.048,0.001,0.0,chemnitz2025
+E5yr-3fF8KM_sq_010,Anežka Miková,good,WWW,0.238,0.247,0.142,0.066,0.016,0.003,0.11,0.055,0.008,0.019,0.002,0.0,chemnitz2025
+E5yr-3fF8KM_sq_011,Tiffany Chapon,good,WWW,0.179,0.066,0.017,0.067,0.004,0.0,0.133,0.025,0.002,0.056,0.003,0.0,chemnitz2025
+E5yr-3fF8KM_sq_012,Joanne Clarke,good,WWW,0.043,0.003,0.0,0.016,0.0,0.0,0.035,0.002,0.0,0.016,0.0,0.0,chemnitz2025
+E5yr-3fF8KM_sq_013,Theodora Boumpouka,no_lift,RRR,0.748,0.863,0.926,0.93,0.993,1.0,0.72,0.823,0.925,0.921,0.991,0.999,chemnitz2025
+E5yr-3fF8KM_sq_014,Maria Farrugia,no_lift,RRR,0.949,0.996,1.0,0.979,0.996,1.0,0.966,0.997,1.0,0.989,0.999,1.0,chemnitz2025
+E5yr-3fF8KM_sq_015,Suhana Voskuilen,good,WWW,0.128,0.031,0.002,0.175,0.268,0.381,0.169,0.041,0.004,0.184,0.306,0.491,chemnitz2025
+E5yr-3fF8KM_sq_016,Alhanouf Altamimi,good,WWW,0.326,0.166,0.046,0.251,0.077,0.016,0.111,0.024,0.002,0.098,0.024,0.005,chemnitz2025
+E5yr-3fF8KM_sq_017,Madelein Canto,good,WWR,0.243,0.075,0.007,0.279,0.115,0.035,0.189,0.079,0.019,0.192,0.089,0.041,chemnitz2025
+E5yr-3fF8KM_sq_018,Simone Lai,good,WRW,0.271,0.213,0.262,0.146,0.022,0.002,0.319,0.267,0.224,0.148,0.021,0.002,chemnitz2025
+E5yr-3fF8KM_sq_019,Annalisa Motta,good,WWW,0.076,0.019,0.0,0.138,0.052,0.01,0.033,0.006,0.0,0.05,0.01,0.001,chemnitz2025
+E5yr-3fF8KM_sq_020,Heather Connor,good,WWW,0.435,0.103,0.002,0.17,0.018,0.001,0.377,0.049,0.0,0.125,0.008,0.0,chemnitz2025
+E5yr-3fF8KM_sq_021,Vicky Kijumnuayporn,good,WWW,0.301,0.069,0.004,0.092,0.009,0.001,0.28,0.029,0.0,0.097,0.006,0.0,chemnitz2025
+E5yr-3fF8KM_sq_022,Anežka Miková,good,WWW,0.078,0.013,0.0,0.058,0.006,0.0,0.07,0.008,0.0,0.03,0.002,0.0,chemnitz2025
+E5yr-3fF8KM_sq_024,Theodora Boumpouka,good,WWW,0.454,0.309,0.116,0.607,0.765,0.898,0.242,0.031,0.0,0.298,0.135,0.037,chemnitz2025
+E5yr-3fF8KM_sq_025,Joanne Clarke,good,WWW,0.025,0.001,0.0,0.021,0.001,0.0,0.037,0.002,0.0,0.058,0.008,0.001,chemnitz2025
+E5yr-3fF8KM_sq_026,Maria Farrugia,good,WWW,0.444,0.156,0.007,0.255,0.102,0.038,0.345,0.115,0.006,0.147,0.026,0.003,chemnitz2025
+E5yr-3fF8KM_sq_027,Alhanouf Altamimi,good,WWW,0.494,0.679,0.944,0.41,0.387,0.343,0.669,0.895,0.987,0.603,0.717,0.832,chemnitz2025
+E5yr-3fF8KM_sq_028,Suhana Voskuilen,good,WWW,0.185,0.024,0.001,0.1,0.012,0.001,0.221,0.038,0.002,0.137,0.041,0.01,chemnitz2025
+E5yr-3fF8KM_sq_029,Madelein Canto,no_lift,RRR,0.976,0.999,1.0,0.98,0.997,1.0,0.975,0.999,1.0,0.98,0.996,0.999,chemnitz2025
+E5yr-3fF8KM_sq_030,Annalisa Motta,no_lift,RRR,0.934,0.999,1.0,0.959,0.998,1.0,0.941,0.997,1.0,0.978,0.999,1.0,chemnitz2025
+E5yr-3fF8KM_sq_031,Simone Lai,no_lift,RWR,0.553,0.399,0.435,0.371,0.115,0.017,0.602,0.316,0.07,0.319,0.058,0.006,chemnitz2025
+E5yr-3fF8KM_sq_032,Vicky Kijumnuayporn,good,WWW,0.148,0.024,0.001,0.103,0.01,0.001,0.142,0.017,0.0,0.071,0.005,0.0,chemnitz2025
+E5yr-3fF8KM_sq_033,Heather Connor,good,RWW,0.304,0.128,0.03,0.413,0.329,0.232,0.235,0.045,0.002,0.246,0.072,0.013,chemnitz2025
+E5yr-3fF8KM_sq_034,Anežka Miková,no_lift,RRR,0.9,0.986,1.0,0.959,0.998,1.0,0.899,0.957,0.983,0.919,0.976,0.993,chemnitz2025
+E5yr-3fF8KM_sq_035,Tiffany Chapon,no_lift,RRR,0.971,0.999,1.0,0.991,0.999,1.0,0.968,0.999,1.0,0.99,0.999,1.0,chemnitz2025
+EzhNEFRBOEY_sq_001,Maria Pezkine,good,WWW,0.104,0.018,0.0,0.039,0.002,0.0,0.089,0.008,0.0,0.029,0.001,0.0,chemnitz2025
+EzhNEFRBOEY_sq_002,Laura Rettig,good,WWW,0.166,0.027,0.001,0.018,0.0,0.0,0.162,0.027,0.001,0.027,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_003,Pia Marangoni,good,WWW,0.383,0.385,0.787,0.628,0.766,0.903,0.471,0.529,0.808,0.821,0.962,0.996,chemnitz2025
+EzhNEFRBOEY_sq_004,Krisztina Lilla Dékány,good,WWW,0.29,0.127,0.009,0.127,0.014,0.001,0.248,0.068,0.004,0.09,0.005,0.0,chemnitz2025
+EzhNEFRBOEY_sq_005,Miki Kuniyoshi,good,WWW,0.052,0.001,0.0,0.034,0.001,0.0,0.043,0.001,0.0,0.024,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_006,Barbora Josková,good,WWW,0.25,0.107,0.013,0.061,0.003,0.0,0.282,0.144,0.046,0.108,0.02,0.003,chemnitz2025
+EzhNEFRBOEY_sq_007,Helene Marie Eckardt,good,WWW,0.194,0.046,0.002,0.037,0.002,0.0,0.104,0.008,0.0,0.021,0.001,0.0,chemnitz2025
+EzhNEFRBOEY_sq_008,Valerie Velemanová,good,WWW,0.02,0.0,0.0,0.015,0.0,0.0,0.018,0.0,0.0,0.015,0.001,0.0,chemnitz2025
+EzhNEFRBOEY_sq_009,Mia Kovacs,good,WWW,0.009,0.0,0.0,0.003,0.0,0.0,0.002,0.0,0.0,0.002,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_010,Maiara Suellen Cabral da Silva,good,WWW,0.382,0.291,0.162,0.471,0.432,0.392,0.301,0.248,0.147,0.245,0.081,0.019,chemnitz2025
+EzhNEFRBOEY_sq_011,Hema Govind,good,WWW,0.206,0.031,0.001,0.143,0.036,0.005,0.262,0.055,0.003,0.072,0.005,0.0,chemnitz2025
+EzhNEFRBOEY_sq_012,Dariya Iskiv,good,WWW,0.249,0.064,0.003,0.253,0.066,0.01,0.209,0.035,0.001,0.195,0.053,0.01,chemnitz2025
+EzhNEFRBOEY_sq_013,Maria Pezkine,no_lift,RRR,0.878,0.946,0.911,0.975,0.997,1.0,0.929,0.979,0.986,0.987,0.999,1.0,chemnitz2025
+EzhNEFRBOEY_sq_014,Laura Rettig,good,WWW,0.414,0.18,0.077,0.341,0.045,0.002,0.444,0.171,0.032,0.44,0.173,0.048,chemnitz2025
+EzhNEFRBOEY_sq_015,Pia Marangoni,good,WWW,0.362,0.209,0.071,0.185,0.057,0.013,0.288,0.111,0.034,0.12,0.012,0.001,chemnitz2025
+EzhNEFRBOEY_sq_016,Krisztina Lilla Dékány,no_lift,RRR,0.971,0.996,1.0,0.995,1.0,1.0,0.972,0.994,1.0,0.994,1.0,1.0,chemnitz2025
+EzhNEFRBOEY_sq_017,Miki Kuniyoshi,good,WWW,0.077,0.005,0.0,0.042,0.002,0.0,0.046,0.001,0.0,0.011,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_018,Barbora Josková,good,WWR,0.137,0.013,0.0,0.047,0.003,0.0,0.119,0.006,0.0,0.046,0.003,0.0,chemnitz2025
+EzhNEFRBOEY_sq_019,Helene Marie Eckardt,good,WWW,0.277,0.207,0.105,0.253,0.088,0.031,0.218,0.124,0.053,0.274,0.178,0.144,chemnitz2025
+EzhNEFRBOEY_sq_020,Valerie Velemanová,good,WWW,0.011,0.0,0.0,0.003,0.0,0.0,0.012,0.0,0.0,0.006,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_021,Mia Kovacs,good,WWW,0.201,0.014,0.0,0.231,0.057,0.011,0.101,0.005,0.0,0.088,0.011,0.001,chemnitz2025
+EzhNEFRBOEY_sq_022,Maiara Suellen Cabral da Silva,good,WWR,0.288,0.159,0.194,0.25,0.115,0.051,0.231,0.085,0.038,0.13,0.024,0.003,chemnitz2025
+EzhNEFRBOEY_sq_023,Hema Govind,good,WWW,0.262,0.024,0.001,0.353,0.221,0.133,0.295,0.032,0.001,0.225,0.038,0.005,chemnitz2025
+EzhNEFRBOEY_sq_024,Dariya Iskiv,no_lift,RWW,0.235,0.254,0.582,0.182,0.162,0.213,0.158,0.024,0.002,0.103,0.021,0.004,chemnitz2025
+EzhNEFRBOEY_sq_025,Maria Pezkine,no_lift,RRR,0.94,0.995,1.0,0.975,0.998,1.0,0.946,0.996,1.0,0.952,0.992,0.999,chemnitz2025
+EzhNEFRBOEY_sq_026,Laura Rettig,good,WWW,0.23,0.035,0.003,0.049,0.001,0.0,0.179,0.009,0.0,0.045,0.002,0.0,chemnitz2025
+EzhNEFRBOEY_sq_027,Pia Marangoni,good,WWW,0.547,0.396,0.064,0.258,0.097,0.032,0.311,0.04,0.0,0.167,0.026,0.003,chemnitz2025
+EzhNEFRBOEY_sq_028,Krisztina Lilla Dékány,no_lift,RRR,0.982,0.998,1.0,0.993,1.0,1.0,0.988,0.998,1.0,0.997,1.0,1.0,chemnitz2025
+EzhNEFRBOEY_sq_029,Miki Kuniyoshi,good,WWW,0.201,0.095,0.015,0.051,0.001,0.0,0.096,0.018,0.001,0.032,0.002,0.0,chemnitz2025
+EzhNEFRBOEY_sq_030,Barbora Josková,good,WWR,0.288,0.04,0.001,0.381,0.155,0.035,0.168,0.011,0.0,0.157,0.023,0.002,chemnitz2025
+EzhNEFRBOEY_sq_031,Helene Marie Eckardt,good,WWW,0.13,0.025,0.0,0.033,0.002,0.0,0.048,0.002,0.0,0.007,0.0,0.0,chemnitz2025
+EzhNEFRBOEY_sq_032,Valerie Velemanová,good,WWW,0.163,0.013,0.0,0.08,0.012,0.001,0.07,0.001,0.0,0.026,0.001,0.0,chemnitz2025
+EzhNEFRBOEY_sq_033,Mia Kovacs,good,WWW,0.173,0.151,0.115,0.069,0.008,0.001,0.113,0.048,0.004,0.046,0.004,0.0,chemnitz2025
+EzhNEFRBOEY_sq_034,Maiara Suellen Cabral da Silva,no_lift,RWR,0.165,0.04,0.008,0.209,0.079,0.019,0.025,0.0,0.0,0.029,0.002,0.0,chemnitz2025
+EzhNEFRBOEY_sq_035,Hema Govind,good,WWW,0.104,0.02,0.006,0.023,0.001,0.0,0.156,0.022,0.002,0.036,0.003,0.0,chemnitz2025
+EzhNEFRBOEY_sq_036,Dariya Iskiv,good,WWW,0.208,0.058,0.002,0.035,0.001,0.0,0.291,0.082,0.004,0.088,0.013,0.001,chemnitz2025
+FaOpagHT7-M_sq_001,Manteng Ieong,good,WWW,0.327,0.022,0.0,0.064,0.001,0.0,0.254,0.03,0.001,0.041,0.001,0.0,chemnitz2025
+FaOpagHT7-M_sq_002,Kasemsand Senumong,good,WWW,0.131,0.006,0.0,0.062,0.007,0.001,0.028,0.001,0.0,0.006,0.0,0.0,chemnitz2025
+FaOpagHT7-M_sq_003,Chee Wan Lee,good,WWW,0.44,0.061,0.002,0.284,0.056,0.007,0.487,0.194,0.042,0.47,0.363,0.296,chemnitz2025
+FaOpagHT7-M_sq_006,Giang Dickson,no_lift,RWR,0.413,0.461,0.441,0.23,0.033,0.002,0.371,0.504,0.649,0.249,0.118,0.043,chemnitz2025
+FaOpagHT7-M_sq_007,Wei-Chen Huang,good,WWW,0.743,0.76,0.695,0.384,0.059,0.006,0.804,0.9,0.933,0.605,0.383,0.174,chemnitz2025
+FaOpagHT7-M_sq_008,Kyosuke Yoshioka,good,WWW,0.577,0.803,0.983,0.555,0.681,0.856,0.442,0.378,0.151,0.482,0.563,0.685,chemnitz2025
+FaOpagHT7-M_sq_009,Bryann Siong,good,WRW,0.686,0.688,0.28,0.737,0.813,0.918,0.59,0.621,0.397,0.564,0.434,0.285,chemnitz2025
+FaOpagHT7-M_sq_010,Iván Campano Díaz,good,WWR,0.124,0.006,0.0,0.077,0.013,0.002,0.092,0.007,0.0,0.043,0.003,0.0,chemnitz2025
+FaOpagHT7-M_sq_011,Kwaku Nyarko,good,WWW,0.366,0.083,0.017,0.272,0.085,0.022,0.366,0.107,0.015,0.439,0.526,0.649,chemnitz2025
+FaOpagHT7-M_sq_012,Antoine Garcia,good,WWW,0.443,0.211,0.026,0.211,0.048,0.009,0.516,0.382,0.122,0.322,0.167,0.064,chemnitz2025
+FaOpagHT7-M_sq_013,Manteng Ieong,good,WWW,0.346,0.108,0.006,0.196,0.028,0.002,0.202,0.027,0.001,0.087,0.009,0.001,chemnitz2025
+FaOpagHT7-M_sq_014,Dion Louie,good,WWW,0.24,0.011,0.0,0.202,0.067,0.018,0.231,0.051,0.006,0.111,0.017,0.001,chemnitz2025
+FaOpagHT7-M_sq_015,Giang Dickson,good,WWR,0.483,0.262,0.052,0.497,0.187,0.033,0.424,0.383,0.404,0.447,0.199,0.053,chemnitz2025
+FaOpagHT7-M_sq_016,Chee Wan Lee,good,WWW,0.641,0.525,0.371,0.546,0.389,0.217,0.536,0.389,0.301,0.358,0.18,0.071,chemnitz2025
+FaOpagHT7-M_sq_019,Bryann Siong,no_lift,RRR,0.747,0.883,0.963,0.653,0.837,0.955,0.65,0.806,0.942,0.427,0.372,0.388,chemnitz2025
+FaOpagHT7-M_sq_020,Iván Campano Díaz,good,WWW,0.054,0.001,0.0,0.045,0.002,0.0,0.053,0.002,0.0,0.045,0.003,0.0,chemnitz2025
+FaOpagHT7-M_sq_021,Kyosuke Yoshioka,no_lift,WRW,0.644,0.728,0.75,0.479,0.353,0.257,0.529,0.512,0.196,0.372,0.239,0.126,chemnitz2025
+FaOpagHT7-M_sq_022,Kwaku Nyarko,good,WWW,0.583,0.623,0.532,0.302,0.219,0.175,0.63,0.696,0.799,0.218,0.046,0.006,chemnitz2025
+FaOpagHT7-M_sq_023,Antoine Garcia,good,WWW,0.265,0.092,0.011,0.203,0.144,0.104,0.288,0.092,0.013,0.178,0.096,0.043,chemnitz2025
+FaOpagHT7-M_sq_024,Manteng Ieong,no_lift,WRR,0.626,0.529,0.393,0.716,0.816,0.926,0.386,0.12,0.015,0.473,0.406,0.392,chemnitz2025
+FaOpagHT7-M_sq_025,Giang Dickson,good,WWW,0.192,0.023,0.001,0.153,0.047,0.011,0.106,0.008,0.0,0.105,0.025,0.005,chemnitz2025
+FaOpagHT7-M_sq_026,Chee Wan Lee,good,WWW,0.596,0.298,0.075,0.543,0.266,0.088,0.655,0.336,0.091,0.528,0.284,0.105,chemnitz2025
+FaOpagHT7-M_sq_027,Wei-Chen Huang,no_lift,RRR,0.991,0.999,1.0,0.992,0.999,1.0,0.993,0.999,1.0,0.996,1.0,1.0,chemnitz2025
+FaOpagHT7-M_sq_028,Bryann Siong,no_lift,RRW,0.938,0.991,1.0,0.981,1.0,1.0,0.861,0.891,0.873,0.909,0.967,0.989,chemnitz2025
+FaOpagHT7-M_sq_029,Iván Campano Díaz,good,WWW,0.222,0.011,0.0,0.134,0.027,0.004,0.143,0.009,0.0,0.043,0.004,0.0,chemnitz2025
+FaOpagHT7-M_sq_030,Kyosuke Yoshioka,no_lift,RRR,0.476,0.706,0.781,0.446,0.693,0.916,0.656,0.925,0.982,0.662,0.895,0.981,chemnitz2025
+FaOpagHT7-M_sq_031,Kwaku Nyarko,no_lift,RWR,0.532,0.669,0.919,0.234,0.105,0.045,0.457,0.325,0.196,0.163,0.036,0.008,chemnitz2025
+FaOpagHT7-M_sq_032,Antoine Garcia,good,WWW,0.082,0.001,0.0,0.009,0.0,0.0,0.076,0.002,0.0,0.008,0.0,0.0,chemnitz2025
+JEVTczyf45w_sq_001,Lina Gerutė,good,WWW,0.206,0.017,0.0,0.388,0.321,0.27,0.187,0.016,0.0,0.256,0.184,0.131,druskininkai2026
+JEVTczyf45w_sq_002,Yi Syuen Ong,good,WWW,0.239,0.17,0.082,0.156,0.029,0.003,0.108,0.057,0.012,0.064,0.007,0.0,druskininkai2026
+JEVTczyf45w_sq_004,Mary Dunning,good,WWW,0.249,0.234,0.183,0.176,0.043,0.006,0.124,0.058,0.013,0.036,0.001,0.0,druskininkai2026
+JEVTczyf45w_sq_008,Andria Chatzigianni,good,WWW,0.291,0.261,0.066,0.317,0.353,0.362,0.355,0.368,0.205,0.202,0.086,0.022,druskininkai2026
+JEVTczyf45w_sq_009,Yiqian Zhou,good,WWW,0.415,0.328,0.109,0.382,0.259,0.114,0.282,0.129,0.016,0.309,0.217,0.104,druskininkai2026
+JEVTczyf45w_sq_012,Lina Gerutė,good,WWW,0.394,0.279,0.274,0.364,0.163,0.061,0.231,0.077,0.025,0.212,0.05,0.009,druskininkai2026
+JEVTczyf45w_sq_013,Yi Syuen Ong,good,WWW,0.65,0.562,0.305,0.728,0.896,0.975,0.646,0.665,0.529,0.721,0.895,0.973,druskininkai2026
+JEVTczyf45w_sq_016,Yiqian Zhou,good,WWW,0.445,0.224,0.063,0.508,0.422,0.37,0.365,0.123,0.026,0.371,0.23,0.144,druskininkai2026
+JEVTczyf45w_sq_020,Andria Chatzigianni,good,WWW,0.268,0.186,0.042,0.164,0.056,0.011,0.324,0.43,0.33,0.273,0.314,0.352,druskininkai2026
+JEVTczyf45w_sq_022,Lina Gerutė,no_lift,RRR,0.817,0.805,0.633,0.945,0.981,0.996,0.731,0.69,0.623,0.908,0.938,0.963,druskininkai2026
+JEVTczyf45w_sq_023,Yi Syuen Ong,good,WRW,0.762,0.586,0.232,0.805,0.811,0.844,0.71,0.511,0.208,0.708,0.604,0.49,druskininkai2026
+JEVTczyf45w_sq_025,Mary Dunning,no_lift,RRR,0.797,0.947,0.996,0.883,0.951,0.981,0.726,0.874,0.963,0.775,0.771,0.698,druskininkai2026
+JEVTczyf45w_sq_026,Andria Chatzigianni,good,WWW,0.543,0.333,0.079,0.334,0.09,0.01,0.486,0.341,0.149,0.322,0.127,0.035,druskininkai2026
+JEVTczyf45w_sq_034,Ewelina Kalinowska,good,WWW,0.279,0.035,0.001,0.258,0.078,0.016,0.192,0.024,0.001,0.178,0.047,0.011,druskininkai2026
+JEVTczyf45w_sq_035,Dominika Jansová,good,WWW,0.114,0.051,0.011,0.034,0.003,0.0,0.061,0.007,0.0,0.026,0.002,0.0,druskininkai2026
+JEVTczyf45w_sq_036,Judith Edith Torres,no_lift,RWW,0.275,0.32,0.162,0.151,0.046,0.005,0.225,0.26,0.156,0.086,0.017,0.001,druskininkai2026
+JEVTczyf45w_sq_037,Jody Stevens,good,WWW,0.096,0.015,0.0,0.036,0.003,0.0,0.075,0.01,0.0,0.022,0.001,0.0,druskininkai2026
+JEVTczyf45w_sq_038,Ana-Maria Visan,good,WWW,0.038,0.006,0.0,0.034,0.005,0.001,0.033,0.006,0.0,0.023,0.003,0.0,druskininkai2026
+JEVTczyf45w_sq_039,Deimantė Žurinskaitė,no_lift,RWR,0.169,0.064,0.017,0.101,0.015,0.001,0.146,0.035,0.004,0.098,0.026,0.006,druskininkai2026
+JEVTczyf45w_sq_040,Sahyuri Lalime,good,WWW,0.293,0.071,0.006,0.161,0.027,0.003,0.329,0.118,0.015,0.117,0.014,0.001,druskininkai2026
+JEVTczyf45w_sq_041,Sopiko Kvantchiani,good,WWW,0.141,0.031,0.001,0.148,0.032,0.002,0.089,0.026,0.001,0.084,0.016,0.002,druskininkai2026
+JEVTczyf45w_sq_042,Jana Wolf,good,WWW,0.268,0.141,0.029,0.148,0.021,0.001,0.256,0.203,0.105,0.175,0.072,0.02,druskininkai2026
+JEVTczyf45w_sq_044,Ewelina Kalinowska,good,WWW,0.569,0.652,0.514,0.596,0.707,0.81,0.357,0.246,0.062,0.319,0.22,0.141,druskininkai2026
+JEVTczyf45w_sq_045,Judith Edith Torres,good,WWW,0.316,0.262,0.069,0.133,0.018,0.001,0.358,0.394,0.27,0.136,0.025,0.003,druskininkai2026
+JEVTczyf45w_sq_046,Dominika Jansová,no_lift,RRW,0.041,0.011,0.002,0.048,0.013,0.003,0.022,0.001,0.0,0.012,0.0,0.0,druskininkai2026
+JEVTczyf45w_sq_047,Ana-Maria Visan,good,WWW,0.118,0.039,0.004,0.07,0.01,0.001,0.122,0.029,0.002,0.074,0.018,0.003,druskininkai2026
+JEVTczyf45w_sq_048,Jody Stevens,good,WWW,0.236,0.188,0.054,0.186,0.086,0.022,0.2,0.154,0.049,0.168,0.072,0.022,druskininkai2026
+JEVTczyf45w_sq_049,Deimantė Žurinskaitė,good,WRW,0.31,0.274,0.329,0.314,0.414,0.448,0.429,0.519,0.534,0.408,0.512,0.609,druskininkai2026
+JEVTczyf45w_sq_050,Sahyuri Lalime,no_lift,RRR,0.245,0.074,0.002,0.159,0.036,0.004,0.267,0.192,0.088,0.194,0.073,0.014,druskininkai2026
+JEVTczyf45w_sq_051,Sopiko Kvantchiani,good,WWW,0.206,0.034,0.001,0.141,0.018,0.001,0.135,0.043,0.002,0.075,0.005,0.0,druskininkai2026
+JEVTczyf45w_sq_052,Jana Wolf,no_lift,RRR,0.872,0.988,1.0,0.895,0.975,0.996,0.899,0.989,1.0,0.921,0.984,0.997,druskininkai2026
+JEVTczyf45w_sq_053,Ewelina Kalinowska,good,WWW,0.648,0.737,0.685,0.254,0.034,0.002,0.491,0.399,0.108,0.163,0.013,0.001,druskininkai2026
+JEVTczyf45w_sq_054,Dominika Jansová,good,WWW,0.077,0.007,0.0,0.035,0.001,0.0,0.041,0.002,0.0,0.008,0.0,0.0,druskininkai2026
+JEVTczyf45w_sq_055,Judith Edith Torres,no_lift,RRR,0.274,0.115,0.078,0.093,0.011,0.001,0.295,0.069,0.008,0.064,0.006,0.001,druskininkai2026
+JEVTczyf45w_sq_056,Jody Stevens,good,WWW,0.12,0.036,0.001,0.068,0.005,0.0,0.052,0.006,0.0,0.05,0.006,0.0,druskininkai2026
+JEVTczyf45w_sq_057,Ana-Maria Visan,good,WWR,0.231,0.149,0.045,0.155,0.041,0.005,0.317,0.389,0.319,0.279,0.17,0.055,druskininkai2026
+JEVTczyf45w_sq_058,Sahyuri Lalime,no_lift,WRR,0.186,0.047,0.003,0.09,0.016,0.001,0.189,0.062,0.012,0.193,0.179,0.183,druskininkai2026
+JEVTczyf45w_sq_059,Jana Wolf,no_lift,RRR,0.9,0.98,0.999,0.964,0.996,1.0,0.934,0.991,1.0,0.981,0.998,1.0,druskininkai2026
+JEVTczyf45w_sq_060,Sopiko Kvantchiani,no_lift,RRR,0.692,0.533,0.26,0.902,0.985,0.999,0.734,0.761,0.669,0.894,0.987,0.999,druskininkai2026
+KmJs0mtZOEM_sq_001,Jose Flores #1,good,WWW,0.509,0.57,0.246,0.353,0.163,0.047,0.515,0.599,0.409,0.374,0.177,0.043,druskininkai2026
+KmJs0mtZOEM_sq_002,Ryo Imamura,good,WWW,0.212,0.108,0.019,0.103,0.022,0.005,0.278,0.187,0.041,0.093,0.014,0.002,druskininkai2026
+KmJs0mtZOEM_sq_003,Joenas Madera,good,WWW,0.313,0.285,0.167,0.367,0.269,0.148,0.311,0.203,0.044,0.276,0.089,0.017,druskininkai2026
+KmJs0mtZOEM_sq_004,Kemal Ergin,good,WWW,0.08,0.017,0.001,0.028,0.003,0.0,0.106,0.044,0.006,0.03,0.004,0.0,druskininkai2026
+KmJs0mtZOEM_sq_005,Iván Cancel Castro,good,WRW,0.132,0.104,0.039,0.077,0.038,0.017,0.171,0.181,0.072,0.067,0.022,0.006,druskininkai2026
+KmJs0mtZOEM_sq_006,Giorgi Gelashvili,good,WWW,0.146,0.122,0.047,0.145,0.045,0.006,0.093,0.056,0.012,0.071,0.01,0.001,druskininkai2026
+KmJs0mtZOEM_sq_007,Jacopo Santangelo,good,WWW,0.203,0.024,0.001,0.062,0.003,0.0,0.236,0.099,0.055,0.068,0.003,0.0,druskininkai2026
+KmJs0mtZOEM_sq_008,Ángel Cruz,good,WWW,0.165,0.118,0.07,0.074,0.016,0.003,0.224,0.202,0.136,0.173,0.139,0.13,druskininkai2026
+KmJs0mtZOEM_sq_010,Iván Campano Díaz,good,WWW,0.148,0.011,0.0,0.137,0.028,0.005,0.156,0.015,0.0,0.107,0.032,0.007,druskininkai2026
+KmJs0mtZOEM_sq_013,Michael Slabic,good,WWW,0.212,0.232,0.126,0.165,0.064,0.014,0.221,0.291,0.236,0.173,0.089,0.031,druskininkai2026
+KmJs0mtZOEM_sq_017,Yasutaka Takiyama,no_lift,WRR,0.045,0.004,0.0,0.034,0.003,0.0,0.024,0.001,0.0,0.015,0.0,0.0,druskininkai2026
+KmJs0mtZOEM_sq_021,Ryo Imamura,good,WWR,0.51,0.451,0.429,0.345,0.115,0.051,0.68,0.756,0.829,0.592,0.407,0.274,druskininkai2026
+KmJs0mtZOEM_sq_023,Iván Cancel Castro,good,WRW,0.047,0.009,0.001,0.016,0.001,0.0,0.052,0.023,0.005,0.011,0.0,0.0,druskininkai2026
+KmJs0mtZOEM_sq_024,Joenas Madera,good,WWR,0.365,0.38,0.219,0.308,0.175,0.06,0.31,0.2,0.024,0.219,0.054,0.009,druskininkai2026
+KmJs0mtZOEM_sq_025,Jacopo Santangelo,good,WWW,0.128,0.035,0.005,0.034,0.001,0.0,0.124,0.029,0.003,0.04,0.001,0.0,druskininkai2026
+KmJs0mtZOEM_sq_028,Wei-Chen Huang,good,WWR,0.187,0.064,0.005,0.305,0.24,0.141,0.175,0.073,0.014,0.205,0.099,0.031,druskininkai2026
+KmJs0mtZOEM_sq_029,Yao-Wei You,good,WWW,0.195,0.072,0.014,0.127,0.023,0.003,0.195,0.09,0.023,0.127,0.02,0.002,druskininkai2026
+KmJs0mtZOEM_sq_030,Iván Campano Díaz,good,WWW,0.075,0.009,0.001,0.071,0.009,0.001,0.391,0.404,0.471,0.354,0.313,0.245,druskininkai2026
+KmJs0mtZOEM_sq_031,Michael Slabic,good,WWW,0.053,0.005,0.0,0.024,0.002,0.0,0.026,0.002,0.0,0.008,0.0,0.0,druskininkai2026
+KmJs0mtZOEM_sq_032,Kwaku Nyarko,good,WRW,0.233,0.257,0.403,0.081,0.01,0.001,0.159,0.136,0.081,0.033,0.003,0.0,druskininkai2026
+KmJs0mtZOEM_sq_033,Antoine Garcia,good,WWW,0.237,0.066,0.016,0.224,0.061,0.009,0.177,0.025,0.001,0.104,0.011,0.0,druskininkai2026
+KmJs0mtZOEM_sq_034,Jose Flores #1,no_lift,RWR,0.502,0.466,0.328,0.341,0.071,0.007,0.664,0.818,0.923,0.548,0.335,0.123,druskininkai2026
+KmJs0mtZOEM_sq_036,Kemal Ergin,good,WWW,0.236,0.074,0.007,0.17,0.112,0.074,0.186,0.041,0.002,0.108,0.046,0.02,druskininkai2026
+KmJs0mtZOEM_sq_039,Ryo Imamura,good,WWW,0.148,0.013,0.0,0.049,0.002,0.0,0.128,0.008,0.0,0.033,0.001,0.0,druskininkai2026
+KmJs0mtZOEM_sq_040,Iván Cancel Castro,good,WWW,0.029,0.009,0.0,0.022,0.002,0.0,0.013,0.001,0.0,0.008,0.0,0.0,druskininkai2026
+KmJs0mtZOEM_sq_041,Joenas Madera,good,WWW,0.136,0.027,0.001,0.061,0.004,0.0,0.052,0.005,0.0,0.017,0.001,0.0,druskininkai2026
+KmJs0mtZOEM_sq_042,Giorgi Gelashvili,no_lift,RRW,0.264,0.071,0.001,0.423,0.291,0.113,0.081,0.009,0.0,0.077,0.011,0.001,druskininkai2026
+KmJs0mtZOEM_sq_043,Jacopo Santangelo,good,WWW,0.345,0.041,0.001,0.174,0.01,0.0,0.289,0.023,0.0,0.236,0.038,0.002,druskininkai2026
+KmJs0mtZOEM_sq_044,Wei-Chen Huang,good,WWW,0.872,0.864,0.935,0.641,0.247,0.062,0.669,0.294,0.018,0.183,0.003,0.0,druskininkai2026
+KmJs0mtZOEM_sq_045,Yao-Wei You,good,WWW,0.291,0.093,0.011,0.222,0.063,0.01,0.181,0.032,0.002,0.158,0.035,0.004,druskininkai2026
+KmJs0mtZOEM_sq_046,Iván Campano Díaz,good,WWW,0.276,0.202,0.08,0.401,0.528,0.704,0.294,0.139,0.01,0.302,0.232,0.2,druskininkai2026
+KmJs0mtZOEM_sq_047,Yasutaka Takiyama,no_lift,RRR,0.908,0.935,0.959,0.918,0.956,0.986,0.958,0.987,0.996,0.977,0.997,1.0,druskininkai2026
+KmJs0mtZOEM_sq_048,Michael Slabic,good,WWW,0.231,0.12,0.019,0.054,0.004,0.0,0.161,0.047,0.003,0.05,0.006,0.0,druskininkai2026
+KmJs0mtZOEM_sq_049,Franklin León,good,WWW,0.756,0.881,0.983,0.641,0.809,0.922,0.846,0.965,0.996,0.636,0.725,0.781,druskininkai2026
+KmJs0mtZOEM_sq_050,Kwaku Nyarko,good,WWW,0.3,0.213,0.098,0.317,0.124,0.027,0.156,0.019,0.0,0.167,0.028,0.003,druskininkai2026
+KmJs0mtZOEM_sq_051,Antoine Garcia,no_lift,RRR,0.925,0.969,0.998,0.992,1.0,1.0,0.883,0.86,0.765,0.988,0.999,1.0,druskininkai2026
+NWIq5HReOvQ_sq_001,Chien-Tang Liao,good,RWR,0.275,0.249,0.242,0.185,0.115,0.053,0.172,0.073,0.014,0.064,0.01,0.001,chemnitz2025
+NWIq5HReOvQ_sq_002,Zeyue Wu,good,WWW,0.255,0.16,0.027,0.136,0.037,0.009,0.053,0.009,0.001,0.022,0.001,0.0,chemnitz2025
+NWIq5HReOvQ_sq_003,Sami Siltala,good,WWW,0.211,0.033,0.001,0.192,0.049,0.008,0.188,0.032,0.002,0.13,0.016,0.001,chemnitz2025
+NWIq5HReOvQ_sq_004,Dawid Blacha,good,WWW,0.097,0.021,0.002,0.108,0.027,0.003,0.077,0.031,0.013,0.043,0.006,0.0,chemnitz2025
+NWIq5HReOvQ_sq_005,Ioannis Savva,good,WWW,0.083,0.005,0.0,0.06,0.006,0.0,0.097,0.02,0.001,0.073,0.022,0.004,chemnitz2025
+NWIq5HReOvQ_sq_006,Luka Babić,no_lift,RRR,0.119,0.018,0.001,0.146,0.039,0.008,0.066,0.003,0.0,0.081,0.01,0.001,chemnitz2025
+NWIq5HReOvQ_sq_007,Shawn Farrugia,good,WWW,0.607,0.477,0.12,0.738,0.617,0.334,0.573,0.556,0.388,0.703,0.743,0.698,chemnitz2025
+NWIq5HReOvQ_sq_008,Alain Jost,good,WWW,0.05,0.004,0.0,0.07,0.018,0.003,0.054,0.007,0.0,0.088,0.042,0.017,chemnitz2025
+NWIq5HReOvQ_sq_009,Adel Al Lanqawi,good,WWW,0.212,0.034,0.0,0.231,0.119,0.056,0.284,0.13,0.016,0.354,0.34,0.343,chemnitz2025
+NWIq5HReOvQ_sq_010,Shiva Karout,good,WWW,0.199,0.064,0.004,0.144,0.018,0.001,0.216,0.14,0.034,0.105,0.019,0.002,chemnitz2025
+NWIq5HReOvQ_sq_011,Diego Barquin,good,WWR,0.27,0.107,0.012,0.243,0.096,0.026,0.306,0.237,0.23,0.312,0.174,0.077,chemnitz2025
+NWIq5HReOvQ_sq_012,John Strachan,good,WWW,0.071,0.046,0.011,0.059,0.016,0.003,0.062,0.017,0.002,0.044,0.004,0.0,chemnitz2025
+NWIq5HReOvQ_sq_013,Tatsuya Kawashima,good,WWW,0.15,0.041,0.001,0.05,0.003,0.0,0.15,0.038,0.001,0.059,0.005,0.0,chemnitz2025
+NWIq5HReOvQ_sq_014,Chien-Tang Liao,no_lift,WRW,0.276,0.146,0.021,0.348,0.434,0.542,0.115,0.024,0.001,0.09,0.056,0.043,chemnitz2025
+NWIq5HReOvQ_sq_015,Zeyue Wu,good,WWW,0.05,0.002,0.0,0.013,0.0,0.0,0.015,0.0,0.0,0.003,0.0,0.0,chemnitz2025
+NWIq5HReOvQ_sq_016,Sami Siltala,good,WWW,0.294,0.055,0.003,0.24,0.046,0.005,0.315,0.087,0.009,0.223,0.062,0.015,chemnitz2025
+NWIq5HReOvQ_sq_017,Ioannis Savva,good,WWW,0.348,0.168,0.034,0.181,0.026,0.002,0.336,0.307,0.231,0.175,0.027,0.002,chemnitz2025
+NWIq5HReOvQ_sq_018,Dawid Blacha,good,WWW,0.09,0.013,0.0,0.06,0.008,0.0,0.116,0.033,0.004,0.106,0.025,0.004,chemnitz2025
+NWIq5HReOvQ_sq_019,Luka Babić,good,WWW,0.085,0.012,0.001,0.058,0.005,0.0,0.076,0.01,0.0,0.067,0.008,0.001,chemnitz2025
+NWIq5HReOvQ_sq_020,Shawn Farrugia,good,WWW,0.21,0.079,0.008,0.145,0.024,0.002,0.202,0.078,0.01,0.115,0.009,0.0,chemnitz2025
+NWIq5HReOvQ_sq_021,Adel Al Lanqawi,good,WRW,0.665,0.804,0.942,0.705,0.836,0.939,0.741,0.895,0.965,0.713,0.827,0.909,chemnitz2025
+NWIq5HReOvQ_sq_022,Alain Jost,good,WWW,0.055,0.002,0.0,0.017,0.0,0.0,0.042,0.001,0.0,0.02,0.001,0.0,chemnitz2025
+NWIq5HReOvQ_sq_023,Shiva Karout,good,WRW,0.274,0.161,0.03,0.068,0.003,0.0,0.22,0.115,0.021,0.055,0.004,0.0,chemnitz2025
+NWIq5HReOvQ_sq_024,John Strachan,good,WWW,0.173,0.06,0.009,0.134,0.039,0.007,0.187,0.056,0.009,0.155,0.057,0.016,chemnitz2025
+NWIq5HReOvQ_sq_025,Diego Barquin,good,WWW,0.171,0.008,0.0,0.206,0.118,0.057,0.221,0.036,0.001,0.22,0.116,0.035,chemnitz2025
+NWIq5HReOvQ_sq_027,Chien-Tang Liao,good,RWW,0.273,0.253,0.157,0.22,0.118,0.046,0.231,0.121,0.02,0.216,0.104,0.044,chemnitz2025
+NWIq5HReOvQ_sq_028,Zeyue Wu,no_lift,WRR,0.363,0.071,0.002,0.372,0.207,0.099,0.2,0.015,0.0,0.16,0.036,0.006,chemnitz2025
+NWIq5HReOvQ_sq_029,Ioannis Savva,no_lift,RRR,0.854,0.94,0.99,0.748,0.696,0.651,0.879,0.972,0.998,0.86,0.928,0.972,chemnitz2025
+NWIq5HReOvQ_sq_030,Dawid Blacha,no_lift,RRR,0.874,0.951,0.975,0.92,0.981,0.998,0.891,0.971,0.996,0.927,0.975,0.994,chemnitz2025
+NWIq5HReOvQ_sq_031,Luka Babić,good,WWW,0.199,0.044,0.004,0.195,0.035,0.006,0.154,0.02,0.001,0.094,0.007,0.0,chemnitz2025
+NWIq5HReOvQ_sq_032,Adel Al Lanqawi,no_lift,RRR,0.971,0.994,1.0,0.994,1.0,1.0,0.986,0.999,1.0,0.997,1.0,1.0,chemnitz2025
+NWIq5HReOvQ_sq_033,Shawn Farrugia,good,WWW,0.52,0.254,0.041,0.603,0.553,0.498,0.626,0.477,0.182,0.697,0.71,0.727,chemnitz2025
+NWIq5HReOvQ_sq_034,Alain Jost,good,WWW,0.129,0.013,0.001,0.081,0.005,0.0,0.155,0.024,0.001,0.175,0.046,0.01,chemnitz2025
+NWIq5HReOvQ_sq_035,Shiva Karout,good,WWW,0.799,0.943,0.991,0.6,0.425,0.278,0.774,0.929,0.981,0.532,0.424,0.273,chemnitz2025
+NWIq5HReOvQ_sq_036,John Strachan,good,WWW,0.519,0.642,0.707,0.444,0.321,0.209,0.425,0.424,0.686,0.293,0.164,0.105,chemnitz2025
+NWIq5HReOvQ_sq_037,Tatsuya Kawashima,good,WRW,0.333,0.091,0.007,0.152,0.033,0.004,0.318,0.076,0.006,0.108,0.008,0.0,chemnitz2025
+NWIq5HReOvQ_sq_038,Diego Barquin,good,WWW,0.096,0.006,0.0,0.031,0.002,0.0,0.101,0.009,0.0,0.03,0.002,0.0,chemnitz2025
+QVjeY204Pxc_sq_001,Viktória Flávia Tóth,good,RWW,0.342,0.163,0.019,0.211,0.07,0.018,0.274,0.132,0.021,0.151,0.049,0.013,druskininkai2026
+QVjeY204Pxc_sq_002,Florence Bondy,good,WWR,0.204,0.038,0.001,0.204,0.057,0.008,0.105,0.01,0.0,0.066,0.004,0.0,druskininkai2026
+QVjeY204Pxc_sq_003,Michelle Lee,good,WWW,0.019,0.002,0.0,0.007,0.0,0.0,0.009,0.001,0.0,0.004,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_004,Elise Rummens,good,WWW,0.262,0.203,0.182,0.177,0.061,0.013,0.226,0.215,0.196,0.078,0.006,0.0,druskininkai2026
+QVjeY204Pxc_sq_005,Samantha Kratz,good,WWW,0.23,0.286,0.338,0.154,0.039,0.006,0.13,0.079,0.027,0.089,0.013,0.001,druskininkai2026
+QVjeY204Pxc_sq_006,Anna Boukalová,good,WWW,0.1,0.029,0.002,0.02,0.0,0.0,0.081,0.021,0.001,0.02,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_007,Anouk Wandeler,good,WWW,0.034,0.002,0.0,0.014,0.0,0.0,0.043,0.006,0.0,0.022,0.002,0.0,druskininkai2026
+QVjeY204Pxc_sq_008,Mathilde Østergaard,good,WWW,0.065,0.055,0.021,0.147,0.324,0.605,0.054,0.059,0.054,0.095,0.153,0.258,druskininkai2026
+QVjeY204Pxc_sq_009,Katja Babič,good,WWW,0.119,0.046,0.003,0.03,0.001,0.0,0.14,0.133,0.031,0.044,0.004,0.0,druskininkai2026
+QVjeY204Pxc_sq_010,Mónica Mercedes De La Torre Velasco,good,WWW,0.079,0.003,0.0,0.079,0.005,0.0,0.076,0.002,0.0,0.066,0.004,0.0,druskininkai2026
+QVjeY204Pxc_sq_011,Zhiyin Huang,good,WWW,0.148,0.03,0.002,0.084,0.004,0.0,0.154,0.087,0.032,0.138,0.024,0.002,druskininkai2026
+QVjeY204Pxc_sq_012,Marthe Henry,good,WWW,0.605,0.645,0.447,0.317,0.093,0.019,0.544,0.727,0.692,0.225,0.086,0.026,druskininkai2026
+QVjeY204Pxc_sq_013,Lauren Keenan,good,WWW,0.022,0.002,0.0,0.008,0.0,0.0,0.013,0.002,0.0,0.004,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_014,Viktória Flávia Tóth,good,WWW,0.695,0.533,0.114,0.395,0.092,0.009,0.638,0.347,0.038,0.38,0.113,0.016,druskininkai2026
+QVjeY204Pxc_sq_015,Florence Bondy,no_lift,WRR,0.201,0.133,0.049,0.191,0.067,0.01,0.123,0.073,0.049,0.097,0.012,0.001,druskininkai2026
+QVjeY204Pxc_sq_016,Michelle Lee,good,WWW,0.044,0.011,0.0,0.026,0.001,0.0,0.024,0.004,0.0,0.009,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_017,Elise Rummens,no_lift,WRW,0.168,0.167,0.197,0.05,0.003,0.0,0.173,0.169,0.234,0.032,0.001,0.0,druskininkai2026
+QVjeY204Pxc_sq_018,Anouk Wandeler,good,WWW,0.129,0.093,0.032,0.058,0.01,0.001,0.101,0.036,0.004,0.044,0.005,0.0,druskininkai2026
+QVjeY204Pxc_sq_019,Anna Boukalová,good,WWW,0.079,0.015,0.001,0.034,0.002,0.0,0.084,0.032,0.007,0.046,0.008,0.001,druskininkai2026
+QVjeY204Pxc_sq_020,Samantha Kratz,good,WWW,0.267,0.237,0.143,0.318,0.176,0.065,0.17,0.083,0.021,0.156,0.04,0.006,druskininkai2026
+QVjeY204Pxc_sq_021,Katja Babič,good,WWW,0.527,0.333,0.089,0.119,0.007,0.0,0.637,0.535,0.228,0.283,0.04,0.002,druskininkai2026
+QVjeY204Pxc_sq_022,Mónica Mercedes De La Torre Velasco,good,WWR,0.329,0.316,0.183,0.065,0.004,0.0,0.286,0.266,0.105,0.068,0.003,0.0,druskininkai2026
+QVjeY204Pxc_sq_023,Mathilde Østergaard,good,WWW,0.032,0.013,0.001,0.016,0.002,0.0,0.019,0.008,0.001,0.007,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_024,Zhiyin Huang,good,WWR,0.348,0.373,0.524,0.371,0.313,0.258,0.254,0.216,0.205,0.157,0.035,0.005,druskininkai2026
+QVjeY204Pxc_sq_025,Marthe Henry,good,RWW,0.142,0.015,0.0,0.047,0.003,0.0,0.089,0.013,0.0,0.051,0.011,0.002,druskininkai2026
+QVjeY204Pxc_sq_026,Lauren Keenan,good,WWW,0.103,0.054,0.005,0.16,0.086,0.032,0.072,0.044,0.008,0.146,0.082,0.033,druskininkai2026
+QVjeY204Pxc_sq_027,Florence Bondy,good,WWR,0.208,0.109,0.032,0.165,0.033,0.004,0.174,0.1,0.058,0.163,0.035,0.004,druskininkai2026
+QVjeY204Pxc_sq_028,Viktória Flávia Tóth,no_lift,RRR,0.935,0.975,0.993,0.9,0.878,0.874,0.961,0.996,1.0,0.963,0.991,0.999,druskininkai2026
+QVjeY204Pxc_sq_029,Elise Rummens,good,RWW,0.148,0.069,0.048,0.095,0.017,0.003,0.129,0.069,0.04,0.058,0.006,0.0,druskininkai2026
+QVjeY204Pxc_sq_030,Michelle Lee,good,WWW,0.155,0.04,0.008,0.129,0.012,0.001,0.089,0.012,0.001,0.083,0.014,0.002,druskininkai2026
+QVjeY204Pxc_sq_031,Anna Boukalová,good,WWW,0.022,0.002,0.0,0.011,0.001,0.0,0.016,0.001,0.0,0.005,0.0,0.0,druskininkai2026
+QVjeY204Pxc_sq_032,Anouk Wandeler,good,WWW,0.225,0.046,0.002,0.118,0.011,0.001,0.244,0.092,0.023,0.144,0.018,0.001,druskininkai2026
+QVjeY204Pxc_sq_033,Samantha Kratz,good,WWW,0.187,0.096,0.011,0.172,0.064,0.019,0.115,0.041,0.003,0.089,0.017,0.002,druskininkai2026
+QVjeY204Pxc_sq_034,Mónica Mercedes De La Torre Velasco,good,WWR,0.282,0.378,0.495,0.236,0.18,0.115,0.162,0.165,0.179,0.095,0.039,0.013,druskininkai2026
+QVjeY204Pxc_sq_035,Katja Babič,good,WWW,0.354,0.176,0.011,0.154,0.025,0.001,0.462,0.39,0.048,0.192,0.034,0.002,druskininkai2026
+QVjeY204Pxc_sq_036,Mathilde Østergaard,good,WWW,0.115,0.088,0.061,0.118,0.084,0.059,0.08,0.054,0.034,0.082,0.031,0.009,druskininkai2026
+QVjeY204Pxc_sq_037,Marthe Henry,good,RWW,0.29,0.14,0.02,0.022,0.0,0.0,0.196,0.105,0.02,0.025,0.001,0.0,druskininkai2026
+QVjeY204Pxc_sq_038,Zhiyin Huang,good,WWW,0.757,0.897,0.972,0.906,0.993,1.0,0.687,0.608,0.271,0.83,0.952,0.987,druskininkai2026
+QVjeY204Pxc_sq_039,Lauren Keenan,no_lift,RRR,0.923,0.918,0.875,0.975,0.997,1.0,0.932,0.971,0.987,0.98,0.998,1.0,druskininkai2026
+SaqKhl6U1s4_sq_001,Airidas Klimka,good,WWW,0.354,0.477,0.568,0.144,0.05,0.013,0.484,0.609,0.637,0.191,0.052,0.011,druskininkai2026
+SaqKhl6U1s4_sq_002,Bandile Khuzwayo,good,WWW,0.043,0.007,0.0,0.006,0.0,0.0,0.022,0.001,0.0,0.004,0.0,0.0,druskininkai2026
+SaqKhl6U1s4_sq_003,Duncan Law,no_lift,RWW,0.128,0.055,0.007,0.069,0.01,0.001,0.169,0.095,0.019,0.073,0.015,0.002,druskininkai2026
+SaqKhl6U1s4_sq_004,Ricards Hibsfelds,good,WWW,0.54,0.826,0.951,0.391,0.241,0.073,0.501,0.695,0.841,0.227,0.044,0.003,druskininkai2026
+SaqKhl6U1s4_sq_005,Tom Zabeau,good,WWW,0.17,0.065,0.011,0.158,0.03,0.002,0.203,0.151,0.07,0.201,0.053,0.006,druskininkai2026
+SaqKhl6U1s4_sq_006,Danyil Hapon,good,WWW,0.351,0.341,0.404,0.396,0.334,0.267,0.37,0.375,0.403,0.394,0.315,0.212,druskininkai2026
+SaqKhl6U1s4_sq_007,Daniel Emil Ussing,no_lift,WWR,0.058,0.027,0.011,0.038,0.005,0.0,0.083,0.055,0.022,0.045,0.009,0.001,druskininkai2026
+SaqKhl6U1s4_sq_008,José González Barba,no_lift,WRR,0.212,0.143,0.051,0.055,0.006,0.0,0.105,0.051,0.018,0.026,0.002,0.0,druskininkai2026
+SaqKhl6U1s4_sq_009,Guilherme Gortz,good,WWW,0.301,0.17,0.036,0.243,0.108,0.028,0.274,0.149,0.049,0.124,0.03,0.006,druskininkai2026
+SaqKhl6U1s4_sq_010,Jun Won Choi,good,RRW,0.399,0.223,0.09,0.407,0.244,0.117,0.236,0.053,0.006,0.188,0.033,0.003,druskininkai2026
+SaqKhl6U1s4_sq_011,Duncan Law,good,WWW,0.061,0.011,0.001,0.047,0.006,0.0,0.055,0.01,0.001,0.03,0.003,0.0,druskininkai2026
+SaqKhl6U1s4_sq_012,Airidas Klimka,no_lift,RWR,0.496,0.603,0.657,0.406,0.543,0.69,0.58,0.714,0.818,0.605,0.791,0.904,druskininkai2026
+SaqKhl6U1s4_sq_013,Bandile Khuzwayo,good,WWW,0.121,0.047,0.004,0.098,0.028,0.005,0.108,0.054,0.015,0.085,0.03,0.007,druskininkai2026
+SaqKhl6U1s4_sq_014,Ricards Hibsfelds,good,WWW,0.405,0.335,0.132,0.233,0.065,0.009,0.378,0.285,0.115,0.212,0.061,0.011,druskininkai2026
+SaqKhl6U1s4_sq_015,José González Barba,good,WWW,0.112,0.02,0.001,0.061,0.007,0.0,0.133,0.043,0.008,0.103,0.014,0.001,druskininkai2026
+SaqKhl6U1s4_sq_016,Tom Zabeau,good,WWW,0.038,0.003,0.0,0.012,0.0,0.0,0.032,0.003,0.0,0.014,0.0,0.0,druskininkai2026
+SaqKhl6U1s4_sq_017,Danyil Hapon,good,WWW,0.157,0.034,0.0,0.404,0.352,0.297,0.072,0.006,0.0,0.082,0.007,0.0,druskininkai2026
+SaqKhl6U1s4_sq_018,Daniel Emil Ussing,good,WWW,0.059,0.022,0.005,0.028,0.004,0.0,0.055,0.02,0.004,0.022,0.003,0.0,druskininkai2026
+SaqKhl6U1s4_sq_019,Jun Won Choi,no_lift,RRW,0.559,0.355,0.115,0.729,0.678,0.629,0.548,0.403,0.26,0.718,0.72,0.708,druskininkai2026
+SaqKhl6U1s4_sq_020,Guilherme Gortz,good,WWW,0.301,0.196,0.065,0.369,0.185,0.058,0.258,0.118,0.027,0.382,0.276,0.166,druskininkai2026
+SaqKhl6U1s4_sq_021,Airidas Klimka,good,WWW,0.352,0.172,0.033,0.125,0.016,0.002,0.396,0.215,0.045,0.173,0.047,0.013,druskininkai2026
+SaqKhl6U1s4_sq_022,Bandile Khuzwayo,no_lift,RRR,0.979,0.999,1.0,0.997,1.0,1.0,0.989,1.0,1.0,0.999,1.0,1.0,druskininkai2026
+SaqKhl6U1s4_sq_023,Duncan Law,good,WRW,0.102,0.017,0.001,0.076,0.013,0.001,0.083,0.005,0.0,0.052,0.005,0.0,druskininkai2026
+SaqKhl6U1s4_sq_024,Danyil Hapon,no_lift,RRR,0.965,0.998,1.0,0.995,1.0,1.0,0.974,0.999,1.0,0.997,1.0,1.0,druskininkai2026
+SaqKhl6U1s4_sq_025,Ricards Hibsfelds,no_lift,RRR,0.7,0.892,0.986,0.503,0.302,0.131,0.641,0.805,0.922,0.287,0.067,0.007,druskininkai2026
+SaqKhl6U1s4_sq_026,Tom Zabeau,good,WWW,0.163,0.033,0.001,0.164,0.038,0.004,0.101,0.022,0.001,0.09,0.01,0.0,druskininkai2026
+SaqKhl6U1s4_sq_027,José González Barba,good,WWR,0.121,0.008,0.0,0.077,0.003,0.0,0.172,0.016,0.0,0.111,0.015,0.002,druskininkai2026
+SaqKhl6U1s4_sq_028,Daniel Emil Ussing,good,WWW,0.149,0.067,0.024,0.169,0.078,0.027,0.208,0.087,0.016,0.288,0.299,0.344,druskininkai2026
+SaqKhl6U1s4_sq_029,Jun Won Choi,no_lift,RRW,0.874,0.93,0.961,0.866,0.957,0.992,0.806,0.896,0.948,0.8,0.918,0.979,druskininkai2026
+SaqKhl6U1s4_sq_030,Guilherme Gortz,good,WWW,0.453,0.221,0.059,0.509,0.438,0.399,0.603,0.485,0.294,0.544,0.503,0.506,druskininkai2026
+SaqKhl6U1s4_sq_031,Kwaku Antwi,good,WWW,0.287,0.14,0.031,0.271,0.073,0.013,0.355,0.265,0.094,0.301,0.098,0.018,druskininkai2026
+SaqKhl6U1s4_sq_032,Leonardo Hermisdorf Ferreira,good,WWW,0.155,0.024,0.0,0.108,0.012,0.001,0.137,0.039,0.002,0.144,0.033,0.003,druskininkai2026
+SaqKhl6U1s4_sq_033,Aaron Blackmore,good,WWW,0.275,0.218,0.165,0.357,0.419,0.509,0.194,0.125,0.092,0.276,0.285,0.297,druskininkai2026
+SaqKhl6U1s4_sq_034,Richard van Bezooijen,good,WWW,0.106,0.024,0.001,0.022,0.001,0.0,0.06,0.014,0.0,0.004,0.0,0.0,druskininkai2026
+SaqKhl6U1s4_sq_035,John Wortel,good,WWW,0.433,0.336,0.098,0.343,0.147,0.04,0.269,0.152,0.027,0.198,0.061,0.014,druskininkai2026
+SaqKhl6U1s4_sq_036,Shimon Tsuruya,no_lift,RWW,0.442,0.43,0.391,0.401,0.423,0.417,0.344,0.224,0.063,0.116,0.015,0.001,druskininkai2026
+SaqKhl6U1s4_sq_037,Christian Ayandokun,good,WWW,0.367,0.246,0.092,0.106,0.004,0.0,0.104,0.006,0.0,0.02,0.0,0.0,druskininkai2026
+SaqKhl6U1s4_sq_038,Emil Krastev,good,WWW,0.407,0.283,0.128,0.397,0.334,0.263,0.134,0.018,0.0,0.045,0.003,0.0,druskininkai2026
+SaqKhl6U1s4_sq_039,William Ball #2,good,WWW,0.152,0.032,0.002,0.029,0.001,0.0,0.085,0.008,0.0,0.035,0.006,0.001,druskininkai2026
+SaqKhl6U1s4_sq_040,Aimene Ibrahim El Khalil Nouari,good,WRW,0.589,0.865,0.988,0.605,0.918,0.994,0.437,0.608,0.658,0.281,0.342,0.538,druskininkai2026
+SaqKhl6U1s4_sq_041,Kwaku Antwi,good,WRW,0.495,0.406,0.329,0.466,0.4,0.304,0.356,0.176,0.033,0.307,0.126,0.027,druskininkai2026
+SaqKhl6U1s4_sq_042,Leonardo Hermisdorf Ferreira,good,WWW,0.35,0.102,0.006,0.214,0.065,0.016,0.165,0.02,0.001,0.156,0.069,0.031,druskininkai2026
+SaqKhl6U1s4_sq_043,Shimon Tsuruya,no_lift,RWR,0.795,0.842,0.925,0.858,0.945,0.986,0.825,0.881,0.951,0.85,0.929,0.973,druskininkai2026
+SaqKhl6U1s4_sq_044,John Wortel,no_lift,RWW,0.641,0.736,0.735,0.499,0.357,0.18,0.484,0.455,0.254,0.197,0.049,0.008,druskininkai2026
+SaqKhl6U1s4_sq_045,Richard van Bezooijen,good,RWW,0.285,0.201,0.061,0.302,0.139,0.047,0.28,0.237,0.16,0.207,0.064,0.013,druskininkai2026
+SaqKhl6U1s4_sq_046,Aaron Blackmore,good,WWW,0.158,0.125,0.087,0.162,0.119,0.079,0.097,0.047,0.033,0.094,0.028,0.005,druskininkai2026
+SaqKhl6U1s4_sq_047,Emil Krastev,good,WWW,0.534,0.314,0.033,0.488,0.307,0.15,0.345,0.067,0.001,0.196,0.034,0.003,druskininkai2026
+SaqKhl6U1s4_sq_048,Christian Ayandokun,good,WWW,0.371,0.162,0.075,0.225,0.051,0.008,0.3,0.061,0.004,0.194,0.028,0.002,druskininkai2026
+SaqKhl6U1s4_sq_049,William Ball #2,good,WWW,0.384,0.326,0.053,0.26,0.142,0.049,0.282,0.189,0.033,0.205,0.119,0.041,druskininkai2026
+SaqKhl6U1s4_sq_050,Aimene Ibrahim El Khalil Nouari,good,WWW,0.511,0.105,0.003,0.247,0.024,0.001,0.426,0.048,0.0,0.164,0.007,0.0,druskininkai2026
+SaqKhl6U1s4_sq_051,Kwaku Antwi,good,WWW,0.522,0.346,0.084,0.51,0.25,0.093,0.418,0.188,0.025,0.303,0.056,0.005,druskininkai2026
+SaqKhl6U1s4_sq_052,Leonardo Hermisdorf Ferreira,no_lift,RRR,0.888,0.972,0.998,0.957,0.995,1.0,0.874,0.965,0.998,0.963,0.996,1.0,druskininkai2026
+SaqKhl6U1s4_sq_053,Shimon Tsuruya,good,WWW,0.822,0.908,0.981,0.854,0.956,0.988,0.717,0.664,0.493,0.536,0.342,0.132,druskininkai2026
+SaqKhl6U1s4_sq_054,John Wortel,good,WWW,0.646,0.576,0.31,0.439,0.203,0.081,0.656,0.736,0.73,0.446,0.29,0.188,druskininkai2026
+SaqKhl6U1s4_sq_055,Richard van Bezooijen,good,WWW,0.162,0.019,0.0,0.126,0.02,0.001,0.119,0.011,0.0,0.082,0.016,0.003,druskininkai2026
+SaqKhl6U1s4_sq_056,Aaron Blackmore,good,WWW,0.209,0.048,0.003,0.121,0.026,0.003,0.145,0.025,0.002,0.084,0.015,0.002,druskininkai2026
+SaqKhl6U1s4_sq_057,Emil Krastev,no_lift,RRR,0.776,0.563,0.311,0.662,0.487,0.336,0.743,0.415,0.076,0.384,0.053,0.003,druskininkai2026
+SaqKhl6U1s4_sq_058,Christian Ayandokun,good,WWW,0.131,0.025,0.002,0.081,0.015,0.002,0.068,0.005,0.0,0.027,0.001,0.0,druskininkai2026
+SaqKhl6U1s4_sq_059,William Ball #2,good,WWW,0.642,0.625,0.256,0.48,0.272,0.088,0.466,0.287,0.049,0.278,0.119,0.033,druskininkai2026
+SaqKhl6U1s4_sq_060,Aimene Ibrahim El Khalil Nouari,good,WWW,0.598,0.199,0.008,0.23,0.031,0.003,0.413,0.083,0.003,0.162,0.023,0.003,druskininkai2026
+fXIAIFS6FHE_sq_001,Pia Marangoni,good,WWW,0.458,0.399,0.251,0.34,0.086,0.006,0.479,0.376,0.283,0.286,0.06,0.007,druskininkai2026
+fXIAIFS6FHE_sq_003,Selina Wells,good,WWW,0.336,0.106,0.007,0.454,0.403,0.345,0.267,0.112,0.011,0.318,0.204,0.085,druskininkai2026
+fXIAIFS6FHE_sq_004,Denisa Schvandtnerová,good,WWW,0.226,0.257,0.295,0.176,0.022,0.001,0.151,0.205,0.261,0.187,0.066,0.015,druskininkai2026
+fXIAIFS6FHE_sq_005,Danielle Waldeck,good,WWW,0.355,0.2,0.037,0.182,0.035,0.005,0.309,0.173,0.013,0.134,0.023,0.002,druskininkai2026
+fXIAIFS6FHE_sq_006,Gaby Muller,good,WWW,0.204,0.035,0.001,0.127,0.008,0.0,0.12,0.016,0.0,0.094,0.007,0.0,druskininkai2026
+fXIAIFS6FHE_sq_007,Mariska Martens,good,WWW,0.237,0.076,0.004,0.149,0.021,0.001,0.156,0.023,0.0,0.083,0.009,0.001,druskininkai2026
+fXIAIFS6FHE_sq_008,Khatia Khurtsilava,good,WWW,0.437,0.537,0.181,0.871,0.994,1.0,0.159,0.051,0.001,0.3,0.28,0.245,druskininkai2026
+fXIAIFS6FHE_sq_009,Rafaela Reis,good,WWW,0.159,0.037,0.001,0.222,0.114,0.051,0.125,0.023,0.001,0.095,0.011,0.001,druskininkai2026
+fXIAIFS6FHE_sq_010,Chanel Swart,good,WWW,0.289,0.291,0.373,0.324,0.321,0.267,0.206,0.129,0.033,0.16,0.058,0.014,druskininkai2026
+fXIAIFS6FHE_sq_011,Modesta Varillas Maceda,good,WWW,0.393,0.22,0.026,0.07,0.003,0.0,0.219,0.082,0.004,0.041,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_012,Pia Marangoni,good,WWW,0.099,0.011,0.0,0.034,0.002,0.0,0.101,0.013,0.0,0.056,0.007,0.001,druskininkai2026
+fXIAIFS6FHE_sq_014,Selina Wells,good,WWW,0.244,0.211,0.15,0.147,0.049,0.012,0.18,0.092,0.018,0.079,0.013,0.001,druskininkai2026
+fXIAIFS6FHE_sq_015,Gaby Muller,good,WWW,0.011,0.0,0.0,0.013,0.0,0.0,0.006,0.0,0.0,0.009,0.0,0.0,druskininkai2026
+fXIAIFS6FHE_sq_016,Denisa Schvandtnerová,good,WWW,0.57,0.597,0.679,0.505,0.317,0.157,0.596,0.779,0.937,0.446,0.289,0.149,druskininkai2026
+fXIAIFS6FHE_sq_017,Danielle Waldeck,good,WWW,0.416,0.347,0.324,0.351,0.231,0.179,0.402,0.497,0.658,0.322,0.295,0.338,druskininkai2026
+fXIAIFS6FHE_sq_018,Mariska Martens,good,WWW,0.694,0.819,0.864,0.792,0.814,0.807,0.502,0.349,0.088,0.367,0.079,0.008,druskininkai2026
+fXIAIFS6FHE_sq_019,Khatia Khurtsilava,no_lift,WRW,0.112,0.038,0.002,0.049,0.011,0.001,0.052,0.008,0.0,0.03,0.002,0.0,druskininkai2026
+fXIAIFS6FHE_sq_020,Rafaela Reis,good,WWW,0.246,0.031,0.001,0.183,0.021,0.001,0.352,0.146,0.019,0.327,0.182,0.068,druskininkai2026
+fXIAIFS6FHE_sq_021,Chanel Swart,good,WWW,0.209,0.211,0.257,0.221,0.23,0.25,0.129,0.089,0.041,0.104,0.046,0.016,druskininkai2026
+fXIAIFS6FHE_sq_022,Modesta Varillas Maceda,good,WWW,0.488,0.314,0.093,0.384,0.343,0.31,0.368,0.169,0.014,0.393,0.36,0.304,druskininkai2026
+fXIAIFS6FHE_sq_023,Pia Marangoni,good,WWW,0.247,0.08,0.005,0.152,0.039,0.005,0.212,0.064,0.003,0.108,0.018,0.002,druskininkai2026
+fXIAIFS6FHE_sq_025,Selina Wells,no_lift,RRR,0.883,0.964,0.996,0.954,0.995,1.0,0.841,0.95,0.992,0.959,0.997,1.0,druskininkai2026
+fXIAIFS6FHE_sq_026,Gaby Muller,good,WWW,0.13,0.004,0.0,0.087,0.005,0.0,0.079,0.002,0.0,0.047,0.004,0.0,druskininkai2026
+fXIAIFS6FHE_sq_027,Danielle Waldeck,no_lift,RRR,0.938,0.915,0.939,0.954,0.973,0.992,0.964,0.98,0.995,0.985,0.998,1.0,druskininkai2026
+fXIAIFS6FHE_sq_028,Denisa Schvandtnerová,good,WWW,0.42,0.539,0.692,0.324,0.106,0.018,0.309,0.569,0.934,0.295,0.181,0.086,druskininkai2026
+fXIAIFS6FHE_sq_029,Khatia Khurtsilava,good,WWW,0.185,0.269,0.15,0.055,0.004,0.0,0.095,0.051,0.005,0.016,0.0,0.0,druskininkai2026
+fXIAIFS6FHE_sq_030,Mariska Martens,good,WWW,0.112,0.013,0.001,0.014,0.0,0.0,0.119,0.011,0.0,0.021,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_031,Chanel Swart,good,WWW,0.37,0.411,0.626,0.423,0.383,0.255,0.271,0.271,0.295,0.176,0.045,0.004,druskininkai2026
+fXIAIFS6FHE_sq_032,Rafaela Reis,good,WWW,0.692,0.729,0.621,0.817,0.945,0.991,0.532,0.593,0.622,0.638,0.752,0.849,druskininkai2026
+fXIAIFS6FHE_sq_033,Modesta Varillas Maceda,no_lift,RWR,0.555,0.428,0.155,0.641,0.785,0.873,0.516,0.311,0.076,0.688,0.84,0.932,druskininkai2026
+fXIAIFS6FHE_sq_034,Kezia Hunte,no_lift,RWW,0.046,0.007,0.001,0.02,0.0,0.0,0.073,0.022,0.005,0.032,0.002,0.0,druskininkai2026
+fXIAIFS6FHE_sq_035,Nino Tchrikishvili,good,WWW,0.2,0.103,0.012,0.068,0.004,0.0,0.105,0.019,0.0,0.03,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_036,Clara Peyraud,good,WWW,0.274,0.174,0.071,0.211,0.069,0.013,0.139,0.081,0.037,0.038,0.002,0.0,druskininkai2026
+fXIAIFS6FHE_sq_037,Ellen Grönlund,good,RWW,0.021,0.001,0.0,0.006,0.0,0.0,0.013,0.001,0.0,0.003,0.0,0.0,druskininkai2026
+fXIAIFS6FHE_sq_038,Hema Govind,good,WWW,0.254,0.195,0.257,0.191,0.062,0.011,0.105,0.022,0.003,0.104,0.032,0.008,druskininkai2026
+fXIAIFS6FHE_sq_039,Chisom Ezeh,good,WWW,0.451,0.429,0.358,0.521,0.384,0.144,0.363,0.445,0.405,0.385,0.263,0.113,druskininkai2026
+fXIAIFS6FHE_sq_040,Zuzanna Mazur,good,WWW,0.343,0.186,0.024,0.292,0.274,0.25,0.243,0.172,0.051,0.13,0.066,0.028,druskininkai2026
+fXIAIFS6FHE_sq_041,Bettina Hanlon,good,WWW,0.196,0.08,0.01,0.156,0.058,0.016,0.179,0.063,0.005,0.105,0.017,0.001,druskininkai2026
+fXIAIFS6FHE_sq_042,Tessa Ophoff,good,RWW,0.285,0.193,0.034,0.214,0.183,0.194,0.219,0.276,0.433,0.21,0.208,0.334,druskininkai2026
+fXIAIFS6FHE_sq_043,Justyna Szarek,good,WWW,0.359,0.614,0.983,0.292,0.29,0.3,0.431,0.598,0.922,0.371,0.573,0.82,druskininkai2026
+fXIAIFS6FHE_sq_044,Mara Hames,good,WWW,0.235,0.05,0.002,0.214,0.03,0.002,0.202,0.035,0.001,0.152,0.018,0.001,druskininkai2026
+fXIAIFS6FHE_sq_045,Cranon Worford,good,WWW,0.482,0.439,0.37,0.33,0.124,0.025,0.383,0.261,0.145,0.127,0.017,0.001,druskininkai2026
+fXIAIFS6FHE_sq_046,Nino Tchrikishvili,good,WWW,0.273,0.193,0.1,0.143,0.018,0.001,0.254,0.14,0.018,0.091,0.006,0.0,druskininkai2026
+fXIAIFS6FHE_sq_047,Kezia Hunte,no_lift,WWR,0.229,0.155,0.1,0.16,0.056,0.017,0.16,0.109,0.099,0.093,0.018,0.002,druskininkai2026
+fXIAIFS6FHE_sq_048,Clara Peyraud,good,WWW,0.263,0.12,0.025,0.106,0.008,0.0,0.135,0.056,0.011,0.026,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_049,Hema Govind,no_lift,RRR,0.99,1.0,1.0,0.996,1.0,1.0,0.987,1.0,1.0,0.994,1.0,1.0,druskininkai2026
+fXIAIFS6FHE_sq_050,Ellen Grönlund,good,WWW,0.204,0.049,0.002,0.1,0.012,0.001,0.193,0.05,0.002,0.074,0.006,0.0,druskininkai2026
+fXIAIFS6FHE_sq_051,Chisom Ezeh,good,WWW,0.095,0.005,0.0,0.063,0.003,0.0,0.086,0.007,0.0,0.051,0.005,0.0,druskininkai2026
+fXIAIFS6FHE_sq_052,Tessa Ophoff,good,WWW,0.204,0.18,0.124,0.09,0.016,0.002,0.189,0.186,0.116,0.05,0.006,0.0,druskininkai2026
+fXIAIFS6FHE_sq_053,Justyna Szarek,no_lift,WRW,0.478,0.52,0.417,0.634,0.781,0.883,0.411,0.6,0.837,0.621,0.874,0.971,druskininkai2026
+fXIAIFS6FHE_sq_054,Bettina Hanlon,good,WWW,0.058,0.006,0.0,0.029,0.003,0.0,0.036,0.003,0.0,0.017,0.002,0.0,druskininkai2026
+fXIAIFS6FHE_sq_055,Zuzanna Mazur,good,WWW,0.334,0.216,0.086,0.241,0.071,0.011,0.3,0.286,0.261,0.168,0.056,0.01,druskininkai2026
+fXIAIFS6FHE_sq_056,Mara Hames,good,WWW,0.362,0.45,0.536,0.437,0.419,0.319,0.255,0.225,0.158,0.335,0.253,0.121,druskininkai2026
+fXIAIFS6FHE_sq_057,Cranon Worford,good,WWW,0.355,0.216,0.032,0.328,0.201,0.092,0.272,0.072,0.003,0.175,0.033,0.003,druskininkai2026
+fXIAIFS6FHE_sq_058,Kezia Hunte,good,WWW,0.464,0.625,0.767,0.413,0.304,0.184,0.38,0.467,0.593,0.346,0.231,0.124,druskininkai2026
+fXIAIFS6FHE_sq_059,Nino Tchrikishvili,no_lift,RRR,0.905,0.988,1.0,0.965,0.995,1.0,0.927,0.996,1.0,0.96,0.995,1.0,druskininkai2026
+fXIAIFS6FHE_sq_060,Clara Peyraud,good,WWW,0.219,0.128,0.039,0.189,0.137,0.099,0.085,0.022,0.002,0.081,0.03,0.012,druskininkai2026
+fXIAIFS6FHE_sq_061,Hema Govind,good,WWW,0.411,0.35,0.154,0.353,0.098,0.014,0.44,0.416,0.301,0.39,0.114,0.02,druskininkai2026
+fXIAIFS6FHE_sq_062,Justyna Szarek,no_lift,RRW,0.404,0.223,0.095,0.332,0.246,0.155,0.217,0.029,0.001,0.328,0.367,0.451,druskininkai2026
+fXIAIFS6FHE_sq_063,Ellen Grönlund,good,WWW,0.252,0.033,0.001,0.097,0.01,0.001,0.19,0.023,0.0,0.036,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_064,Chisom Ezeh,good,WRW,0.173,0.055,0.008,0.111,0.021,0.003,0.084,0.007,0.0,0.068,0.009,0.001,druskininkai2026
+fXIAIFS6FHE_sq_065,Tessa Ophoff,good,WWW,0.209,0.029,0.0,0.042,0.001,0.0,0.152,0.016,0.0,0.025,0.001,0.0,druskininkai2026
+fXIAIFS6FHE_sq_066,Bettina Hanlon,good,WWW,0.145,0.042,0.002,0.044,0.001,0.0,0.104,0.049,0.013,0.024,0.0,0.0,druskininkai2026
+fXIAIFS6FHE_sq_067,Zuzanna Mazur,good,WWW,0.207,0.055,0.003,0.206,0.046,0.006,0.246,0.152,0.031,0.274,0.128,0.037,druskininkai2026
+fXIAIFS6FHE_sq_068,Mara Hames,good,WWW,0.324,0.026,0.0,0.174,0.037,0.006,0.293,0.054,0.001,0.213,0.059,0.011,druskininkai2026
+fXIAIFS6FHE_sq_069,Cranon Worford,good,WWW,0.18,0.004,0.0,0.113,0.006,0.0,0.163,0.004,0.0,0.154,0.024,0.002,druskininkai2026
+kq6KUshvl1A_sq_001,Alex Dennis,good,WWW,0.482,0.555,0.669,0.348,0.104,0.015,0.349,0.286,0.177,0.172,0.021,0.002,chemnitz2025
+kq6KUshvl1A_sq_002,Wei-Te Lee,good,WWW,0.098,0.016,0.0,0.18,0.108,0.046,0.093,0.02,0.0,0.158,0.074,0.023,chemnitz2025
+kq6KUshvl1A_sq_003,Giorgos Stylianoudis,good,WWW,0.275,0.115,0.005,0.214,0.14,0.088,0.209,0.058,0.002,0.111,0.014,0.001,chemnitz2025
+kq6KUshvl1A_sq_004,Tak Kan Law,good,WWW,0.176,0.099,0.04,0.097,0.048,0.016,0.135,0.058,0.023,0.043,0.009,0.001,chemnitz2025
+kq6KUshvl1A_sq_005,Juan Pereyra #2,no_lift,RRR,0.138,0.016,0.0,0.123,0.021,0.002,0.297,0.094,0.029,0.31,0.343,0.367,chemnitz2025
+kq6KUshvl1A_sq_006,Jethro Shaw,good,WWW,0.27,0.076,0.002,0.214,0.067,0.012,0.241,0.07,0.004,0.248,0.105,0.031,chemnitz2025
+kq6KUshvl1A_sq_007,Youngmin Seo,good,WRW,0.754,0.891,0.978,0.683,0.621,0.483,0.552,0.496,0.413,0.402,0.162,0.034,chemnitz2025
+kq6KUshvl1A_sq_008,Ian Pace,no_lift,RRR,0.182,0.017,0.001,0.043,0.001,0.0,0.144,0.004,0.0,0.022,0.001,0.0,chemnitz2025
+kq6KUshvl1A_sq_009,Leon Piskač,good,WWW,0.352,0.177,0.054,0.285,0.052,0.004,0.359,0.193,0.058,0.225,0.076,0.023,chemnitz2025
+kq6KUshvl1A_sq_010,Nkosinathi Ntuli,good,WWW,0.352,0.159,0.026,0.135,0.01,0.001,0.368,0.277,0.215,0.136,0.011,0.0,chemnitz2025
+kq6KUshvl1A_sq_011,Aimene Ibrahim El Khalil Nouari,good,WWW,0.65,0.839,0.839,0.196,0.025,0.002,0.587,0.569,0.151,0.225,0.027,0.001,chemnitz2025
+kq6KUshvl1A_sq_012,Alex Dennis,good,WWW,0.361,0.26,0.203,0.163,0.042,0.006,0.232,0.068,0.007,0.066,0.008,0.001,chemnitz2025
+kq6KUshvl1A_sq_013,Wei-Te Lee,good,WWW,0.315,0.265,0.195,0.611,0.782,0.892,0.281,0.183,0.039,0.613,0.755,0.866,chemnitz2025
+kq6KUshvl1A_sq_014,Giorgos Stylianoudis,good,WWW,0.068,0.004,0.0,0.085,0.006,0.0,0.044,0.004,0.0,0.034,0.001,0.0,chemnitz2025
+kq6KUshvl1A_sq_015,Juan Pereyra #2,good,WWR,0.349,0.273,0.106,0.29,0.245,0.167,0.289,0.177,0.053,0.204,0.148,0.078,chemnitz2025
+kq6KUshvl1A_sq_016,Tak Kan Law,good,RWW,0.118,0.052,0.018,0.126,0.108,0.12,0.058,0.006,0.0,0.039,0.011,0.003,chemnitz2025
+kq6KUshvl1A_sq_017,Youngmin Seo,no_lift,WRR,0.528,0.447,0.244,0.508,0.432,0.282,0.473,0.428,0.316,0.534,0.508,0.388,chemnitz2025
+kq6KUshvl1A_sq_018,Jethro Shaw,good,WWW,0.682,0.616,0.389,0.734,0.775,0.844,0.619,0.4,0.076,0.704,0.659,0.612,chemnitz2025
+kq6KUshvl1A_sq_019,Ian Pace,good,RWW,0.117,0.016,0.0,0.118,0.031,0.004,0.116,0.011,0.0,0.094,0.028,0.007,chemnitz2025
+kq6KUshvl1A_sq_020,Nkosinathi Ntuli,no_lift,RRR,0.547,0.416,0.267,0.663,0.639,0.604,0.731,0.628,0.389,0.845,0.918,0.966,chemnitz2025
+kq6KUshvl1A_sq_021,Leon Piskač,good,WWW,0.358,0.085,0.004,0.122,0.019,0.002,0.232,0.023,0.0,0.058,0.003,0.0,chemnitz2025
+kq6KUshvl1A_sq_022,Aimene Ibrahim El Khalil Nouari,good,RWW,0.527,0.38,0.081,0.326,0.113,0.028,0.624,0.637,0.503,0.259,0.041,0.005,chemnitz2025
+kq6KUshvl1A_sq_023,Alex Dennis,no_lift,RRR,0.929,0.962,0.991,0.97,0.999,1.0,0.924,0.961,0.987,0.971,0.998,1.0,chemnitz2025
+kq6KUshvl1A_sq_024,Wei-Te Lee,no_lift,RRR,0.918,0.976,0.998,0.98,0.999,1.0,0.899,0.931,0.962,0.945,0.974,0.994,chemnitz2025
+kq6KUshvl1A_sq_026,Juan Pereyra #2,no_lift,WWR,0.39,0.141,0.011,0.334,0.122,0.025,0.419,0.226,0.053,0.395,0.222,0.086,chemnitz2025
+kq6KUshvl1A_sq_027,Youngmin Seo,no_lift,RRR,0.98,0.998,1.0,0.996,1.0,1.0,0.981,0.999,1.0,0.997,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_028,Jethro Shaw,good,RWW,0.906,0.944,0.951,0.908,0.959,0.989,0.916,0.966,0.987,0.91,0.948,0.975,chemnitz2025
+kq6KUshvl1A_sq_029,Tak Kan Law,good,WWW,0.331,0.262,0.149,0.092,0.006,0.0,0.128,0.024,0.002,0.017,0.0,0.0,chemnitz2025
+kq6KUshvl1A_sq_030,Nkosinathi Ntuli,no_lift,RRR,0.937,0.982,0.995,0.957,0.99,0.999,0.97,0.995,1.0,0.993,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_031,Ian Pace,good,WWW,0.161,0.03,0.001,0.266,0.165,0.086,0.157,0.026,0.001,0.161,0.054,0.012,chemnitz2025
+kq6KUshvl1A_sq_032,Leon Piskač,good,WWW,0.157,0.005,0.0,0.047,0.001,0.0,0.2,0.008,0.0,0.082,0.003,0.0,chemnitz2025
+kq6KUshvl1A_sq_033,Aimene Ibrahim El Khalil Nouari,no_lift,RRR,0.923,0.958,0.978,0.925,0.924,0.934,0.967,0.995,1.0,0.977,0.995,1.0,chemnitz2025
+kq6KUshvl1A_sq_034,Mohammed Alrefadi,good,WWW,0.579,0.47,0.324,0.715,0.871,0.962,0.445,0.311,0.136,0.459,0.452,0.524,chemnitz2025
+kq6KUshvl1A_sq_035,Andrew Rubinstein,good,WWW,0.287,0.124,0.042,0.205,0.052,0.008,0.249,0.072,0.01,0.172,0.034,0.004,chemnitz2025
+kq6KUshvl1A_sq_036,Jurgen Dalli,good,WWW,0.466,0.234,0.046,0.347,0.207,0.106,0.545,0.235,0.025,0.357,0.182,0.088,chemnitz2025
+kq6KUshvl1A_sq_037,Harrison Asena Kidaha,good,WWW,0.254,0.089,0.016,0.186,0.045,0.007,0.123,0.026,0.004,0.047,0.002,0.0,chemnitz2025
+kq6KUshvl1A_sq_038,Rafael Dio,good,WWW,0.568,0.291,0.032,0.401,0.078,0.012,0.594,0.422,0.151,0.484,0.154,0.029,chemnitz2025
+kq6KUshvl1A_sq_039,Leonardo Hermisdorf Ferreira,good,WWW,0.286,0.082,0.003,0.189,0.041,0.005,0.374,0.231,0.021,0.229,0.085,0.019,chemnitz2025
+kq6KUshvl1A_sq_040,Mikaele Kise,good,WWW,0.202,0.092,0.014,0.205,0.224,0.261,0.163,0.071,0.013,0.124,0.065,0.038,chemnitz2025
+kq6KUshvl1A_sq_041,Karlo Međugorac,good,WWR,0.096,0.004,0.0,0.064,0.005,0.0,0.027,0.0,0.0,0.025,0.001,0.0,chemnitz2025
+kq6KUshvl1A_sq_042,Kyriakos Michail,good,WWW,0.479,0.214,0.009,0.158,0.021,0.002,0.369,0.15,0.014,0.092,0.006,0.0,chemnitz2025
+kq6KUshvl1A_sq_043,Miroslav Nečas,good,WWW,0.129,0.032,0.001,0.061,0.011,0.001,0.076,0.011,0.0,0.035,0.004,0.0,chemnitz2025
+kq6KUshvl1A_sq_044,Shimon Tsuruya,good,WWW,0.482,0.136,0.008,0.463,0.293,0.172,0.491,0.168,0.01,0.518,0.471,0.496,chemnitz2025
+kq6KUshvl1A_sq_045,Mohammed Alrefadi,good,RWW,0.414,0.159,0.01,0.436,0.394,0.324,0.291,0.048,0.0,0.258,0.133,0.057,chemnitz2025
+kq6KUshvl1A_sq_046,Andrew Rubinstein,good,WWW,0.216,0.06,0.003,0.325,0.2,0.086,0.214,0.083,0.011,0.162,0.05,0.011,chemnitz2025
+kq6KUshvl1A_sq_047,Harrison Asena Kidaha,good,WWW,0.656,0.773,0.968,0.696,0.823,0.922,0.499,0.375,0.206,0.601,0.727,0.819,chemnitz2025
+kq6KUshvl1A_sq_048,Jurgen Dalli,no_lift,RRR,0.96,0.976,0.995,0.995,1.0,1.0,0.966,0.988,0.998,0.995,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_049,Leonardo Hermisdorf Ferreira,no_lift,RRW,0.276,0.087,0.009,0.321,0.205,0.105,0.175,0.025,0.001,0.209,0.09,0.027,chemnitz2025
+kq6KUshvl1A_sq_050,Rafael Dio,good,WWW,0.467,0.334,0.14,0.417,0.3,0.2,0.482,0.353,0.191,0.434,0.28,0.142,chemnitz2025
+kq6KUshvl1A_sq_051,Mikaele Kise,good,WWW,0.328,0.161,0.023,0.242,0.11,0.041,0.21,0.045,0.002,0.093,0.012,0.001,chemnitz2025
+kq6KUshvl1A_sq_052,Miroslav Nečas,good,WWW,0.118,0.003,0.0,0.131,0.026,0.002,0.145,0.009,0.0,0.147,0.055,0.017,chemnitz2025
+kq6KUshvl1A_sq_053,Kyriakos Michail,no_lift,RRR,0.435,0.634,0.718,0.575,0.832,0.98,0.294,0.259,0.438,0.376,0.385,0.553,chemnitz2025
+kq6KUshvl1A_sq_054,Shimon Tsuruya,good,WWW,0.285,0.213,0.149,0.263,0.117,0.029,0.18,0.076,0.026,0.138,0.049,0.013,chemnitz2025
+kq6KUshvl1A_sq_055,Jurgen Dalli,good,WWW,0.912,0.959,0.989,0.978,0.999,1.0,0.902,0.962,0.994,0.975,0.999,1.0,chemnitz2025
+kq6KUshvl1A_sq_056,Andrew Rubinstein,good,WWW,0.24,0.013,0.0,0.118,0.01,0.0,0.228,0.015,0.0,0.105,0.009,0.0,chemnitz2025
+kq6KUshvl1A_sq_057,Mohammed Alrefadi,no_lift,RRR,0.882,0.968,0.999,0.758,0.813,0.911,0.877,0.973,0.999,0.865,0.963,0.994,chemnitz2025
+kq6KUshvl1A_sq_058,Leonardo Hermisdorf Ferreira,good,RWW,0.533,0.284,0.035,0.468,0.269,0.125,0.424,0.141,0.006,0.328,0.114,0.028,chemnitz2025
+kq6KUshvl1A_sq_059,Rafael Dio,no_lift,RWW,0.911,0.976,0.996,0.78,0.77,0.842,0.931,0.991,0.999,0.825,0.805,0.848,chemnitz2025
+kq6KUshvl1A_sq_060,Harrison Asena Kidaha,good,WWW,0.8,0.914,0.997,0.659,0.623,0.653,0.74,0.858,0.988,0.791,0.883,0.953,chemnitz2025
+kq6KUshvl1A_sq_061,Karlo Međugorac,no_lift,RRR,0.984,1.0,1.0,0.985,0.999,1.0,0.976,0.998,1.0,0.976,0.997,1.0,chemnitz2025
+kq6KUshvl1A_sq_062,Mikaele Kise,no_lift,RRR,0.834,0.964,0.999,0.79,0.941,0.992,0.919,0.995,1.0,0.922,0.992,1.0,chemnitz2025
+kq6KUshvl1A_sq_063,Miroslav Nečas,good,WWW,0.222,0.127,0.018,0.233,0.136,0.076,0.206,0.072,0.004,0.134,0.026,0.003,chemnitz2025
+kq6KUshvl1A_sq_064,Kyriakos Michail,no_lift,RRR,0.946,0.99,1.0,0.975,1.0,1.0,0.922,0.947,0.978,0.946,0.989,0.999,chemnitz2025
+kq6KUshvl1A_sq_065,Shimon Tsuruya,good,WWW,0.621,0.562,0.354,0.478,0.221,0.058,0.619,0.546,0.341,0.32,0.058,0.005,chemnitz2025
+kq6KUshvl1A_sq_066,Daniel Emil Ussing,good,WWW,0.084,0.009,0.0,0.067,0.019,0.003,0.12,0.028,0.004,0.12,0.062,0.021,chemnitz2025
+kq6KUshvl1A_sq_068,Alexander Örn Kárason,no_lift,WRW,0.493,0.586,0.707,0.394,0.177,0.042,0.471,0.443,0.318,0.368,0.131,0.022,chemnitz2025
+kq6KUshvl1A_sq_069,Thomas Jost #1,no_lift,RWR,0.59,0.798,0.949,0.341,0.172,0.063,0.433,0.574,0.66,0.172,0.055,0.015,chemnitz2025
+kq6KUshvl1A_sq_070,Mohamad Tarek El Assi,good,WWW,0.43,0.288,0.095,0.238,0.041,0.003,0.469,0.308,0.134,0.412,0.213,0.062,chemnitz2025
+kq6KUshvl1A_sq_071,Alexander Wei Rui Ang,good,WWR,0.564,0.165,0.004,0.685,0.861,0.972,0.412,0.109,0.009,0.41,0.243,0.156,chemnitz2025
+kq6KUshvl1A_sq_072,Jakub Bellak,no_lift,WWR,0.115,0.082,0.036,0.036,0.001,0.0,0.075,0.028,0.022,0.021,0.0,0.0,chemnitz2025
+kq6KUshvl1A_sq_073,Aaron Blackmore,good,WWW,0.178,0.029,0.001,0.178,0.094,0.044,0.142,0.013,0.0,0.097,0.015,0.002,chemnitz2025
+kq6KUshvl1A_sq_074,Cian Madden,good,WWW,0.258,0.101,0.009,0.248,0.162,0.077,0.201,0.068,0.007,0.131,0.032,0.005,chemnitz2025
+kq6KUshvl1A_sq_075,Adam Jones #1,no_lift,RWW,0.569,0.856,0.989,0.559,0.686,0.774,0.496,0.758,0.981,0.37,0.305,0.231,chemnitz2025
+kq6KUshvl1A_sq_076,Edoardo Mazzucchielli,no_lift,RRR,0.291,0.383,0.618,0.249,0.208,0.143,0.22,0.285,0.593,0.238,0.282,0.312,chemnitz2025
+kq6KUshvl1A_sq_077,Ilyes Bentalha,good,WWW,0.34,0.161,0.028,0.33,0.304,0.435,0.478,0.458,0.19,0.439,0.341,0.287,chemnitz2025
+kq6KUshvl1A_sq_078,Daniel Emil Ussing,good,WWW,0.074,0.004,0.0,0.05,0.003,0.0,0.105,0.012,0.0,0.087,0.009,0.0,chemnitz2025
+kq6KUshvl1A_sq_079,Thomas Jost #1,no_lift,RWR,0.594,0.811,0.965,0.524,0.464,0.36,0.486,0.669,0.83,0.436,0.448,0.487,chemnitz2025
+kq6KUshvl1A_sq_080,Jakub Bellak,good,WRW,0.358,0.45,0.65,0.238,0.133,0.047,0.249,0.103,0.013,0.061,0.004,0.0,chemnitz2025
+kq6KUshvl1A_sq_082,Alexander Örn Kárason,good,WWW,0.75,0.868,0.947,0.72,0.721,0.645,0.722,0.787,0.811,0.65,0.648,0.66,chemnitz2025
+kq6KUshvl1A_sq_083,Mohamad Tarek El Assi,good,WWW,0.676,0.857,0.956,0.507,0.315,0.127,0.673,0.822,0.915,0.449,0.285,0.166,chemnitz2025
+kq6KUshvl1A_sq_084,Alexander Wei Rui Ang,good,RWR,0.813,0.883,0.851,0.938,0.986,0.997,0.764,0.868,0.835,0.786,0.782,0.745,chemnitz2025
+kq6KUshvl1A_sq_085,Aaron Blackmore,good,RWW,0.164,0.049,0.002,0.066,0.006,0.0,0.082,0.007,0.0,0.025,0.001,0.0,chemnitz2025
+kq6KUshvl1A_sq_086,Edoardo Mazzucchielli,no_lift,WRR,0.419,0.591,0.775,0.384,0.485,0.566,0.183,0.101,0.038,0.128,0.05,0.017,chemnitz2025
+kq6KUshvl1A_sq_087,Adam Jones #1,no_lift,WRW,0.308,0.065,0.002,0.154,0.029,0.003,0.32,0.069,0.003,0.093,0.004,0.0,chemnitz2025
+kq6KUshvl1A_sq_088,Cian Madden,good,WWW,0.156,0.019,0.0,0.087,0.014,0.001,0.135,0.012,0.0,0.037,0.001,0.0,chemnitz2025
+kq6KUshvl1A_sq_089,Ilyes Bentalha,no_lift,RRR,0.995,1.0,1.0,0.999,1.0,1.0,0.995,1.0,1.0,0.999,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_090,Daniel Emil Ussing,good,WWW,0.065,0.002,0.0,0.113,0.028,0.004,0.074,0.006,0.0,0.163,0.114,0.067,chemnitz2025
+kq6KUshvl1A_sq_091,Thomas Jost #1,no_lift,RRR,0.441,0.37,0.195,0.201,0.029,0.002,0.274,0.1,0.008,0.183,0.043,0.007,chemnitz2025
+kq6KUshvl1A_sq_092,Mohamad Tarek El Assi,no_lift,WWR,0.565,0.672,0.782,0.416,0.202,0.061,0.535,0.6,0.583,0.369,0.153,0.034,chemnitz2025
+kq6KUshvl1A_sq_094,Alexander Örn Kárason,no_lift,RRR,0.992,1.0,1.0,0.999,1.0,1.0,0.99,1.0,1.0,0.998,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_095,Jakub Bellak,no_lift,WRR,0.244,0.421,0.791,0.163,0.064,0.017,0.134,0.054,0.006,0.058,0.003,0.0,chemnitz2025
+kq6KUshvl1A_sq_096,Edoardo Mazzucchielli,good,WWW,0.402,0.491,0.532,0.345,0.15,0.05,0.273,0.148,0.042,0.192,0.062,0.017,chemnitz2025
+kq6KUshvl1A_sq_097,Adam Jones #1,good,RWW,0.244,0.025,0.0,0.173,0.061,0.016,0.294,0.037,0.001,0.131,0.017,0.001,chemnitz2025
+kq6KUshvl1A_sq_098,Alexander Wei Rui Ang,good,WWR,0.497,0.215,0.009,0.531,0.315,0.141,0.438,0.17,0.007,0.494,0.267,0.099,chemnitz2025
+kq6KUshvl1A_sq_099,Aaron Blackmore,no_lift,RRR,0.978,0.997,1.0,0.997,1.0,1.0,0.978,0.993,1.0,0.996,1.0,1.0,chemnitz2025
+kq6KUshvl1A_sq_100,Cian Madden,good,WWW,0.454,0.671,0.95,0.236,0.079,0.023,0.352,0.315,0.294,0.085,0.008,0.001,chemnitz2025
+kq6KUshvl1A_sq_101,Ilyes Bentalha,no_lift,RRR,0.999,1.0,1.0,1.0,1.0,1.0,0.999,1.0,1.0,1.0,1.0,1.0,chemnitz2025
+mA3bN8JZaGE_sq_001,Magdalena Szymkowiak,good,WRW,0.209,0.048,0.002,0.08,0.017,0.002,0.142,0.01,0.0,0.048,0.006,0.0,druskininkai2026
+mA3bN8JZaGE_sq_002,Comfort Adedokun,good,WWW,0.159,0.018,0.0,0.097,0.013,0.0,0.159,0.024,0.001,0.072,0.006,0.0,druskininkai2026
+mA3bN8JZaGE_sq_003,Shaniele Suitauloa,good,WWW,0.536,0.389,0.097,0.278,0.156,0.055,0.501,0.287,0.037,0.215,0.065,0.011,druskininkai2026
+mA3bN8JZaGE_sq_004,Carla Sanchez Jorge,good,WWW,0.536,0.446,0.13,0.367,0.163,0.061,0.611,0.657,0.437,0.363,0.152,0.044,druskininkai2026
+mA3bN8JZaGE_sq_006,Rosa Erimo Sabadell,good,WWW,0.207,0.088,0.008,0.121,0.014,0.001,0.106,0.034,0.002,0.031,0.001,0.0,druskininkai2026
+mA3bN8JZaGE_sq_007,Regitze Letting,good,WWW,0.465,0.595,0.667,0.399,0.589,0.782,0.474,0.433,0.165,0.378,0.476,0.606,druskininkai2026
+mA3bN8JZaGE_sq_008,Nour Abouassi,good,WWW,0.293,0.062,0.001,0.309,0.103,0.016,0.255,0.1,0.006,0.304,0.235,0.134,druskininkai2026
+mA3bN8JZaGE_sq_009,Jenna Laitinen,good,WRW,0.106,0.007,0.0,0.106,0.01,0.0,0.07,0.003,0.0,0.077,0.008,0.0,druskininkai2026
+mA3bN8JZaGE_sq_010,Yan-Fei Zhao,no_lift,RRR,0.849,0.921,0.971,0.853,0.854,0.88,0.883,0.951,0.976,0.913,0.964,0.99,druskininkai2026
+mA3bN8JZaGE_sq_011,Nicole Coopoosamy,good,WWW,0.314,0.225,0.021,0.329,0.347,0.302,0.205,0.168,0.053,0.15,0.089,0.042,druskininkai2026
+mA3bN8JZaGE_sq_012,Miyu Matsuda,good,WWW,0.152,0.212,0.265,0.242,0.304,0.373,0.142,0.123,0.07,0.138,0.077,0.042,druskininkai2026
+mA3bN8JZaGE_sq_013,Agnes Rudin,good,WWW,0.058,0.014,0.001,0.025,0.004,0.0,0.042,0.006,0.0,0.013,0.001,0.0,druskininkai2026
+mA3bN8JZaGE_sq_014,Liudmyla Bychok,good,WWW,0.15,0.143,0.05,0.049,0.003,0.0,0.08,0.046,0.006,0.03,0.002,0.0,druskininkai2026
+mA3bN8JZaGE_sq_015,Magdalena Szymkowiak,good,WWW,0.278,0.269,0.091,0.057,0.004,0.0,0.114,0.021,0.0,0.015,0.001,0.0,druskininkai2026
+mA3bN8JZaGE_sq_016,Comfort Adedokun,good,WWW,0.454,0.248,0.031,0.29,0.032,0.001,0.32,0.136,0.016,0.306,0.085,0.014,druskininkai2026
+mA3bN8JZaGE_sq_017,Shaniele Suitauloa,good,WWW,0.259,0.113,0.01,0.08,0.015,0.002,0.315,0.207,0.031,0.138,0.036,0.005,druskininkai2026
+mA3bN8JZaGE_sq_019,Carla Sanchez Jorge,good,WWR,0.331,0.079,0.002,0.136,0.009,0.0,0.527,0.447,0.138,0.212,0.028,0.002,druskininkai2026
+mA3bN8JZaGE_sq_020,Yan-Fei Zhao,good,WWW,0.176,0.138,0.127,0.016,0.001,0.0,0.145,0.066,0.008,0.01,0.0,0.0,druskininkai2026
+mA3bN8JZaGE_sq_021,Regitze Letting,good,WWW,0.374,0.425,0.314,0.217,0.132,0.056,0.349,0.215,0.037,0.188,0.053,0.008,druskininkai2026
+mA3bN8JZaGE_sq_022,Rosa Erimo Sabadell,good,WWW,0.09,0.017,0.0,0.119,0.022,0.002,0.076,0.013,0.0,0.124,0.038,0.007,druskininkai2026
+mA3bN8JZaGE_sq_023,Nour Abouassi,good,WWW,0.322,0.064,0.002,0.076,0.005,0.0,0.298,0.07,0.002,0.037,0.002,0.0,druskininkai2026
+mA3bN8JZaGE_sq_024,Jenna Laitinen,good,WWW,0.133,0.009,0.0,0.053,0.003,0.0,0.083,0.003,0.0,0.043,0.002,0.0,druskininkai2026
+mA3bN8JZaGE_sq_025,Nicole Coopoosamy,good,WWW,0.066,0.026,0.007,0.045,0.005,0.0,0.039,0.008,0.001,0.018,0.001,0.0,druskininkai2026
+mA3bN8JZaGE_sq_026,Miyu Matsuda,good,WWW,0.117,0.026,0.001,0.137,0.063,0.022,0.12,0.027,0.002,0.115,0.038,0.012,druskininkai2026
+mA3bN8JZaGE_sq_027,Liudmyla Bychok,good,WWW,0.359,0.279,0.058,0.424,0.266,0.175,0.446,0.402,0.191,0.396,0.283,0.217,druskininkai2026
+mA3bN8JZaGE_sq_028,Agnes Rudin,good,WWW,0.168,0.19,0.29,0.173,0.128,0.08,0.151,0.238,0.536,0.119,0.108,0.095,druskininkai2026
+mA3bN8JZaGE_sq_029,Magdalena Szymkowiak,good,WWW,0.267,0.13,0.012,0.267,0.236,0.213,0.134,0.011,0.0,0.143,0.046,0.011,druskininkai2026
+mA3bN8JZaGE_sq_030,Comfort Adedokun,no_lift,RRW,0.228,0.077,0.003,0.19,0.018,0.0,0.151,0.017,0.0,0.125,0.006,0.0,druskininkai2026
+mA3bN8JZaGE_sq_031,Shaniele Suitauloa,good,WWW,0.415,0.649,0.887,0.167,0.071,0.017,0.182,0.142,0.041,0.069,0.012,0.001,druskininkai2026
+mA3bN8JZaGE_sq_033,Regitze Letting,no_lift,RRR,0.267,0.229,0.09,0.181,0.074,0.019,0.141,0.049,0.005,0.107,0.025,0.003,druskininkai2026
+mA3bN8JZaGE_sq_034,Rosa Erimo Sabadell,good,WWW,0.19,0.072,0.007,0.063,0.004,0.0,0.148,0.058,0.005,0.075,0.009,0.0,druskininkai2026
+mA3bN8JZaGE_sq_035,Yan-Fei Zhao,good,WWW,0.172,0.034,0.0,0.075,0.007,0.0,0.082,0.01,0.0,0.016,0.0,0.0,druskininkai2026
+mA3bN8JZaGE_sq_036,Carla Sanchez Jorge,good,WWR,0.304,0.252,0.093,0.219,0.047,0.005,0.31,0.419,0.433,0.263,0.107,0.025,druskininkai2026
+mA3bN8JZaGE_sq_037,Nour Abouassi,no_lift,RRR,0.973,0.998,1.0,0.987,0.999,1.0,0.981,0.999,1.0,0.986,0.998,1.0,druskininkai2026
+mA3bN8JZaGE_sq_038,Jenna Laitinen,good,WWW,0.474,0.508,0.738,0.168,0.039,0.005,0.4,0.151,0.025,0.233,0.067,0.016,druskininkai2026
+mA3bN8JZaGE_sq_039,Miyu Matsuda,good,RWW,0.208,0.093,0.032,0.256,0.326,0.545,0.174,0.064,0.015,0.205,0.16,0.172,druskininkai2026
+mA3bN8JZaGE_sq_040,Agnes Rudin,good,WRW,0.063,0.011,0.0,0.019,0.001,0.0,0.054,0.004,0.0,0.026,0.002,0.0,druskininkai2026
+mA3bN8JZaGE_sq_041,Nicole Coopoosamy,no_lift,RRR,0.892,0.985,1.0,0.955,0.991,0.999,0.948,0.995,1.0,0.983,0.999,1.0,druskininkai2026
+mA3bN8JZaGE_sq_042,Liudmyla Bychok,good,WWW,0.216,0.162,0.028,0.141,0.031,0.004,0.187,0.088,0.02,0.105,0.013,0.001,druskininkai2026
+saKUqe3Kdh8_sq_001,Yim Chee Liang,good,WWW,0.405,0.334,0.103,0.387,0.183,0.042,0.412,0.421,0.293,0.441,0.404,0.286,chemnitz2025
+saKUqe3Kdh8_sq_002,Eri Inoue,good,WWW,0.124,0.011,0.0,0.152,0.044,0.007,0.156,0.027,0.001,0.251,0.117,0.038,chemnitz2025
+saKUqe3Kdh8_sq_003,Rachel Tan Li Ting,good,WWW,0.537,0.271,0.023,0.544,0.482,0.364,0.262,0.081,0.008,0.173,0.068,0.018,chemnitz2025
+saKUqe3Kdh8_sq_004,Andria Chatzigianni,good,WWW,0.493,0.446,0.435,0.526,0.53,0.578,0.517,0.627,0.754,0.368,0.186,0.092,chemnitz2025
+saKUqe3Kdh8_sq_005,Lindiwe Mchunu,good,WWW,0.087,0.045,0.01,0.164,0.441,0.776,0.07,0.016,0.002,0.078,0.094,0.211,chemnitz2025
+saKUqe3Kdh8_sq_006,Lea Žunić,good,RWW,0.069,0.031,0.008,0.075,0.016,0.003,0.07,0.02,0.002,0.066,0.013,0.002,chemnitz2025
+saKUqe3Kdh8_sq_007,Hinano Miura,good,WWW,0.045,0.003,0.0,0.016,0.002,0.0,0.047,0.002,0.0,0.008,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_008,Xiyao Liu,good,WWW,0.342,0.374,0.29,0.227,0.096,0.03,0.362,0.357,0.271,0.316,0.204,0.099,chemnitz2025
+saKUqe3Kdh8_sq_009,Deimantė Žurinskaitė,no_lift,RRW,0.308,0.706,0.977,0.233,0.129,0.057,0.148,0.263,0.388,0.117,0.036,0.007,chemnitz2025
+saKUqe3Kdh8_sq_010,Ewelina Kalinowska,no_lift,RRR,0.817,0.927,0.964,0.766,0.739,0.675,0.86,0.971,0.995,0.804,0.806,0.789,chemnitz2025
+saKUqe3Kdh8_sq_011,Yim Chee Liang,no_lift,RRR,0.196,0.157,0.043,0.082,0.02,0.003,0.111,0.021,0.001,0.038,0.003,0.0,chemnitz2025
+saKUqe3Kdh8_sq_012,Rachel Tan Li Ting,good,WWW,0.412,0.346,0.183,0.343,0.262,0.169,0.345,0.333,0.206,0.305,0.219,0.123,chemnitz2025
+saKUqe3Kdh8_sq_013,Eri Inoue,good,WWW,0.215,0.091,0.004,0.226,0.171,0.083,0.197,0.151,0.059,0.186,0.059,0.01,chemnitz2025
+saKUqe3Kdh8_sq_014,Andria Chatzigianni,good,WWW,0.624,0.731,0.632,0.609,0.698,0.764,0.563,0.748,0.883,0.566,0.663,0.742,chemnitz2025
+saKUqe3Kdh8_sq_015,Lea Žunić,good,WWW,0.043,0.003,0.0,0.034,0.001,0.0,0.039,0.002,0.0,0.012,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_016,Lindiwe Mchunu,good,RWW,0.079,0.023,0.001,0.077,0.063,0.046,0.087,0.021,0.001,0.089,0.061,0.039,chemnitz2025
+saKUqe3Kdh8_sq_017,Hinano Miura,no_lift,RRR,0.991,1.0,1.0,0.995,1.0,1.0,0.992,1.0,1.0,0.993,1.0,1.0,chemnitz2025
+saKUqe3Kdh8_sq_018,Deimantė Žurinskaitė,good,WWW,0.182,0.046,0.001,0.1,0.015,0.001,0.163,0.057,0.007,0.085,0.015,0.002,chemnitz2025
+saKUqe3Kdh8_sq_019,Xiyao Liu,no_lift,WRR,0.415,0.133,0.006,0.245,0.1,0.027,0.424,0.245,0.049,0.189,0.071,0.025,chemnitz2025
+saKUqe3Kdh8_sq_020,Ewelina Kalinowska,no_lift,RRR,0.52,0.375,0.295,0.38,0.084,0.01,0.556,0.477,0.363,0.518,0.361,0.259,chemnitz2025
+saKUqe3Kdh8_sq_021,Yim Chee Liang,no_lift,WRR,0.578,0.735,0.824,0.62,0.759,0.842,0.648,0.787,0.881,0.579,0.539,0.431,chemnitz2025
+saKUqe3Kdh8_sq_022,Rachel Tan Li Ting,good,WWW,0.535,0.519,0.551,0.798,0.955,0.994,0.489,0.449,0.329,0.692,0.839,0.928,chemnitz2025
+saKUqe3Kdh8_sq_023,Eri Inoue,good,WWW,0.215,0.082,0.006,0.176,0.058,0.012,0.201,0.156,0.083,0.146,0.025,0.002,chemnitz2025
+saKUqe3Kdh8_sq_024,Andria Chatzigianni,good,WWW,0.372,0.2,0.026,0.184,0.011,0.0,0.37,0.603,0.619,0.312,0.157,0.053,chemnitz2025
+saKUqe3Kdh8_sq_025,Lea Žunić,good,WWW,0.315,0.266,0.163,0.298,0.134,0.044,0.283,0.288,0.167,0.219,0.085,0.024,chemnitz2025
+saKUqe3Kdh8_sq_026,Hinano Miura,no_lift,RRR,0.904,0.981,0.999,0.872,0.941,0.978,0.919,0.98,0.997,0.903,0.972,0.993,chemnitz2025
+saKUqe3Kdh8_sq_027,Lindiwe Mchunu,good,WWW,0.22,0.066,0.003,0.159,0.084,0.036,0.308,0.101,0.003,0.183,0.079,0.037,chemnitz2025
+saKUqe3Kdh8_sq_028,Ewelina Kalinowska,good,WWR,0.574,0.291,0.059,0.329,0.038,0.002,0.768,0.85,0.805,0.475,0.162,0.028,chemnitz2025
+saKUqe3Kdh8_sq_029,Xiyao Liu,no_lift,RRW,0.871,0.979,1.0,0.831,0.928,0.978,0.897,0.98,0.998,0.886,0.98,0.998,chemnitz2025
+saKUqe3Kdh8_sq_030,Deimantė Žurinskaitė,good,WWW,0.624,0.918,0.984,0.609,0.874,0.977,0.415,0.684,0.87,0.546,0.754,0.896,chemnitz2025
+saKUqe3Kdh8_sq_031,Catherine Kilmartin,good,WWW,0.091,0.003,0.0,0.028,0.001,0.0,0.033,0.001,0.0,0.011,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_032,Érica Batista Bueno,good,WWW,0.608,0.875,0.95,0.625,0.605,0.476,0.612,0.859,0.972,0.675,0.73,0.669,chemnitz2025
+saKUqe3Kdh8_sq_033,Katja Aeschbacher,good,WWW,0.145,0.006,0.0,0.119,0.013,0.001,0.064,0.002,0.0,0.034,0.002,0.0,chemnitz2025
+saKUqe3Kdh8_sq_034,Amanda Seow,good,WWW,0.076,0.006,0.0,0.078,0.009,0.001,0.089,0.01,0.0,0.048,0.004,0.0,chemnitz2025
+saKUqe3Kdh8_sq_035,Clara Haulot,good,WWW,0.204,0.024,0.0,0.029,0.0,0.0,0.092,0.007,0.0,0.007,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_036,Nataliia Zhukovska,good,RWW,0.24,0.038,0.002,0.516,0.422,0.296,0.228,0.064,0.003,0.356,0.107,0.011,chemnitz2025
+saKUqe3Kdh8_sq_037,Jone Maguregi Rodriguez,good,WWW,0.364,0.034,0.0,0.214,0.03,0.002,0.157,0.011,0.0,0.09,0.01,0.001,chemnitz2025
+saKUqe3Kdh8_sq_038,Martine Ingemann Joergensen,good,WWW,0.144,0.009,0.0,0.046,0.001,0.0,0.066,0.004,0.0,0.025,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_039,Helena Mariella Decker,good,WWW,0.157,0.018,0.0,0.045,0.001,0.0,0.048,0.003,0.0,0.015,0.001,0.0,chemnitz2025
+saKUqe3Kdh8_sq_040,Kateřina Procházková,good,WWW,0.226,0.069,0.007,0.139,0.04,0.009,0.371,0.332,0.247,0.215,0.129,0.057,chemnitz2025
+saKUqe3Kdh8_sq_041,Catherine Kilmartin,good,WWW,0.675,0.586,0.191,0.645,0.531,0.316,0.633,0.609,0.565,0.608,0.561,0.442,chemnitz2025
+saKUqe3Kdh8_sq_042,Érica Batista Bueno,good,RWW,0.828,0.622,0.093,0.72,0.622,0.502,0.641,0.086,0.0,0.443,0.192,0.053,chemnitz2025
+saKUqe3Kdh8_sq_043,Katja Aeschbacher,good,WWW,0.611,0.706,0.899,0.415,0.125,0.014,0.524,0.603,0.616,0.518,0.543,0.547,chemnitz2025
+saKUqe3Kdh8_sq_044,Amanda Seow,good,WWW,0.116,0.026,0.003,0.052,0.004,0.0,0.16,0.057,0.038,0.111,0.015,0.002,chemnitz2025
+saKUqe3Kdh8_sq_045,Nataliia Zhukovska,no_lift,RRR,0.941,0.973,0.998,0.914,0.985,0.999,0.975,0.997,1.0,0.964,0.996,1.0,chemnitz2025
+saKUqe3Kdh8_sq_046,Clara Haulot,good,WWW,0.1,0.007,0.0,0.045,0.002,0.0,0.079,0.005,0.0,0.027,0.001,0.0,chemnitz2025
+saKUqe3Kdh8_sq_047,Jone Maguregi Rodriguez,good,WWW,0.671,0.876,0.993,0.415,0.237,0.119,0.404,0.442,0.653,0.284,0.173,0.101,chemnitz2025
+saKUqe3Kdh8_sq_048,Martine Ingemann Joergensen,good,WWW,0.021,0.0,0.0,0.011,0.0,0.0,0.033,0.001,0.0,0.01,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_049,Helena Mariella Decker,good,WWW,0.013,0.0,0.0,0.004,0.0,0.0,0.017,0.0,0.0,0.009,0.0,0.0,chemnitz2025
+saKUqe3Kdh8_sq_050,Catherine Kilmartin,good,WWW,0.103,0.01,0.0,0.185,0.058,0.013,0.094,0.009,0.0,0.233,0.12,0.07,chemnitz2025
+saKUqe3Kdh8_sq_051,Érica Batista Bueno,no_lift,RRR,0.97,0.995,1.0,0.99,0.999,1.0,0.978,0.998,1.0,0.992,0.999,1.0,chemnitz2025
+saKUqe3Kdh8_sq_052,Katja Aeschbacher,good,WWW,0.712,0.914,0.99,0.743,0.888,0.974,0.537,0.738,0.862,0.563,0.597,0.658,chemnitz2025
+saKUqe3Kdh8_sq_053,Nataliia Zhukovska,no_lift,RRR,0.423,0.265,0.132,0.276,0.172,0.104,0.503,0.48,0.416,0.298,0.112,0.028,chemnitz2025
+saKUqe3Kdh8_sq_054,Amanda Seow,no_lift,RRR,0.814,0.812,0.45,0.605,0.235,0.043,0.866,0.951,0.99,0.798,0.762,0.679,chemnitz2025
+saKUqe3Kdh8_sq_055,Jone Maguregi Rodriguez,no_lift,RRR,0.928,0.895,0.81,0.98,0.995,0.999,0.949,0.952,0.963,0.988,0.998,1.0,chemnitz2025
+saKUqe3Kdh8_sq_056,Clara Haulot,no_lift,RRR,0.907,0.958,0.985,0.693,0.494,0.313,0.763,0.673,0.249,0.307,0.051,0.007,chemnitz2025
+saKUqe3Kdh8_sq_057,Martine Ingemann Joergensen,good,WWW,0.098,0.005,0.0,0.053,0.002,0.0,0.119,0.007,0.0,0.07,0.006,0.001,chemnitz2025
+saKUqe3Kdh8_sq_058,Helena Mariella Decker,good,WWW,0.161,0.028,0.001,0.054,0.003,0.0,0.141,0.03,0.001,0.045,0.004,0.0,chemnitz2025
+wQkrGcbSMko_sq_001,Ding Kai Tan,good,WWW,0.338,0.031,0.0,0.165,0.01,0.0,0.409,0.095,0.006,0.178,0.014,0.001,chemnitz2025
+wQkrGcbSMko_sq_002,Daniel Duke #1,good,WWW,0.321,0.065,0.014,0.496,0.353,0.314,0.209,0.028,0.004,0.303,0.122,0.033,chemnitz2025
+wQkrGcbSMko_sq_003,Marin Milikić,good,WWW,0.196,0.031,0.003,0.187,0.034,0.003,0.117,0.01,0.0,0.151,0.038,0.005,chemnitz2025
+wQkrGcbSMko_sq_004,Alexandros Kinanis,good,WWW,0.248,0.109,0.012,0.124,0.021,0.002,0.308,0.137,0.017,0.136,0.012,0.001,chemnitz2025
+wQkrGcbSMko_sq_005,Jaco Jacobsz,good,WWW,0.271,0.071,0.014,0.153,0.014,0.001,0.24,0.06,0.008,0.159,0.025,0.003,chemnitz2025
+wQkrGcbSMko_sq_006,Arturo Axel Arredondo Carrasco,good,WWW,0.048,0.01,0.003,0.01,0.0,0.0,0.076,0.02,0.004,0.029,0.003,0.0,chemnitz2025
+wQkrGcbSMko_sq_007,Benjamin Sacco,good,WWW,0.333,0.131,0.017,0.197,0.037,0.005,0.16,0.033,0.003,0.071,0.007,0.001,chemnitz2025
+wQkrGcbSMko_sq_008,Winston Ang,good,WWW,0.04,0.005,0.0,0.01,0.0,0.0,0.073,0.012,0.0,0.028,0.003,0.0,chemnitz2025
+wQkrGcbSMko_sq_009,Bernardo Ibañez Pawahton,no_lift,RRW,0.233,0.113,0.023,0.242,0.098,0.023,0.152,0.049,0.008,0.136,0.035,0.006,chemnitz2025
+wQkrGcbSMko_sq_010,Daniel Duke #1,good,WWW,0.02,0.0,0.0,0.005,0.0,0.0,0.01,0.0,0.0,0.001,0.0,0.0,chemnitz2025
+wQkrGcbSMko_sq_011,Ding Kai Tan,good,WWW,0.495,0.277,0.057,0.537,0.68,0.867,0.391,0.188,0.022,0.361,0.201,0.139,chemnitz2025
+wQkrGcbSMko_sq_012,Marin Milikić,good,WRW,0.468,0.603,0.802,0.185,0.048,0.008,0.3,0.175,0.046,0.156,0.033,0.004,chemnitz2025
+wQkrGcbSMko_sq_013,Alexandros Kinanis,no_lift,RRW,0.166,0.063,0.018,0.07,0.01,0.001,0.062,0.013,0.003,0.014,0.001,0.0,chemnitz2025
+wQkrGcbSMko_sq_014,Jaco Jacobsz,good,WWW,0.461,0.142,0.01,0.446,0.136,0.029,0.426,0.187,0.022,0.43,0.286,0.232,chemnitz2025
+wQkrGcbSMko_sq_016,Arturo Axel Arredondo Carrasco,good,WWW,0.026,0.001,0.0,0.068,0.008,0.0,0.03,0.003,0.0,0.064,0.007,0.0,chemnitz2025
+wQkrGcbSMko_sq_017,Benjamin Sacco,good,WRW,0.239,0.024,0.0,0.103,0.006,0.0,0.244,0.029,0.001,0.099,0.007,0.0,chemnitz2025
+wQkrGcbSMko_sq_018,Winston Ang,unknown,WWW,0.323,0.152,0.036,0.131,0.012,0.001,0.198,0.048,0.002,0.052,0.003,0.0,chemnitz2025
+wQkrGcbSMko_sq_019,Bernardo Ibañez Pawahton,good,RWW,0.609,0.836,0.925,0.576,0.51,0.459,0.642,0.977,1.0,0.524,0.455,0.348,chemnitz2025
+wQkrGcbSMko_sq_021,Daniel Duke #1,good,WWW,0.705,0.863,0.965,0.826,0.964,0.996,0.689,0.838,0.947,0.865,0.977,0.998,chemnitz2025
+wQkrGcbSMko_sq_022,Marin Milikić,no_lift,RRR,0.984,0.999,1.0,0.997,1.0,1.0,0.983,0.999,1.0,0.993,1.0,1.0,chemnitz2025
+wQkrGcbSMko_sq_023,Ding Kai Tan,no_lift,RRR,0.994,1.0,1.0,0.999,1.0,1.0,0.992,1.0,1.0,0.999,1.0,1.0,chemnitz2025
+wQkrGcbSMko_sq_024,Alexandros Kinanis,no_lift,RRR,0.955,0.996,1.0,0.951,0.995,1.0,0.938,0.967,0.992,0.948,0.986,0.998,chemnitz2025
+wQkrGcbSMko_sq_026,Jaco Jacobsz,no_lift,RRR,0.966,0.998,1.0,0.962,0.992,0.999,0.964,0.999,1.0,0.971,0.997,1.0,chemnitz2025
+wQkrGcbSMko_sq_027,Arturo Axel Arredondo Carrasco,good,WWW,0.302,0.066,0.001,0.188,0.027,0.002,0.183,0.023,0.0,0.068,0.004,0.0,chemnitz2025
+wQkrGcbSMko_sq_028,Benjamin Sacco,no_lift,RRR,0.672,0.945,1.0,0.524,0.468,0.385,0.69,0.931,0.999,0.526,0.436,0.368,chemnitz2025
+wQkrGcbSMko_sq_030,Winston Ang,no_lift,RWR,0.148,0.093,0.037,0.255,0.252,0.202,0.239,0.203,0.094,0.321,0.268,0.187,chemnitz2025
+wQkrGcbSMko_sq_031,Bernardo Ibañez Pawahton,no_lift,RRR,0.968,0.994,1.0,0.965,0.994,1.0,0.961,0.991,1.0,0.941,0.971,0.992,chemnitz2025
+wQkrGcbSMko_sq_032,Vít Okrouhlý,good,WWW,0.094,0.013,0.001,0.155,0.107,0.077,0.05,0.002,0.0,0.024,0.002,0.0,chemnitz2025
+wQkrGcbSMko_sq_033,Abdallah Mohamed,good,WWW,0.254,0.066,0.005,0.181,0.031,0.003,0.22,0.039,0.004,0.274,0.121,0.049,chemnitz2025
+wQkrGcbSMko_sq_034,Jonathan Akagha,good,WWW,0.273,0.095,0.007,0.252,0.079,0.011,0.142,0.04,0.002,0.065,0.006,0.0,chemnitz2025
+wQkrGcbSMko_sq_035,Adrian Świerczyński,good,WWW,0.164,0.095,0.016,0.048,0.004,0.0,0.123,0.032,0.003,0.011,0.0,0.0,chemnitz2025
+wQkrGcbSMko_sq_036,Hung Phan,good,WWW,0.199,0.046,0.002,0.095,0.011,0.001,0.142,0.043,0.003,0.049,0.005,0.0,chemnitz2025
+wQkrGcbSMko_sq_037,Uroš Pihler,good,WWR,0.012,0.001,0.0,0.011,0.001,0.0,0.004,0.0,0.0,0.004,0.0,0.0,chemnitz2025
+wQkrGcbSMko_sq_038,Jonathan Celis,good,WWW,0.203,0.026,0.001,0.024,0.0,0.0,0.139,0.017,0.0,0.024,0.001,0.0,chemnitz2025
+wQkrGcbSMko_sq_040,Matteo Marzolla,no_lift,RRR,0.094,0.003,0.0,0.027,0.0,0.0,0.127,0.013,0.001,0.039,0.001,0.0,chemnitz2025
+wQkrGcbSMko_sq_041,Tomáš Schránil,no_lift,RWR,0.521,0.41,0.128,0.418,0.161,0.097,0.788,0.86,0.856,0.693,0.602,0.661,chemnitz2025
+wQkrGcbSMko_sq_042,Ayuto Motoki,good,WWW,0.278,0.144,0.048,0.116,0.038,0.009,0.059,0.007,0.0,0.021,0.002,0.0,chemnitz2025
+wQkrGcbSMko_sq_043,Fares Sboui,good,WWW,0.253,0.3,0.082,0.183,0.086,0.023,0.229,0.254,0.147,0.135,0.037,0.006,chemnitz2025
+wQkrGcbSMko_sq_044,Timo Jakobi,good,WWW,0.308,0.107,0.017,0.342,0.188,0.088,0.181,0.058,0.012,0.162,0.041,0.008,chemnitz2025
+wQkrGcbSMko_sq_045,Vít Okrouhlý,good,WWW,0.176,0.193,0.215,0.173,0.092,0.037,0.151,0.076,0.06,0.163,0.072,0.029,chemnitz2025
+wQkrGcbSMko_sq_046,Abdallah Mohamed,good,WWW,0.123,0.049,0.008,0.092,0.021,0.003,0.175,0.069,0.01,0.153,0.036,0.005,chemnitz2025
+wQkrGcbSMko_sq_047,Jonathan Akagha,good,WWW,0.296,0.115,0.01,0.48,0.392,0.205,0.283,0.063,0.002,0.307,0.115,0.025,chemnitz2025
+wQkrGcbSMko_sq_049,Matteo Marzolla,good,WWR,0.175,0.046,0.003,0.069,0.003,0.0,0.157,0.038,0.003,0.059,0.002,0.0,chemnitz2025
+wQkrGcbSMko_sq_050,Hung Phan,good,RWW,0.65,0.683,0.682,0.263,0.022,0.001,0.457,0.28,0.076,0.162,0.012,0.0,chemnitz2025
+wQkrGcbSMko_sq_051,Uroš Pihler,good,WWW,0.292,0.045,0.001,0.654,0.828,0.947,0.106,0.006,0.0,0.118,0.009,0.0,chemnitz2025
+wQkrGcbSMko_sq_052,Tomáš Schránil,good,RWW,0.309,0.144,0.038,0.255,0.091,0.028,0.163,0.028,0.001,0.064,0.003,0.0,chemnitz2025
+wQkrGcbSMko_sq_053,Adrian Świerczyński,no_lift,RRR,0.984,0.999,1.0,0.989,1.0,1.0,0.989,0.999,1.0,0.996,1.0,1.0,chemnitz2025
+wQkrGcbSMko_sq_054,Jonathan Celis,good,WRW,0.057,0.004,0.0,0.078,0.011,0.0,0.044,0.003,0.0,0.081,0.027,0.006,chemnitz2025
+wQkrGcbSMko_sq_055,Ayuto Motoki,good,WWW,0.291,0.21,0.106,0.216,0.065,0.01,0.233,0.235,0.268,0.12,0.026,0.003,chemnitz2025
+wQkrGcbSMko_sq_056,Fares Sboui,good,WWW,0.129,0.014,0.0,0.066,0.002,0.0,0.058,0.004,0.0,0.014,0.0,0.0,chemnitz2025
+wQkrGcbSMko_sq_057,Timo Jakobi,good,RWW,0.751,0.89,0.98,0.775,0.927,0.984,0.626,0.67,0.686,0.644,0.771,0.874,chemnitz2025
+wQkrGcbSMko_sq_058,Vít Okrouhlý,good,WWW,0.091,0.024,0.002,0.048,0.005,0.0,0.054,0.008,0.0,0.038,0.006,0.001,chemnitz2025
+wQkrGcbSMko_sq_059,Jonathan Akagha,good,WWW,0.343,0.065,0.002,0.224,0.053,0.007,0.331,0.068,0.004,0.308,0.13,0.034,chemnitz2025
+wQkrGcbSMko_sq_060,Abdallah Mohamed,good,WWW,0.206,0.012,0.0,0.341,0.119,0.046,0.105,0.008,0.001,0.103,0.004,0.0,chemnitz2025
+wQkrGcbSMko_sq_061,Hung Phan,good,WWW,0.489,0.759,0.964,0.343,0.253,0.166,0.21,0.12,0.031,0.065,0.007,0.001,chemnitz2025
+wQkrGcbSMko_sq_062,Uroš Pihler,no_lift,RRR,0.911,0.974,0.998,0.845,0.929,0.983,0.913,0.987,1.0,0.808,0.908,0.97,chemnitz2025
+wQkrGcbSMko_sq_064,Matteo Marzolla,no_lift,WWR,0.142,0.035,0.002,0.04,0.003,0.0,0.113,0.017,0.0,0.038,0.003,0.0,chemnitz2025
+wQkrGcbSMko_sq_065,Tomáš Schránil,good,WWR,0.574,0.707,0.843,0.571,0.687,0.773,0.463,0.421,0.3,0.358,0.224,0.128,chemnitz2025
+wQkrGcbSMko_sq_066,Jonathan Celis,good,WWW,0.154,0.027,0.003,0.086,0.01,0.001,0.117,0.011,0.0,0.044,0.002,0.0,chemnitz2025
+wQkrGcbSMko_sq_067,Ayuto Motoki,no_lift,RRW,0.627,0.492,0.094,0.635,0.655,0.652,0.557,0.583,0.524,0.576,0.71,0.76,chemnitz2025
+wQkrGcbSMko_sq_068,Fares Sboui,good,WWW,0.481,0.433,0.27,0.494,0.592,0.779,0.372,0.226,0.079,0.247,0.157,0.12,chemnitz2025
+wQkrGcbSMko_sq_069,Timo Jakobi,good,WRW,0.655,0.5,0.419,0.633,0.645,0.674,0.524,0.185,0.008,0.425,0.29,0.166,chemnitz2025
+wxxHK8ndIvc_sq_002,Patrik Tomko,good,WWW,0.07,0.015,0.001,0.032,0.001,0.0,0.087,0.023,0.003,0.027,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_003,Dominic Boss,good,WWW,0.111,0.042,0.003,0.155,0.11,0.055,0.135,0.037,0.002,0.097,0.021,0.003,druskininkai2026
+wxxHK8ndIvc_sq_004,Martynas Norkus,good,WWW,0.052,0.003,0.0,0.037,0.004,0.0,0.029,0.001,0.0,0.011,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_005,Vitor de Paula,good,WWW,0.085,0.005,0.0,0.074,0.006,0.0,0.078,0.005,0.0,0.077,0.008,0.0,druskininkai2026
+wxxHK8ndIvc_sq_007,Hynek Fránek,good,WWW,0.066,0.023,0.001,0.09,0.047,0.022,0.05,0.01,0.0,0.065,0.027,0.009,druskininkai2026
+wxxHK8ndIvc_sq_008,Erik Mata,good,WWW,0.234,0.108,0.042,0.101,0.019,0.003,0.217,0.087,0.023,0.109,0.025,0.006,druskininkai2026
+wxxHK8ndIvc_sq_009,Rodrigo Jamar Santanna,good,WWW,0.351,0.439,0.607,0.203,0.07,0.012,0.335,0.381,0.229,0.264,0.181,0.089,druskininkai2026
+wxxHK8ndIvc_sq_011,Siwoo Jung,good,WWW,0.247,0.184,0.072,0.189,0.045,0.005,0.285,0.277,0.204,0.274,0.127,0.04,druskininkai2026
+wxxHK8ndIvc_sq_012,Patrik Tomko,good,WWW,0.058,0.009,0.0,0.042,0.005,0.0,0.048,0.009,0.001,0.064,0.028,0.007,druskininkai2026
+wxxHK8ndIvc_sq_013,Dominic Boss,good,RWW,0.266,0.243,0.1,0.146,0.049,0.012,0.184,0.161,0.102,0.095,0.028,0.006,druskininkai2026
+wxxHK8ndIvc_sq_014,Martynas Norkus,good,WWW,0.256,0.069,0.002,0.196,0.03,0.002,0.234,0.089,0.011,0.189,0.042,0.005,druskininkai2026
+wxxHK8ndIvc_sq_015,Vitor de Paula,good,WWW,0.344,0.238,0.094,0.19,0.031,0.002,0.37,0.216,0.056,0.405,0.239,0.128,druskininkai2026
+wxxHK8ndIvc_sq_016,Erik Mata,good,WWR,0.328,0.194,0.054,0.272,0.218,0.193,0.387,0.374,0.293,0.378,0.442,0.544,druskininkai2026
+wxxHK8ndIvc_sq_017,Rodrigo Jamar Santanna,no_lift,RRR,0.958,0.998,1.0,0.986,0.999,1.0,0.962,0.997,1.0,0.985,0.999,1.0,druskininkai2026
+wxxHK8ndIvc_sq_018,Hynek Fránek,good,WWW,0.045,0.003,0.0,0.097,0.048,0.018,0.031,0.001,0.0,0.082,0.038,0.016,druskininkai2026
+wxxHK8ndIvc_sq_020,Siwoo Jung,good,WWW,0.172,0.073,0.009,0.048,0.003,0.0,0.202,0.125,0.04,0.068,0.008,0.001,druskininkai2026
+wxxHK8ndIvc_sq_021,Dominic Boss,good,WWW,0.095,0.008,0.0,0.125,0.055,0.012,0.084,0.003,0.0,0.118,0.025,0.003,druskininkai2026
+wxxHK8ndIvc_sq_022,Martynas Norkus,no_lift,RRR,0.855,0.884,0.972,0.915,0.964,0.99,0.858,0.949,0.997,0.883,0.935,0.976,druskininkai2026
+wxxHK8ndIvc_sq_023,Vitor de Paula,good,WWW,0.448,0.028,0.0,0.358,0.111,0.038,0.501,0.084,0.001,0.643,0.708,0.829,druskininkai2026
+wxxHK8ndIvc_sq_024,Patrik Tomko,good,WWW,0.184,0.064,0.005,0.149,0.032,0.003,0.135,0.077,0.017,0.093,0.016,0.001,druskininkai2026
+wxxHK8ndIvc_sq_025,Rodrigo Jamar Santanna,no_lift,RRR,0.967,0.986,0.995,0.944,0.951,0.969,0.971,0.988,0.992,0.979,0.996,1.0,druskininkai2026
+wxxHK8ndIvc_sq_026,Erik Mata,good,RWW,0.502,0.591,0.735,0.63,0.822,0.956,0.595,0.726,0.679,0.695,0.851,0.939,druskininkai2026
+wxxHK8ndIvc_sq_027,Hynek Fránek,good,WWW,0.072,0.018,0.001,0.118,0.073,0.044,0.042,0.008,0.0,0.04,0.014,0.003,druskininkai2026
+wxxHK8ndIvc_sq_028,Samuel Forsberg,good,WWW,0.346,0.342,0.106,0.239,0.083,0.017,0.171,0.112,0.023,0.123,0.078,0.042,druskininkai2026
+wxxHK8ndIvc_sq_029,Kenneth Nwaezeigwe,good,WWW,0.221,0.044,0.002,0.022,0.0,0.0,0.152,0.021,0.001,0.016,0.0,0.0,druskininkai2026
+wxxHK8ndIvc_sq_030,Matthew Henry #1,good,WWW,0.047,0.003,0.0,0.011,0.0,0.0,0.06,0.004,0.0,0.021,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_031,Alexander Örn Kárason,good,WWW,0.143,0.05,0.005,0.091,0.02,0.002,0.162,0.083,0.03,0.088,0.019,0.002,druskininkai2026
+wxxHK8ndIvc_sq_032,Jacob Slump,good,WWW,0.06,0.006,0.0,0.021,0.001,0.0,0.064,0.006,0.0,0.04,0.008,0.001,druskininkai2026
+wxxHK8ndIvc_sq_033,Imad Hamich,good,WRW,0.363,0.549,0.918,0.053,0.005,0.0,0.18,0.141,0.102,0.019,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_034,Bjarne Dücker,good,WWW,0.089,0.02,0.001,0.027,0.003,0.0,0.071,0.008,0.0,0.021,0.002,0.0,druskininkai2026
+wxxHK8ndIvc_sq_035,Jonathan Celis,good,WWW,0.049,0.004,0.0,0.021,0.001,0.0,0.039,0.003,0.0,0.017,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_036,Ilyes Bentalha,good,WWW,0.427,0.548,0.763,0.43,0.573,0.696,0.303,0.242,0.226,0.242,0.132,0.062,druskininkai2026
+wxxHK8ndIvc_sq_037,Samuel Forsberg,good,WWW,0.323,0.337,0.095,0.23,0.164,0.087,0.149,0.086,0.015,0.1,0.075,0.047,druskininkai2026
+wxxHK8ndIvc_sq_038,Kenneth Nwaezeigwe,good,WWW,0.136,0.027,0.001,0.119,0.035,0.01,0.069,0.003,0.0,0.05,0.008,0.001,druskininkai2026
+wxxHK8ndIvc_sq_039,Matthew Henry #1,good,WWW,0.039,0.003,0.0,0.015,0.001,0.0,0.039,0.002,0.0,0.028,0.004,0.0,druskininkai2026
+wxxHK8ndIvc_sq_040,Jacob Slump,good,WWW,0.119,0.024,0.001,0.035,0.002,0.0,0.066,0.008,0.0,0.024,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_041,Alexander Örn Kárason,good,WWW,0.072,0.036,0.003,0.086,0.029,0.004,0.074,0.038,0.005,0.097,0.05,0.012,druskininkai2026
+wxxHK8ndIvc_sq_042,Imad Hamich,good,WWW,0.135,0.019,0.0,0.025,0.001,0.0,0.068,0.013,0.001,0.013,0.001,0.0,druskininkai2026
+wxxHK8ndIvc_sq_043,Bjarne Dücker,good,WWW,0.14,0.065,0.008,0.034,0.003,0.0,0.142,0.053,0.01,0.032,0.004,0.0,druskininkai2026
+wxxHK8ndIvc_sq_044,Jonathan Celis,good,WWW,0.058,0.002,0.0,0.074,0.011,0.001,0.079,0.009,0.0,0.09,0.021,0.003,druskininkai2026
+wxxHK8ndIvc_sq_045,Ilyes Bentalha,good,WWW,0.291,0.092,0.003,0.102,0.013,0.001,0.413,0.269,0.027,0.124,0.017,0.001,druskininkai2026
+wxxHK8ndIvc_sq_046,Kenneth Nwaezeigwe,good,WWW,0.435,0.297,0.138,0.226,0.042,0.006,0.451,0.314,0.217,0.289,0.113,0.038,druskininkai2026
+wxxHK8ndIvc_sq_047,Samuel Forsberg,good,WWW,0.273,0.146,0.036,0.118,0.027,0.003,0.163,0.036,0.002,0.049,0.005,0.0,druskininkai2026
+wxxHK8ndIvc_sq_048,Jacob Slump,good,WWW,0.273,0.297,0.125,0.1,0.027,0.004,0.314,0.308,0.171,0.103,0.036,0.009,druskininkai2026
+wxxHK8ndIvc_sq_049,Matthew Henry #1,good,WWW,0.047,0.003,0.0,0.058,0.017,0.004,0.05,0.003,0.0,0.07,0.026,0.01,druskininkai2026
+wxxHK8ndIvc_sq_050,Alexander Örn Kárason,good,WWW,0.392,0.249,0.123,0.191,0.022,0.001,0.465,0.486,0.65,0.25,0.058,0.007,druskininkai2026
+wxxHK8ndIvc_sq_051,Imad Hamich,good,WWW,0.087,0.014,0.0,0.084,0.007,0.0,0.058,0.011,0.0,0.045,0.003,0.0,druskininkai2026
+wxxHK8ndIvc_sq_052,Bjarne Dücker,good,WWW,0.162,0.096,0.015,0.061,0.014,0.002,0.175,0.129,0.048,0.046,0.008,0.001,druskininkai2026
+wxxHK8ndIvc_sq_053,Jonathan Celis,good,WWW,0.156,0.037,0.001,0.067,0.004,0.0,0.178,0.074,0.007,0.151,0.034,0.004,druskininkai2026
+wxxHK8ndIvc_sq_054,Ilyes Bentalha,good,WWR,0.368,0.196,0.019,0.059,0.002,0.0,0.561,0.549,0.246,0.062,0.004,0.0,druskininkai2026

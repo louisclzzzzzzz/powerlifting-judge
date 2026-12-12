@@ -1,0 +1,70 @@
+# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.
+# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.
+video_id: kB-pq-8VMqM
+frame_size:
+- 1280
+- 720
+panel_xywh:
+- 1093
+- 631
+- 116
+- 41
+crop_xywh:
+- 1087
+- 625
+- 128
+- 54
+lights_center_xy:
+- - 1109.1
+  - 645.9
+- - 1149.2
+  - 645.9
+- - 1189.3
+  - 646.0
+light_radius_px: 14.4
+card_band:
+  y: 666.0
+  half_h: 3
+card_dot_dx_observed:
+- -0.3
+- 0.3
+- 18.8
+# Malaga 2025 : le carton est un rectangle de 11x7 px centré sous le disque, quelle que soit
+# sa couleur (mesuré à 19:01, 31:56, 39:22, 35:02, 1:04:55). Emplacements identiques : la
+# couleur seule décide (voir Classifier._cards).
+card_slots_dx:
+  red: 0.0
+  blue: 0.0
+  yellow: 0.0
+thresholds:
+  panel_dark_v: 60
+  panel_dark_frac: 0.8
+  light_bright_v: 170
+  white_max_sat: 70
+  red_min_sat: 120
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 12
+  slot_tol_px: 3.5
+card_hues:
+  red:
+  - - 0
+    - 12
+  - - 165
+    - 180
+  yellow:
+  - - 18
+    - 40
+  blue:
+  - - 95
+    - 135
+calibration:
+  timestamps_s:
+  - 1141.5
+  - 1916.0
+  - 2362.0
+  - 1204.0
+  - 1252.0
+  n_dot_samples: 3
+  created_utc: '2026-12-09T01:02:13+00:00'
+validated: false

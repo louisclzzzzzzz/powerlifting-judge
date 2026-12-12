@@ -128,6 +128,7 @@ def build_config(found: list[tuple[float, dict]], video: Path) -> dict:
         raise SystemExit("Aucun point de carton vu : ajoute un timestamp avec au moins une lumière rouge.")
     dot_y = float(np.median([d["cy"] for d, _ in dots]))
     dx_obs = sorted(round(d["cx"] - min(ls, key=lambda l: abs(d["cx"] - l[0]))[0], 1) for d, ls in dots)
+    spacing = float(np.mean(np.diff(light_c[:, 0])))
     margin = 6
     crop = [panel[0] - margin, panel[1] - margin, panel[2] + 2 * margin, panel[3] + 2 * margin]
     crop[2] += crop[2] % 2  # largeur/hauteur paires pour ffmpeg
@@ -143,7 +144,10 @@ def build_config(found: list[tuple[float, dict]], video: Path) -> dict:
         "card_dot_dx_observed": dx_obs,
         # Emplacements des points sous chaque disque (dx en px par rapport au centre), mesurés
         # sur le scan exploratoire de toute la vidéo : rouge à gauche, bleu au centre, jaune à droite.
-        "card_slots_dx": {"red": -10.5, "blue": 1.0, "yellow": 12.5},
+        # Mis à l'échelle par l'écartement des disques (35.3 px à Chemnitz 2025) pour les
+        # retransmissions où le même panneau est affiché plus petit ou plus grand.
+        "card_slots_dx": {k: round(v * spacing / 35.3, 1) for k, v in
+                          {"red": -10.5, "blue": 1.0, "yellow": 12.5}.items()},
         "thresholds": {
             "panel_dark_v": 60,          # V max d'un pixel « noir » du fond du panneau
             "panel_dark_frac": 0.80,     # fraction mini de fond noir pour dire « panneau visible »
@@ -249,10 +253,21 @@ class Classifier:
             cx = cen[j][0] + x0
             k = int(np.argmin([abs(cx - lx) for lx in self.light_x]))
             dx = cx - self.light_x[k]
+            # Option `dot_max_abs_dx` (Commonwealth 2026, sans panneau noir) : un point coloré loin
+            # du centre du disque vient du décor, pas d'un carton. Absente = comportement d'avant.
+            if abs(dx) > self.th.get("dot_max_abs_dx", np.inf):
+                continue
             color = self._hue_name(band[..., 0][lab == j])
             # Contrôle croisé couleur ↔ emplacement : en cas de désaccord, on ne tranche pas.
-            slot = min(self.slots, key=lambda c: abs(dx - self.slots[c]))
-            if color != "?" and (slot[0].upper() != color or abs(dx - self.slots[slot]) > self.th["slot_tol_px"]):
+            # Si tous les emplacements sont identiques (carton centré, Malaga 2025), seule la
+            # position est contrôlée : la couleur décide.
+            if len(set(self.slots.values())) == 1:
+                slot = next(iter(self.slots))
+                mismatch = False
+            else:
+                slot = min(self.slots, key=lambda c: abs(dx - self.slots[c]))
+                mismatch = slot[0].upper() != color
+            if color != "?" and (mismatch or abs(dx - self.slots[slot]) > self.th["slot_tol_px"]):
                 color = "?"
             per_ref[k].append((dx, color))
         tokens, dxs = [], []
@@ -316,6 +331,156 @@ def fmt_t(t: float) -> str:
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
+class BadgeClassifier:
+    """Variante pour les retransmissions où le verdict est un badge (Reno 2026, Masters) :
+    3 grands disques (blanc + coche = valide, rouge + croix = refus) au-dessus d'une barre
+    verte « GOOD LIFT » ou rouge « NO LIFT » puis le motif (« NOT DEEP ENOUGH »…).
+    Pas de cartons : le motif est lu en clair dans la barre (voir `badge_texts`).
+    Même interface que `Classifier` (config `kind: badge`)."""
+
+    def __init__(self, cfg: dict):
+        self.cfg, self.th = cfg, cfg["thresholds"]
+        cx0, cy0, cw, ch = cfg["crop_xywh"]
+        r = cfg["light_radius_px"]
+        self.masks = [_disk_mask((ch, cw), x - cx0, y - cy0, r * 0.8) for x, y in cfg["lights_center_xy"]]
+        bx0, by0, bx1, by1 = cfg["bar_xyxy"]
+        self.bar = (by0 - cy0, by1 - cy0, bx0 - cx0, bx1 - cx0)
+
+    def _red(self, hsv):
+        h = hsv[..., 0]
+        return ((h <= 10) | (h >= 170)) & (hsv[..., 1] >= self.th["red_min_sat"]) & (hsv[..., 2] >= self.th["red_min_v"])
+
+    def _bar(self, hsv) -> tuple[str, float]:
+        y0, y1, x0, x1 = self.bar
+        b = hsv[y0:y1, x0:x1]
+        green = ((b[..., 0] >= 55) & (b[..., 0] <= 95) & (b[..., 1] >= 150) & (b[..., 2] >= 90)).mean()
+        red = self._red(b).mean()
+        # Après « NO LIFT », la barre affiche le motif dans la couleur du carton : rouge
+        # (« NOT DEEP ENOUGH »), jaune (« YELLOW CARD ») ou bleue (« BLUE CARD »).
+        yellow = ((b[..., 0] >= 18) & (b[..., 0] <= 35) & (b[..., 1] >= 150) & (b[..., 2] >= 150)).mean()
+        blue = ((b[..., 0] >= 95) & (b[..., 0] <= 125) & (b[..., 1] >= 150) & (b[..., 2] >= 150)).mean()
+        if green >= self.th["bar_min_frac"]:
+            return "good", float(green)
+        for frac in (red, yellow, blue):
+            if frac >= self.th["bar_min_frac"]:
+                return "no_lift", float(frac)
+        return "", float(max(green, red, yellow, blue))
+
+    def read(self, crop_bgr: np.ndarray) -> Reading:
+        hsv = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2HSV)
+        white = (hsv[..., 1] <= self.th["white_max_sat"]) & (hsv[..., 2] >= self.th["white_min_v"])
+        red = self._red(hsv)
+        lights = ""
+        for m in self.masks:
+            lights += ("W" if white[m].mean() >= self.th["disk_min_frac"] else
+                       "R" if red[m].mean() >= self.th["disk_min_frac"] else "?")
+        bar, frac = self._bar(hsv)
+        present = "?" not in lights and bar != ""
+        return Reading(present, lights, ("", "", "") if present else (), ("-", "-", "-") if present else (), round(frac, 3))
+
+    def bar_image(self, crop_bgr: np.ndarray) -> np.ndarray:
+        y0, y1, x0, x1 = self.bar
+        return crop_bgr[y0:y1, x0:x1]
+
+
+class FloatingClassifier(Classifier):
+    """Variante sans panneau noir (config `kind: floating`, Commonwealth 2026) : 3 disques posés
+    directement sur l'image (sol clair derrière), blancs ou rouges, et sous chaque disque rouge une
+    petite pastille sombre avec un point de la couleur du carton. Hors verdict, seuls 3 contours pâles
+    restent à l'écran.
+
+    Présence = les 3 disques sont pleins : blanc très lumineux, peu saturé et uniforme (le sol clair
+    est plus sombre et texturé), ou rouge saturé. Les cartons se lisent comme dans `Classifier`
+    (bande `card_band`, points saturés hors des disques). `dark_frac` contient ici l'écart-type
+    maximal de V dans les disques (contrôle d'uniformité)."""
+
+    def _light(self, hsv: np.ndarray, bgr: np.ndarray, m: np.ndarray) -> str:
+        s, v = np.median(hsv[..., 1][m]), np.median(hsv[..., 2][m])
+        b, g, r = (np.median(bgr[..., i][m]) for i in range(3))
+        if float(hsv[..., 2][m].std()) > self.th["max_v_std"]:
+            return "?"
+        if v >= self.th["white_min_v"] and s <= self.th["white_max_sat"]:
+            return "W"
+        if v >= self.th["red_min_v"] and s >= self.th["red_min_sat"] and r > 1.8 * max(g, b):
+            return "R"
+        return "?"
+
+    def _cards(self, hsv: np.ndarray) -> tuple[tuple, tuple]:
+        # Un arbitre peut montrer 2 cartons côte à côte (bleu + jaune, vu à 2476 s) : leurs points
+        # se touchent, et touchent le bord rouge du disque. On cherche donc les points couleur par
+        # couleur, puis on ne garde que ceux proches du centre du disque (`dot_max_abs_dx`).
+        y0, y1, x0, x1 = self.band
+        band = hsv[y0:y1, x0:x1]
+        sat = (band[..., 1] >= self.th["dot_min_sat"]) & (band[..., 2] >= self.th["dot_min_v"]) & self.band_keep
+        h = band[..., 0]
+        per_ref: list[list[tuple[float, str]]] = [[], [], []]
+        for name, ranges in self.hues.items():
+            m = sat & np.any([(h >= lo) & (h <= hi) for lo, hi in ranges], axis=0)
+            n, _, st, cen = cv2.connectedComponentsWithStats(m.astype(np.uint8))
+            for j in range(1, n):
+                if st[j, 4] < self.th["dot_min_pixels"]:
+                    continue
+                cx = cen[j][0] + x0
+                k = int(np.argmin([abs(cx - lx) for lx in self.light_x]))
+                dx = cx - self.light_x[k]
+                if abs(dx) <= self.th["dot_max_abs_dx"]:
+                    per_ref[k].append((dx, name[0].upper()))
+        tokens, dxs = [], []
+        for dots in per_ref:
+            dots.sort()
+            colors = "".join(c for _, c in dots)
+            tokens.append("-" if not colors else colors if len(colors) == 1 else f"({colors})")
+            dxs.append(",".join(f"{dx:+.0f}" for dx, _ in dots) or "-")
+        return tuple(tokens), tuple(dxs)
+
+    def read(self, crop_bgr: np.ndarray) -> Reading:
+        hsv = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2HSV)
+        lights = "".join(self._light(hsv, crop_bgr, m) for m in self.light_masks)
+        spread = max(float(hsv[..., 2][m].std()) for m in self.light_masks)
+        present = "?" not in lights
+        cards, dxs = self._cards(hsv) if present else ((), ())
+        return Reading(present, lights, cards, dxs, round(spread, 1))
+
+
+def make_classifier(cfg: dict):
+    kind = cfg.get("kind")
+    if kind == "badge":
+        return BadgeClassifier(cfg)
+    if kind == "floating":
+        return FloatingClassifier(cfg)
+    return Classifier(cfg)
+
+
+def badge_texts(video: Path, cfg: dict, clf: "BadgeClassifier", t0: float, t1: float) -> str:
+    """Lit le texte de la barre du badge (« GOOD LIFT », « NO LIFT », puis le motif) sur
+    toute l'apparition ; renvoie les textes distincts, dans l'ordre, séparés par « / »."""
+    import difflib
+    from src.read_banners import tesseract  # import local : read_banners importe ce module
+    seen: dict[str, int] = {}
+    for _, crop in iter_crops(video, cfg["crop_xywh"], t0, t1 + 0.5, fps=2):
+        bar = clf.bar_image(crop)
+        hsv = cv2.cvtColor(bar, cv2.COLOR_BGR2HSV)
+        # Barre jaune : texte sombre sur fond clair → seuil d'Otsu ; sinon texte blanc.
+        yellow = ((hsv[..., 0] >= 18) & (hsv[..., 0] <= 35) & (hsv[..., 1] >= 150)).mean() > 0.4
+        txt = tesseract(bar, "otsu" if yellow else "white", psm=7,
+                        whitelist="ABCDEFGHIJKLMNOPQRSTUVWXYZ ").strip()
+        txt = " ".join(w for w in txt.split() if len(w) >= 2)
+        if len(txt) < 5:
+            continue
+        # Les variantes d'OCR d'un même texte (« NOT OEEP ENOUGH ») sont ramenées à la plus proche
+        # phrase connue, ou fusionnées avec une lecture déjà vue.
+        known = cfg.get("badge_phrases", [])
+        best = max(known, key=lambda k: difflib.SequenceMatcher(None, txt, k).ratio(), default=None)
+        if best and difflib.SequenceMatcher(None, txt, best).ratio() >= 0.6:
+            txt = best
+        else:
+            near = [k for k in seen if difflib.SequenceMatcher(None, txt, k).ratio() >= 0.75]
+            txt = near[0] if near else txt
+        seen[txt] = seen.get(txt, 0) + 1
+    # Lectures isolées non reconnues : bruit d'OCR (transition) → écartées.
+    return " / ".join(t for t, n in seen.items() if n >= 2 or t in cfg.get("badge_phrases", []))
+
+
 # =========================================================================== debug
 
 def zoom_annotated(crop: np.ndarray, cfg: dict, reading: Reading | None, label: str, k: int = 6) -> np.ndarray:
@@ -325,8 +490,9 @@ def zoom_annotated(crop: np.ndarray, cfg: dict, reading: Reading | None, label: 
     cv2.rectangle(img, ((px - cx0) * k, (py - cy0) * k), ((px - cx0 + pw) * k, (py - cy0 + ph) * k), (0, 255, 0), 1)
     for (x, y) in cfg["lights_center_xy"]:
         cv2.circle(img, (int((x - cx0) * k), int((y - cy0) * k)), int(cfg["light_radius_px"] * 0.65 * k), (0, 200, 255), 1)
-    by, hh = cfg["card_band"]["y"] - cy0, cfg["card_band"]["half_h"]
-    cv2.rectangle(img, ((px - cx0 + 1) * k, int((by - hh) * k)), ((px - cx0 + pw - 1) * k, int((by + hh + 1) * k)), (255, 0, 255), 1)
+    if "card_band" in cfg:
+        by, hh = cfg["card_band"]["y"] - cy0, cfg["card_band"]["half_h"]
+        cv2.rectangle(img, ((px - cx0 + 1) * k, int((by - hh) * k)), ((px - cx0 + pw - 1) * k, int((by + hh + 1) * k)), (255, 0, 255), 1)
     text = label if reading is None else (f"{label}  lights={reading.lights} cards={fmt_cards(reading.cards) or '-'}"
                                           f" dx={'|'.join(reading.card_dx)} dark={reading.dark_frac}")
     bar = np.zeros((22, img.shape[1], 3), np.uint8)
@@ -367,7 +533,7 @@ def cmd_calibrate(args) -> int:
     header = ("# ROI du panneau de lumières — générée par `python -m src.detect_verdicts calibrate`.\n"
               "# Coordonnées en pixels dans l'image 1280x720. `validated` passe à true après revue manuelle.\n")
     args.config.write_text(header + yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
-    print(f"→ {args.config.relative_to(ROOT)} ; images : {out_dir.relative_to(ROOT)}/")
+    print(f"→ {args.config} ; images : {out_dir.relative_to(ROOT)}/")
     return 0
 
 
@@ -400,6 +566,8 @@ def summarize(ev: list[tuple[float, Reading]]) -> dict:
     dx_mode = Counter(r.card_dx for _, r in core if r.cards == c_mode).most_common(1)[0][0]
     # Cohérence : un point de carton seulement sous une lumière rouge.
     for i, (l, c) in enumerate(zip(l_mode, c_mode)):
+        if c == "":       # badge sans cartons (Reno 2026) : rien à contrôler
+            continue
         if l == "W" and c != "-":
             notes.append(f"arbitre {i + 1}: point '{c}' sous lumière blanche")
         if l == "R" and c == "-":
@@ -439,7 +607,7 @@ def cmd_scan(args) -> int:
     cfg = yaml.safe_load(args.config.read_text())
     if not cfg.get("validated"):
         print("[avertissement] ROI non validée (validated: false)", file=sys.stderr)
-    clf = Classifier(cfg)
+    clf = make_classifier(cfg)
     readings = []
     for t, crop in iter_crops(args.video, cfg["crop_xywh"], args.start, args.end, args.fps):
         readings.append((t, clf.read(crop)))
@@ -447,7 +615,7 @@ def cmd_scan(args) -> int:
             print(f"  … {fmt_t(t)}", file=sys.stderr)
     events = detect_events(readings, args.min_frames, args.max_gap)
 
-    thumbs_dir = ROOT / "data" / "frames" / "verdicts"
+    thumbs_dir = ROOT / "data" / "frames" / "verdicts" / args.video.stem
     thumbs_dir.mkdir(parents=True, exist_ok=True)
     rows = []
     for i, ev in enumerate(events, 1):
@@ -459,6 +627,9 @@ def cmd_scan(args) -> int:
                 s["notes"] = "; ".join(filter(None, [s["notes"], "affinage 30 fps échoué : t_verdict = scan grossier (±0,25 s)"]))
             else:
                 s["t_verdict"] = t_fine
+        if cfg.get("kind") == "badge":
+            s["cards"], s["card_dx"] = "", ""
+            s["badge_text"] = badge_texts(args.video, cfg, clf, s["t_onset"], s["t_offset"])
         mid = s.pop("_mid")
         x, y, w, h = cfg["crop_xywh"]
         crop = grab(args.video, mid)[y:y + h, x:x + w]

@@ -1,0 +1,45 @@
+{
+  "video_id": "KVWuV0CyXiM",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "M 93,105 Open",
+  "section": {
+    "n_all": 139,
+    "n_squat": 47,
+    "squat_first_t": 314.633,
+    "squat_last_t": 3095.867,
+    "next_section_t": 3582.6
+  },
+  "aligned_agreement": {
+    "agree": 47,
+    "total": 47,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "n_low_confidence": 1,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 47,
+  "results": {
+    "good": 40,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 33,
+    "RWW": 4,
+    "WRW": 3,
+    "RRR": 2,
+    "RRW": 2,
+    "RWR": 2,
+    "WRR": 1
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 60,
+  "n_low_confidence": 11,
+  "verdict_agreement": {
+    "agree": 59,
+    "total": 60,
+    "rate": 0.9833,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 43,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 16
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [
+    {
+      "det_id": 15.0,
+      "t_verdict_hms": "0:14:09.30",
+      "athlete": "Kalju Abner",
+      "attempt": 2,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "flights": [
+    [
+      "Jeff Olsen",
+      "Kalju Abner",
+      "Clifford MacDuff",
+      "John Richardson #1",
+      "Harri Hagfors",
+      "Privat Madienguela",
+      "David Ricks",
+      "Eric Dumas",
+      "Derek Pomana",
+      "Jose Manuel Selem Ramirez",
+      "Luis Zerpa",
+      "Stokeley Sawyers"
+    ],
+    [
+      "Paul Levine",
+      "Aldo Muñoz",
+      "David Charnock",
+      "Jukka Kallionkieli",
+      "Bob Sadler",
+      "Jens Vinther",
+      "Harold Veilleux",
+      "Wilson Martinez",
+      "Denis Bensch"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 200 kg entre Stokeley Sawyers, John Richardson #1 → ordre observé",
+    "vague 1, round 3 : égalité à 207.5 kg entre Jeff Olsen, John Richardson #1 → ordre observé",
+    "vague 1, round 1 : égalité à 180 kg entre Jeff Olsen, Stokeley Sawyers → ordre NON observé (tirage inconnu), choisi par l'alignement : Jeff Olsen, Stokeley Sawyers",
+    "vague 1, round 1 : égalité à 190 kg entre Kalju Abner, John Richardson #1, Clifford MacDuff → ordre NON observé (tirage inconnu), choisi par l'alignement : Kalju Abner, Clifford MacDuff, John Richardson #1",
+    "vague 1, round 1 : égalité à 210 kg entre David Ricks, Privat Madienguela → ordre NON observé (tirage inconnu), choisi par l'alignement : Privat Madienguela, David Ricks",
+    "vague 1, round 2 : égalité à 205 kg entre Kalju Abner, Clifford MacDuff, Harri Hagfors → ordre NON observé (tirage inconnu), choisi par l'alignement : Kalju Abner, Clifford MacDuff, Harri Hagfors"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Jose Manuel Selem Ramirez",
+      "attempt": 1
+    },
+    {
+      "athlete": "Luis Zerpa",
+      "attempt": 1
+    },
+    {
+      "athlete": "Stokeley Sawyers",
+      "attempt": 1
+    }
+  ]
+}

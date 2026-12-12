@@ -42,7 +42,8 @@ import pandas as pd
 import yaml
 
 from src.detect_verdicts import DEFAULT_CFG as OVERLAY_CFG
-from src.detect_verdicts import DEFAULT_VIDEO, ROOT, Classifier, fmt_t, iter_crops
+from src.detect_verdicts import DEFAULT_VIDEO, ROOT, fmt_t, iter_crops
+from src.detect_verdicts import make_classifier as Classifier
 
 DEFAULT_CFG = ROOT / "configs" / "clips.yaml"
 ANN = ROOT / "data" / "annotations"
@@ -90,6 +91,10 @@ def wipe_frac(frame_small: np.ndarray, w: dict) -> float:
     m = ((hsv[..., 0] >= w["hue"][0]) & (hsv[..., 0] <= w["hue"][1]) & (hsv[..., 1] >= w["min_sat"])
          & (hsv[..., 2] >= w["val"][0]) & (hsv[..., 2] <= w["val"][1]))
     return float(m.mean())
+
+
+def rule_hint(c: dict) -> str:
+    return max(c, key=c.get)
 
 
 def find_wipes(video: Path, t0: float, t1: float, w: dict) -> list[tuple[float, float]]:
@@ -195,7 +200,7 @@ def main_movement(args, cfg: dict) -> int:
     meta = probe(args.video)
     fps = meta["fps"]
     src = cv2.VideoCapture(str(args.video))
-    ocfg = yaml.safe_load(OVERLAY_CFG.read_text())
+    ocfg = yaml.safe_load(args.overlay.read_text())
     clf = Classifier(ocfg)
     out_dir = CLIPS_DIR / "movement"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -227,6 +232,7 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--video", type=Path, default=DEFAULT_VIDEO)
     p.add_argument("--config", type=Path, default=DEFAULT_CFG)
+    p.add_argument("--overlay", type=Path, default=OVERLAY_CFG, help="ROI du panneau de lumières de la retransmission")
     p.add_argument("--aligned", type=Path, default=ANN / "aligned.csv")
     p.add_argument("--verdicts", type=Path, default=ANN / "verdicts_detected.csv")
     p.add_argument("--out", type=Path, default=ANN / "clips.csv")
@@ -245,7 +251,7 @@ def main(argv: list[str] | None = None) -> int:
     pre = args.pre if args.pre is not None else cfg["pre_s"]
     gap = args.gap if args.gap is not None else cfg["gap_before_lights_s"]
     margin, wcfg, enc = cfg["margin_s"], cfg["wipe"], cfg["encode"]
-    ocfg = yaml.safe_load(OVERLAY_CFG.read_text())
+    ocfg = yaml.safe_load(args.overlay.read_text())
     clf = Classifier(ocfg)
     meta = probe(args.video)
     fps = meta["fps"]
@@ -273,6 +279,12 @@ def main(argv: list[str] | None = None) -> int:
         if args.only and det not in args.only:
             continue
         lo = max(candidates.values())
+        if t_end - lo < 2.0:
+            # verdict collé au panneau précédent (double détection ou panneau resté affiché) :
+            # pas de fenêtre exploitable avant le verdict, l'essai est écarté.
+            print(f"  det {det} : fenêtre {t_end - lo:.2f} s avant le verdict ({rule_hint(candidates)}), écarté",
+                  flush=True)
+            continue
         wipes = find_wipes(args.video, max(lo, 0.0), t_end, wcfg)
         if wipes:
             candidates["apres_volet_replay"] = wipes[-1][1] + margin

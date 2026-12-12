@@ -1,0 +1,71 @@
+{
+  "clip_id": "wQkrGcbSMko_sq_042",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 15.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e6054e7f-1584-471a-b681-e142b391f842",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète japonais prend la barre sur le rack, recule pour se placer et se stabilise debout jusqu'à environ 19,5 s, moment où il entame sa descente. Il atteint le point le plus bas du squat à 21,0 s, puis remonte complètement seul jusqu'à verrouiller les genoux à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 13.171706,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète japonais prend la barre sur le rack, recule pour se placer et se stabilise debout jusqu'à environ 19,5 s, moment où il entame sa descente. Il atteint le point le plus bas du squat à 21,0 s, puis remonte complètement seul jusqu'à verrouiller les genoux à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18622,
+      "output_tokens": 2332,
+      "thinking_tokens": 1927,
+      "cache_read_tokens": 13173,
+      "total_tokens": 20954
+    }
+  },
+  "answer": {
+    "description": "L'athlète japonais prend la barre sur le rack, recule pour se placer et se stabilise debout jusqu'à environ 19,5 s, moment où il entame sa descente. Il atteint le point le plus bas du squat à 21,0 s, puis remonte complètement seul jusqu'à verrouiller les genoux à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 19.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "IzxiCh9mlXI_sq_062",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "707946a4-a8ba-4d92-ad8c-271eaa5fcd8e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 5,0 s, se place et commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Elle amorce une légère remontée vers 21,5 s puis reste bloquée en bas, et les suiveurs reprennent la barre entre 23,0 s et 23,5 s.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23.5,\"t_move_start\":19}\n",
+    "duration_seconds": 18.887522,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 5,0 s, se place et commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Elle amorce une légère remontée vers 21,5 s puis reste bloquée en bas, et les suiveurs reprennent la barre entre 23,0 s et 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18364,
+      "output_tokens": 3259,
+      "thinking_tokens": 2835,
+      "cache_read_tokens": 13162,
+      "total_tokens": 21623
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 5,0 s, se place et commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Elle amorce une légère remontée vers 21,5 s puis reste bloquée en bas, et les suiveurs reprennent la barre entre 23,0 s et 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19
+  }
+}

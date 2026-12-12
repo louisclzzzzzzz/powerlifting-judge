@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_021",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "46cfc5dc-d370-4626-beb7-30706fc01fc9",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente à 20,0 s, d'atteindre le point bas du squat à 21,0 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":20}\n",
+    "duration_seconds": 16.274962,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente à 20,0 s, d'atteindre le point bas du squat à 21,0 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18775,
+      "output_tokens": 2761,
+      "thinking_tokens": 2367,
+      "cache_read_tokens": 13153,
+      "total_tokens": 21536
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente à 20,0 s, d'atteindre le point bas du squat à 21,0 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 20
+  }
+}

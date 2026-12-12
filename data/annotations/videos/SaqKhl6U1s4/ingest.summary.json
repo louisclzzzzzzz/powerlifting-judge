@@ -1,0 +1,99 @@
+{
+  "video_id": "SaqKhl6U1s4",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "M 93 Open",
+  "section": {
+    "n_all": 185,
+    "n_squat": 61,
+    "squat_first_t": 298.067,
+    "squat_last_t": 3635.767,
+    "next_section_t": 4267.467
+  },
+  "aligned_agreement": {
+    "agree": 55,
+    "total": 60,
+    "rate": 0.9167,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 45,
+        "opl_no_lift": 4
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "n_low_confidence": 3,
+  "unmatched_detections": [
+    61
+  ],
+  "disagreements": [
+    {
+      "det_id": 3,
+      "t_verdict_hms": "0:06:33.83",
+      "athlete": "Duncan Law",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 7,
+      "t_verdict_hms": "0:10:06.20",
+      "athlete": "Daniel Emil Ussing",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 10,
+      "t_verdict_hms": "0:13:00.20",
+      "athlete": "Jun Won Choi",
+      "attempt": 1.0,
+      "lights": "RRW",
+      "cards": "RR-",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 36,
+      "t_verdict_hms": "0:37:19.33",
+      "athlete": "Shimon Tsuruya",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:44:51.77",
+      "athlete": "John Wortel",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 60,
+  "results": {
+    "good": 46,
+    "no_lift": 14
+  },
+  "lights": {
+    "WWW": 40,
+    "RRR": 5,
+    "RWW": 4,
+    "RRW": 3,
+    "WRW": 3,
+    "WWR": 2,
+    "RWR": 2,
+    "WRR": 1
+  }
+}

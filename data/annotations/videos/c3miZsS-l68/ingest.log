@@ -1,0 +1,174 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 105 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/opl_squats_105.csv
+7 athlètes, 21 essais → data/annotations/videos/c3miZsS-l68/opl_squats_105.csv
+résultats : {'good': 14, 'no_lift': 7}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 120 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/opl_squats_120.csv
+8 athlètes, 24 essais → data/annotations/videos/c3miZsS-l68/opl_squats_120.csv
+résultats : {'good': 15, 'no_lift': 9}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 120+ --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/opl_squats_120+.csv
+5 athlètes, 15 essais → data/annotations/videos/c3miZsS-l68/opl_squats_120+.csv
+résultats : {'good': 11, 'no_lift': 4}
+source : opl-data raw @ ea14e141cf227378e43734bb591af5360d90111e
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/c3miZsS-l68.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+27080 frames lues, 167 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/c3miZsS-l68.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/banners_ocr.csv
+#1 0:00:52.33 'JAN ALTERSTEN' essai 1 @ 220.0 [current,empty,empty]
+#3 0:03:24.13 'DARREN GREVILLE' essai 1 @ 232.5 [current,empty,empty]
+#4 0:04:20.97 'FREDERIC SPITZ' essai 1 @ 240.0 [current,empty,empty]
+#5 0:05:17.67 'TONY NIKKEL' essai 1 @ 250.0 [current,empty,empty]
+#6 0:06:22.80 'PJOTR VAN DEN HOEK' essai 1 @ 275.0 [current,empty,empty]
+#7 0:07:22.93 'RYAN STILLS' essai 1 @ 285.0 [current,empty,empty]
+#8 0:08:15.00 'SCOTT ROBERTSON' essai 1 @ 295.0 [current,empty,empty]
+#9 0:09:20.37 'JAN ALTERSTEN' essai 2 @ 230.0 [good,current,empty]
+#11 0:11:27.97 'DARREN GREVILLE' essai 2 @ 252.5 [good,current,empty]
+#12 0:12:29.20 'TONY NIKKEL' essai 2 @ 257.5 [good,current,empty]
+#14 0:14:36.47 'PJOTR VAN DEN HOEK' essai 2 @ 282.5 [good,current,empty]
+#15 0:15:27.87 'SCOTT ROBERTSON' essai 2 @ 295.0 [no_lift,current,empty]
+#16 0:16:51.80 'RYAN STILLS' essai 2 @ 305.0 [good,current,empty]
+#17 0:18:07.33 'ROGER ROGERS' essai 3 @ 232.5 [no_lift,no_lift,current]
+#18 0:19:14.03 'JAN ALTERSTEN' essai 3 @ 235.0 [good,good,current]
+#19 0:20:14.83 'DARREN GREVILLE' essai 3 @ 260.0 [good,good,current]
+#20 0:21:19.57 'TONY NIKKEL' essai 3 @ 262.5 [good,good,current]
+#22 0:23:50.93 'PJOTR VAN DEN HOEK' essai 3 @ 287.5 [good,good,current]
+#23 0:25:22.07 'RYAN STILLS' essai 3 @ 305.0 [good,no_lift,current]
+#24 0:26:09.33 'SCOTT ROBERTSON' essai 3 @ 310.0 [no_lift,good,current]
+#26 0:30:15.07 'DANIEL VELAZQUEZ' essai 1 @ 192.5 [current,empty,empty]
+#27 0:31:26.10 'CRAIG MCMILLAN' essai 1 @ 212.5 [current,empty,empty]
+#28 0:32:34.50 'KENNETH CAMERON' essai 1 @ 220.0 [current,empty,empty]
+#29 0:33:41.17 'ROBERT FULLER' essai 1 @ 222.5 [current,empty,empty]
+#30 0:34:37.80 'DAGBJARTUR FINNSSON' essai 1 @ 225.0 [current,empty,empty]
+#31 0:35:28.97 'NICOLAS URIOSTE' essai 1 @ 230.0 [current,empty,empty]
+#32 0:36:22.90 'DARREN SCARFE' essai 1 @ 237.5 [current,empty,empty]
+#33 0:37:20.20 'BOB EUCKER' essai 1 @ 247.5 [current,empty,empty]
+#34 0:38:16.87 'KAREL RADA' essai 1 @ 250.0 [current,empty,empty]
+#35 0:39:18.17 'PETER MICHAUD' essai 1 @ 260.0 [current,empty,empty]
+#36 0:40:17.17 'SEAN MANDERS' essai 1 @ 285.0 [current,empty,empty]
+#37 0:41:27.00 'TESKHUU ICHINNOROV' essai 2 @ 150.0 [good,current,empty]
+#38 0:42:49.60 'DANIEL VELAZQUEZ' essai 2 @ 200.0 [good,current,empty]
+#39 0:43:51.83 'CRAIG MCMILLAN' essai 2 @ 225.0 [good,current,empty]
+#40 0:44:45.47 'DAGBIARTUR FINNSSON' essai 2 @ 237.5 [good,current,empty]
+#41 0:49:36.03 'KENNETH CAMERON' essai 2 @ 240.0 [good,current,empty]
+#42 0:50:28.33 'NICOLAS URIOSTE' essai 2 @ 242.5 [good,current,empty]
+#43 0:51:38.57 'DARREN SCARFE' essai 2 @ 252.5 [good,current,empty]
+#44 0:52:44.97 'BOB EUCKER' essai 2 @ 257.5 [good,current,empty]
+#45 0:53:44.77 'KAREL RADA' essai 2 @ 265.0 [good,current,empty]
+#46 0:56:05.27 'SEAN MANDERS' essai 2 @ 305.0 [good,current,empty]
+#47 0:57:21.77 'TESKHUU ICHINNOROV' essai 3 @ 150.0 [good,no_lift,current]
+#48 0:58:49.83 'DANIEL VELAZQUEZ' essai 3 @ 205.0 [good,good,current]
+#49 1:00:03.17 'CRAIG MCMILLAN' essai 3 @ 232.5 [good,good,current]
+#50 1:01:36.53 'ROBERT FULLER' essai 3 @ 240.0 [good,no_lift,current]
+#51 1:02:26.83 'DAGBJARTUR FINNSSON' essai 3 @ 240.0 [good,no_lift,current]
+#52 1:03:44.10 'NICOLAS URIOSTE' essai 3 @ 242.5 [good,no_lift,current]
+#53 1:05:02.30 'KENNETH CAMERON' essai 3 @ 255.0 [good,good,current]
+#54 1:05:56.60 'BOB EUCKER' essai 3 @ 257.5 [good,no_lift,current]
+#55 1:06:35.03 'DARREN SCARFE' essai 3 @ 260.0 [good,good,current]
+#56 1:07:45.00 '-KAREL RADA' essai 3 @ 265.0 [good,no_lift,current]
+#57 1:08:46.40 'PETER MICHAUD' essai 3 @ 272.5 [good,no_lift,current]
+#58 1:09:46.30 'SEAN MANDERS' essai 3 @ 305.0 [good,no_lift,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/banners_ocr.csv (53/58 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/aligned.csv --video-url https://www.youtube.com/watch?v=c3miZsS-l68
+vagues : [8, 12] athlètes → 60 essais OPL attendus ; 58 verdicts détectés
+  vague 1 : Jan Altersten, Darren Greville, Frédéric Spitz, Tony Nikkel, Pjotr van den Hoek, Ryan J Stills, Scott Robertson, Roger Rogers
+  vague 2 : Daniel Velazquez, Craig McMillan, Kenneth Cameron, Robert Fuller, Dagbjartur Finnsson, Nicolás Urioste, Darren Scarfe, Bob Eucker, Karel Rada #1, Peter Michaud, Sean Manders, Ichinnorov Teskhuu
+alignés : 58 ; confiance < 0.8 : 7
+accord détection ↔ OPL : 56/58 = 96.5%
+cases du bandeau ↔ OPL : 38/38
+  désaccord #46 0:56:05.27 Sean Manders essai 2 : RWW/nan → OPL no_lift, bandeau no_lift
+  désaccord #48 0:58:49.83 Daniel Velazquez essai 3 : RRW/nan → OPL good, bandeau ∅
+  note : vague 2, round 3 : égalité à 240 kg entre Robert Fuller, Dagbjartur Finnsson → ordre observé
+  note : vague 1, round 1 : égalité à 232.5 kg entre Darren Greville, Roger Rogers → ordre NON observé (tirage inconnu), choisi par l'alignement : Roger Rogers, Darren Greville
+  note : vague 2, round 2 : égalité à 240 kg entre Kenneth Cameron, Robert Fuller → ordre NON observé (tirage inconnu), choisi par l'alignement : Kenneth Cameron, Robert Fuller
+trous : [] [{'athlete': 'Robert Fuller', 'attempt': 2}, {'athlete': 'Peter Michaud', 'attempt': 2}]
+→ data/annotations/videos/c3miZsS-l68/aligned.csv, data/annotations/videos/c3miZsS-l68/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/c3miZsS-l68.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/clips.csv
+c3miZsS-l68_sq_001  0:00:27.33 → 0:00:51.33  (24.0 s, pre)
+c3miZsS-l68_sq_002  0:02:00.13 → 0:02:24.13  (24.0 s, pre)
+c3miZsS-l68_sq_003  0:02:59.13 → 0:03:23.13  (24.0 s, pre)
+c3miZsS-l68_sq_004  0:03:55.98 → 0:04:19.98  (24.0 s, pre)
+c3miZsS-l68_sq_005  0:04:52.68 → 0:05:16.68  (24.0 s, pre)
+c3miZsS-l68_sq_006  0:05:57.80 → 0:06:21.80  (24.0 s, pre)
+c3miZsS-l68_sq_007  0:06:57.93 → 0:07:21.93  (24.0 s, pre)
+c3miZsS-l68_sq_008  0:07:50.00 → 0:08:14.00  (24.0 s, pre)
+c3miZsS-l68_sq_009  0:08:55.38 → 0:09:19.38  (24.0 s, pre)
+c3miZsS-l68_sq_010  0:10:02.93 → 0:10:26.93  (24.0 s, pre)
+c3miZsS-l68_sq_011  0:11:02.98 → 0:11:26.98  (24.0 s, pre)
+c3miZsS-l68_sq_012  0:12:04.20 → 0:12:28.20  (24.0 s, pre)
+c3miZsS-l68_sq_013  0:13:05.50 → 0:13:29.50  (24.0 s, pre)
+c3miZsS-l68_sq_014  0:14:11.48 → 0:14:35.48  (24.0 s, pre)
+c3miZsS-l68_sq_015  0:15:02.88 → 0:15:26.88  (24.0 s, pre)
+c3miZsS-l68_sq_016  0:16:26.80 → 0:16:50.80  (24.0 s, pre)
+c3miZsS-l68_sq_017  0:17:42.33 → 0:18:06.33  (24.0 s, pre)
+c3miZsS-l68_sq_018  0:18:49.03 → 0:19:13.03  (24.0 s, pre)
+c3miZsS-l68_sq_019  0:19:49.83 → 0:20:13.83  (24.0 s, pre)
+c3miZsS-l68_sq_020  0:20:54.58 → 0:21:18.58  (24.0 s, pre)
+c3miZsS-l68_sq_021  0:21:58.68 → 0:22:22.68  (24.0 s, pre)
+c3miZsS-l68_sq_022  0:23:25.93 → 0:23:49.93  (24.0 s, pre)
+c3miZsS-l68_sq_023  0:24:57.08 → 0:25:21.08  (24.0 s, pre)
+c3miZsS-l68_sq_024  0:25:44.33 → 0:26:08.33  (24.0 s, pre)
+c3miZsS-l68_sq_025  0:28:34.93 → 0:28:58.93  (24.0 s, pre)
+c3miZsS-l68_sq_026  0:29:50.08 → 0:30:14.08  (24.0 s, pre)
+c3miZsS-l68_sq_027  0:31:01.10 → 0:31:25.10  (24.0 s, pre)
+c3miZsS-l68_sq_028  0:32:09.50 → 0:32:33.50  (24.0 s, pre)
+c3miZsS-l68_sq_029  0:33:16.18 → 0:33:40.18  (24.0 s, pre)
+c3miZsS-l68_sq_030  0:34:12.80 → 0:34:36.80  (24.0 s, pre)
+c3miZsS-l68_sq_031  0:35:03.98 → 0:35:27.98  (24.0 s, pre)
+c3miZsS-l68_sq_032  0:35:57.90 → 0:36:21.90  (24.0 s, pre)
+c3miZsS-l68_sq_033  0:36:55.20 → 0:37:19.20  (24.0 s, pre)
+c3miZsS-l68_sq_034  0:37:51.88 → 0:38:15.88  (24.0 s, pre)
+c3miZsS-l68_sq_035  0:38:53.18 → 0:39:17.18  (24.0 s, pre)
+c3miZsS-l68_sq_036  0:39:52.18 → 0:40:16.18  (24.0 s, pre)
+c3miZsS-l68_sq_037  0:41:02.00 → 0:41:26.00  (24.0 s, pre)
+c3miZsS-l68_sq_038  0:42:24.60 → 0:42:48.60  (24.0 s, pre)
+c3miZsS-l68_sq_039  0:43:26.83 → 0:43:50.83  (24.0 s, pre)
+c3miZsS-l68_sq_040  0:44:20.48 → 0:44:44.48  (24.0 s, pre)
+c3miZsS-l68_sq_041  0:49:11.03 → 0:49:35.03  (24.0 s, pre)
+c3miZsS-l68_sq_042  0:50:03.33 → 0:50:27.33  (24.0 s, pre)
+c3miZsS-l68_sq_043  0:51:13.58 → 0:51:37.58  (24.0 s, pre)
+c3miZsS-l68_sq_044  0:52:19.98 → 0:52:43.98  (24.0 s, pre)
+c3miZsS-l68_sq_045  0:53:19.78 → 0:53:43.78  (24.0 s, pre)
+c3miZsS-l68_sq_046  0:55:40.28 → 0:56:04.28  (24.0 s, pre)
+c3miZsS-l68_sq_047  0:56:56.78 → 0:57:20.78  (24.0 s, pre)
+c3miZsS-l68_sq_048  0:58:24.83 → 0:58:48.83  (24.0 s, pre)
+c3miZsS-l68_sq_049  0:59:38.18 → 1:00:02.18  (24.0 s, pre)
+c3miZsS-l68_sq_050  1:01:11.53 → 1:01:35.53  (24.0 s, pre)
+c3miZsS-l68_sq_051  1:02:01.83 → 1:02:25.83  (24.0 s, pre)
+c3miZsS-l68_sq_052  1:03:19.10 → 1:03:43.10  (24.0 s, pre)
+c3miZsS-l68_sq_053  1:04:37.30 → 1:05:01.30  (24.0 s, pre)
+c3miZsS-l68_sq_054  1:05:31.60 → 1:05:55.60  (24.0 s, pre)
+c3miZsS-l68_sq_055  1:06:10.03 → 1:06:34.03  (24.0 s, pre)
+c3miZsS-l68_sq_056  1:07:20.00 → 1:07:44.00  (24.0 s, pre)
+c3miZsS-l68_sq_057  1:08:21.40 → 1:08:45.40  (24.0 s, pre)
+c3miZsS-l68_sq_058  1:09:21.30 → 1:09:45.30  (24.0 s, pre)
+→ data/annotations/videos/c3miZsS-l68/clips.csv (58 clips, 23.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/c3miZsS-l68/squats.csv
+58 clips → data/annotations/videos/c3miZsS-l68/squats.csv
+result : {'good': 40, 'no_lift': 18}  (refusés : 18/58 = 31%)
+reason : {'none': 40, 'profondeur_insuffisante': 12, 'autre_faute_ou_essai_non_termine': 5, 'unknown': 1}
+confidence min : 0.300

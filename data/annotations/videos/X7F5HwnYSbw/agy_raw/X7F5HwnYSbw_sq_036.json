@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_036",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ebe701c0-20be-4824-84fb-aad236b3612f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (David Charnock) sort la barre du rack entre t=5.0s et t=11.5s, se stabilise debout jusqu'à t=19.5s, commence sa descente juste après t=19.5s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à t=22.5s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 15.193588,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (David Charnock) sort la barre du rack entre t=5.0s et t=11.5s, se stabilise debout jusqu'à t=19.5s, commence sa descente juste après t=19.5s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à t=22.5s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18676,
+      "output_tokens": 2279,
+      "thinking_tokens": 1854,
+      "cache_read_tokens": 13156,
+      "total_tokens": 20955
+    }
+  },
+  "answer": {
+    "description": "L'athlète (David Charnock) sort la barre du rack entre t=5.0s et t=11.5s, se stabilise debout jusqu'à t=19.5s, commence sa descente juste après t=19.5s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à t=22.5s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 19.5
+  }
+}

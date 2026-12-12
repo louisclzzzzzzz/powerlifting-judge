@@ -1,0 +1,71 @@
+{
+  "clip_id": "FCTZ73jEeHM_sq_028",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 31.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8fd42e9e-3f58-4fd1-8d05-211f1b64fed6",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre et se stabilise debout jusqu'à t=19.0s, puis entame sa descente et atteint le point le plus bas à t=20.5s. Après une tentative de remontée vers t=21.0s-21.5s, il redescend à t=22.0s où les suiveurs reprennent la barre et la remontent avec lui pour la reposer sur les chandelles (t=22.5s-23.5s).\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":22,\"t_move_start\":19}\n",
+    "duration_seconds": 29.740922,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre et se stabilise debout jusqu'à t=19.0s, puis entame sa descente et atteint le point le plus bas à t=20.5s. Après une tentative de remontée vers t=21.0s-21.5s, il redescend à t=22.0s où les suiveurs reprennent la barre et la remontent avec lui pour la reposer sur les chandelles (t=22.5s-23.5s).",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 22,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18538,
+      "output_tokens": 5696,
+      "thinking_tokens": 5246,
+      "cache_read_tokens": 13168,
+      "total_tokens": 24234
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre et se stabilise debout jusqu'à t=19.0s, puis entame sa descente et atteint le point le plus bas à t=20.5s. Après une tentative de remontée vers t=21.0s-21.5s, il redescend à t=22.0s où les suiveurs reprennent la barre et la remontent avec lui pour la reposer sur les chandelles (t=22.5s-23.5s).",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 22,
+    "t_move_start": 19
+  }
+}

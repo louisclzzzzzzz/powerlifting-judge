@@ -1,0 +1,88 @@
+{
+  "n_detected": 54,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 51,
+  "n_low_confidence": 15,
+  "verdict_agreement": {
+    "agree": 50,
+    "total": 51,
+    "rate": 0.9804,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 31,
+    "total": 31
+  },
+  "disagreements": [
+    {
+      "det_id": 1,
+      "t_verdict_hms": "0:04:36.13",
+      "athlete": "Siwoo Jung",
+      "attempt": 1.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "flights": [
+    [
+      "Hynek Fránek",
+      "Erik Mata",
+      "Rodrigo Jamar Santanna",
+      "Siwoo Jung",
+      "Patrik Tomko",
+      "Dominic Boss",
+      "Vitor de Paula",
+      "Martynas Norkus"
+    ],
+    [
+      "Samuel Forsberg",
+      "Matthew Henry #1",
+      "Alexander Örn Kárason",
+      "Jacob Slump",
+      "Imad Hamich",
+      "Bjarne Dücker",
+      "Jonathan Celis",
+      "Ilyes Bentalha",
+      "Kenneth Nwaezeigwe"
+    ]
+  ],
+  "not_in_video": [
+    "Anatolii Novopismennyi",
+    "Anthony McNaughton",
+    "Diego Octavio Salgado",
+    "Eliam Tchandeu Noundou",
+    "Emil Norling",
+    "Ezeiel Amponsah",
+    "Nathaniel Massiah",
+    "Regin SGA Stergakis",
+    "Seungwan Choi"
+  ],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 260 kg entre Patrik Tomko, Dominic Boss → ordre observé",
+    "vague 2, round 1 : égalité à 305 kg entre Bjarne Dücker, Jonathan Celis → ordre observé",
+    "vague 2, round 3 : égalité à 302.5 kg entre Kenneth Nwaezeigwe, Samuel Forsberg, Jacob Slump → ordre observé",
+    "vague 2, round 3 : égalité à 315 kg entre Matthew Henry #1, Alexander Örn Kárason → ordre observé",
+    "vague 1, round 1 : égalité à 245 kg entre Patrik Tomko, Siwoo Jung → ordre NON observé (tirage inconnu), choisi par l'alignement : Siwoo Jung, Patrik Tomko",
+    "vague 1, round 1 : égalité à 250 kg entre Dominic Boss, Martynas Norkus → ordre NON observé (tirage inconnu), choisi par l'alignement : Dominic Boss, Martynas Norkus",
+    "vague 1, round 2 : égalité à 295 kg entre Erik Mata, Hynek Fránek, Rodrigo Jamar Santanna → ordre NON observé (tirage inconnu), choisi par l'alignement : Erik Mata, Rodrigo Jamar Santanna, Hynek Fránek",
+    "vague 1, round 3 : égalité à 275 kg entre Patrik Tomko, Vitor de Paula → ordre NON observé (tirage inconnu), choisi par l'alignement : Vitor de Paula, Patrik Tomko",
+    "vague 2, round 1 : égalité à 275 kg entre Matthew Henry #1, Kenneth Nwaezeigwe → ordre NON observé (tirage inconnu), choisi par l'alignement : Kenneth Nwaezeigwe, Matthew Henry #1"
+  ],
+  "unmatched_detections": [
+    6,
+    10,
+    19
+  ],
+  "unmatched_opl": []
+}

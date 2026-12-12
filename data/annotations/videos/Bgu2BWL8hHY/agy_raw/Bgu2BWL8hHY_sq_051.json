@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_051",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "a108e70f-31fe-4eb2-a08c-e984add7c2ff",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place et attend l'ordre de départ immobile jusqu'à 18,0 s. Elle entame sa descente entre 18,0 s et 18,5 s, atteint le point le plus bas vers 20,0 s, puis remonte seule jusqu'à verrouiller les genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 20.680365,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place et attend l'ordre de départ immobile jusqu'à 18,0 s. Elle entame sa descente entre 18,0 s et 18,5 s, atteint le point le plus bas vers 20,0 s, puis remonte seule jusqu'à verrouiller les genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18795,
+      "output_tokens": 3793,
+      "thinking_tokens": 3381,
+      "cache_read_tokens": 13158,
+      "total_tokens": 22588
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place et attend l'ordre de départ immobile jusqu'à 18,0 s. Elle entame sa descente entre 18,0 s et 18,5 s, atteint le point le plus bas vers 20,0 s, puis remonte seule jusqu'à verrouiller les genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

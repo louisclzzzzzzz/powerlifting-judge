@@ -1,0 +1,66 @@
+{
+  "n_detected": 54,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 41,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Kelley Sherwin",
+      "Géraldine Verlaine",
+      "Toni Vernelli",
+      "Angelina Lane",
+      "Eva Buxbom",
+      "Nanako Sato",
+      "Luisa Arienta",
+      "Suzanne Hartwig-Gary"
+    ],
+    [
+      "Jasmin Treimer",
+      "Megumi Kiyota",
+      "Heather Ayles",
+      "Ellinor Kempe",
+      "Louise de Jong",
+      "Ekta Vishnoi",
+      "Jo Ann Aita",
+      "Ada Chuyo",
+      "Sabine Wittenburg",
+      "Kimberly Ellis #1"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 87.5 kg entre Kelley Sherwin, Géraldine Verlaine → ordre observé",
+    "vague 1, round 3 : égalité à 90 kg entre Kelley Sherwin, Géraldine Verlaine → ordre observé",
+    "vague 1, round 3 : égalité à 115 kg entre Eva Buxbom, Nanako Sato → ordre observé",
+    "vague 1, round 3 : égalité à 137.5 kg entre Luisa Arienta, Suzanne Hartwig-Gary → ordre observé",
+    "vague 2, round 2 : égalité à 100 kg entre Jasmin Treimer, Sabine Wittenburg → ordre observé",
+    "vague 2, round 2 : égalité à 115 kg entre Ellinor Kempe, Kimberly Ellis #1 → ordre observé",
+    "vague 2, round 2 : égalité à 120 kg entre Megumi Kiyota, Louise de Jong → ordre observé",
+    "vague 2, round 3 : égalité à 105 kg entre Jasmin Treimer, Sabine Wittenburg → ordre observé",
+    "vague 2, round 3 : égalité à 115 kg entre Heather Ayles, Ellinor Kempe → ordre observé",
+    "vague 2, round 1 : égalité à 95 kg entre Jasmin Treimer, Sabine Wittenburg → ordre NON observé (tirage inconnu), choisi par l'alignement : Jasmin Treimer, Sabine Wittenburg",
+    "vague 2, round 1 : égalité à 110 kg entre Megumi Kiyota, Heather Ayles, Ellinor Kempe, Kimberly Ellis #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Megumi Kiyota, Heather Ayles, Ellinor Kempe, Kimberly Ellis #1"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

@@ -1,0 +1,65 @@
+{
+  "video_id": "jmJI3xfxC00",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 83,93 Masters 2",
+  "section": {
+    "n_all": 180,
+    "n_squat": 60,
+    "squat_first_t": 249.933,
+    "squat_last_t": 3639.433,
+    "next_section_t": 4317.6
+  },
+  "aligned_agreement": {
+    "agree": 50,
+    "total": 51,
+    "rate": 0.9804,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "n_low_confidence": 22,
+  "unmatched_detections": [
+    7,
+    17,
+    26,
+    33,
+    36,
+    43,
+    46,
+    53,
+    56
+  ],
+  "disagreements": [
+    {
+      "det_id": 22,
+      "t_verdict_hms": "0:25:01.17",
+      "athlete": "Jorge Tejeda",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 51,
+  "results": {
+    "good": 40,
+    "no_lift": 11
+  },
+  "lights": {
+    "WWW": 39,
+    "RRR": 8,
+    "WRW": 1,
+    "WRR": 1,
+    "RRW": 1,
+    "WWR": 1
+  }
+}

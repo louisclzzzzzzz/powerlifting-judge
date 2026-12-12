@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_046",
+  "model": "gemini-4-neon-medium",
+  "seconds": 38.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "fa86e5a1-96b6-4fe4-9dd9-0a877bee4e4b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule pour se placer, puis entame sa descente à 16,0 s jusqu'au point le plus bas à 17,5 s. Après une remontée lente et difficile, il revient complètement debout seul, genoux verrouillés, à 21,5 s sans intervention des suiveurs.\",\"essai_termine\":true,\"t_bottom\":17.5,\"t_move_end\":21.5,\"t_move_start\":16}\n",
+    "duration_seconds": 36.7712,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule pour se placer, puis entame sa descente à 16,0 s jusqu'au point le plus bas à 17,5 s. Après une remontée lente et difficile, il revient complètement debout seul, genoux verrouillés, à 21,5 s sans intervention des suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 17.5,
+      "t_move_end": 21.5,
+      "t_move_start": 16
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7287,
+      "output_tokens": 3646,
+      "thinking_tokens": 3243,
+      "cache_read_tokens": 22839,
+      "total_tokens": 10933
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule pour se placer, puis entame sa descente à 16,0 s jusqu'au point le plus bas à 17,5 s. Après une remontée lente et difficile, il revient complètement debout seul, genoux verrouillés, à 21,5 s sans intervention des suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 17.5,
+    "t_move_end": 21.5,
+    "t_move_start": 16
+  }
+}

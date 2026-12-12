@@ -1,0 +1,59 @@
+{
+  "video_id": "wxxHK8ndIvc",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "M 105 Open",
+  "section": {
+    "n_all": 160,
+    "n_squat": 54,
+    "squat_first_t": 276.133,
+    "squat_last_t": 3273.367,
+    "next_section_t": 3923.0
+  },
+  "aligned_agreement": {
+    "agree": 50,
+    "total": 51,
+    "rate": 0.9804,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "n_low_confidence": 15,
+  "unmatched_detections": [
+    6,
+    10,
+    19
+  ],
+  "disagreements": [
+    {
+      "det_id": 1,
+      "t_verdict_hms": "0:04:36.13",
+      "athlete": "Siwoo Jung",
+      "attempt": 1.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "n_clips": 51,
+  "results": {
+    "good": 48,
+    "no_lift": 3
+  },
+  "lights": {
+    "WWW": 42,
+    "RRR": 3,
+    "RWW": 2,
+    "WWR": 2,
+    "RWR": 1,
+    "WRW": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "n_detected": 66,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 66,
+  "n_low_confidence": 10,
+  "verdict_agreement": {
+    "agree": 66,
+    "total": 66,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 54,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Monika Glatzel",
+      "Silja Mansikka-Aho",
+      "Barbara Beaudin",
+      "Åshild Bjørnerem",
+      "Gail-Ann Breese",
+      "Pamela King",
+      "Frances Angeli",
+      "Heather Tagg",
+      "Roberta Carlson #1",
+      "Carole Condon"
+    ],
+    [
+      "Ute Ellringmann",
+      "Jackie Blasbery",
+      "Jillian de Coninck",
+      "Tracy Chipping",
+      "Marcia Homer",
+      "Gwendoline Currey",
+      "Heidi Meeley",
+      "Brenda Hunter",
+      "Brenda Billings",
+      "Åsa Blomgren",
+      "Elsa Pálsdóttir",
+      "Katherine Lawrence"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 3 : égalité à 130 kg entre Frances Angeli, Pamela King → ordre observé",
+    "vague 2, round 1 : égalité à 112.5 kg entre Marcia Homer, Gwendoline Currey → ordre observé",
+    "vague 2, round 1 : égalité à 125 kg entre Brenda Hunter, Brenda Billings → ordre observé",
+    "vague 2, round 3 : égalité à 125 kg entre Tracy Chipping, Marcia Homer, Gwendoline Currey → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

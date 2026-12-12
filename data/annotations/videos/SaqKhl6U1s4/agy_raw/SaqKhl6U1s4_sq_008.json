@@ -1,0 +1,71 @@
+{
+  "clip_id": "SaqKhl6U1s4_sq_008",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 183.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8a39b32b-7a5e-43fd-936c-b0f0f499945e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack et se stabilise debout jusqu'à 18,5 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte seul jusqu'au verrouillage des genoux en position debout à 22,0 s avant de raccrocher la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.5}\n",
+    "duration_seconds": 181.469558,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack et se stabilise debout jusqu'à 18,5 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte seul jusqu'au verrouillage des genoux en position debout à 22,0 s avant de raccrocher la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31906,
+      "output_tokens": 3206,
+      "thinking_tokens": 2803,
+      "cache_read_tokens": 0,
+      "total_tokens": 35112
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack et se stabilise debout jusqu'à 18,5 s, puis entame sa descente jusqu'au point le plus bas à 20,0 s. Il remonte seul jusqu'au verrouillage des genoux en position debout à 22,0 s avant de raccrocher la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.5
+  }
+}

@@ -1,0 +1,70 @@
+video_id: SaqKhl6U1s4
+anchor:
+  template_video: data/raw/QVjeY204Pxc.mp4
+  ref_time: 592.0
+  rect_xyxy:
+  - 300
+  - 672
+  - 765
+  - 691
+  search_xyxy:
+  - 0
+  - 540
+  - 820
+  - 720
+  match_min: 0.55
+fields:
+  rank:
+  - 80
+  - -112
+  - 220
+  - -84
+  country:
+  - -162
+  - -72
+  - -110
+  - -42
+  name:
+  - -65
+  - -75
+  - 460
+  - -39
+  slot1:
+  - -62
+  - -32
+  - 2
+  - -6
+  slot2:
+  - 36
+  - -32
+  - 100
+  - -6
+  slot3:
+  - 138
+  - -32
+  - 206
+  - -6
+  best:
+  - 365
+  - -32
+  - 432
+  - -6
+slot_colors:
+  good:
+  - 40
+  - 85
+  no_lift:
+  - - 0
+    - 10
+  - - 165
+    - 180
+  best:
+  - 15
+  - 35
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

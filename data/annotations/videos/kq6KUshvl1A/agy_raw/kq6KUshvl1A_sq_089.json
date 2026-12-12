@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_089",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "40b0402b-1e47-4c9d-93d8-aed8c95b11d1",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 4,5 s, se place puis amorce sa descente vers 17,2 s jusqu'au point le plus bas à 20,0 s. Après une brève amorce de remontée vers 20,5-21,0 s, il redescend au fond du squat (22,0-22,5 s) et les suiveurs reprennent la barre pour le remonter jusqu'à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":20,\"t_move_end\":23.5,\"t_move_start\":17.2}\n",
+    "duration_seconds": 21.844051,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 4,5 s, se place puis amorce sa descente vers 17,2 s jusqu'au point le plus bas à 20,0 s. Après une brève amorce de remontée vers 20,5-21,0 s, il redescend au fond du squat (22,0-22,5 s) et les suiveurs reprennent la barre pour le remonter jusqu'à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 20,
+      "t_move_end": 23.5,
+      "t_move_start": 17.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18492,
+      "output_tokens": 3523,
+      "thinking_tokens": 3086,
+      "cache_read_tokens": 13168,
+      "total_tokens": 22015
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 4,5 s, se place puis amorce sa descente vers 17,2 s jusqu'au point le plus bas à 20,0 s. Après une brève amorce de remontée vers 20,5-21,0 s, il redescend au fond du squat (22,0-22,5 s) et les suiveurs reprennent la barre pour le remonter jusqu'à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 20,
+    "t_move_end": 23.5,
+    "t_move_start": 17.2
+  }
+}

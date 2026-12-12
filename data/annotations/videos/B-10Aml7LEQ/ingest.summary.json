@@ -1,0 +1,57 @@
+{
+  "video_id": "B-10Aml7LEQ",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 59,66,74,83,93,105,120 Masters 4",
+  "section": {
+    "n_all": 170,
+    "n_squat": 55,
+    "squat_first_t": 964.467,
+    "squat_last_t": 5238.433,
+    "next_section_t": 5966.5
+  },
+  "aligned_agreement": {
+    "agree": 54,
+    "total": 55,
+    "rate": 0.9818,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "n_low_confidence": 10,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 36.0,
+      "t_verdict_hms": "1:04:44.67",
+      "athlete": "Lorenzo Poletto",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 55,
+  "results": {
+    "good": 38,
+    "no_lift": 15,
+    "unknown": 2
+  },
+  "lights": {
+    "WWW": 32,
+    "WRW": 6,
+    "RRR": 5,
+    "RRW": 5,
+    "RWW": 3,
+    "WRR": 2,
+    "RWR": 2
+  }
+}

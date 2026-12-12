@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_043",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 14.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8c655e57-23b3-45f0-80d1-cfd55ac45499",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Aucun essai de squat ni aucun athlète avec une barre n'apparaît dans les 48 vignettes (t=0.0s à t=23.5s). Les images montrent uniquement deux officiels ou membres du staff debout à côté du tableau des scores IPF / Powerlifting America (l'homme avec des documents s'éloigne brièvement vers l'arrière-plan entre t=16.5s et t=19.0s avant de revenir).\",\"essai_termine\":false,\"t_bottom\":null,\"t_move_end\":null,\"t_move_start\":null}\n",
+    "duration_seconds": 12.078596,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Aucun essai de squat ni aucun athlète avec une barre n'apparaît dans les 48 vignettes (t=0.0s à t=23.5s). Les images montrent uniquement deux officiels ou membres du staff debout à côté du tableau des scores IPF / Powerlifting America (l'homme avec des documents s'éloigne brièvement vers l'arrière-plan entre t=16.5s et t=19.0s avant de revenir).",
+      "essai_termine": false,
+      "t_bottom": null,
+      "t_move_end": null,
+      "t_move_start": null
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18605,
+      "output_tokens": 2042,
+      "thinking_tokens": 1617,
+      "cache_read_tokens": 13168,
+      "total_tokens": 20647
+    }
+  },
+  "answer": {
+    "description": "Aucun essai de squat ni aucun athlète avec une barre n'apparaît dans les 48 vignettes (t=0.0s à t=23.5s). Les images montrent uniquement deux officiels ou membres du staff debout à côté du tableau des scores IPF / Powerlifting America (l'homme avec des documents s'éloigne brièvement vers l'arrière-plan entre t=16.5s et t=19.0s avant de revenir).",
+    "essai_termine": false,
+    "t_bottom": null,
+    "t_move_end": null,
+    "t_move_start": null
+  }
+}

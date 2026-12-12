@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "61e098dc542d8005a0a3684e982fceb856f25de3",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/61e098dc542d8005a0a3684e982fceb856f25de3/meet-data/epf/2403/entries.csv",
+      "sha256": "f190c9a3e535f028bb1c377503c3e1fe8083749a1252940b8bbfb4c722b670de"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/61e098dc542d8005a0a3684e982fceb856f25de3/meet-data/epf/2403/meet.csv",
+      "sha256": "09957734f4b96d8a6a0c60f758d3fb0c923b8abc89275dd0a8cfe5469a0ce2bf"
+    }
+  },
+  "meet": {
+    "Federation": "EPF",
+    "Date": "2024-03-12",
+    "MeetCountry": "Croatia",
+    "MeetState": "",
+    "MeetTown": "Velika Gorica",
+    "MeetName": "European Open Classic Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-09T09:38:20+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "84",
+    "division": "Open",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 9,
+  "n_attempts": 27,
+  "consistency_issues": []
+}

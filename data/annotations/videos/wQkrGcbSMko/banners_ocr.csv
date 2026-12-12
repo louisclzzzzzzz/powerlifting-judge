@@ -1,0 +1,70 @@
+det_id,t_verdict,t_verdict_hms,banner_found,notes,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load
+1,928.9,0:15:28.90,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+2,1034.467,0:17:14.47,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",1013.4,1013.4,0.571,1.0,RSA,RANK |. —,,Buke,Buke,current,240.0,empty,,empty,,1.0,240.0
+3,1095.533,0:18:15.53,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",1063.467,1069.467,0.663,6.0,CRO,RANK _.”,,Milikic _,Milikic ¦ Milikic _,current,245.0,empty,,empty,,1.0,245.0
+4,1132.433,0:18:52.43,True,,1115.033,1116.033,0.621,2.0,CYP,RANK ©,,inanic inanis,inanic inanis ¦ inanie Inanis,current,250.0,empty,,empty,,1.0,250.0
+5,1198.933,0:19:58.93,True,,1156.433,1156.433,0.644,1.0,RSA,RANK - —,,Jaco Jacobsz,Jaco Jacobsz,current,260.0,empty,,empty,,1.0,260.0
+6,1253.667,0:20:53.67,True,,1228.933,1230.933,0.632,3.0,MEX,RANK —,,rturo Axel Arredondo Carrasco,rturo Axel Arredondo Carrasco ¦ rturo el Arredondo Carrasco,current,265.0,empty,,empty,,1.0,265.0
+7,1319.3,0:21:59.30,True,,1272.167,1276.167,0.575,3.0,KOR,RANK .-: 7%,,Veo’ ee,Veen ee ¦ Venn ee ¦ Veo’ ee,current,270.0,empty,,empty,,1.0,270.0
+8,1372.7,0:22:52.70,True,,1340.3,1340.3,0.565,1.0,MLT,RANK iv ©,,eco acco,eco acco,current,270.0,empty,,empty,,1.0,270.0
+9,1483.733,0:24:43.73,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",1454.2,1456.7,0.651,5.0,CHI,RANK « 7.,,ernardo Joaquin ibanez Pawathon,ernardo Jgaquin ibanez Pawathon ¦ ernardo Joaquin ibanez Pawathon,current,280.0,empty,,empty,,1.0,280.0
+10,1539.333,0:25:39.33,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",1508.233,1511.733,0.617,6.0,HUN,RANK,,Erik,Erik,current,285.0,empty,,empty,,1.0,285.0
+11,1664.733,0:27:44.73,True,"5 apparitions du bandeau dans la fenêtre, la dernière est gardée",1634.833,1636.833,0.615,5.0,SGP,RANK (iu,240.0,fan,Tan ¦ fan,good,240.0,current,257.5,empty,,2.0,257.5
+12,1732.4,0:28:52.40,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+13,1777.233,0:29:37.23,True,,1758.4,1759.4,0.628,2.0,CYP,,250.0,inanie inanis,Kinanie inanis ¦ inanie inanis,good,250.0,current,270.0,empty,,2.0,270.0
+14,1851.067,0:30:51.07,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",1800.733,1803.233,0.629,3.0,KOR,RANK —,270.0,Veo ee,"Vee"" ee ¦ Veo ee ¦ eos ee",good,270.0,current,275.0,empty,,2.0,275.0
+15,1915.833,0:31:55.83,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+16,1972.933,0:32:52.93,True,,1942.833,1942.833,0.623,1.0,MEX,,265.0,rturo Axel Arredondo Carrasco,rturo Axel Arredondo Carrasco,good,265.0,current,277.5,empty,,2.0,277.5
+17,2032.8,0:33:52.80,True,,1994.433,1994.433,0.589,1.0,MLT,,270.0,Caco acco,Caco acco,good,270.0,current,290.0,empty,,2.0,290.0
+18,2088.633,0:34:48.63,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",2056.8,2056.8,0.586,1.0,SGP,,280.0,Winston Ang,Winston Ang,good,280.0,current,295.0,empty,,2.0,295.0
+19,2145.8,0:35:45.80,True,,2106.633,2106.633,0.664,1.0,CHI,RANK = |,,ernardo Joaquin ibanez Pawathon,ernardo Joaquin ibanez Pawathon,no_lift,280.0,current,300.0,empty,,2.0,300.0
+20,2193.2,0:36:33.20,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+21,2269.467,0:37:49.47,True,,2228.2,2228.2,0.572,1.0,RSA,RANK,255.0,Duke,Duke,good,240.0,good,255.0,current,262.5,3.0,262.5
+22,2346.667,0:39:06.67,True,,2297.467,2297.967,0.632,2.0,CRO,,260.0,Milkic,MilRkic ¦ Milkic,good,245.0,good,260.0,current,265.0,3.0,265.0
+23,2397.733,0:39:57.73,True,,2369.167,2369.667,0.557,2.0,SGP,,257.5,fan,fan,good,240.0,good,257.5,current,270.0,3.0,270.0
+24,2445.633,0:40:45.63,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",2432.233,2433.233,0.567,2.0,CYP,,250.0,inanié iInanis,inanié iInanis,good,250.0,no_lift,270.0,current,275.0,3.0,275.0
+25,2515.1,0:41:55.10,True,,2468.133,2470.133,0.643,5.0,KOR,RANK,275.0,"Veo"" ee","Ven"" ee ¦ Veo"" ee ¦ Veo”? ee",good,270.0,good,275.0,current,280.0,3.0,280.0
+26,2585.133,0:43:05.13,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+27,2637.633,0:43:57.63,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",2612.133,2614.633,0.668,6.0,MEX,RANK 2 es,277.5,rturo Axel Arredondo Carrasco,Arre dol rredondo Carrasco ¦ Kure wel . oO rredondo Carrasco ¦ rturo Axel Arredondo Carrasco,good,265.0,good,277.5,current,285.0,3.0,285.0
+28,2699.533,0:44:59.53,True,,2656.133,2670.633,0.693,6.0,MLT,,290.0,CaecO acco,CaO. acco ¦ CaecO acco ¦ eaeco acco ¦ eco acco,good,270.0,good,290.0,current,297.5,3.0,297.5
+29,2749.6,0:45:49.60,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+30,2800.6,0:46:40.60,True,,2775.1,2780.6,0.63,6.0,HUN,,285.0,Erik,Erik,good,285.0,no_lift,300.0,current,300.0,3.0,300.0
+31,2873.1,0:47:53.10,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",2841.1,2841.1,0.581,1.0,CHI,RANK,300.0,ernardo Joaquin ibanez Pawathon _,ernardo Joaquin ibanez Pawathon _,no_lift,280.0,good,300.0,current,315.0,3.0,315.0
+32,2940.5,0:49:00.50,False,bandeau non trouvé entre les deux verdicts,,,,,,,,,,,,,,,,,
+33,2994.633,0:49:54.63,True,,2965.5,2973.5,0.74,6.0,QAT,RANK (© |,,Abdallah Mohamed,Abdallah Mohamed,current,270.0,empty,,empty,,1.0,270.0
+34,3052.667,0:50:52.67,True,,3013.133,3028.633,0.683,6.0,IRL,RANK °°,,Jonathan Akagha,Jonathan Akagha,current,272.5,empty,,empty,,1.0,272.5
+35,3109.867,0:51:49.87,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",3083.167,3087.667,0.745,6.0,POL,RANK =.=:,,Adrian . Swierczynski,Adrian . Swierczynski,current,280.0,empty,,empty,,1.0,280.0
+36,3172.033,0:52:52.03,True,,3131.367,3143.867,0.721,6.0,AUS,RANK |,,Hung Phan,Hung Phan,current,282.5,empty,,empty,,1.0,282.5
+37,3226.0,0:53:46.00,True,,3199.033,3206.533,0.736,6.0,SLO,RANK |...,,Uros Pihler,Uros Pihler,current,285.0,empty,,empty,,1.0,285.0
+38,3278.4,0:54:38.40,True,,3253.5,3262.5,0.603,6.0,BEL,RANK —,,Jonathan Celis,Jonathan Celis,current,290.0,empty,,empty,,1.0,290.0
+39,3330.067,0:55:30.07,True,,3305.4,3308.9,0.667,6.0,NED,RANK =<: .:,,Jacob Slump,Jacob Slump,current,290.0,empty,,empty,,1.0,290.0
+40,3382.733,0:56:22.73,True,,3354.067,3355.567,0.56,3.0,ITA,RANK («: 2’,,Matteo Marzolla,Matteo Marzolla,current,295.0,empty,,empty,,1.0,295.0
+41,3440.033,0:57:20.03,True,,3406.733,3407.733,0.636,2.0,CZE,RANK «=,,Tomas . Schranil,Tomas . Schranil,current,300.0,empty,,empty,,1.0,300.0
+42,3502.233,0:58:22.23,True,,3462.533,3467.533,0.638,6.0,JPN,RANK = —,,Ayuto . Motoki,Ayuto . Motoki,current,300.0,empty,,empty,,1.0,300.0
+43,3569.467,0:59:29.47,True,,3534.233,3541.733,0.66,6.0,TUN,RANK | :,,Fares | Sboui,Fares SOS Sboul ¦ Fares | Sboui ¦ Fares | Sboul,current,310.0,empty,,empty,,1.0,310.0
+44,3640.633,1:00:40.63,True,,3595.967,3595.967,0.6,1.0,GER,RAT IE,,Timo Jakobi,Timo Jakobi,current,322.5,empty,,empty,,1.0,322.5
+45,3697.033,1:01:37.03,True,,3670.633,3676.133,0.658,6.0,CZE,RANK. 3.,260.0,Vit Okrouhly,Vit Okrouhly,good,260.0,current,275.0,empty,,2.0,275.0
+46,3744.233,1:02:24.23,True,,3715.033,3718.533,0.726,6.0,QAT,RANK — -,270.0,Abdallah Mohamed,Abdallah Mohamed,good,270.0,current,285.0,empty,,2.0,285.0
+47,3811.233,1:03:31.23,True,,3763.733,3774.733,0.743,6.0,IRL,RANK —°) >,272.5,Jonathan Akagha,Jonathan Akagha,good,272.5,current,287.5,empty,,2.0,287.5
+48,3868.433,1:04:28.43,True,,3829.233,3836.233,0.74,6.0,NED,RANK...,290.0,Jacob Slump,Jacob Slump,good,290.0,current,295.0,empty,,2.0,295.0
+49,3914.4,1:05:14.40,True,,3885.933,3886.433,0.591,2.0,ITA,RANK :,,Matteo Marzolla,Matteo Marzolla,no_lift,295.0,current,295.0,empty,,2.0,295.0
+50,3974.467,1:06:14.47,True,"3 apparitions du bandeau dans la fenêtre, la dernière est gardée",3948.4,3950.4,0.595,5.0,AUS,RANK | :,282.5,Hung Phan,Hung Phan ¦ Hung TT as | Phan Nasal 5 — 4,good,282.5,current,297.5,empty,,2.0,297.5
+51,4027.233,1:07:07.23,True,,3992.967,3997.967,0.691,6.0,SLO,RANK |: .:,285.0,Uros Pihler,Uros Pihler,good,285.0,current,297.5,empty,,2.0,297.5
+52,4073.0,1:07:53.00,True,,4048.733,4055.233,0.672,6.0,CZE,RANK .,,Tomas . Schranil,Tomas . Schranil ¦ Tomas 7 Schranil ¦ Tomas Schranil,no_lift,300.0,current,300.0,empty,,2.0,300.0
+53,4123.8,1:08:43.80,True,,4094.5,4104.5,0.714,6.0,POL,RANK = ©:,280.0,Adrian . Swierczynski,Adrian . Swierczynski,good,280.0,current,300.0,empty,,2.0,300.0
+54,4176.333,1:09:36.33,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4152.8,4157.8,0.729,6.0,BEL,RANK |. cu:,290.0,Jonathan Celis,Jonathan Celis,good,290.0,current,310.0,empty,,2.0,310.0
+55,4255.533,1:10:55.53,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4210.333,4214.833,0.701,6.0,JPN,RANK |: 9:3,300.0,Ayuto . Motoki,Ayuto . Motoki,good,300.0,current,320.0,empty,,2.0,320.0
+56,4307.667,1:11:47.67,True,,4278.033,4291.033,0.743,6.0,TUN,RANK = 5) |,310.0,Fares | Sboui,Fares | Sboui,good,310.0,current,322.5,empty,,2.0,322.5
+57,4380.367,1:13:00.37,True,,4329.167,4340.167,0.702,6.0,GER,RANK. |:,,Timo Jakobi,Timo Jakobi,good,322.5,current,332.5,empty,,2.0,332.5
+58,4442.567,1:14:02.57,True,,4413.367,4420.867,0.748,6.0,CZE,,275.0,Vit Okrouhly,Vit Okrouhly ¦ vit Okrouhly,good,260.0,good,275.0,current,285.0,3.0,285.0
+59,4515.233,1:15:15.23,True,,4466.567,4481.567,0.709,6.0,IRL,RANK... -,287.5,Jonathan Akagha,Jonathan Akagha,good,272.5,good,287.5,current,292.5,3.0,292.5
+60,4568.067,1:16:08.07,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4545.233,4545.233,0.652,1.0,QAT,RANK =~ |,285.0,Abdallah Mohamed,Abdallah Mohamed,good,270.0,good,285.0,current,292.5,3.0,292.5
+61,4634.833,1:17:14.83,True,,4589.067,4599.067,0.718,6.0,AUS,RANK,297.5,Hung Phan,Hung Phan,good,282.5,good,297.5,current,302.5,3.0,302.5
+62,4691.567,1:18:11.57,True,,4655.833,4663.833,0.732,6.0,SLO,RANK’ |.,297.5,Uros Pihler,Uros Pihler,good,285.0,good,297.5,current,305.0,3.0,305.0
+63,4811.633,1:20:11.63,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4746.567,4790.067,0.666,6.0,POL,RANK — .,280.0,Adrian . Swierczynski,Adrian . Swierczynski ¦ Adrian ; Swierczynski,good,280.0,no_lift,300.0,current,300.0,3.0,300.0
+64,4870.167,1:21:10.17,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4840.133,4849.633,0.657,6.0,ITA,RANK...,295.0,Matteo Marzolla,Matteo Marzolla,no_lift,295.0,good,295.0,current,310.0,3.0,310.0
+65,4924.233,1:22:04.23,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",4902.667,4905.167,0.609,6.0,CZE,RANK. .-%,300.0,Tomas . Schranil,Tomas . Schranil,no_lift,300.0,good,300.0,current,312.5,3.0,312.5
+66,4977.067,1:22:57.07,True,,4944.733,4958.233,0.741,6.0,BEL,RANK...,310.0,Jonathan Celis,Jonathan Celis,good,290.0,good,310.0,current,322.5,3.0,322.5
+67,5060.0,1:24:20.00,True,,5005.067,5007.067,0.561,2.0,JPN,,320.0,Motoki,Motoki,good,300.0,good,320.0,current,330.0,3.0,330.0
+68,5124.633,1:25:24.63,True,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée",5093.0,5094.5,0.634,3.0,TUN,RANK .. °°...,322.5,oui,Soul ¦ oui,good,310.0,good,322.5,current,330.0,3.0,330.0
+69,5199.667,1:26:39.67,True,,5145.133,5145.133,0.56,1.0,GER,RANK °.,,Jakobi,Jakobi,good,322.5,good,332.5,current,340.0,3.0,340.0

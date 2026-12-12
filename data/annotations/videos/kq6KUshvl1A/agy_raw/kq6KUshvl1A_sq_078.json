@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_078",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8d88e3ed-ddad-49e7-a1d2-5224f144fb72",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule pour se placer puis amorce la descente peu après 18,5 s jusqu'au point le plus bas à 20,0 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à 22,5 s, avant de commencer à reposer la barre à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.7}\n",
+    "duration_seconds": 17.295385,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule pour se placer puis amorce la descente peu après 18,5 s jusqu'au point le plus bas à 20,0 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à 22,5 s, avant de commencer à reposer la barre à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18395,
+      "output_tokens": 2257,
+      "thinking_tokens": 1846,
+      "cache_read_tokens": 13165,
+      "total_tokens": 20652
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule pour se placer puis amorce la descente peu après 18,5 s jusqu'au point le plus bas à 20,0 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à 22,5 s, avant de commencer à reposer la barre à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.7
+  }
+}

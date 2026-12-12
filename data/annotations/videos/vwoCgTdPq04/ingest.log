@@ -1,0 +1,105 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 69 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/opl_squats_69.csv
+[opl] dépôt brut inaccessible (429 Client Error: Too Many Requests for url: https://gitlab.com/openpowerlifting/opl-data/-/raw/main/meet-data/ipf/2605/entries.csv), repli sur le bulk CSV
+12 athlètes, 36 essais → data/annotations/videos/vwoCgTdPq04/opl_squats_69.csv
+résultats : {'good': 31, 'no_lift': 5}
+source : opl bulk csv @ https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 76 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/opl_squats_76.csv
+[opl] dépôt brut inaccessible (429 Client Error: Too Many Requests for url: https://gitlab.com/openpowerlifting/opl-data/-/raw/main/meet-data/ipf/2605/entries.csv), repli sur le bulk CSV
+8 athlètes, 24 essais → data/annotations/videos/vwoCgTdPq04/opl_squats_76.csv
+résultats : {'good': 19, 'no_lift': 5}
+source : opl bulk csv @ https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vwoCgTdPq04.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+26430 frames lues, 72 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_all.csv
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vwoCgTdPq04.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/banners_ocr.csv
+#1 0:40:40.57 'TANIA REIHER' essai 1 @ None [current,empty,empty]
+#2 0:41:35.33 'MAARE KAUPPINEN' essai 1 @ 115.0 [current,empty,empty]
+#3 0:42:33.37 'AMELIE MAYO' essai 1 @ 115.0 [current,empty,empty]
+#4 0:43:22.40 'KYLIE DWYER' essai 1 @ 120.0 [current,empty,empty]
+#5 0:44:28.40 'BOBBY-JO WILLIAMSON' essai 1 @ 122.5 [current,empty,empty]
+#7 0:46:38.73 'SIRI HOOGEN' essai 1 @ 137.5 [current,empty,empty]
+#8 0:47:30.80 'JOAH IANNOTTA' essai 1 @ 155.0 [current,empty,empty]
+#9 0:48:32.87 'TANIA REIHER' essai 2 @ 77.5 [empty,current,empty]
+#10 0:49:38.23 'MAARE KAUPPINEN' essai 2 @ 122.5 [good,current,empty]
+#11 0:50:45.87 'AMELIE MAYO' essai 2 @ 122.5 [good,current,empty]
+#12 0:51:39.87 'KYLIE DWYER' essai 2 @ 125.0 [good,current,empty]
+#13 0:52:45.83 'BOBBY-JO WILLIAMSON' essai 2 @ 127.5 [good,current,empty]
+#15 0:54:57.77 'SIRI HOOGEN' essai 2 @ 145.0 [good,current,empty]
+#16 0:55:49.70 'JOAH IANNOTTA' essai 2 @ 162.5 [good,current,empty]
+#17 0:56:53.83 'TANIA REIHER' essai 3 @ 77.5 [empty,empty,current]
+#18 0:57:59.60 'MAARE KAUPPINEN' essai 3 @ 125.0 [good,no_lift,current]
+#19 0:58:47.63 'KYLIE DWYER' essai 3 @ 130.0 [good,good,current]
+#20 0:59:56.57 'AMELIE MAYO' essai 3 @ 130.0 [good,good,current]
+#21 1:01:09.43 'BOBBY-JO WILLIAMSON' essai 3 @ 132.5 [good,good,current]
+#23 1:03:24.80 'SIRI HOOGEN' essai 3 @ 152.5 [good,good,current]
+#24 1:04:25.90 'JOAH IANNOTTA' essai 3 @ 170.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/banners_ocr.csv (21/24 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/aligned.csv --video-url https://www.youtube.com/watch?v=vwoCgTdPq04
+vagues : [7] athlètes → 21 essais OPL attendus ; 24 verdicts détectés
+  vague 1 : Tania Reiher, Maare Kauppinen, Amelie Mayo, Kylie Dwyer, Bobby-Jo Williamson, Siri Hoogen, Joah Iannotta
+alignés : 21 ; confiance < 0.8 : 4
+accord détection ↔ OPL : 18/21 = 85.7%
+cases du bandeau ↔ OPL : 12/12
+  désaccord #9 0:48:32.87 Tania Reiher essai 2 : RWW/nan → OPL no_lift, bandeau ∅
+  désaccord #10 0:49:38.23 Maare Kauppinen essai 2 : WWR/nan → OPL no_lift, bandeau no_lift
+  désaccord #19 0:58:47.63 Kylie Dwyer essai 3 : WRW/nan → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 115 kg entre Maare Kauppinen, Amelie Mayo → ordre observé
+  note : vague 1, round 2 : égalité à 122.5 kg entre Maare Kauppinen, Amelie Mayo → ordre observé
+  note : vague 1, round 3 : égalité à 130 kg entre Kylie Dwyer, Amelie Mayo → ordre observé
+trous : [6, 14, 22] []
+→ data/annotations/videos/vwoCgTdPq04/aligned.csv, data/annotations/videos/vwoCgTdPq04/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vwoCgTdPq04.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/clips.csv
+vwoCgTdPq04_sq_001  0:40:15.58 → 0:40:39.58  (24.0 s, pre)
+vwoCgTdPq04_sq_002  0:41:10.33 → 0:41:34.33  (24.0 s, pre)
+vwoCgTdPq04_sq_003  0:42:08.38 → 0:42:32.38  (24.0 s, pre)
+vwoCgTdPq04_sq_004  0:42:57.40 → 0:43:21.40  (24.0 s, pre)
+vwoCgTdPq04_sq_005  0:44:03.40 → 0:44:27.40  (24.0 s, pre)
+vwoCgTdPq04_sq_006  0:45:20.70 → 0:45:44.70  (24.0 s, pre)
+vwoCgTdPq04_sq_007  0:46:13.73 → 0:46:37.73  (24.0 s, pre)
+vwoCgTdPq04_sq_008  0:47:05.80 → 0:47:29.80  (24.0 s, pre)
+vwoCgTdPq04_sq_009  0:48:07.88 → 0:48:31.88  (24.0 s, pre)
+vwoCgTdPq04_sq_010  0:49:13.23 → 0:49:37.23  (24.0 s, pre)
+vwoCgTdPq04_sq_011  0:50:20.88 → 0:50:44.88  (24.0 s, pre)
+vwoCgTdPq04_sq_012  0:51:14.88 → 0:51:38.88  (24.0 s, pre)
+vwoCgTdPq04_sq_013  0:52:20.83 → 0:52:44.83  (24.0 s, pre)
+vwoCgTdPq04_sq_014  0:53:36.98 → 0:54:00.98  (24.0 s, pre)
+vwoCgTdPq04_sq_015  0:54:32.78 → 0:54:56.78  (24.0 s, pre)
+vwoCgTdPq04_sq_016  0:55:24.70 → 0:55:48.70  (24.0 s, pre)
+vwoCgTdPq04_sq_017  0:56:28.83 → 0:56:52.83  (24.0 s, pre)
+vwoCgTdPq04_sq_018  0:57:34.60 → 0:57:58.60  (24.0 s, pre)
+vwoCgTdPq04_sq_019  0:58:22.63 → 0:58:46.63  (24.0 s, pre)
+vwoCgTdPq04_sq_020  0:59:31.58 → 0:59:55.58  (24.0 s, pre)
+vwoCgTdPq04_sq_021  1:00:44.43 → 1:01:08.43  (24.0 s, pre)
+vwoCgTdPq04_sq_022  1:02:01.48 → 1:02:25.48  (24.0 s, pre)
+vwoCgTdPq04_sq_023  1:02:59.80 → 1:03:23.80  (24.0 s, pre)
+vwoCgTdPq04_sq_024  1:04:00.90 → 1:04:24.90  (24.0 s, pre)
+→ data/annotations/videos/vwoCgTdPq04/clips.csv (24 clips, 9.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/squats.csv
+21 clips → data/annotations/videos/vwoCgTdPq04/squats.csv
+result : {'good': 16, 'no_lift': 5}  (refusés : 5/21 = 24%)
+reason : {'none': 16, 'unknown': 3, 'profondeur_insuffisante': 1, 'autre_faute_ou_essai_non_termine': 1}
+confidence min : 0.600

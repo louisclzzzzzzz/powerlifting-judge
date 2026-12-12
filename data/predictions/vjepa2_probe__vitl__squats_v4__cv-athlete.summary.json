@@ -1,0 +1,366 @@
+{
+  "run": "vjepa2_probe__vitl__squats_v4__cv-athlete",
+  "model": "facebook/vjepa2-vitl-fpc64-256",
+  "n_clips": 1854,
+  "n_athletes": 606,
+  "class_balance_official": {
+    "good": 1446,
+    "no_lift": 406,
+    "unknown": 2
+  },
+  "class_balance_lights": {
+    "good": 1489,
+    "no_lift": 365
+  },
+  "dataset": "squats_v4.csv",
+  "cv": "leave-one-athlete-out",
+  "Cs": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "results": [
+    {
+      "target": "official",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.781,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 0.0,
+      "recall_good": 1.0
+    },
+    {
+      "target": "official",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.529,
+      "balanced_accuracy": 0.537,
+      "auc": 0.529,
+      "recall_no_lift": 0.552,
+      "recall_good": 0.522
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.782,
+      "balanced_accuracy": 0.732,
+      "auc": 0.791,
+      "recall_no_lift": 0.643,
+      "recall_good": 0.821
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.786,
+      "balanced_accuracy": 0.731,
+      "auc": 0.8,
+      "recall_no_lift": 0.633,
+      "recall_good": 0.829
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.785,
+      "balanced_accuracy": 0.712,
+      "auc": 0.788,
+      "recall_no_lift": 0.584,
+      "recall_good": 0.841
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.801,
+      "balanced_accuracy": 0.727,
+      "auc": 0.797,
+      "recall_no_lift": 0.596,
+      "recall_good": 0.858
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.801,
+      "balanced_accuracy": 0.718,
+      "auc": 0.785,
+      "recall_no_lift": 0.571,
+      "recall_good": 0.865
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.793,
+      "balanced_accuracy": 0.707,
+      "auc": 0.775,
+      "recall_no_lift": 0.554,
+      "recall_good": 0.86
+    },
+    {
+      "target": "lights_majority",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.803,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 0.0,
+      "recall_good": 1.0
+    },
+    {
+      "target": "lights_majority",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.532,
+      "balanced_accuracy": 0.544,
+      "auc": 0.537,
+      "recall_no_lift": 0.564,
+      "recall_good": 0.524
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.81,
+      "balanced_accuracy": 0.756,
+      "auc": 0.814,
+      "recall_no_lift": 0.666,
+      "recall_good": 0.846
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.806,
+      "balanced_accuracy": 0.745,
+      "auc": 0.814,
+      "recall_no_lift": 0.644,
+      "recall_good": 0.846
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.802,
+      "balanced_accuracy": 0.724,
+      "auc": 0.801,
+      "recall_no_lift": 0.597,
+      "recall_good": 0.852
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.826,
+      "balanced_accuracy": 0.742,
+      "auc": 0.818,
+      "recall_no_lift": 0.603,
+      "recall_good": 0.88
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.82,
+      "balanced_accuracy": 0.728,
+      "auc": 0.806,
+      "recall_no_lift": 0.575,
+      "recall_good": 0.88
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.82,
+      "balanced_accuracy": 0.723,
+      "auc": 0.797,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.884
+    }
+  ],
+  "by_broadcast_official": {
+    "p_official__mean__C0.01": {
+      "chemnitz2025": {
+        "accuracy": 0.787,
+        "balanced_accuracy": 0.764,
+        "auc": 0.854,
+        "recall_no_lift": 0.717,
+        "recall_good": 0.811
+      },
+      "reno2026": {
+        "accuracy": 0.746,
+        "balanced_accuracy": 0.71,
+        "auc": 0.765,
+        "recall_no_lift": 0.642,
+        "recall_good": 0.777
+      },
+      "druskininkai2026": {
+        "accuracy": 0.818,
+        "balanced_accuracy": 0.729,
+        "auc": 0.747,
+        "recall_no_lift": 0.586,
+        "recall_good": 0.872
+      },
+      "malaga2025": {
+        "accuracy": 0.882,
+        "balanced_accuracy": 0.667,
+        "auc": 0.75,
+        "recall_no_lift": 0.385,
+        "recall_good": 0.948
+      }
+    },
+    "p_official__mean__C0.1": {
+      "chemnitz2025": {
+        "accuracy": 0.838,
+        "balanced_accuracy": 0.812,
+        "auc": 0.872,
+        "recall_no_lift": 0.761,
+        "recall_good": 0.864
+      },
+      "reno2026": {
+        "accuracy": 0.748,
+        "balanced_accuracy": 0.701,
+        "auc": 0.768,
+        "recall_no_lift": 0.611,
+        "recall_good": 0.79
+      },
+      "druskininkai2026": {
+        "accuracy": 0.788,
+        "balanced_accuracy": 0.697,
+        "auc": 0.767,
+        "recall_no_lift": 0.552,
+        "recall_good": 0.843
+      },
+      "malaga2025": {
+        "accuracy": 0.845,
+        "balanced_accuracy": 0.646,
+        "auc": 0.712,
+        "recall_no_lift": 0.385,
+        "recall_good": 0.907
+      }
+    },
+    "p_official__mean__C1": {
+      "chemnitz2025": {
+        "accuracy": 0.827,
+        "balanced_accuracy": 0.782,
+        "auc": 0.868,
+        "recall_no_lift": 0.69,
+        "recall_good": 0.873
+      },
+      "reno2026": {
+        "accuracy": 0.751,
+        "balanced_accuracy": 0.682,
+        "auc": 0.75,
+        "recall_no_lift": 0.554,
+        "recall_good": 0.81
+      },
+      "druskininkai2026": {
+        "accuracy": 0.794,
+        "balanced_accuracy": 0.701,
+        "auc": 0.767,
+        "recall_no_lift": 0.552,
+        "recall_good": 0.851
+      },
+      "malaga2025": {
+        "accuracy": 0.827,
+        "balanced_accuracy": 0.602,
+        "auc": 0.69,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.897
+      }
+    },
+    "p_official__mean+max__C0.01": {
+      "chemnitz2025": {
+        "accuracy": 0.812,
+        "balanced_accuracy": 0.771,
+        "auc": 0.848,
+        "recall_no_lift": 0.69,
+        "recall_good": 0.852
+      },
+      "reno2026": {
+        "accuracy": 0.77,
+        "balanced_accuracy": 0.702,
+        "auc": 0.783,
+        "recall_no_lift": 0.575,
+        "recall_good": 0.829
+      },
+      "druskininkai2026": {
+        "accuracy": 0.831,
+        "balanced_accuracy": 0.737,
+        "auc": 0.754,
+        "recall_no_lift": 0.586,
+        "recall_good": 0.888
+      },
+      "malaga2025": {
+        "accuracy": 0.855,
+        "balanced_accuracy": 0.551,
+        "auc": 0.744,
+        "recall_no_lift": 0.154,
+        "recall_good": 0.948
+      }
+    },
+    "p_official__mean+max__C0.1": {
+      "chemnitz2025": {
+        "accuracy": 0.82,
+        "balanced_accuracy": 0.768,
+        "auc": 0.84,
+        "recall_no_lift": 0.664,
+        "recall_good": 0.873
+      },
+      "reno2026": {
+        "accuracy": 0.776,
+        "balanced_accuracy": 0.693,
+        "auc": 0.769,
+        "recall_no_lift": 0.539,
+        "recall_good": 0.848
+      },
+      "druskininkai2026": {
+        "accuracy": 0.816,
+        "balanced_accuracy": 0.719,
+        "auc": 0.754,
+        "recall_no_lift": 0.563,
+        "recall_good": 0.875
+      },
+      "malaga2025": {
+        "accuracy": 0.845,
+        "balanced_accuracy": 0.613,
+        "auc": 0.68,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.918
+      }
+    },
+    "p_official__mean+max__C1": {
+      "chemnitz2025": {
+        "accuracy": 0.809,
+        "balanced_accuracy": 0.755,
+        "auc": 0.83,
+        "recall_no_lift": 0.646,
+        "recall_good": 0.864
+      },
+      "reno2026": {
+        "accuracy": 0.777,
+        "balanced_accuracy": 0.689,
+        "auc": 0.755,
+        "recall_no_lift": 0.523,
+        "recall_good": 0.854
+      },
+      "druskininkai2026": {
+        "accuracy": 0.794,
+        "balanced_accuracy": 0.697,
+        "auc": 0.742,
+        "recall_no_lift": 0.54,
+        "recall_good": 0.853
+      },
+      "malaga2025": {
+        "accuracy": 0.836,
+        "balanced_accuracy": 0.607,
+        "auc": 0.651,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.907
+      }
+    }
+  }
+}

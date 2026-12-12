@@ -1,0 +1,122 @@
+{
+  "n_detected": 69,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 66,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 62,
+    "total": 66,
+    "rate": 0.9394,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 56,
+        "opl_no_lift": 4
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 44,
+    "total": 44
+  },
+  "disagreements": [
+    {
+      "det_id": 19,
+      "t_verdict_hms": "0:18:54.73",
+      "athlete": "Khatia Khurtsilava",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 34,
+      "t_verdict_hms": "0:31:09.53",
+      "athlete": "Kezia Hunte",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 47,
+      "t_verdict_hms": "0:42:49.33",
+      "athlete": "Kezia Hunte",
+      "attempt": 2.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 53,
+      "t_verdict_hms": "0:48:08.70",
+      "athlete": "Justyna Szarek",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Pia Marangoni",
+      "Selina Wells",
+      "Denisa Schvandtnerová",
+      "Danielle Waldeck",
+      "Gaby Muller",
+      "Mariska Martens",
+      "Khatia Khurtsilava",
+      "Rafaela Reis",
+      "Chanel Swart",
+      "Modesta Varillas Maceda"
+    ],
+    [
+      "Kezia Hunte",
+      "Nino Tchrikishvili",
+      "Clara Peyraud",
+      "Ellen Grönlund",
+      "Hema Govind",
+      "Chisom Ezeh",
+      "Zuzanna Mazur",
+      "Bettina Hanlon",
+      "Tessa Ophoff",
+      "Justyna Szarek",
+      "Mara Hames",
+      "Cranon Worford"
+    ]
+  ],
+  "not_in_video": [
+    "Xie Thuy Tien"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 165 kg entre Denisa Schvandtnerová, Danielle Waldeck, Gaby Muller → ordre observé",
+    "vague 1, round 2 : égalité à 172.5 kg entre Selina Wells, Gaby Muller → ordre observé",
+    "vague 1, round 2 : égalité à 175 kg entre Denisa Schvandtnerová, Danielle Waldeck → ordre observé",
+    "vague 1, round 3 : égalité à 177.5 kg entre Selina Wells, Gaby Muller → ordre observé",
+    "vague 1, round 3 : égalité à 190 kg entre Chanel Swart, Rafaela Reis → ordre observé",
+    "vague 2, round 1 : égalité à 187.5 kg entre Clara Peyraud, Ellen Grönlund → ordre observé",
+    "vague 2, round 1 : égalité à 190 kg entre Hema Govind, Chisom Ezeh → ordre observé",
+    "vague 2, round 1 : égalité à 195 kg entre Zuzanna Mazur, Bettina Hanlon, Tessa Ophoff → ordre observé",
+    "vague 2, round 2 : égalité à 185 kg entre Nino Tchrikishvili, Kezia Hunte → ordre observé",
+    "vague 2, round 2 : égalité à 200 kg entre Hema Govind, Ellen Grönlund, Chisom Ezeh → ordre observé",
+    "vague 2, round 2 : égalité à 205 kg entre Justyna Szarek, Bettina Hanlon → ordre observé",
+    "vague 2, round 3 : égalité à 205 kg entre Justyna Szarek, Ellen Grönlund → ordre observé",
+    "vague 2, round 3 : égalité à 207.5 kg entre Chisom Ezeh, Tessa Ophoff → ordre observé",
+    "vague 1, round 1 : égalité à 175 kg entre Rafaela Reis, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Khatia Khurtsilava, Rafaela Reis",
+    "vague 1, round 2 : égalité à 182.5 kg entre Rafaela Reis, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Khatia Khurtsilava, Rafaela Reis",
+    "vague 1, round 3 : égalité à 182.5 kg entre Denisa Schvandtnerová, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Denisa Schvandtnerová, Khatia Khurtsilava"
+  ],
+  "unmatched_detections": [
+    2,
+    13,
+    24
+  ],
+  "unmatched_opl": []
+}

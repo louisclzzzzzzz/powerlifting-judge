@@ -1,0 +1,150 @@
+$ src.opl_results --meet ipf/2603 --sex F --weight-class 69 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/opl_squats_69.csv
+25 athlètes, 75 essais → data/annotations/videos/5A8hwM41emk/opl_squats_69.csv
+résultats : {'good': 60, 'no_lift': 15}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/5A8hwM41emk.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+19654 frames lues, 152 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/5A8hwM41emk.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/banners_ocr.csv
+#  1 0:04:23.47  LTU | JANULCIKAITE | essai 1 @ 135.0 | curr:135.0 empt:- empt:-
+#  2 0:05:26.40  URU | Catalina PACCE | essai 1 @ 137.5 | curr:137.5 empt:- empt:-
+#  3 0:06:21.50  CRO | MARINA | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+#  4 0:07:16.83  SGP | Amanda SEOW | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+#  5 0:08:17.03  ISV | Deshawn LARRIMORE | essai 1 @ 150.0 | curr:150.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  6 0:09:12.37  IRL | JONES | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+#  7 0:09:55.20  LTU | KAIRAITYTE | essai 1 @ 155.0 | curr:155.0 empt:- empt:-
+#  8 0:10:51.47  SUI | Guenther DENISE | essai 1 @ 167.5 | curr:167.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  9 0:11:59.43  URU | Catalina PACCE | essai 2 @ 142.5 | good:137.5 curr:142.5 empt:-
+# 10 0:12:50.60  LTU | JANULCIKAITE | essai 2 @ 142.5 | good:135.0 curr:142.5 empt:-
+# 11 0:13:52.33  CRO | MARINA | essai 2 @ 145.0 | no_l:145.0 curr:145.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 12 0:14:53.30  SGP | Amanda SEOW | essai 2 @ 152.5 | good:145.0 curr:152.5 empt:-
+# 13 0:15:48.47  ISV | Deshawn LARRIMORE | essai 2 @ 155.0 | good:150.0 curr:155.0 empt:-
+# 14 0:16:55.90  IRL | JONES | essai 2 @ 157.5 | good:150.0 curr:157.5 empt:-
+# 15 0:17:41.60  LTU | KAIRAITYTE | essai 2 @ 170.0 | good:155.0 curr:170.0 empt:-
+# 16 0:18:41.93  SUI | Guenther DENISE | essai 2 @ 175.0 | good:167.5 curr:175.0 empt:-
+# 17 0:19:57.37  LTU | JANULCIKAITE | essai 3 @ 142.5 | good:135.0 no_l:142.5 curr:142.5
+# 18 0:21:04.90  URU | BACCE | essai 3 @ 147.5 | good:137.5 good:142.5 curr:147.5
+# 19 0:22:04.93  CRO | MARINA | essai 3 @ 160.0 | no_l:145.0 good:145.0 curr:160.0
+# 20 0:23:08.13  ISV | LARRIMORE | essai 3 @ 160.0 | good:150.0 good:155.0 curr:160.0
+# 21 0:24:05.17  SGP | SEOW | essai 3 @ 160.0 | good:145.0 good:152.5 curr:160.0
+# 22 0:25:05.47  IRL | JONES | essai 3 @ 162.5 | good:150.0 good:157.5 curr:162.5
+# 23 0:26:08.03  SUI | BENTSE | essai 3 @ 175.0 | good:167.5 no_l:175.0 curr:175.0
+# 24 0:26:56.30  LTU | KAIRAITYTE | essai 3 @ 177.5 | good:155.0 good:170.0 curr:177.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 25 0:28:04.73  NZL | MABIDIKAMA | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+# 26 0:28:59.23  BEL | HAULOT | essai 1 @ 157.5 | curr:157.5 empt:- empt:-
+# 27 0:30:03.37  AUS | ALTMAN | essai 1 @ 167.5 | curr:167.5 empt:- empt:-
+# 28 0:30:56.50  DEN | SKOVLIND | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+# 29 0:31:53.83  BEL | COOSSENS | essai 1 @ 180.0 | curr:180.0 empt:- empt:-
+# 30 0:32:43.67  NOR | BELDEN PAVLOVIC | essai 1 @ 180.0 | curr:180.0 empt:- empt:-
+# 31 0:33:39.57  CAN | HUFF | essai 1 @ 185.0 | curr:185.0 empt:- empt:-
+# 32 0:34:26.27  FRA | BOUGHOUX | essai 1 @ 192.5 | curr:192.5 empt:- empt:-
+# 33 0:35:23.10  POL | MATEREK | essai 1 @ 192.5 | curr:192.5 empt:- empt:-
+# 34 0:36:23.13  NZL | MABIDIKAMA | essai 2 @ 155.0 | good:150.0 curr:155.0 empt:-
+# 35 0:37:44.70  AUS | ACTMAN | essai 2 @ 177.5 | good:167.5 curr:177.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 36 0:38:43.90  DEN | SKOVLIND | essai 2 @ 180.0 | good:170.0 curr:180.0 empt:-
+# 37 0:39:31.67  BEL | COOSSENS | essai 2 @ 190.0 | good:180.0 curr:190.0 empt:-
+# 38 0:40:22.70  NOR | BELDEN PAVLOVIC | essai 2 @ 190.0 | good:180.0 curr:190.0 empt:-
+# 39 0:41:19.73  CAN | HUFF | essai 2 @ 195.0 | good:185.0 curr:195.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 40 0:42:09.47  POL | MATEREK | essai 2 @ 197.5 | good:192.5 curr:197.5 empt:-
+# 41 0:43:01.50  FRA | BOUEHOUX | essai 2 @ 200.0 | good:192.5 curr:200.0 empt:-
+# 42 0:44:06.13  NZL | MABIDIKAMA | essai 3 @ 157.5 | good:150.0 good:155.0 curr:157.5
+# 43 0:45:02.43  BEL | HAULOT | essai 3 @ 172.5 | good:157.5 good:167.5 curr:172.5
+# 44 0:46:16.53  AUS | ALTMAN | essai 3 @ 182.5 | good:167.5 good:177.5 curr:182.5
+# 45 0:47:14.10  DEN | SKKOVLIND | essai 3 @ 187.5 | good:170.0 good:180.0 curr:187.5
+# 46 0:48:08.30  NOR | Signe Elisabeth BELDEN PAVLOVIC | essai 3 @ 190.0 | good:180.0 no_l:190.0 curr:190.0
+# 47 0:49:06.17  BEL | COOSSENS | essai 3 @ 195.0 | good:180.0 good:190.0 curr:195.0
+# 48 0:50:13.77  POL | Sabina MATEREK | essai 3 @ 200.0 | good:192.5 no_l:197.5 curr:200.0
+# 49 0:51:10.07  FRA | Andorina BOUCHOUX | essai 3 @ 205.0 | good:192.5 good:200.0 curr:205.0
+# 50 0:52:02.90  CAN | Shannon HUFF | essai 3 @ 205.0 | good:185.0 good:195.0 curr:205.0
+→ data/annotations/videos/5A8hwM41emk/banners_ocr.csv  (50/50 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/aligned.csv --video-url https://www.youtube.com/watch?v=5A8hwM41emk
+vagues : [8, 9] athlètes → 51 essais OPL attendus ; 50 verdicts détectés
+  vague 1 : Aušrinė Janulčikaitė, Catalina Pacce, Sanja Marina, Amanda Seow, Deshawn Larrimore, Jayne Jones, Dainora Kairaitytė, Denise Günther
+  vague 2 : Acima Mabidikama, Clara Haulot, Hannah Altman, Caroline Skovlind, Kaya Goossens, Signe Elisabeth Belden Pavlovic, Shannon Huff, Andorina Bouchoux, Sabina Materek
+alignés : 50 ; confiance < 0.8 : 2
+accord détection ↔ OPL : 49/50 = 98.0%
+cases du bandeau ↔ OPL : 34/34
+  désaccord #16 0:18:41.93 Denise Günther essai 2 : WWR/--R → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 145 kg entre Sanja Marina, Amanda Seow → ordre observé
+  note : vague 1, round 1 : égalité à 150 kg entre Deshawn Larrimore, Jayne Jones → ordre observé
+  note : vague 1, round 2 : égalité à 142.5 kg entre Catalina Pacce, Aušrinė Janulčikaitė → ordre observé
+  note : vague 1, round 3 : égalité à 160 kg entre Sanja Marina, Deshawn Larrimore, Amanda Seow → ordre observé
+  note : vague 2, round 1 : égalité à 180 kg entre Kaya Goossens, Signe Elisabeth Belden Pavlovic → ordre observé
+  note : vague 2, round 1 : égalité à 192.5 kg entre Andorina Bouchoux, Sabina Materek → ordre observé
+  note : vague 2, round 2 : égalité à 190 kg entre Kaya Goossens, Signe Elisabeth Belden Pavlovic → ordre observé
+  note : vague 2, round 3 : égalité à 205 kg entre Andorina Bouchoux, Shannon Huff → ordre observé
+trous : [] [{'athlete': 'Clara Haulot', 'attempt': 2}]
+→ data/annotations/videos/5A8hwM41emk/aligned.csv, data/annotations/videos/5A8hwM41emk/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/5A8hwM41emk.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/clips.csv
+5A8hwM41emk_sq_001  0:03:58.48 → 0:04:22.48  (24.0 s, pre)
+5A8hwM41emk_sq_002  0:05:01.40 → 0:05:25.40  (24.0 s, pre)
+5A8hwM41emk_sq_003  0:05:56.50 → 0:06:20.50  (24.0 s, pre)
+5A8hwM41emk_sq_004  0:06:51.83 → 0:07:15.83  (24.0 s, pre)
+5A8hwM41emk_sq_005  0:07:52.03 → 0:08:16.03  (24.0 s, pre)
+5A8hwM41emk_sq_006  0:08:47.38 → 0:09:11.38  (24.0 s, pre)
+5A8hwM41emk_sq_007  0:09:30.20 → 0:09:54.20  (24.0 s, pre)
+5A8hwM41emk_sq_008  0:10:26.48 → 0:10:50.48  (24.0 s, pre)
+5A8hwM41emk_sq_009  0:11:34.43 → 0:11:58.43  (24.0 s, pre)
+5A8hwM41emk_sq_010  0:12:25.60 → 0:12:49.60  (24.0 s, pre)
+5A8hwM41emk_sq_011  0:13:27.33 → 0:13:51.33  (24.0 s, pre)
+5A8hwM41emk_sq_012  0:14:28.30 → 0:14:52.30  (24.0 s, pre)
+5A8hwM41emk_sq_013  0:15:23.48 → 0:15:47.48  (24.0 s, pre)
+5A8hwM41emk_sq_014  0:16:30.90 → 0:16:54.90  (24.0 s, pre)
+5A8hwM41emk_sq_015  0:17:16.60 → 0:17:40.60  (24.0 s, pre)
+5A8hwM41emk_sq_016  0:18:16.93 → 0:18:40.93  (24.0 s, pre)
+5A8hwM41emk_sq_017  0:19:32.38 → 0:19:56.38  (24.0 s, pre)
+5A8hwM41emk_sq_018  0:20:39.90 → 0:21:03.90  (24.0 s, pre)
+5A8hwM41emk_sq_019  0:21:39.93 → 0:22:03.93  (24.0 s, pre)
+5A8hwM41emk_sq_020  0:22:43.13 → 0:23:07.13  (24.0 s, pre)
+5A8hwM41emk_sq_021  0:23:40.18 → 0:24:04.18  (24.0 s, pre)
+5A8hwM41emk_sq_022  0:24:40.48 → 0:25:04.48  (24.0 s, pre)
+5A8hwM41emk_sq_023  0:25:43.03 → 0:26:07.03  (24.0 s, pre)
+5A8hwM41emk_sq_024  0:26:31.30 → 0:26:55.30  (24.0 s, pre)
+5A8hwM41emk_sq_025  0:27:39.73 → 0:28:03.73  (24.0 s, pre)
+5A8hwM41emk_sq_026  0:28:34.23 → 0:28:58.23  (24.0 s, pre)
+5A8hwM41emk_sq_027  0:29:38.38 → 0:30:02.38  (24.0 s, pre)
+5A8hwM41emk_sq_028  0:30:31.50 → 0:30:55.50  (24.0 s, pre)
+5A8hwM41emk_sq_029  0:31:28.83 → 0:31:52.83  (24.0 s, pre)
+5A8hwM41emk_sq_030  0:32:18.68 → 0:32:42.68  (24.0 s, pre)
+5A8hwM41emk_sq_031  0:33:14.58 → 0:33:38.58  (24.0 s, pre)
+5A8hwM41emk_sq_032  0:34:01.28 → 0:34:25.28  (24.0 s, pre)
+5A8hwM41emk_sq_033  0:34:58.10 → 0:35:22.10  (24.0 s, pre)
+5A8hwM41emk_sq_034  0:35:58.13 → 0:36:22.13  (24.0 s, pre)
+5A8hwM41emk_sq_035  0:37:19.70 → 0:37:43.70  (24.0 s, pre)
+5A8hwM41emk_sq_036  0:38:18.90 → 0:38:42.90  (24.0 s, pre)
+5A8hwM41emk_sq_037  0:39:06.68 → 0:39:30.68  (24.0 s, pre)
+5A8hwM41emk_sq_038  0:39:57.70 → 0:40:21.70  (24.0 s, pre)
+5A8hwM41emk_sq_039  0:40:54.73 → 0:41:18.73  (24.0 s, pre)
+5A8hwM41emk_sq_040  0:41:44.48 → 0:42:08.48  (24.0 s, pre)
+5A8hwM41emk_sq_041  0:42:36.50 → 0:43:00.50  (24.0 s, pre)
+5A8hwM41emk_sq_042  0:43:41.13 → 0:44:05.13  (24.0 s, pre)
+5A8hwM41emk_sq_043  0:44:37.43 → 0:45:01.43  (24.0 s, pre)
+5A8hwM41emk_sq_044  0:45:51.53 → 0:46:15.53  (24.0 s, pre)
+5A8hwM41emk_sq_045  0:46:49.10 → 0:47:13.10  (24.0 s, pre)
+5A8hwM41emk_sq_046  0:47:43.30 → 0:48:07.30  (24.0 s, pre)
+5A8hwM41emk_sq_047  0:48:41.18 → 0:49:05.18  (24.0 s, pre)
+5A8hwM41emk_sq_048  0:49:48.78 → 0:50:12.78  (24.0 s, pre)
+5A8hwM41emk_sq_049  0:50:45.08 → 0:51:09.08  (24.0 s, pre)
+5A8hwM41emk_sq_050  0:51:37.90 → 0:52:01.90  (24.0 s, pre)
+→ data/annotations/videos/5A8hwM41emk/clips.csv (50 clips, 20.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/5A8hwM41emk/squats.csv
+50 clips → data/annotations/videos/5A8hwM41emk/squats.csv
+result : {'good': 37, 'no_lift': 13}  (refusés : 13/50 = 26%)
+reason : {'none': 37, 'autre_faute_ou_essai_non_termine': 9, 'profondeur_insuffisante': 3, 'unknown': 1}
+confidence min : 0.785

@@ -1,0 +1,178 @@
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/EzhNEFRBOEY.mp4 scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+19798 frames lues, 104 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/EzhNEFRBOEY.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/banners_ocr.csv
+#  1 0:16:46.87  MLT | Maria | Pezkine | essai 1 @ 135.0 | curr:135.0 empt:- empt:-
+#  2 0:17:50.47  SUI | Laura . Rettig | essai 1 @ 135.0 | curr:135.0 empt:- empt:-
+#  3 0:18:51.97  RSA | Pia . Marangoni | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+#  4 0:19:45.73  HUN | Krisztina Lilla Dekany | essai 1 @ 147.5 | curr:147.5 empt:- empt:-
+#  5 0:20:54.00  JPN | Kuniyoshi | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+#  6 0:21:46.37  CZE | Joskova | essai 1 @ 155.0 | curr:155.0 empt:- empt:-
+#  7 0:22:35.93  bandeau non trouvé
+#  8 0:23:34.03  bandeau non trouvé
+#  9 0:24:15.93  IRL | Kovacs | essai 1 @ 167.5 | curr:167.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 10 0:25:19.93  BRA | Cabral | essai 1 @ 177.5 | curr:177.5 empt:- empt:-
+# 11 0:26:11.53  NZL | Govind | essai 1 @ 177.5 | curr:177.5 empt:- empt:-
+# 12 0:27:12.37  F | Iskiv | essai 1 @ 182.5 | curr:182.5 empt:- empt:-
+# 13 0:28:11.87  MLT | Pezkine | essai 2 @ 142.5 | good:135.0 curr:142.5 empt:-
+# 14 0:29:03.43  SUI | aura . Rettig | essai 2 @ 142.5 | good:135.0 curr:142.5 empt:-
+# 15 0:29:58.83  RSA | i e Marangoni | essai 2 @ 150.0 | good:145.0 curr:150.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 16 0:30:57.03  HUN | Bekany" | essai 2 @ 157.5 | good:147.5 curr:157.5 empt:-
+# 17 0:32:20.67  JPN | ‘Ki Kuniyoshi | essai 2 @ 160.0 | good:150.0 curr:160.0 empt:-  [4 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 18 0:33:28.53  CZE | Joskova | essai 2 @ 167.5 | good:155.0 curr:167.5 empt:-
+# 19 0:34:19.17  GER | Eckardt | essai 2 @ 175.0 | good:165.0 curr:175.0 empt:-
+# 20 0:35:16.03  CZE | Velemanova | essai 2 @ 175.0 | good:167.5 curr:175.0 empt:-
+# 21 0:36:01.33  IRL | Kovacs | essai 2 @ 175.0 | good:167.5 curr:175.0 empt:-
+# 22 0:37:00.20  BRA | Cabral | essai 2 @ 187.5 | good:177.5 curr:187.5 empt:-
+# 23 0:37:56.03  NZL | Govind | essai 2 @ 187.5 | good:177.5 curr:187.5 empt:-
+# 24 0:38:41.80  UKR | Iskiv | essai 2 @ 192.5 | good:182.5 curr:192.5 empt:-
+# 25 0:39:54.17  MLT | Bezkine | essai 3 @ 142.5 | good:135.0 no_l:142.5 curr:142.5
+# 26 0:40:57.27  SUI | aura , Rettig ; | essai 3 @ 147.5 | good:135.0 good:142.5 curr:147.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 27 0:41:57.53  bandeau non trouvé
+# 28 0:42:50.37  HUN | Bekany’ | essai 3 @ 157.5 | good:147.5 no_l:157.5 curr:157.5
+# 29 0:44:13.20  JPN | iki Kuniyoshi | essai 3 @ 162.5 | good:150.0 good:160.0 curr:162.5
+# 30 0:45:10.90  bandeau non trouvé
+# 31 0:45:59.43  bandeau non trouvé
+# 32 0:47:04.73  CZE | Ve lemanova | essai 3 @ 180.0 | good:147.5 good:175.0 curr:180.0  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 33 0:47:46.93  IRL | Kovacs | essai 3 @ 180.0 | good:167.5 good:175.0 curr:180.0
+# 34 0:48:46.93  BRA | Cabral | essai 3 @ 190.0 | good:177.5 good:187.5 curr:190.0
+# 35 0:49:38.03  NZL | Govind | essai 3 @ 190.0 | good:177.5 good:187.5 curr:190.0
+# 36 0:50:26.80  UKR | Iskiv | essai 3 @ 195.0 | good:182.5 no_l:192.5 curr:195.0
+→ data/annotations/videos/EzhNEFRBOEY/banners_ocr.csv  (31/36 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --video-url https://www.youtube.com/watch?v=EzhNEFRBOEY
+vagues : [11] athlètes → 33 essais OPL attendus ; 36 verdicts détectés
+  vague 1 : Maria Pezkine, Laura Rettig, Pia Marangoni, Krisztina Lilla Dékány, Miki Kuniyoshi, Barbora Josková, Mia Kovacs, Hema Govind, Helene Marie Eckardt, Valerie Velemanová, Dariya Iskiv
+alignés : 33 ; confiance < 0.8 : 8
+accord détection ↔ OPL : 32/33 = 97.0%
+cases du bandeau ↔ OPL : 19/19
+  désaccord #24 0:38:41.80 Dariya Iskiv essai 2 : RWW/R-- → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 135 kg entre Maria Pezkine, Laura Rettig → ordre observé
+  note : vague 1, round 2 : égalité à 142.5 kg entre Maria Pezkine, Laura Rettig → ordre observé
+  note : vague 1, round 2 : égalité à 175 kg entre Helene Marie Eckardt, Valerie Velemanová, Mia Kovacs → ordre observé
+  note : vague 1, round 3 : égalité à 180 kg entre Valerie Velemanová, Mia Kovacs → ordre observé
+  note : vague 1, round 1 : égalité à 167.5 kg entre Mia Kovacs, Valerie Velemanová → ordre NON observé (tirage inconnu), choisi par l'alignement : Valerie Velemanová, Mia Kovacs
+trous : [10, 22, 34] []
+→ data/annotations/videos/EzhNEFRBOEY/aligned.csv, data/annotations/videos/EzhNEFRBOEY/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/EzhNEFRBOEY.mp4 --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/clips.csv
+EzhNEFRBOEY_sq_001  0:16:21.90 → 0:16:45.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_002  0:17:25.50 → 0:17:49.50  (24.0 s, pre)
+EzhNEFRBOEY_sq_003  0:18:27.00 → 0:18:51.00  (24.0 s, pre)
+EzhNEFRBOEY_sq_004  0:19:20.73 → 0:19:44.73  (24.0 s, pre)
+EzhNEFRBOEY_sq_005  0:20:29.00 → 0:20:53.00  (24.0 s, pre)
+EzhNEFRBOEY_sq_006  0:21:21.40 → 0:21:45.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_007  0:22:10.93 → 0:22:34.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_008  0:23:09.03 → 0:23:33.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_009  0:23:53.13 → 0:24:14.93  (21.8 s, apres_volet_replay)  [début repoussé de 2.2 s (apres volet replay)]
+EzhNEFRBOEY_sq_010  0:24:54.93 → 0:25:18.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_011  0:25:46.53 → 0:26:10.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_012  0:26:47.40 → 0:27:11.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_013  0:27:46.90 → 0:28:10.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_014  0:28:38.43 → 0:29:02.43  (24.0 s, pre)
+EzhNEFRBOEY_sq_015  0:29:33.83 → 0:29:57.83  (24.0 s, pre)
+EzhNEFRBOEY_sq_016  0:30:32.03 → 0:30:56.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_017  0:31:55.70 → 0:32:19.70  (24.0 s, pre)
+EzhNEFRBOEY_sq_018  0:33:03.53 → 0:33:27.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_019  0:33:54.20 → 0:34:18.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_020  0:34:51.03 → 0:35:15.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_021  0:35:36.33 → 0:36:00.33  (24.0 s, pre)
+EzhNEFRBOEY_sq_022  0:36:35.20 → 0:36:59.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_023  0:37:31.03 → 0:37:55.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_024  0:38:16.80 → 0:38:40.80  (24.0 s, pre)
+EzhNEFRBOEY_sq_025  0:39:29.20 → 0:39:53.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_026  0:40:32.30 → 0:40:56.30  (24.0 s, pre)
+EzhNEFRBOEY_sq_027  0:41:32.53 → 0:41:56.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_028  0:42:25.40 → 0:42:49.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_029  0:43:48.20 → 0:44:12.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_030  0:44:45.90 → 0:45:09.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_031  0:45:34.43 → 0:45:58.43  (24.0 s, pre)
+EzhNEFRBOEY_sq_032  0:46:39.73 → 0:47:03.73  (24.0 s, pre)
+EzhNEFRBOEY_sq_033  0:47:21.93 → 0:47:45.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_034  0:48:21.93 → 0:48:45.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_035  0:49:13.03 → 0:49:37.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_036  0:50:01.80 → 0:50:25.80  (24.0 s, pre)
+→ data/annotations/videos/EzhNEFRBOEY/clips.csv (36 clips, 14.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/clips.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/squats.csv
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/build_dataset.py", line 160, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/src/build_dataset.py", line 141, in main
+    "t_verdict": r.t_verdict, "t_move_start": "", "t_bottom": "", "t_move_end": "", "athlete": r.athlete, "attempt": int(r.attempt), "load_kg": r.load_kg,
+                                                                                                                     ~~~^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --video-url https://www.youtube.com/watch?v=EzhNEFRBOEY
+vagues : [12] athlètes → 36 essais OPL attendus ; 36 verdicts détectés
+  vague 1 : Maria Pezkine, Laura Rettig, Pia Marangoni, Krisztina Lilla Dékány, Miki Kuniyoshi, Barbora Josková, Mia Kovacs, Maiara Suellen Cabral da Silva, Hema Govind, Helene Marie Eckardt, Valerie Velemanová, Dariya Iskiv
+alignés : 36 ; confiance < 0.8 : 5
+accord détection ↔ OPL : 35/36 = 97.2%
+cases du bandeau ↔ OPL : 21/21
+  désaccord #24 0:38:41.80 Dariya Iskiv essai 2 : RWW/R-- → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 135 kg entre Maria Pezkine, Laura Rettig → ordre observé
+  note : vague 1, round 1 : égalité à 177.5 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé
+  note : vague 1, round 2 : égalité à 142.5 kg entre Maria Pezkine, Laura Rettig → ordre observé
+  note : vague 1, round 2 : égalité à 175 kg entre Helene Marie Eckardt, Valerie Velemanová, Mia Kovacs → ordre observé
+  note : vague 1, round 2 : égalité à 187.5 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé
+  note : vague 1, round 3 : égalité à 180 kg entre Valerie Velemanová, Mia Kovacs → ordre observé
+  note : vague 1, round 3 : égalité à 190 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé
+  note : vague 1, round 1 : égalité à 167.5 kg entre Mia Kovacs, Valerie Velemanová → ordre NON observé (tirage inconnu), choisi par l'alignement : Valerie Velemanová, Mia Kovacs
+→ data/annotations/videos/EzhNEFRBOEY/aligned.csv, data/annotations/videos/EzhNEFRBOEY/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/EzhNEFRBOEY.mp4 --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/clips.csv
+EzhNEFRBOEY_sq_001  0:16:21.90 → 0:16:45.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_002  0:17:25.50 → 0:17:49.50  (24.0 s, pre)
+EzhNEFRBOEY_sq_003  0:18:27.00 → 0:18:51.00  (24.0 s, pre)
+EzhNEFRBOEY_sq_004  0:19:20.73 → 0:19:44.73  (24.0 s, pre)
+EzhNEFRBOEY_sq_005  0:20:29.00 → 0:20:53.00  (24.0 s, pre)
+EzhNEFRBOEY_sq_006  0:21:21.40 → 0:21:45.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_007  0:22:10.93 → 0:22:34.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_008  0:23:09.03 → 0:23:33.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_009  0:23:53.13 → 0:24:14.93  (21.8 s, apres_volet_replay)  [début repoussé de 2.2 s (apres volet replay)]
+EzhNEFRBOEY_sq_010  0:24:54.93 → 0:25:18.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_011  0:25:46.53 → 0:26:10.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_012  0:26:47.40 → 0:27:11.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_013  0:27:46.90 → 0:28:10.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_014  0:28:38.43 → 0:29:02.43  (24.0 s, pre)
+EzhNEFRBOEY_sq_015  0:29:33.83 → 0:29:57.83  (24.0 s, pre)
+EzhNEFRBOEY_sq_016  0:30:32.03 → 0:30:56.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_017  0:31:55.70 → 0:32:19.70  (24.0 s, pre)
+EzhNEFRBOEY_sq_018  0:33:03.53 → 0:33:27.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_019  0:33:54.20 → 0:34:18.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_020  0:34:51.03 → 0:35:15.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_021  0:35:36.33 → 0:36:00.33  (24.0 s, pre)
+EzhNEFRBOEY_sq_022  0:36:35.20 → 0:36:59.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_023  0:37:31.03 → 0:37:55.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_024  0:38:16.80 → 0:38:40.80  (24.0 s, pre)
+EzhNEFRBOEY_sq_025  0:39:29.20 → 0:39:53.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_026  0:40:32.30 → 0:40:56.30  (24.0 s, pre)
+EzhNEFRBOEY_sq_027  0:41:32.53 → 0:41:56.53  (24.0 s, pre)
+EzhNEFRBOEY_sq_028  0:42:25.40 → 0:42:49.40  (24.0 s, pre)
+EzhNEFRBOEY_sq_029  0:43:48.20 → 0:44:12.20  (24.0 s, pre)
+EzhNEFRBOEY_sq_030  0:44:45.90 → 0:45:09.90  (24.0 s, pre)
+EzhNEFRBOEY_sq_031  0:45:34.43 → 0:45:58.43  (24.0 s, pre)
+EzhNEFRBOEY_sq_032  0:46:39.73 → 0:47:03.73  (24.0 s, pre)
+EzhNEFRBOEY_sq_033  0:47:21.93 → 0:47:45.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_034  0:48:21.93 → 0:48:45.93  (24.0 s, pre)
+EzhNEFRBOEY_sq_035  0:49:13.03 → 0:49:37.03  (24.0 s, pre)
+EzhNEFRBOEY_sq_036  0:50:01.80 → 0:50:25.80  (24.0 s, pre)
+→ data/annotations/videos/EzhNEFRBOEY/clips.csv (36 clips, 14.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/clips.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/aligned.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/EzhNEFRBOEY/squats.csv
+36 clips → data/annotations/videos/EzhNEFRBOEY/squats.csv
+result : {'good': 30, 'no_lift': 6}  (refusés : 6/36 = 17%)
+reason : {'none': 30, 'autre_faute_ou_essai_non_termine': 4, 'unknown': 1, 'profondeur_insuffisante': 1}
+confidence min : 0.300

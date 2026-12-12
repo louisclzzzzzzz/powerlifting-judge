@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_029",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "05836220-9505-4382-8a6d-bd30ce558f52",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place et reste immobile debout jusqu'à 19,5 s, puis amorce sa descente vers 19,7 s et atteint le point le plus bas à 21,0 s. Il entame une légère remontée mais reste bloqué au point dur entre 22,0 s et 23,0 s, avant que le mouvement ne s'arrête à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":19.7}\n",
+    "duration_seconds": 18.616696,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place et reste immobile debout jusqu'à 19,5 s, puis amorce sa descente vers 19,7 s et atteint le point le plus bas à 21,0 s. Il entame une légère remontée mais reste bloqué au point dur entre 22,0 s et 23,0 s, avant que le mouvement ne s'arrête à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 19.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18629,
+      "output_tokens": 3309,
+      "thinking_tokens": 2872,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21938
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place et reste immobile debout jusqu'à 19,5 s, puis amorce sa descente vers 19,7 s et atteint le point le plus bas à 21,0 s. Il entame une légère remontée mais reste bloqué au point dur entre 22,0 s et 23,0 s, avant que le mouvement ne s'arrête à 23,5 s lorsque les suiveurs interviennent pour reprendre la barre.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 19.7
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_012",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "9c2e98ba-24b5-4bff-8d61-a75da49f81ef",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 4,0–4,5 s, se place et reste immobile debout jusqu'à 17,5 s, entame sa descente entre 17,5 s et 18,0 s pour atteindre le point le plus bas vers 19,5 s, puis remonte complètement seule jusqu'à la position debout genoux verrouillés à 21,0 s avant de reracker la barre.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":21,\"t_move_start\":17.5}\n",
+    "duration_seconds": 16.632015,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 4,0–4,5 s, se place et reste immobile debout jusqu'à 17,5 s, entame sa descente entre 17,5 s et 18,0 s pour atteindre le point le plus bas vers 19,5 s, puis remonte complètement seule jusqu'à la position debout genoux verrouillés à 21,0 s avant de reracker la barre.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 21,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18676,
+      "output_tokens": 3010,
+      "thinking_tokens": 2584,
+      "cache_read_tokens": 13162,
+      "total_tokens": 21686
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 4,0–4,5 s, se place et reste immobile debout jusqu'à 17,5 s, entame sa descente entre 17,5 s et 18,0 s pour atteindre le point le plus bas vers 19,5 s, puis remonte complètement seule jusqu'à la position debout genoux verrouillés à 21,0 s avant de reracker la barre.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 21,
+    "t_move_start": 17.5
+  }
+}

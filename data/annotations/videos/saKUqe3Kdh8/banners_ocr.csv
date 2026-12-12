@@ -1,0 +1,59 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,551.567,0:09:11.57,True,532.567,532.567,0.578,1.0,GER,RANK — .,,(re Chee lang,(re Chee lang,current,107.5,empty,,empty,,1.0,107.5,
+2,615.867,0:10:15.87,True,572.067,585.067,0.589,6.0,JPN,RANK -,,Inoue,Inoue ¦ inoue,current,110.0,empty,,empty,,1.0,110.0,
+3,663.533,0:11:03.53,True,635.367,635.367,0.573,1.0,SGP,RANK,,fain Li Ting,fain Li Ting,current,112.5,empty,,empty,,1.0,112.5,
+4,736.667,0:12:16.67,True,696.533,696.533,0.559,1.0,CYP,RANK |,,Chatzigianni,Chatzigianni,current,125.0,empty,,empty,,1.0,125.0,
+5,774.5,0:12:54.50,True,755.167,762.667,0.576,6.0,RSA,RANK =: ..,,Mchunu,Mchunu ¦ Mechunu,current,125.0,empty,,empty,,1.0,125.0,
+6,817.267,0:13:37.27,True,795.0,795.0,0.552,1.0,CRO,RANK _ |,,Punic,Punic,current,127.5,empty,,empty,,1.0,127.5,
+7,882.9,0:14:42.90,True,838.267,847.267,0.631,6.0,JPN,RANK _ .,,Miura,Miur lura ¦ Miura,current,130.0,empty,,empty,,1.0,130.0,
+8,928.4,0:15:28.40,True,905.4,912.4,0.568,6.0,CHN,RANK,,Xiyao Liu,Xiyao Liu,current,135.0,empty,,empty,,1.0,135.0,
+9,974.7,0:16:14.70,True,950.9,950.9,0.569,1.0,LTU,RANK ©.,,eimante| vurinskaite,eimante| vurinskaite,current,145.0,empty,,empty,,1.0,145.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+10,1024.867,0:17:04.87,True,1003.2,1006.2,0.584,6.0,POL,RANK :,,Ralinowska,Ralinowska ¦ Rslinowska,current,147.5,empty,,empty,,1.0,147.5,
+11,1077.8,0:17:57.80,True,1053.867,1061.867,0.595,6.0,HKG,RANK,107.5,(fe Chee lang,(fe Chee lang ¦ (fr Chee lang ¦ (re Chee lang,good,107.5,current,115.0,empty,,2.0,115.0,
+12,1126.867,0:18:46.87,True,1101.3,1104.8,0.702,6.0,SGP,RANK |.,112.5,Rachel Tan Li Ting,Rachel . Tan Li Ting ¦ Rachel Tan Li Ting,good,112.5,current,117.5,empty,,2.0,117.5,
+13,1194.8,0:19:54.80,True,1150.367,1154.867,0.67,6.0,JPN,RANK...,110.0,Eri Inoue,Eri Inoue,good,110.0,current,120.0,empty,,2.0,120.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+14,1257.367,0:20:57.37,True,1222.8,1227.3,0.691,6.0,CYP,RANK...,125.0,Andria |. . Chatzigianni,Andria . Chatzigianni ¦ Andria _ . Chatzigianni ¦ Andria |. . Chatzigianni,good,125.0,current,130.0,empty,,2.0,130.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+15,1303.5,0:21:43.50,True,1277.367,1284.867,0.699,6.0,CRO,RANK | -,127.5,lea | Zunic,Lea . Zunic ¦ Lea | Zunic ¦ lea | Zunic,good,127.5,current,132.5,empty,,2.0,132.5,
+16,1350.067,0:22:30.07,True,1332.5,1335.0,0.684,6.0,RSA,RANK ©,125.0,Lindiwe Mchunu,Lindiwe Mchunu,good,125.0,current,135.0,empty,,2.0,135.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+17,1416.367,0:23:36.37,True,1372.567,1373.067,0.55,2.0,JPN,RANK |.,130.0,Hinano Miura,Hinano Miura,good,130.0,current,140.0,empty,,2.0,140.0,
+18,1464.3,0:24:24.30,True,1438.867,1448.867,0.669,6.0,LTU,RANK,,Deimante. Zurinskaite,Deimante. Zurinskaite,no_lift,145.0,current,145.0,empty,,2.0,145.0,
+19,1518.5,0:25:18.50,True,1484.8,1497.3,0.716,6.0,CHN,RANK. |,135.0,Xiyao Liu,Xiyao Liu,good,135.0,current,145.0,empty,,2.0,145.0,
+20,1572.333,0:26:12.33,True,1540.0,1548.0,0.718,6.0,POL,RANK -,,Ewelina Kalinowska,Ewelina Kalinowska,no_lift,147.5,current,147.5,empty,,2.0,147.5,
+21,1625.7,0:27:05.70,True,1600.833,1610.833,0.613,6.0,HKG,RANK,,Yim Chee Liang,Yim Chee Liang,good,107.5,no_lift,115.0,current,115.0,3.0,115.0,
+22,1673.667,0:27:53.67,True,1651.7,1653.7,0.729,5.0,SGP,RANK,117.5,Rachel Tan Li Ting,Rachel Tan Li Ting,good,112.5,good,117.5,current,122.5,3.0,122.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+23,1744.1,0:29:04.10,True,1695.167,1703.667,0.65,6.0,JPN,RANK,120.0,Eri Inoue,Eri Inoue,good,110.0,good,120.0,current,125.0,3.0,125.0,
+24,1818.333,0:30:18.33,True,1775.6,1780.1,0.656,6.0,CYP,RANK,130.0,Andria . Chatzigianni,Andria . Chatzigianni ¦ Andria |. . Chatzigianni,good,125.0,good,130.0,current,137.5,3.0,137.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+25,1863.367,0:31:03.37,True,1840.333,1847.333,0.723,6.0,CRO,RANK,132.5,lea | Zunic,lea _ Zunic ¦ lea | Zunic,good,127.5,good,132.5,current,137.5,3.0,137.5,
+26,1939.967,0:32:19.97,True,1884.367,1893.867,0.654,6.0,JPN,RANK —_.,130.0,Hinano Miura,Hinano Miura,good,130.0,no_lift,140.0,current,140.0,3.0,140.0,
+27,1981.867,0:33:01.87,True,1965.967,1965.967,0.688,1.0,RSA,RANK _— -.,135.0,Lindiwe Mchunu,Lindiwe Mchunu,good,125.0,good,135.0,current,142.5,3.0,142.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+28,2039.533,0:33:59.53,True,2009.367,2011.867,0.695,6.0,POL,RANK _ |.,,Ewelina Kalinowska,Ewelina Kalinowska,no_lift,147.5,no_lift,147.5,current,147.5,3.0,147.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+29,2093.333,0:34:53.33,True,2060.533,2071.033,0.65,6.0,CHN,RANK —. |,,Xiyao Liu,Xiyao Liu,good,135.0,no_lift,145.0,current,150.0,3.0,150.0,
+30,2137.967,0:35:37.97,True,2115.333,2123.333,0.709,6.0,LTU,RANK =.,145.0,Deimante Zurinskaite,Deimante Zurinskaite ¦ Deimante. Zurinskaite,no_lift,145.0,good,145.0,current,152.5,3.0,152.5,
+31,2202.667,0:36:42.67,True,2179.967,2185.467,0.655,6.0,IRL,RANK _ °:,,Catherine | Kilmartin,Catherine | Kilmartin,current,137.5,empty,,empty,,1.0,137.5,
+32,2265.1,0:37:45.10,True,2230.167,2237.167,0.662,6.0,BRA,RANK,,Erica Bueno,Erica Bueno,current,145.0,empty,,empty,,1.0,145.0,
+33,2317.5,0:38:37.50,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+34,2372.3,0:39:32.30,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+35,2428.733,0:40:28.73,True,2403.3,2405.3,0.657,5.0,BEL,RANK -,,Clara Haulot,Clara Haulot ¦ Clara | Haulot |,current,150.0,empty,,empty,,1.0,150.0,
+36,2474.3,0:41:14.30,True,2452.733,2452.733,0.557,1.0,UKR,RANK |”,,Nataliia Zhukovska,Nataliia Zhukovska,current,152.5,empty,,empty,,1.0,152.5,
+37,2527.367,0:42:07.37,True,2498.3,2498.3,0.567,1.0,ESP,RANK — .,,Jone Maguregi Rodriguez,Jone Maguregi Rodriguez,current,155.0,empty,,empty,,1.0,155.0,
+38,2584.933,0:43:04.93,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+39,2654.567,0:44:14.57,True,2601.933,2609.433,0.69,6.0,GER,RANK. |,,Helena Mariella Decker,Helena Mariella Decker,current,160.0,empty,,empty,,1.0,160.0,
+40,2703.267,0:45:03.27,True,2672.067,2675.067,0.648,5.0,CZE,RANK |. .,,Katerina Prochazkova,Katerina Prochazkova,current,160.0,empty,,empty,,1.0,160.0,
+41,2764.0,0:46:04.00,True,2731.267,2741.267,0.686,6.0,IRL,RANK |,137.5,Catherine | Kilmartin,Catherine | Kilmartin ¦ Catherine |. Kilmartin,good,137.5,current,145.0,empty,,2.0,145.0,
+42,2816.667,0:46:56.67,True,2781.5,2782.5,0.623,2.0,BRA,RANK me,145.0,Erica Bueno,Erica Bueno,good,145.0,current,152.5,empty,,2.0,152.5,
+43,2867.933,0:47:47.93,True,2837.667,2841.667,0.654,6.0,SUI,RANK |,145.0,Katja Aeschbacher,Katja Aeschbacher,good,145.0,current,152.5,empty,,2.0,152.5,
+44,2931.367,0:48:51.37,True,2887.933,2894.933,0.639,6.0,SGP,RANK |,147.5,Amanda Seow,Amanda Seow,good,147.5,current,155.0,empty,,2.0,155.0,
+45,2976.2,0:49:36.20,True,2950.367,2956.367,0.684,6.0,UKR,RANK ce,152.5,Nataliia Zhukovska,Nataliia Zhukovska,good,152.5,current,157.5,empty,,2.0,157.5,
+46,3035.1,0:50:35.10,True,2995.7,2997.2,0.656,4.0,BEL,RANK a,150.0,Clara Haulot,Clara Haulot,good,150.0,current,160.0,empty,,2.0,160.0,
+47,3093.867,0:51:33.87,True,3062.1,3064.1,0.718,5.0,ESP,RANK,155.0,Jone Maguregi Rodriguez,Jone Maguregi Rodriguez ¦ Jone _ Maguregi Rodriguez N,good,155.0,current,165.0,empty,,2.0,165.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+48,3152.933,0:52:32.93,True,3126.367,3129.367,0.678,4.0,DEN,RANK. =: |,157.5,Martine Ingemann Joergensen,Martine Ingemann Joergensen,good,157.5,current,165.0,empty,,2.0,165.0,
+49,3220.667,0:53:40.67,True,3182.933,3184.433,0.672,4.0,GER,RANK | |,160.0,Helena Mariella Decker,Helena Mariella Decker,good,160.0,current,167.5,empty,,2.0,167.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+50,3336.733,0:55:36.73,True,3303.667,3303.667,0.573,1.0,IRL,RANK JO.,145.0,ilmartin,ilmartin,good,137.5,good,145.0,current,150.0,3.0,150.0,"4 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+51,3401.167,0:56:41.17,True,3361.233,3362.733,0.568,2.0,BRA,,152.5,Bueno,Bueno,good,145.0,good,152.5,current,155.0,3.0,155.0,
+52,3459.467,0:57:39.47,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+53,3505.867,0:58:25.87,True,3479.967,3481.467,0.616,2.0,UKR,:,,Yhukovska,Yhukovska,good,152.5,no_lift,157.5,current,157.5,3.0,157.5,
+54,3563.133,0:59:23.13,True,3523.867,3523.867,0.584,1.0,SGP,RANK .,155.0,Amanda Seow,Amanda Seow,good,147.5,good,155.0,current,160.0,3.0,160.0,
+55,3625.1,1:00:25.10,True,3603.133,3604.133,0.567,3.0,ESP,,165.0,Maguregi Rodriguez,Maguregi Rodriguez,good,155.0,good,165.0,current,167.5,3.0,167.5,"3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+56,3701.667,1:01:41.67,True,3664.1,3666.6,0.57,6.0,BEL,RANK .,160.0,Haulot,Haulot,good,150.0,good,160.0,current,170.0,3.0,170.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+57,3762.567,1:02:42.57,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+58,3838.767,1:03:58.77,True,3783.567,3787.567,0.628,6.0,GER,RANK,167.5,Decker,Becker ¦ Decker ¦ elena Mariella Decker ¦ elena Mariella Decker a,good,160.0,good,167.5,current,172.5,3.0,172.5,

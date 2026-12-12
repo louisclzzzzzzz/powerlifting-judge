@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "6445370b3122b4fb32c87207485df18d194dbd7f",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/6445370b3122b4fb32c87207485df18d194dbd7f/meet-data/epf/2604/entries.csv",
+      "sha256": "adcd80528a031869c366e361de7144c18e8c996365443018e85db43b0c3c9fff"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/6445370b3122b4fb32c87207485df18d194dbd7f/meet-data/epf/2604/meet.csv",
+      "sha256": "e8fe0b454db002fab279e8b1d9ebf6d8ef08c945401ebbaa9da599e696e673e2"
+    }
+  },
+  "meet": {
+    "Federation": "EPF",
+    "Date": "2026-03-15",
+    "MeetCountry": "Malta",
+    "MeetState": "",
+    "MeetTown": "St. Julians",
+    "MeetName": "European Open Classic Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-09T20:51:09+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "105",
+    "division": "Open",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 27,
+  "n_attempts": 81,
+  "consistency_issues": []
+}

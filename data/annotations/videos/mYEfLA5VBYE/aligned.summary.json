@@ -1,0 +1,69 @@
+{
+  "n_detected": 35,
+  "n_opl_attempts_group": 30,
+  "n_aligned": 30,
+  "n_low_confidence": 8,
+  "verdict_agreement": {
+    "agree": 29,
+    "total": 30,
+    "rate": 0.9667,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 1
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 20,
+    "total": 20
+  },
+  "disagreements": [
+    {
+      "det_id": 26,
+      "t_verdict_hms": "0:33:40.10",
+      "athlete": "Steve Ringoot",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Christoph Würflinger",
+      "Martin Simonsen",
+      "Nuutti Mansukoski",
+      "Steve Ringoot",
+      "Jacek Juszczyk",
+      "Jari Saario",
+      "Stanley Odin",
+      "Cenk Koçak",
+      "Aaron Thompson #1",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Mattia Cravedi",
+    "Siim Rast"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 300 kg entre Nuutti Mansukoski, Steve Ringoot, Jacek Juszczyk → ordre observé",
+    "vague 1, round 3 : égalité à 320 kg entre Steve Ringoot, Jacek Juszczyk → ordre observé",
+    "vague 1, round 2 : égalité à 365 kg entre Cenk Koçak, Stanley Odin → ordre NON observé (tirage inconnu), choisi par l'alignement : Stanley Odin, Cenk Koçak",
+    "vague 1, round 3 : égalité à 375 kg entre Cenk Koçak, Stanley Odin → ordre NON observé (tirage inconnu), choisi par l'alignement : Stanley Odin, Cenk Koçak"
+  ],
+  "unmatched_detections": [
+    3,
+    8,
+    15,
+    27,
+    31
+  ],
+  "unmatched_opl": []
+}

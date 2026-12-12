@@ -1,0 +1,87 @@
+{
+  "n_detected": 50,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 50,
+  "n_low_confidence": 2,
+  "verdict_agreement": {
+    "agree": 49,
+    "total": 50,
+    "rate": 0.98,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 37,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 34,
+    "total": 34
+  },
+  "disagreements": [
+    {
+      "det_id": 16.0,
+      "t_verdict_hms": "0:18:41.93",
+      "athlete": "Denise Günther",
+      "attempt": 2,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Aušrinė Janulčikaitė",
+      "Catalina Pacce",
+      "Sanja Marina",
+      "Amanda Seow",
+      "Deshawn Larrimore",
+      "Jayne Jones",
+      "Dainora Kairaitytė",
+      "Denise Günther"
+    ],
+    [
+      "Acima Mabidikama",
+      "Clara Haulot",
+      "Hannah Altman",
+      "Caroline Skovlind",
+      "Kaya Goossens",
+      "Signe Elisabeth Belden Pavlovic",
+      "Shannon Huff",
+      "Andorina Bouchoux",
+      "Sabina Materek"
+    ]
+  ],
+  "not_in_video": [
+    "Annie Nelson",
+    "Carola Garra",
+    "Chandler Babb",
+    "Janee Kovacs",
+    "Jordan Bright",
+    "Marie-José van Daal",
+    "Marte Kjenner",
+    "Meghan Scanlon #1"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 145 kg entre Sanja Marina, Amanda Seow → ordre observé",
+    "vague 1, round 1 : égalité à 150 kg entre Deshawn Larrimore, Jayne Jones → ordre observé",
+    "vague 1, round 2 : égalité à 142.5 kg entre Catalina Pacce, Aušrinė Janulčikaitė → ordre observé",
+    "vague 1, round 3 : égalité à 160 kg entre Sanja Marina, Deshawn Larrimore, Amanda Seow → ordre observé",
+    "vague 2, round 1 : égalité à 180 kg entre Kaya Goossens, Signe Elisabeth Belden Pavlovic → ordre observé",
+    "vague 2, round 1 : égalité à 192.5 kg entre Andorina Bouchoux, Sabina Materek → ordre observé",
+    "vague 2, round 2 : égalité à 190 kg entre Kaya Goossens, Signe Elisabeth Belden Pavlovic → ordre observé",
+    "vague 2, round 3 : égalité à 205 kg entre Andorina Bouchoux, Shannon Huff → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Clara Haulot",
+      "attempt": 2
+    }
+  ]
+}

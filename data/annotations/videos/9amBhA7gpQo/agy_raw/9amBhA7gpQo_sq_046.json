@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_046",
+  "model": "gemini-4-neon-medium",
+  "seconds": 61.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "71d4a2a0-f3cd-4f72-a163-fc86342b1291",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place et attend le signal de l'arbitre avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Il amorce une courte remontée jusqu'à 22,5 s puis reste bloqué sans parvenir à se relever seul jusqu'à la fin de l'extrait à 23,5 s, tandis que les suiveurs se rapprochent pour reprendre la barre.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 59.374685,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place et attend le signal de l'arbitre avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Il amorce une courte remontée jusqu'à 22,5 s puis reste bloqué sans parvenir à se relever seul jusqu'à la fin de l'extrait à 23,5 s, tandis que les suiveurs se rapprochent pour reprendre la barre.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7302,
+      "output_tokens": 7103,
+      "thinking_tokens": 6655,
+      "cache_read_tokens": 22876,
+      "total_tokens": 14405
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place et attend le signal de l'arbitre avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Il amorce une courte remontée jusqu'à 22,5 s puis reste bloqué sans parvenir à se relever seul jusqu'à la fin de l'extrait à 23,5 s, tandis que les suiveurs se rapprochent pour reprendre la barre.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

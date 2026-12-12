@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_040",
+  "model": "gemini-4-neon-medium",
+  "seconds": 56.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "15c0279e-bdce-4676-8c55-6fb5ff99aedb",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la sort du rack et se stabilise avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à environ 22,5 s, puis redescend tandis que les suiveurs interviennent pour reprendre la barre à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 54.406187,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la sort du rack et se stabilise avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à environ 22,5 s, puis redescend tandis que les suiveurs interviennent pour reprendre la barre à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7553,
+      "output_tokens": 6063,
+      "thinking_tokens": 5648,
+      "cache_read_tokens": 22840,
+      "total_tokens": 13616
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la sort du rack et se stabilise avant d'entamer sa descente vers 20,0 s jusqu'au point le plus bas à 21,5 s. Elle amorce la remontée jusqu'à environ 22,5 s, puis redescend tandis que les suiveurs interviennent pour reprendre la barre à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

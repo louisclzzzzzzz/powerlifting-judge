@@ -1,0 +1,213 @@
+$ src.opl_results --meet ipf/2407 --sex M --weight-class 120 --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/opl_squats_M120_Sub-Juniors.csv
+6 athlètes, 18 essais → data/annotations/videos/vdFOExXQMVQ/opl_squats_M120_Sub-Juniors.csv
+résultats : {'good': 15, 'no_lift': 3}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.opl_results --meet ipf/2407 --sex M --weight-class 120+ --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/opl_squats_M120+_Sub-Juniors.csv
+5 athlètes, 15 essais → data/annotations/videos/vdFOExXQMVQ/opl_squats_M120+_Sub-Juniors.csv
+résultats : {'good': 13, 'no_lift': 2}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.opl_results --meet ipf/2407 --sex M --weight-class 120+ --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/opl_squats_M120+_Juniors.csv
+9 athlètes, 27 essais → data/annotations/videos/vdFOExXQMVQ/opl_squats_M120+_Juniors.csv
+résultats : {'good': 25, 'no_lift': 2}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vdFOExXQMVQ.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/maltajr2024/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+[h264 @ 0x9bedef480] mmco: unref short failure
+[h264 @ 0x9bededc00] mmco: unref short failure
+[h264 @ 0x9bededc00] mmco: unref short failure
+26701 frames lues, 178 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vdFOExXQMVQ.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/banners_ocr.csv
+#  1 0:03:38.33  LTU | VARIAKOJIS | essai 1 @ 220.0 | curr:220.0 empt:- empt:-
+#  2 0:04:27.60  FIN | RUOKOSKI | essai 1 @ 220.0 | curr:220.0 empt:- empt:-
+#  3 0:05:18.50  IRL | MULHERN | essai 1 @ 225.0 | curr:225.0 empt:- empt:-
+#  4 0:06:14.30  ESP | GABALDON SAEZ | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+#  5 0:07:18.93  GRE | MARKOU | essai 1 @ 255.0 | curr:255.0 empt:- empt:-
+#  6 0:08:07.73  GBR | O'FARRELL | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  7 0:09:01.93  USA | MUSTO | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  8 0:09:47.87  USA | KLEIN | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  9 0:10:33.47  CZE | BENDA | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+# 10 0:11:13.37  POL | NAGUSZEWSKI | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+# 11 0:12:09.93  TPE |  | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 12 0:12:58.10  LTU | VARIAKOJIS | essai 2 @ 220.0 | no_l:220.0 curr:220.0 empt:-
+# 13 0:13:54.97  FIN | RUOKOSKI | essai 2 @ 230.0 | good:220.0 curr:230.0 empt:-
+# 14 0:14:47.00  IRL | MULHERN | essai 2 @ 231.5 | good:229.0 curr:231.5 empt:-
+# 15 0:15:38.53  GRE | MARKOU | essai 2 @ 265.0 | good:235.0 curr:265.0 empt:-
+# 16 0:16:34.37  ESP | GABALDON SAEZ | essai 2 @ 267.5 | good:230.0 curr:267.5 empt:-
+# 17 0:17:26.43  USA | MUSTO | essai 2 @ 285.0 | good:270.0 curr:285.0 empt:-
+# 18 0:18:08.47  USA | KLEIN | essai 2 @ 281.5 | good:270.0 curr:281.5 empt:-
+# 19 0:19:01.17  GBR | O'FARRELL | essai 2 @ 290.0 | good:270.0 curr:290.0 empt:-
+# 20 0:19:47.93  CZE | BENDA | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-
+# 21 0:20:29.77  POL | NAGUSZEWSKI | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-
+# 22 0:21:31.90  TPE |  | essai 2 @ 320.0 | good:300.0 curr:320.0 empt:-
+# 23 0:22:27.10  IRL | MULHERN | essai 3 @ 237.5 | good:223.0 no_l:237.5 curr:237.5
+# 24 0:23:03.87  LTU | VARIAKOJIS | essai 3 @ 240.0 | no_l:220.0 good:220.0 curr:240.0
+# 25 0:23:50.07  FIN | RUOKOSKI | essai 3 @ 240.0 | good:220.0 good:230.0 curr:240.0
+# 26 0:24:46.47  GRE | MARKOU | essai 3 @ 215.0 | good:233.0 good:263.0 curr:215.0
+# 27 0:25:45.27  ESP | GABALDON SAEZ | essai 3 @ 282.5 | good:230.0 good:267.5 curr:282.5
+# 28 0:26:40.30  USA | MUSTO | essai 3 @ 290.0 | good:270.0 good:285.9 curr:290.0
+# 29 0:27:33.03  USA | KLEIN | essai 3 @ 295.0 | good:270.0 good:287.5 curr:295.0
+# 30 0:28:19.47  GBR | O'FARRELL | essai 3 @ 300.0 | good:270.0 good:290.0 curr:300.0
+# 31 0:29:08.47  CZE | BENDA | essai 3 @ 302.5 | good:280.0 good:298.0 curr:302.5
+# 32 0:29:51.50  POL | NAGUSZEWSKI | essai 3 @ 302.5 | good:280.0 good:235.9 curr:302.5
+# 33 0:30:57.77  IPE |  | essai 3 @ 330.0 | good:300.0 good:326.0 curr:330.0
+# 34 0:32:15.77  BRN | ALKOOHE)I | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+# 35 0:33:19.00  AUS | PARRAGUEZ | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 36 0:34:20.80  CAN | ST-PIERRE | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+# 37 0:35:20.23  BEL |  | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+# 38 0:36:31.93  GBR | BERRIMAN | essai 1 @ 327.5 | curr:327.5 empt:- empt:-
+# 39 0:37:37.10  GBR | NGOKA | essai 1 @ 340.0 | curr:340.0 empt:- empt:-
+# 40 0:38:16.13  GEO | SAMKHARADZE | essai 1 @ 340.0 | curr:340.0 empt:- empt:-
+# 41 0:39:15.63  LBA | ABOUSINAN | essai 1 @ 350.0 | curr:350.0 empt:- empt:-
+# 42 0:40:08.00  NOR | SUTTERUD WESTBYE | essai 1 @ 360.0 | curr:360.0 empt:- empt:-
+# 43 0:41:10.40  BRN | ALKOOHE)I | essai 2 @ 250.0 | good:- curr:250.0 empt:-
+# 44 0:42:12.10  AUS | PARRAGUEZ | essai 2 @ 290.0 | no_l:290.0 curr:290.0 empt:-
+# 45 0:43:10.97  CAN | ST-PIERRE | essai 2 @ 325.0 | good:305.0 curr:325.0 empt:-
+# 46 0:44:06.30  BEL |  | essai 2 @ 340.0 | good:370.0 curr:340.0 empt:-
+# 47 0:45:17.60  GBR | BERRIMAN | essai 2 @ 347.5 | good:327.5 curr:347.5 empt:-
+# 48 0:46:29.87  GBR | NGOKA | essai 2 @ 357.5 | good:- curr:357.5 empt:-
+# 49 0:47:30.03  LBA | ABOUSINAN | essai 2 @ 365.0 | good:350.0 curr:365.0 empt:-
+# 50 0:48:15.03  GEO | SAMKHARADZE | essai 2 @ 370.0 | good:340.0 curr:370.0 empt:-
+# 51 0:49:05.73  NOR | SUTTERUD WESTBYE | essai 2 @ 380.0 | good:- curr:380.0 empt:-
+# 52 0:50:19.07  BRN | ALKOOHE)JI | essai 3 @ 262.5 | good:235.0 good:280.6 curr:262.5
+# 53 0:51:27.23  AUS | PARRAGUEZ | essai 3 @ 305.0 | no_l:290.0 good:290.0 curr:305.0
+# 54 0:52:38.47  CAN | ST-PIERRE | essai 3 @ 330.0 | good:350.0 good:428.0 curr:330.0
+# 55 0:53:51.23  GBR | BERRIMAN | essai 3 @ 355.0 | good:327.5 good:347.0 curr:355.0
+# 56 0:54:48.83  BEL |  | essai 3 @ 360.0 | good:320.0 good:340.6 curr:360.0
+# 57 0:56:04.73  GBR | NGOKA | essai 3 @ 370.0 | good:340.0 good:- curr:370.0
+# 58 0:57:09.30  LBA | ABOUSINAN | essai 3 @ 372.5 | good:350.0 good:365.0 curr:372.5
+# 59 0:58:19.93  NOR | SUTTERUD WESTBYE | essai 3 @ 390.0 | good:360.0 good:- curr:390.0
+# 60 0:59:04.53  GEO | SAMKHARADZE | essai 3 @ 390.0 | good:- good:370.0 curr:390.0
+→ data/annotations/videos/vdFOExXQMVQ/banners_ocr.csv  (60/60 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/aligned.csv --video-url https://www.youtube.com/watch?v=vdFOExXQMVQ
+vagues : [10, 8] athlètes → 54 essais OPL attendus ; 60 verdicts détectés
+  vague 1 : Gintaras Variakojis, Eero Ruokoski, Ajay Mulhern, Ivan Gabaldon Saez, Odysseas Markou, Finn O'Farrell, Ryan Musto, Trevor Klein, Pavel Benda, Jakub Naguszewski
+  vague 2 : Najeeb Alkooheji, Benjamin Parraguez, Samuel St-Pierre, Josh Berriman, Joshua Ngoka, Temur Samkharadze, Mohammed Abousinan, Bjorn Andre Sutterud Westbye
+alignés : 54 ; confiance < 0.8 : 7
+accord détection ↔ OPL : 54/54 = 100.0%
+cases du bandeau ↔ OPL : 36/36
+  note : vague 1, round 1 : égalité à 220 kg entre Gintaras Variakojis, Eero Ruokoski → ordre observé
+  note : vague 1, round 1 : égalité à 270 kg entre Finn O'Farrell, Ryan Musto, Trevor Klein → ordre observé
+  note : vague 1, round 1 : égalité à 280 kg entre Pavel Benda, Jakub Naguszewski → ordre observé
+  note : vague 1, round 2 : égalité à 295 kg entre Pavel Benda, Jakub Naguszewski → ordre observé
+  note : vague 1, round 3 : égalité à 240 kg entre Gintaras Variakojis, Eero Ruokoski → ordre observé
+  note : vague 1, round 3 : égalité à 302.5 kg entre Pavel Benda, Jakub Naguszewski → ordre observé
+  note : vague 2, round 1 : égalité à 340 kg entre Joshua Ngoka, Temur Samkharadze → ordre observé
+  note : vague 2, round 3 : égalité à 390 kg entre Bjorn Andre Sutterud Westbye, Temur Samkharadze → ordre observé
+trous : [11, 22, 33, 37, 46, 56] []
+→ data/annotations/videos/vdFOExXQMVQ/aligned.csv, data/annotations/videos/vdFOExXQMVQ/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vdFOExXQMVQ.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/maltajr2024/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/clips.csv
+[h264 @ 0xbc701df80] mmco: unref short failure
+    Last message repeated 1 times
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xb7101df80] mmco: unref short failure
+    Last message repeated 1 times
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+[h264 @ 0xa1a42dc00] mmco: unref short failure
+vdFOExXQMVQ_sq_001  0:03:13.33 → 0:03:37.33  (24.0 s, pre)
+vdFOExXQMVQ_sq_002  0:04:02.60 → 0:04:26.60  (24.0 s, pre)
+vdFOExXQMVQ_sq_003  0:04:53.50 → 0:05:17.50  (24.0 s, pre)
+vdFOExXQMVQ_sq_004  0:05:49.30 → 0:06:13.30  (24.0 s, pre)
+vdFOExXQMVQ_sq_005  0:06:53.93 → 0:07:17.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_006  0:07:42.73 → 0:08:06.73  (24.0 s, pre)
+vdFOExXQMVQ_sq_007  0:08:36.93 → 0:09:00.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_008  0:09:22.88 → 0:09:46.88  (24.0 s, pre)
+vdFOExXQMVQ_sq_009  0:10:08.48 → 0:10:32.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_010  0:10:48.38 → 0:11:12.38  (24.0 s, pre)
+vdFOExXQMVQ_sq_011  0:11:44.93 → 0:12:08.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_012  0:12:33.10 → 0:12:57.10  (24.0 s, pre)
+vdFOExXQMVQ_sq_013  0:13:29.98 → 0:13:53.98  (24.0 s, pre)
+vdFOExXQMVQ_sq_014  0:14:22.00 → 0:14:46.00  (24.0 s, pre)
+vdFOExXQMVQ_sq_015  0:15:13.53 → 0:15:37.53  (24.0 s, pre)
+vdFOExXQMVQ_sq_016  0:16:09.38 → 0:16:33.38  (24.0 s, pre)
+vdFOExXQMVQ_sq_017  0:17:01.43 → 0:17:25.43  (24.0 s, pre)
+vdFOExXQMVQ_sq_018  0:17:43.48 → 0:18:07.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_019  0:18:36.18 → 0:19:00.18  (24.0 s, pre)
+vdFOExXQMVQ_sq_020  0:19:22.93 → 0:19:46.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_021  0:20:04.78 → 0:20:28.78  (24.0 s, pre)
+vdFOExXQMVQ_sq_022  0:21:06.90 → 0:21:30.90  (24.0 s, pre)
+vdFOExXQMVQ_sq_023  0:22:02.10 → 0:22:26.10  (24.0 s, pre)
+vdFOExXQMVQ_sq_024  0:22:38.88 → 0:23:02.88  (24.0 s, pre)
+vdFOExXQMVQ_sq_025  0:23:25.08 → 0:23:49.08  (24.0 s, pre)
+vdFOExXQMVQ_sq_026  0:24:21.48 → 0:24:45.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_027  0:25:20.28 → 0:25:44.28  (24.0 s, pre)
+vdFOExXQMVQ_sq_028  0:26:15.30 → 0:26:39.30  (24.0 s, pre)
+vdFOExXQMVQ_sq_029  0:27:08.03 → 0:27:32.03  (24.0 s, pre)
+vdFOExXQMVQ_sq_030  0:27:54.48 → 0:28:18.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_031  0:28:43.48 → 0:29:07.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_032  0:29:26.50 → 0:29:50.50  (24.0 s, pre)
+vdFOExXQMVQ_sq_033  0:30:32.78 → 0:30:56.78  (24.0 s, pre)
+vdFOExXQMVQ_sq_034  0:31:50.78 → 0:32:14.78  (24.0 s, pre)
+vdFOExXQMVQ_sq_035  0:32:54.00 → 0:33:18.00  (24.0 s, pre)
+vdFOExXQMVQ_sq_036  0:33:55.80 → 0:34:19.80  (24.0 s, pre)
+vdFOExXQMVQ_sq_037  0:34:55.23 → 0:35:19.23  (24.0 s, pre)
+vdFOExXQMVQ_sq_038  0:36:06.93 → 0:36:30.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_039  0:37:12.10 → 0:37:36.10  (24.0 s, pre)
+vdFOExXQMVQ_sq_040  0:37:53.53 → 0:38:15.13  (21.6 s, apres_volet_replay)  [début repoussé de 2.4 s (apres volet replay)]
+vdFOExXQMVQ_sq_041  0:38:50.63 → 0:39:14.63  (24.0 s, pre)
+vdFOExXQMVQ_sq_042  0:39:43.00 → 0:40:07.00  (24.0 s, pre)
+vdFOExXQMVQ_sq_043  0:40:45.40 → 0:41:09.40  (24.0 s, pre)
+vdFOExXQMVQ_sq_044  0:41:47.10 → 0:42:11.10  (24.0 s, pre)
+vdFOExXQMVQ_sq_045  0:42:45.98 → 0:43:09.98  (24.0 s, pre)
+vdFOExXQMVQ_sq_046  0:43:41.30 → 0:44:05.30  (24.0 s, pre)
+vdFOExXQMVQ_sq_047  0:44:52.60 → 0:45:16.60  (24.0 s, pre)
+vdFOExXQMVQ_sq_048  0:46:04.88 → 0:46:28.88  (24.0 s, pre)
+vdFOExXQMVQ_sq_049  0:47:05.03 → 0:47:29.03  (24.0 s, pre)
+vdFOExXQMVQ_sq_050  0:47:50.03 → 0:48:14.03  (24.0 s, pre)
+vdFOExXQMVQ_sq_051  0:48:40.73 → 0:49:04.73  (24.0 s, pre)
+vdFOExXQMVQ_sq_052  0:49:54.08 → 0:50:18.08  (24.0 s, pre)
+vdFOExXQMVQ_sq_053  0:51:02.23 → 0:51:26.23  (24.0 s, pre)
+vdFOExXQMVQ_sq_054  0:52:13.48 → 0:52:37.48  (24.0 s, pre)
+vdFOExXQMVQ_sq_055  0:53:26.23 → 0:53:50.23  (24.0 s, pre)
+vdFOExXQMVQ_sq_056  0:54:23.83 → 0:54:47.83  (24.0 s, pre)
+vdFOExXQMVQ_sq_057  0:55:39.73 → 0:56:03.73  (24.0 s, pre)
+vdFOExXQMVQ_sq_058  0:56:44.30 → 0:57:08.30  (24.0 s, pre)
+vdFOExXQMVQ_sq_059  0:57:54.93 → 0:58:18.93  (24.0 s, pre)
+vdFOExXQMVQ_sq_060  0:58:39.53 → 0:59:03.53  (24.0 s, pre)
+→ data/annotations/videos/vdFOExXQMVQ/clips.csv (60 clips, 24.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vdFOExXQMVQ/squats.csv
+54 clips → data/annotations/videos/vdFOExXQMVQ/squats.csv
+result : {'good': 47, 'no_lift': 7}  (refusés : 7/54 = 13%)
+reason : {'none': 47, 'profondeur_insuffisante': 4, 'autre_faute_ou_essai_non_termine': 1, 'autre_faute_ou_essai_non_termine|verrouillage_ou_remontee': 1, 'profondeur_insuffisante|verrouillage_ou_remontee': 1}
+confidence min : 0.776

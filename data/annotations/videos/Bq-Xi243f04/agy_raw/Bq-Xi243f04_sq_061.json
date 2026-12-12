@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_061",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "3ced793a-ffbc-46fb-8272-fb27b0eb0180",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 7,0 s, recule et ajuste ses appuis, puis reste immobile debout avant d'amorcer sa descente à 19,5 s. Il atteint le point le plus bas à 21,0 s, esquisse une courte remontée à 21,5 s puis bloque, et les suiveurs reprennent la barre à partir de 22,0 s.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":22,\"t_move_start\":19.5}\n",
+    "duration_seconds": 21.97659,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 7,0 s, recule et ajuste ses appuis, puis reste immobile debout avant d'amorcer sa descente à 19,5 s. Il atteint le point le plus bas à 21,0 s, esquisse une courte remontée à 21,5 s puis bloque, et les suiveurs reprennent la barre à partir de 22,0 s.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 22,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18321,
+      "output_tokens": 4198,
+      "thinking_tokens": 3770,
+      "cache_read_tokens": 13159,
+      "total_tokens": 22519
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 7,0 s, recule et ajuste ses appuis, puis reste immobile debout avant d'amorcer sa descente à 19,5 s. Il atteint le point le plus bas à 21,0 s, esquisse une courte remontée à 21,5 s puis bloque, et les suiveurs reprennent la barre à partir de 22,0 s.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 22,
+    "t_move_start": 19.5
+  }
+}

@@ -1,0 +1,1930 @@
+clip_id,athlete,broadcast,result,cards,reason,p_athlete_C0.01,p_athlete_C0.1,p_athlete_C1,p_broadcast_C0.01,p_broadcast_C0.1,p_broadcast_C1
+CNDv4MzYW7c_sq_001,Kristl Kannemeyer,chemnitz2025,good,-R-,none,0.483,0.495,0.497,0.456,0.447,0.442
+CNDv4MzYW7c_sq_002,Yuki Chang Yoke Ti,chemnitz2025,good,---,none,0.426,0.415,0.413,0.398,0.361,0.352
+CNDv4MzYW7c_sq_003,Monika Kulicka,chemnitz2025,good,---,none,0.493,0.502,0.504,0.455,0.443,0.439
+CNDv4MzYW7c_sq_004,Asya Chakarova,chemnitz2025,good,---,none,0.411,0.399,0.397,0.387,0.358,0.349
+CNDv4MzYW7c_sq_005,Matea Bumba,chemnitz2025,good,---,none,0.429,0.428,0.428,0.423,0.407,0.401
+CNDv4MzYW7c_sq_006,Rianna Graham,chemnitz2025,good,---,none,0.45,0.457,0.459,0.438,0.432,0.429
+CNDv4MzYW7c_sq_007,Reina Jimbo,chemnitz2025,good,---,none,0.472,0.472,0.472,0.45,0.45,0.452
+CNDv4MzYW7c_sq_008,Chandler Babb,chemnitz2025,good,--R,none,0.47,0.474,0.475,0.442,0.433,0.433
+CNDv4MzYW7c_sq_012,Monika Kulicka,chemnitz2025,good,---,none,0.468,0.463,0.463,0.471,0.45,0.443
+CNDv4MzYW7c_sq_014,Matea Bumba,chemnitz2025,good,-R-,none,0.467,0.473,0.475,0.447,0.432,0.424
+CNDv4MzYW7c_sq_015,Reina Jimbo,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/aide_suiveurs,0.796,0.858,0.865,0.81,0.87,0.876
+CNDv4MzYW7c_sq_017,Kristl Kannemeyer,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.449,0.434,0.431,0.434,0.406,0.398
+CNDv4MzYW7c_sq_018,Asya Chakarova,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.715,0.767,0.775,0.654,0.69,0.693
+CNDv4MzYW7c_sq_019,Yuki Chang Yoke Ti,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.799,0.86,0.868,0.763,0.822,0.83
+CNDv4MzYW7c_sq_025,Lucie Peterová,chemnitz2025,good,---,none,0.47,0.493,0.497,0.441,0.441,0.438
+CNDv4MzYW7c_sq_026,Yu Nomura,chemnitz2025,good,-R-,none,0.49,0.513,0.517,0.487,0.502,0.502
+CNDv4MzYW7c_sq_029,Jana Dutordoir,chemnitz2025,no_lift,-R-,unknown,0.429,0.428,0.429,0.428,0.416,0.413
+CNDv4MzYW7c_sq_032,Sabina Materek,chemnitz2025,good,-R-,none,0.546,0.546,0.546,0.543,0.537,0.533
+CNDv4MzYW7c_sq_035,Jana Dutordoir,chemnitz2025,good,--R,none,0.444,0.441,0.441,0.447,0.436,0.435
+CNDv4MzYW7c_sq_037,Chiara Luraschi,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.671,0.709,0.715,0.656,0.703,0.713
+CNDv4MzYW7c_sq_041,Sabina Materek,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.608,0.637,0.64,0.563,0.567,0.564
+CNDv4MzYW7c_sq_042,Jordan Bright,chemnitz2025,no_lift,-R-,unknown,0.408,0.381,0.375,0.421,0.387,0.377
+CNDv4MzYW7c_sq_044,Jana Dutordoir,chemnitz2025,good,-R-,none,0.499,0.501,0.502,0.491,0.488,0.487
+CNDv4MzYW7c_sq_045,Yu Nomura,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.711,0.765,0.773,0.649,0.69,0.694
+CNDv4MzYW7c_sq_046,Chiara Luraschi,chemnitz2025,no_lift,--R,unknown,0.513,0.526,0.528,0.51,0.52,0.522
+CNDv4MzYW7c_sq_047,Kaya Goossens,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.52,0.54,0.543,0.483,0.477,0.471
+CNDv4MzYW7c_sq_048,Raphaela Jungmann,chemnitz2025,no_lift,-R-,unknown,0.386,0.369,0.367,0.407,0.385,0.381
+CNDv4MzYW7c_sq_049,Melanie Wirtz,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.685,0.735,0.743,0.65,0.693,0.698
+CNDv4MzYW7c_sq_050,Sabina Materek,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.656,0.691,0.696,0.617,0.637,0.637
+CNDv4MzYW7c_sq_051,Jordan Bright,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine/essai_non_termine,0.679,0.679,0.675,0.594,0.497,0.458
+-0uLQyV32dg_sq_002,Katie Paskin,reno2026,good,,none,0.339,0.304,0.298,0.344,0.268,0.253
+-0uLQyV32dg_sq_003,Becky Revalk,reno2026,good,,none,0.324,0.285,0.28,0.308,0.224,0.207
+-0uLQyV32dg_sq_004,Britt Kapteina,reno2026,good,,none,0.416,0.396,0.394,0.392,0.328,0.314
+-0uLQyV32dg_sq_005,Hatsumi Inui,reno2026,good,,none,0.358,0.329,0.326,0.343,0.272,0.258
+-0uLQyV32dg_sq_006,Claudia Sherman,reno2026,good,,none,0.559,0.561,0.56,0.516,0.498,0.493
+-0uLQyV32dg_sq_007,Kana Koyama,reno2026,good,,none,0.534,0.555,0.558,0.509,0.53,0.535
+-0uLQyV32dg_sq_008,Tiffany Tran,reno2026,good,,none,0.424,0.389,0.383,0.403,0.346,0.334
+-0uLQyV32dg_sq_009,Thao Pham,reno2026,good,,none,0.565,0.597,0.602,0.509,0.512,0.512
+-0uLQyV32dg_sq_010,Yuka Ueno,reno2026,good,,none,0.539,0.56,0.563,0.486,0.478,0.476
+-0uLQyV32dg_sq_011,Megumi Saito,reno2026,good,,none,0.36,0.336,0.332,0.344,0.292,0.282
+-0uLQyV32dg_sq_012,Martina Pisano,reno2026,good,,none,0.392,0.371,0.368,0.376,0.313,0.299
+-0uLQyV32dg_sq_013,Elisa Guidi,reno2026,good,,none,0.432,0.403,0.4,0.409,0.324,0.305
+-0uLQyV32dg_sq_014,Stef Kean,reno2026,good,,none,0.538,0.546,0.548,0.515,0.483,0.472
+-0uLQyV32dg_sq_016,Katie Paskin,reno2026,good,,none,0.456,0.445,0.443,0.428,0.377,0.367
+-0uLQyV32dg_sq_017,Becky Revalk,reno2026,good,,none,0.502,0.524,0.528,0.46,0.466,0.469
+-0uLQyV32dg_sq_018,Britt Kapteina,reno2026,good,,none,0.605,0.623,0.625,0.549,0.537,0.531
+-0uLQyV32dg_sq_019,Hatsumi Inui,reno2026,good,,none,0.414,0.399,0.398,0.433,0.401,0.397
+-0uLQyV32dg_sq_020,Claudia Sherman,reno2026,good,,none,0.449,0.427,0.422,0.429,0.384,0.375
+-0uLQyV32dg_sq_021,Tiffany Tran,reno2026,good,,none,0.492,0.485,0.484,0.46,0.435,0.429
+-0uLQyV32dg_sq_022,Kana Koyama,reno2026,good,,none,0.625,0.668,0.675,0.59,0.652,0.667
+-0uLQyV32dg_sq_023,Thao Pham,reno2026,no_lift,,unknown,0.544,0.563,0.565,0.499,0.514,0.519
+-0uLQyV32dg_sq_024,Yuka Ueno,reno2026,good,,none,0.512,0.493,0.49,0.44,0.358,0.34
+-0uLQyV32dg_sq_025,Megumi Saito,reno2026,no_lift,,profondeur_insuffisante,0.491,0.474,0.47,0.455,0.416,0.408
+-0uLQyV32dg_sq_026,Martina Pisano,reno2026,good,,none,0.433,0.41,0.407,0.4,0.325,0.309
+-0uLQyV32dg_sq_027,Elisa Guidi,reno2026,good,,none,0.566,0.574,0.576,0.501,0.466,0.458
+-0uLQyV32dg_sq_028,Stef Kean,reno2026,good,,none,0.335,0.297,0.292,0.35,0.287,0.275
+-0uLQyV32dg_sq_029,Katie Paskin,reno2026,good,,none,0.552,0.525,0.518,0.509,0.46,0.443
+-0uLQyV32dg_sq_031,Becky Revalk,reno2026,good,,none,0.398,0.363,0.357,0.394,0.34,0.328
+-0uLQyV32dg_sq_032,Britt Kapteina,reno2026,good,,none,0.583,0.589,0.589,0.573,0.554,0.545
+-0uLQyV32dg_sq_033,Hatsumi Inui,reno2026,good,,none,0.45,0.404,0.395,0.427,0.352,0.334
+-0uLQyV32dg_sq_034,Tiffany Tran,reno2026,good,,none,0.494,0.476,0.473,0.487,0.471,0.467
+-0uLQyV32dg_sq_035,Thao Pham,reno2026,no_lift,,profondeur_insuffisante,0.488,0.498,0.498,0.465,0.483,0.489
+-0uLQyV32dg_sq_036,Claudia Sherman,reno2026,no_lift,,profondeur_insuffisante,0.447,0.44,0.439,0.44,0.438,0.44
+-0uLQyV32dg_sq_037,Kana Koyama,reno2026,no_lift,,verrouillage_ou_remontee,0.654,0.655,0.654,0.577,0.558,0.554
+-0uLQyV32dg_sq_038,Megumi Saito,reno2026,no_lift,,profondeur_insuffisante|verrouillage_ou_remontee,0.432,0.399,0.395,0.449,0.389,0.377
+-0uLQyV32dg_sq_039,Yuka Ueno,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.728,0.774,0.78,0.64,0.707,0.721
+-0uLQyV32dg_sq_040,Martina Pisano,reno2026,good,,none,0.45,0.426,0.423,0.414,0.34,0.325
+-0uLQyV32dg_sq_041,Elisa Guidi,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.394,0.33,0.321,0.417,0.314,0.293
+-0uLQyV32dg_sq_042,Stef Kean,reno2026,good,,none,0.43,0.406,0.401,0.418,0.365,0.353
+1wQjFCpjhyQ_sq_001,Nutnicha Sangsathien,chemnitz2025,good,---,none,0.501,0.521,0.524,0.472,0.467,0.462
+1wQjFCpjhyQ_sq_002,Michelle Lee,chemnitz2025,good,---,none,0.438,0.437,0.437,0.426,0.414,0.411
+1wQjFCpjhyQ_sq_003,Olga Christoforou,chemnitz2025,good,---,none,0.422,0.412,0.411,0.417,0.4,0.395
+1wQjFCpjhyQ_sq_004,Amelia Crook,chemnitz2025,good,---,none,0.469,0.478,0.479,0.441,0.433,0.43
+1wQjFCpjhyQ_sq_005,Anouk Wandeler,chemnitz2025,good,---,none,0.412,0.405,0.404,0.408,0.382,0.375
+1wQjFCpjhyQ_sq_006,Anna Henzi,chemnitz2025,good,---,none,0.315,0.279,0.273,0.308,0.261,0.251
+1wQjFCpjhyQ_sq_007,Kristýna Bedleková,chemnitz2025,good,---,none,0.449,0.452,0.453,0.433,0.416,0.409
+1wQjFCpjhyQ_sq_008,Kanan Kasai,chemnitz2025,good,---,none,0.488,0.492,0.493,0.465,0.466,0.465
+1wQjFCpjhyQ_sq_009,Zoé Coinne,chemnitz2025,good,---,none,0.424,0.41,0.408,0.413,0.393,0.387
+1wQjFCpjhyQ_sq_010,Mariana Coelho da Silva,chemnitz2025,good,---,none,0.538,0.553,0.555,0.557,0.575,0.577
+1wQjFCpjhyQ_sq_011,Kateřina Balášová,chemnitz2025,good,---,none,0.512,0.518,0.519,0.506,0.501,0.498
+1wQjFCpjhyQ_sq_012,Lauren Keenan,chemnitz2025,good,---,none,0.431,0.426,0.426,0.421,0.405,0.402
+1wQjFCpjhyQ_sq_013,Nutnicha Sangsathien,chemnitz2025,good,---,none,0.49,0.496,0.497,0.471,0.457,0.451
+1wQjFCpjhyQ_sq_014,Olga Christoforou,chemnitz2025,good,---,none,0.442,0.43,0.428,0.429,0.406,0.399
+1wQjFCpjhyQ_sq_015,Michelle Lee,chemnitz2025,good,---,none,0.504,0.52,0.522,0.464,0.438,0.428
+1wQjFCpjhyQ_sq_016,Anouk Wandeler,chemnitz2025,no_lift,BBB,verrouillage_ou_remontee,0.605,0.636,0.641,0.571,0.577,0.571
+1wQjFCpjhyQ_sq_017,Kristýna Bedleková,chemnitz2025,good,---,none,0.514,0.532,0.535,0.489,0.487,0.482
+1wQjFCpjhyQ_sq_018,Kanan Kasai,chemnitz2025,good,---,none,0.57,0.599,0.604,0.544,0.561,0.562
+1wQjFCpjhyQ_sq_019,Anna Henzi,chemnitz2025,good,---,none,0.334,0.302,0.297,0.321,0.28,0.271
+1wQjFCpjhyQ_sq_020,Amelia Crook,chemnitz2025,good,---,none,0.531,0.545,0.547,0.519,0.518,0.515
+1wQjFCpjhyQ_sq_021,Zoé Coinne,chemnitz2025,good,---,none,0.357,0.311,0.303,0.359,0.311,0.301
+1wQjFCpjhyQ_sq_022,Mariana Coelho da Silva,chemnitz2025,good,---,none,0.398,0.389,0.388,0.408,0.395,0.393
+1wQjFCpjhyQ_sq_023,Kateřina Balášová,chemnitz2025,good,---,none,0.749,0.793,0.795,0.898,0.927,0.92
+1wQjFCpjhyQ_sq_024,Lauren Keenan,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.704,0.744,0.75,0.713,0.755,0.761
+1wQjFCpjhyQ_sq_025,Nutnicha Sangsathien,chemnitz2025,good,---,none,0.535,0.55,0.553,0.514,0.507,0.501
+1wQjFCpjhyQ_sq_026,Anouk Wandeler,chemnitz2025,good,--R,none,0.426,0.414,0.411,0.427,0.397,0.388
+1wQjFCpjhyQ_sq_027,Michelle Lee,chemnitz2025,good,---,none,0.541,0.576,0.581,0.514,0.529,0.528
+1wQjFCpjhyQ_sq_028,Kanan Kasai,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.78,0.847,0.856,0.729,0.79,0.796
+1wQjFCpjhyQ_sq_029,Olga Christoforou,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.725,0.78,0.788,0.66,0.705,0.711
+1wQjFCpjhyQ_sq_030,Kristýna Bedleková,chemnitz2025,good,--B,none,0.527,0.525,0.524,0.502,0.491,0.487
+1wQjFCpjhyQ_sq_031,Anna Henzi,chemnitz2025,good,---,none,0.363,0.33,0.325,0.348,0.309,0.302
+1wQjFCpjhyQ_sq_032,Amelia Crook,chemnitz2025,good,---,none,0.538,0.545,0.546,0.532,0.525,0.522
+1wQjFCpjhyQ_sq_033,Zoé Coinne,chemnitz2025,good,---,none,0.461,0.447,0.444,0.446,0.419,0.411
+1wQjFCpjhyQ_sq_034,Kateřina Balášová,chemnitz2025,good,-R-,none,0.407,0.351,0.342,0.433,0.382,0.374
+1wQjFCpjhyQ_sq_035,Mariana Coelho da Silva,chemnitz2025,good,---,none,0.465,0.458,0.457,0.458,0.447,0.443
+1wQjFCpjhyQ_sq_036,Lauren Keenan,chemnitz2025,good,---,none,0.488,0.479,0.478,0.484,0.473,0.472
+1wQjFCpjhyQ_sq_037,Drífa Ríkarðsdóttir,chemnitz2025,good,---,none,0.333,0.296,0.29,0.332,0.29,0.281
+1wQjFCpjhyQ_sq_038,Anastasia Njergeš Orčik,chemnitz2025,no_lift,--R,unknown,0.418,0.409,0.407,0.433,0.41,0.402
+1wQjFCpjhyQ_sq_039,Mathilde Østergaard,chemnitz2025,good,---,none,0.412,0.401,0.4,0.394,0.374,0.369
+1wQjFCpjhyQ_sq_040,Fuka Kondo,chemnitz2025,good,R--,none,0.345,0.312,0.306,0.346,0.302,0.292
+1wQjFCpjhyQ_sq_042,Katja Babič,chemnitz2025,good,---,none,0.401,0.386,0.384,0.412,0.39,0.385
+1wQjFCpjhyQ_sq_043,Amélie Picher-Plante,chemnitz2025,good,---,none,0.622,0.661,0.667,0.663,0.702,0.704
+1wQjFCpjhyQ_sq_044,Zhiyin Huang,chemnitz2025,no_lift,--R,unknown,0.597,0.632,0.637,0.679,0.728,0.736
+1wQjFCpjhyQ_sq_045,Joya Khairallah,chemnitz2025,good,---,none,0.428,0.428,0.428,0.415,0.391,0.383
+1wQjFCpjhyQ_sq_046,Jacqueline Ulrich,chemnitz2025,good,--R,none,0.431,0.397,0.392,0.429,0.39,0.382
+1wQjFCpjhyQ_sq_047,Mariam Alhaddad,chemnitz2025,good,---,none,0.4,0.375,0.37,0.414,0.373,0.362
+1wQjFCpjhyQ_sq_048,Elena Zuccaro,chemnitz2025,good,---,none,0.415,0.413,0.413,0.404,0.383,0.375
+1wQjFCpjhyQ_sq_049,Drífa Ríkarðsdóttir,chemnitz2025,good,---,none,0.532,0.56,0.565,0.496,0.5,0.498
+1wQjFCpjhyQ_sq_050,Anastasia Njergeš Orčik,chemnitz2025,good,---,none,0.418,0.414,0.413,0.437,0.43,0.428
+1wQjFCpjhyQ_sq_051,Mathilde Østergaard,chemnitz2025,good,---,none,0.504,0.52,0.522,0.477,0.478,0.475
+1wQjFCpjhyQ_sq_052,Fuka Kondo,chemnitz2025,good,---,none,0.391,0.36,0.355,0.38,0.338,0.328
+1wQjFCpjhyQ_sq_054,Zhiyin Huang,chemnitz2025,good,--R,none,0.447,0.453,0.454,0.45,0.445,0.442
+1wQjFCpjhyQ_sq_055,Katja Babič,chemnitz2025,good,---,none,0.443,0.437,0.436,0.435,0.407,0.398
+1wQjFCpjhyQ_sq_056,Joya Khairallah,chemnitz2025,good,---,none,0.327,0.247,0.232,0.417,0.368,0.359
+1wQjFCpjhyQ_sq_057,Jacqueline Ulrich,chemnitz2025,good,---,none,0.273,0.225,0.218,0.253,0.168,0.148
+1wQjFCpjhyQ_sq_058,Amélie Picher-Plante,chemnitz2025,good,---,none,0.499,0.513,0.515,0.478,0.473,0.47
+1wQjFCpjhyQ_sq_059,Mariam Alhaddad,chemnitz2025,good,---,none,0.468,0.451,0.448,0.462,0.428,0.418
+1wQjFCpjhyQ_sq_060,Elena Zuccaro,chemnitz2025,good,---,none,0.389,0.373,0.37,0.379,0.349,0.34
+1wQjFCpjhyQ_sq_061,Drífa Ríkarðsdóttir,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.57,0.609,0.615,0.548,0.567,0.569
+1wQjFCpjhyQ_sq_062,Anastasia Njergeš Orčik,chemnitz2025,good,---,none,0.545,0.548,0.548,0.534,0.531,0.529
+1wQjFCpjhyQ_sq_063,Mathilde Østergaard,chemnitz2025,good,---,none,0.508,0.525,0.528,0.498,0.493,0.488
+1wQjFCpjhyQ_sq_065,Fuka Kondo,chemnitz2025,good,---,none,0.444,0.412,0.406,0.444,0.407,0.399
+1wQjFCpjhyQ_sq_066,Katja Babič,chemnitz2025,good,--R,none,0.454,0.455,0.455,0.458,0.451,0.448
+1wQjFCpjhyQ_sq_068,Amélie Picher-Plante,chemnitz2025,good,---,none,0.419,0.409,0.407,0.398,0.364,0.354
+1wQjFCpjhyQ_sq_069,Joya Khairallah,chemnitz2025,good,---,none,0.82,0.876,0.884,0.736,0.792,0.796
+1wQjFCpjhyQ_sq_070,Jacqueline Ulrich,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.583,0.592,0.593,0.61,0.627,0.631
+1wQjFCpjhyQ_sq_071,Mariam Alhaddad,chemnitz2025,good,R--,none,0.446,0.429,0.426,0.461,0.436,0.428
+1wQjFCpjhyQ_sq_072,Elena Zuccaro,chemnitz2025,good,--R,none,0.43,0.411,0.408,0.431,0.407,0.4
+5A8hwM41emk_sq_001,Aušrinė Janulčikaitė,druskininkai2026,good,---,none,0.461,0.46,0.46,0.518,0.542,0.547
+5A8hwM41emk_sq_002,Catalina Pacce,druskininkai2026,good,---,none,0.49,0.51,0.514,0.534,0.576,0.584
+5A8hwM41emk_sq_003,Sanja Marina,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.5,0.505,0.505,0.514,0.529,0.531
+5A8hwM41emk_sq_004,Amanda Seow,druskininkai2026,good,R--,none,0.385,0.373,0.371,0.413,0.411,0.411
+5A8hwM41emk_sq_005,Deshawn Larrimore,druskininkai2026,good,---,none,0.364,0.334,0.329,0.407,0.388,0.384
+5A8hwM41emk_sq_006,Jayne Jones,druskininkai2026,good,---,none,0.351,0.321,0.316,0.36,0.327,0.321
+5A8hwM41emk_sq_007,Dainora Kairaitytė,druskininkai2026,good,---,none,0.369,0.353,0.351,0.398,0.386,0.384
+5A8hwM41emk_sq_008,Denise Günther,druskininkai2026,good,R--,none,0.521,0.529,0.529,0.562,0.602,0.609
+5A8hwM41emk_sq_009,Catalina Pacce,druskininkai2026,good,---,none,0.497,0.514,0.516,0.514,0.549,0.557
+5A8hwM41emk_sq_010,Aušrinė Janulčikaitė,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.554,0.545,0.543,0.586,0.597,0.598
+5A8hwM41emk_sq_011,Sanja Marina,druskininkai2026,good,---,none,0.557,0.575,0.578,0.583,0.619,0.626
+5A8hwM41emk_sq_012,Amanda Seow,druskininkai2026,good,-R-,none,0.421,0.411,0.41,0.465,0.469,0.469
+5A8hwM41emk_sq_013,Deshawn Larrimore,druskininkai2026,good,---,none,0.466,0.469,0.47,0.455,0.458,0.459
+5A8hwM41emk_sq_014,Jayne Jones,druskininkai2026,good,---,none,0.462,0.449,0.446,0.499,0.503,0.503
+5A8hwM41emk_sq_015,Dainora Kairaitytė,druskininkai2026,good,---,none,0.372,0.342,0.336,0.401,0.371,0.365
+5A8hwM41emk_sq_016,Denise Günther,druskininkai2026,no_lift,--R,unknown,0.682,0.68,0.677,0.716,0.72,0.718
+5A8hwM41emk_sq_017,Aušrinė Janulčikaitė,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.762,0.804,0.81,0.788,0.856,0.867
+5A8hwM41emk_sq_018,Catalina Pacce,druskininkai2026,good,-R-,none,0.718,0.762,0.768,0.747,0.818,0.829
+5A8hwM41emk_sq_019,Sanja Marina,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.466,0.482,0.485,0.454,0.481,0.486
+5A8hwM41emk_sq_020,Deshawn Larrimore,druskininkai2026,good,---,none,0.753,0.799,0.806,0.773,0.848,0.859
+5A8hwM41emk_sq_021,Amanda Seow,druskininkai2026,good,---,none,0.432,0.42,0.418,0.474,0.477,0.478
+5A8hwM41emk_sq_022,Jayne Jones,druskininkai2026,good,---,none,0.499,0.463,0.456,0.544,0.521,0.515
+5A8hwM41emk_sq_023,Denise Günther,druskininkai2026,good,--R,none,0.927,0.958,0.962,0.939,0.976,0.98
+5A8hwM41emk_sq_024,Dainora Kairaitytė,druskininkai2026,good,---,none,0.44,0.425,0.422,0.452,0.433,0.429
+5A8hwM41emk_sq_025,Acima Mabidikama,druskininkai2026,good,---,none,0.385,0.361,0.357,0.38,0.351,0.346
+5A8hwM41emk_sq_026,Clara Haulot,druskininkai2026,good,---,none,0.428,0.411,0.407,0.483,0.492,0.493
+5A8hwM41emk_sq_027,Hannah Altman,druskininkai2026,good,---,none,0.499,0.51,0.513,0.539,0.57,0.577
+5A8hwM41emk_sq_028,Caroline Skovlind,druskininkai2026,good,---,none,0.333,0.307,0.303,0.341,0.308,0.302
+5A8hwM41emk_sq_029,Kaya Goossens,druskininkai2026,good,---,none,0.374,0.361,0.359,0.388,0.38,0.379
+5A8hwM41emk_sq_030,Signe Elisabeth Belden Pavlovic,druskininkai2026,good,---,none,0.338,0.303,0.297,0.371,0.337,0.331
+5A8hwM41emk_sq_031,Shannon Huff,druskininkai2026,good,---,none,0.357,0.328,0.324,0.364,0.327,0.32
+5A8hwM41emk_sq_032,Andorina Bouchoux,druskininkai2026,good,---,none,0.512,0.54,0.545,0.537,0.587,0.597
+5A8hwM41emk_sq_033,Sabina Materek,druskininkai2026,good,---,none,0.488,0.476,0.473,0.541,0.555,0.557
+5A8hwM41emk_sq_034,Acima Mabidikama,druskininkai2026,good,---,none,0.415,0.383,0.378,0.453,0.432,0.428
+5A8hwM41emk_sq_035,Hannah Altman,druskininkai2026,good,---,none,0.664,0.691,0.695,0.717,0.776,0.785
+5A8hwM41emk_sq_036,Caroline Skovlind,druskininkai2026,good,---,none,0.412,0.396,0.393,0.44,0.435,0.434
+5A8hwM41emk_sq_037,Kaya Goossens,druskininkai2026,good,---,none,0.37,0.35,0.347,0.407,0.399,0.398
+5A8hwM41emk_sq_038,Signe Elisabeth Belden Pavlovic,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.368,0.336,0.331,0.404,0.374,0.367
+5A8hwM41emk_sq_039,Shannon Huff,druskininkai2026,good,---,none,0.417,0.395,0.391,0.43,0.406,0.402
+5A8hwM41emk_sq_040,Sabina Materek,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.821,0.873,0.88,0.817,0.894,0.905
+5A8hwM41emk_sq_041,Andorina Bouchoux,druskininkai2026,good,---,none,0.476,0.491,0.494,0.503,0.541,0.548
+5A8hwM41emk_sq_042,Acima Mabidikama,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.805,0.862,0.869,0.788,0.872,0.884
+5A8hwM41emk_sq_043,Clara Haulot,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.669,0.702,0.707,0.701,0.773,0.785
+5A8hwM41emk_sq_044,Hannah Altman,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.562,0.567,0.568,0.623,0.663,0.67
+5A8hwM41emk_sq_045,Caroline Skovlind,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.674,0.724,0.731,0.635,0.706,0.717
+5A8hwM41emk_sq_046,Signe Elisabeth Belden Pavlovic,druskininkai2026,good,---,none,0.378,0.346,0.341,0.412,0.384,0.378
+5A8hwM41emk_sq_047,Kaya Goossens,druskininkai2026,good,-R-,none,0.518,0.535,0.537,0.536,0.583,0.592
+5A8hwM41emk_sq_048,Sabina Materek,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.378,0.367,0.366,0.386,0.383,0.383
+5A8hwM41emk_sq_049,Andorina Bouchoux,druskininkai2026,good,---,none,0.464,0.478,0.481,0.488,0.519,0.526
+5A8hwM41emk_sq_050,Shannon Huff,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.681,0.687,0.688,0.694,0.712,0.715
+8HyLg6L1Nyo_sq_001,Mateusz Marecki,druskininkai2026,good,---,none,0.312,0.282,0.277,0.323,0.284,0.278
+8HyLg6L1Nyo_sq_002,Leonardo Cruz #1,druskininkai2026,good,---,none,0.512,0.511,0.511,0.545,0.565,0.569
+8HyLg6L1Nyo_sq_003,Marats Damlamajans,druskininkai2026,good,---,none,0.345,0.314,0.309,0.369,0.333,0.327
+8HyLg6L1Nyo_sq_004,Giorgi Maisuradze,druskininkai2026,no_lift,RRY,profondeur_insuffisante|autre_faute_ou_essai_non_termine,0.4,0.379,0.376,0.429,0.41,0.405
+8HyLg6L1Nyo_sq_005,Gintaras Blėdis,druskininkai2026,good,---,none,0.434,0.44,0.442,0.459,0.475,0.478
+8HyLg6L1Nyo_sq_006,Marius Pačerinskis,druskininkai2026,good,-R-,none,0.448,0.447,0.446,0.49,0.509,0.512
+8HyLg6L1Nyo_sq_007,Lachlan Rickards,druskininkai2026,good,---,none,0.624,0.651,0.656,0.663,0.707,0.715
+8HyLg6L1Nyo_sq_008,Chun-Chia Fan,druskininkai2026,good,---,none,0.38,0.356,0.352,0.392,0.353,0.344
+8HyLg6L1Nyo_sq_009,Mateusz Marecki,druskininkai2026,good,---,none,0.351,0.325,0.321,0.372,0.343,0.338
+8HyLg6L1Nyo_sq_010,Leonardo Cruz #1,druskininkai2026,good,---,none,0.53,0.546,0.549,0.569,0.613,0.621
+8HyLg6L1Nyo_sq_011,Marats Damlamajans,druskininkai2026,good,---,none,0.458,0.451,0.451,0.476,0.475,0.476
+8HyLg6L1Nyo_sq_012,Giorgi Maisuradze,druskininkai2026,good,---,none,0.369,0.343,0.338,0.397,0.374,0.37
+8HyLg6L1Nyo_sq_013,Lachlan Rickards,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.608,0.639,0.644,0.658,0.718,0.729
+8HyLg6L1Nyo_sq_014,Gintaras Blėdis,druskininkai2026,good,---,none,0.478,0.498,0.503,0.518,0.556,0.565
+8HyLg6L1Nyo_sq_015,Marius Pačerinskis,druskininkai2026,good,R--,none,0.83,0.874,0.882,0.877,0.931,0.941
+8HyLg6L1Nyo_sq_016,Christos Konstantinou,druskininkai2026,good,---,none,0.544,0.551,0.552,0.574,0.591,0.594
+8HyLg6L1Nyo_sq_017,Leonardo Cruz #1,druskininkai2026,no_lift,YY(RY),autre_faute_ou_essai_non_termine|profondeur_insuffisante,0.486,0.5,0.503,0.49,0.526,0.533
+8HyLg6L1Nyo_sq_018,Marats Damlamajans,druskininkai2026,good,---,none,0.43,0.394,0.389,0.465,0.43,0.423
+8HyLg6L1Nyo_sq_019,Mateusz Marecki,druskininkai2026,good,---,none,0.462,0.447,0.445,0.49,0.481,0.479
+8HyLg6L1Nyo_sq_020,Lachlan Rickards,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.681,0.717,0.722,0.747,0.809,0.819
+8HyLg6L1Nyo_sq_021,Giorgi Maisuradze,druskininkai2026,good,---,none,0.544,0.528,0.525,0.601,0.612,0.614
+8HyLg6L1Nyo_sq_022,Marius Pačerinskis,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.735,0.786,0.793,0.723,0.795,0.806
+8HyLg6L1Nyo_sq_023,Gintaras Blėdis,druskininkai2026,good,---,none,0.611,0.657,0.666,0.643,0.708,0.72
+8HyLg6L1Nyo_sq_024,Joshua Ola,druskininkai2026,good,---,none,0.379,0.359,0.355,0.41,0.396,0.393
+8HyLg6L1Nyo_sq_026,Alberto Herraiz Francés,druskininkai2026,good,---,none,0.516,0.54,0.544,0.548,0.591,0.6
+8HyLg6L1Nyo_sq_030,Yacine Medjahed,druskininkai2026,good,---,none,0.371,0.353,0.35,0.373,0.345,0.339
+8HyLg6L1Nyo_sq_034,Joshua Ola,druskininkai2026,good,---,none,0.639,0.658,0.661,0.677,0.722,0.73
+8HyLg6L1Nyo_sq_035,Alberto Herraiz Francés,druskininkai2026,good,---,none,0.482,0.476,0.475,0.509,0.512,0.513
+8HyLg6L1Nyo_sq_037,Yacine Medjahed,druskininkai2026,good,---,none,0.497,0.506,0.507,0.54,0.571,0.577
+8HyLg6L1Nyo_sq_041,Joshua Ola,druskininkai2026,good,---,none,0.377,0.338,0.332,0.372,0.311,0.299
+8HyLg6L1Nyo_sq_042,Alberto Herraiz Francés,druskininkai2026,good,---,none,0.56,0.58,0.584,0.58,0.623,0.632
+8HyLg6L1Nyo_sq_043,Yacine Medjahed,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.766,0.823,0.832,0.762,0.845,0.858
+9ZuWN2SlH1Y_sq_001,Kelley Sherwin,reno2026,good,,none,0.544,0.562,0.565,0.477,0.457,0.454
+9ZuWN2SlH1Y_sq_002,Géraldine Verlaine,reno2026,good,,none,0.513,0.527,0.529,0.462,0.45,0.447
+9ZuWN2SlH1Y_sq_003,Toni Vernelli,reno2026,good,,none,0.459,0.443,0.44,0.417,0.364,0.352
+9ZuWN2SlH1Y_sq_004,Angelina Lane,reno2026,good,,none,0.693,0.74,0.747,0.645,0.7,0.71
+9ZuWN2SlH1Y_sq_005,Eva Buxbom,reno2026,good,,none,0.339,0.305,0.3,0.347,0.286,0.274
+9ZuWN2SlH1Y_sq_006,Nanako Sato,reno2026,no_lift,,profondeur_insuffisante,0.517,0.533,0.535,0.499,0.52,0.525
+9ZuWN2SlH1Y_sq_007,Luisa Arienta,reno2026,good,,none,0.317,0.283,0.277,0.32,0.249,0.235
+9ZuWN2SlH1Y_sq_008,Suzanne Hartwig-Gary,reno2026,good,,none,0.336,0.294,0.288,0.337,0.254,0.236
+9ZuWN2SlH1Y_sq_009,Kelley Sherwin,reno2026,good,,none,0.392,0.38,0.378,0.376,0.33,0.32
+9ZuWN2SlH1Y_sq_010,Géraldine Verlaine,reno2026,good,,none,0.444,0.422,0.418,0.412,0.362,0.352
+9ZuWN2SlH1Y_sq_011,Toni Vernelli,reno2026,good,,none,0.425,0.417,0.416,0.407,0.374,0.366
+9ZuWN2SlH1Y_sq_012,Angelina Lane,reno2026,good,,none,0.378,0.375,0.374,0.353,0.329,0.326
+9ZuWN2SlH1Y_sq_013,Nanako Sato,reno2026,good,,none,0.51,0.523,0.525,0.486,0.492,0.492
+9ZuWN2SlH1Y_sq_014,Eva Buxbom,reno2026,good,,none,0.472,0.454,0.452,0.468,0.423,0.412
+9ZuWN2SlH1Y_sq_015,Luisa Arienta,reno2026,good,,none,0.418,0.422,0.423,0.393,0.381,0.381
+9ZuWN2SlH1Y_sq_016,Suzanne Hartwig-Gary,reno2026,good,,none,0.499,0.512,0.514,0.477,0.487,0.49
+9ZuWN2SlH1Y_sq_017,Kelley Sherwin,reno2026,no_lift,,profondeur_insuffisante,0.542,0.547,0.549,0.494,0.476,0.471
+9ZuWN2SlH1Y_sq_018,Géraldine Verlaine,reno2026,no_lift,,profondeur_insuffisante,0.546,0.555,0.556,0.501,0.489,0.486
+9ZuWN2SlH1Y_sq_019,Toni Vernelli,reno2026,no_lift,,profondeur_insuffisante,0.526,0.547,0.551,0.489,0.505,0.511
+9ZuWN2SlH1Y_sq_020,Angelina Lane,reno2026,good,,none,0.356,0.346,0.344,0.35,0.325,0.321
+9ZuWN2SlH1Y_sq_021,Eva Buxbom,reno2026,good,,none,0.338,0.314,0.31,0.336,0.289,0.28
+9ZuWN2SlH1Y_sq_022,Nanako Sato,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.509,0.498,0.496,0.472,0.436,0.429
+9ZuWN2SlH1Y_sq_023,Luisa Arienta,reno2026,good,,none,0.382,0.362,0.359,0.37,0.333,0.325
+9ZuWN2SlH1Y_sq_024,Suzanne Hartwig-Gary,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.419,0.39,0.384,0.444,0.398,0.386
+9ZuWN2SlH1Y_sq_025,Jasmin Treimer,reno2026,good,,none,0.546,0.573,0.578,0.505,0.529,0.535
+9ZuWN2SlH1Y_sq_026,Sabine Wittenburg,reno2026,good,,none,0.657,0.695,0.701,0.587,0.61,0.615
+9ZuWN2SlH1Y_sq_027,Megumi Kiyota,reno2026,good,,none,0.348,0.331,0.329,0.338,0.295,0.286
+9ZuWN2SlH1Y_sq_028,Heather Ayles,reno2026,no_lift,,profondeur_insuffisante,0.444,0.43,0.428,0.427,0.389,0.381
+9ZuWN2SlH1Y_sq_030,Kimberly Ellis #1,reno2026,good,,none,0.529,0.542,0.545,0.478,0.474,0.473
+9ZuWN2SlH1Y_sq_031,Louise de Jong,reno2026,good,,none,0.456,0.45,0.45,0.425,0.389,0.381
+9ZuWN2SlH1Y_sq_032,Ekta Vishnoi,reno2026,good,,none,0.413,0.405,0.404,0.385,0.34,0.331
+9ZuWN2SlH1Y_sq_033,Jo Ann Aita,reno2026,good,,none,0.484,0.484,0.485,0.474,0.459,0.456
+9ZuWN2SlH1Y_sq_034,Ada Chuyo,reno2026,good,,none,0.402,0.386,0.385,0.398,0.36,0.353
+9ZuWN2SlH1Y_sq_035,Jasmin Treimer,reno2026,good,,none,0.52,0.526,0.527,0.505,0.491,0.488
+9ZuWN2SlH1Y_sq_036,Sabine Wittenburg,reno2026,good,,none,0.432,0.404,0.401,0.418,0.359,0.346
+9ZuWN2SlH1Y_sq_037,Heather Ayles,reno2026,good,,none,0.358,0.332,0.328,0.35,0.302,0.292
+9ZuWN2SlH1Y_sq_038,Ellinor Kempe,reno2026,no_lift,,profondeur_insuffisante,0.44,0.402,0.396,0.423,0.348,0.33
+9ZuWN2SlH1Y_sq_039,Kimberly Ellis #1,reno2026,good,,none,0.524,0.513,0.511,0.476,0.438,0.43
+9ZuWN2SlH1Y_sq_040,Megumi Kiyota,reno2026,good,,none,0.524,0.526,0.527,0.487,0.467,0.462
+9ZuWN2SlH1Y_sq_041,Louise de Jong,reno2026,good,,none,0.338,0.322,0.32,0.333,0.3,0.295
+9ZuWN2SlH1Y_sq_042,Ekta Vishnoi,reno2026,good,,none,0.538,0.533,0.533,0.51,0.475,0.467
+9ZuWN2SlH1Y_sq_043,Jo Ann Aita,reno2026,good,,none,0.519,0.515,0.514,0.465,0.427,0.419
+9ZuWN2SlH1Y_sq_044,Ada Chuyo,reno2026,good,,none,0.585,0.606,0.61,0.509,0.504,0.504
+9ZuWN2SlH1Y_sq_045,Jasmin Treimer,reno2026,good,,none,0.75,0.791,0.797,0.753,0.786,0.787
+9ZuWN2SlH1Y_sq_046,Sabine Wittenburg,reno2026,good,,none,0.518,0.527,0.528,0.514,0.524,0.527
+9ZuWN2SlH1Y_sq_047,Heather Ayles,reno2026,no_lift,,profondeur_insuffisante,0.465,0.446,0.444,0.437,0.383,0.37
+9ZuWN2SlH1Y_sq_048,Ellinor Kempe,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.365,0.342,0.338,0.35,0.294,0.283
+9ZuWN2SlH1Y_sq_049,Kimberly Ellis #1,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.562,0.584,0.588,0.515,0.522,0.524
+9ZuWN2SlH1Y_sq_050,Louise de Jong,reno2026,good,,none,0.395,0.382,0.38,0.391,0.36,0.355
+9ZuWN2SlH1Y_sq_051,Megumi Kiyota,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.79,0.827,0.832,0.736,0.792,0.803
+9ZuWN2SlH1Y_sq_052,Ekta Vishnoi,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.737,0.789,0.797,0.751,0.818,0.83
+9ZuWN2SlH1Y_sq_053,Jo Ann Aita,reno2026,good,,none,0.425,0.391,0.385,0.398,0.324,0.31
+9ZuWN2SlH1Y_sq_054,Ada Chuyo,reno2026,good,,none,0.553,0.552,0.552,0.509,0.471,0.463
+9amBhA7gpQo_sq_001,Simon Raw,druskininkai2026,good,-R-,none,0.49,0.502,0.504,0.514,0.537,0.542
+9amBhA7gpQo_sq_002,Mark Stell,druskininkai2026,good,---,none,0.487,0.506,0.51,0.526,0.57,0.578
+9amBhA7gpQo_sq_003,Tom Thoma,druskininkai2026,good,---,none,0.511,0.532,0.536,0.526,0.569,0.578
+9amBhA7gpQo_sq_004,Rubeni Karkusashvili,druskininkai2026,good,---,none,0.526,0.548,0.552,0.557,0.598,0.606
+9amBhA7gpQo_sq_005,Helgi Sigurðsson,druskininkai2026,good,---,none,0.554,0.571,0.575,0.562,0.59,0.596
+9amBhA7gpQo_sq_006,Krisztián Cseszkó,druskininkai2026,good,-B-,none,0.555,0.576,0.58,0.541,0.572,0.579
+9amBhA7gpQo_sq_007,Joseph Penco,druskininkai2026,good,---,none,0.49,0.506,0.509,0.492,0.513,0.518
+9amBhA7gpQo_sq_008,Māris Juzups,druskininkai2026,good,---,none,0.408,0.402,0.401,0.418,0.412,0.411
+9amBhA7gpQo_sq_009,Ayuto Motoki,druskininkai2026,good,---,none,0.335,0.31,0.307,0.32,0.279,0.271
+9amBhA7gpQo_sq_010,Simon Raw,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.52,0.52,0.52,0.558,0.574,0.577
+9amBhA7gpQo_sq_011,Tom Thoma,druskininkai2026,good,---,none,0.452,0.437,0.435,0.476,0.472,0.472
+9amBhA7gpQo_sq_012,Mark Stell,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.591,0.636,0.643,0.627,0.699,0.712
+9amBhA7gpQo_sq_013,Rubeni Karkusashvili,druskininkai2026,no_lift,-Y-,unknown,0.514,0.536,0.539,0.545,0.583,0.59
+9amBhA7gpQo_sq_014,Joseph Penco,druskininkai2026,good,---,none,0.407,0.398,0.398,0.426,0.416,0.414
+9amBhA7gpQo_sq_015,Krisztián Cseszkó,druskininkai2026,good,B--,none,0.539,0.525,0.523,0.562,0.558,0.558
+9amBhA7gpQo_sq_016,Helgi Sigurðsson,druskininkai2026,good,---,none,0.497,0.482,0.48,0.521,0.509,0.508
+9amBhA7gpQo_sq_017,Māris Juzups,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.806,0.857,0.865,0.817,0.889,0.899
+9amBhA7gpQo_sq_018,Ayuto Motoki,druskininkai2026,good,---,none,0.433,0.434,0.434,0.456,0.468,0.471
+9amBhA7gpQo_sq_019,Simon Raw,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.7,0.745,0.752,0.727,0.796,0.807
+9amBhA7gpQo_sq_020,Mark Stell,druskininkai2026,good,---,none,0.627,0.668,0.675,0.674,0.748,0.762
+9amBhA7gpQo_sq_021,Tom Thoma,druskininkai2026,good,--B,none,0.64,0.618,0.614,0.669,0.662,0.66
+9amBhA7gpQo_sq_022,Rubeni Karkusashvili,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.606,0.638,0.643,0.649,0.707,0.717
+9amBhA7gpQo_sq_023,Krisztián Cseszkó,druskininkai2026,good,---,none,0.611,0.597,0.595,0.643,0.643,0.643
+9amBhA7gpQo_sq_024,Joseph Penco,druskininkai2026,good,---,none,0.468,0.467,0.467,0.485,0.485,0.486
+9amBhA7gpQo_sq_025,Helgi Sigurðsson,druskininkai2026,good,---,none,0.567,0.548,0.545,0.578,0.559,0.557
+9amBhA7gpQo_sq_026,Māris Juzups,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.771,0.835,0.844,0.75,0.836,0.849
+9amBhA7gpQo_sq_027,Ayuto Motoki,druskininkai2026,good,---,none,0.54,0.573,0.58,0.557,0.607,0.618
+9amBhA7gpQo_sq_028,Daniele Pola,druskininkai2026,good,---,none,0.487,0.511,0.516,0.513,0.553,0.561
+9amBhA7gpQo_sq_029,Laurits Enemark Due,druskininkai2026,good,R--,none,0.452,0.442,0.44,0.464,0.458,0.457
+9amBhA7gpQo_sq_030,Heath Graham,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.437,0.437,0.438,0.446,0.443,0.443
+9amBhA7gpQo_sq_031,Jonah Wiendieck,druskininkai2026,good,---,none,0.599,0.645,0.653,0.629,0.699,0.712
+9amBhA7gpQo_sq_032,Abdul Majeed Sulayman,druskininkai2026,good,---,none,0.489,0.509,0.513,0.505,0.534,0.54
+9amBhA7gpQo_sq_033,Baruch Sekenofsky,druskininkai2026,good,--R,none,0.447,0.445,0.445,0.467,0.468,0.469
+9amBhA7gpQo_sq_034,Jesper Vogelius,druskininkai2026,good,---,none,0.45,0.455,0.456,0.469,0.482,0.485
+9amBhA7gpQo_sq_035,Mohamed Sahad,druskininkai2026,no_lift,-B-,unknown,0.615,0.658,0.665,0.657,0.725,0.737
+9amBhA7gpQo_sq_036,Heath Graham,druskininkai2026,good,---,none,0.386,0.368,0.366,0.389,0.36,0.356
+9amBhA7gpQo_sq_037,Daniele Pola,druskininkai2026,good,---,none,0.47,0.484,0.487,0.477,0.496,0.5
+9amBhA7gpQo_sq_038,Laurits Enemark Due,druskininkai2026,good,---,none,0.405,0.281,0.257,0.416,0.274,0.245
+9amBhA7gpQo_sq_039,Jonah Wiendieck,druskininkai2026,good,R--,none,0.513,0.54,0.545,0.54,0.58,0.587
+9amBhA7gpQo_sq_040,Jesper Vogelius,druskininkai2026,good,---,none,0.511,0.517,0.518,0.547,0.573,0.578
+9amBhA7gpQo_sq_041,Baruch Sekenofsky,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.496,0.498,0.498,0.523,0.528,0.529
+9amBhA7gpQo_sq_042,Abdul Majeed Sulayman,druskininkai2026,no_lift,--R,unknown,0.573,0.611,0.617,0.598,0.655,0.666
+9amBhA7gpQo_sq_043,Mohamed Sahad,druskininkai2026,no_lift,B--,unknown,0.702,0.713,0.715,0.759,0.795,0.802
+9amBhA7gpQo_sq_044,Heath Graham,druskininkai2026,no_lift,-R-,unknown,0.547,0.567,0.57,0.556,0.582,0.587
+9amBhA7gpQo_sq_045,Laurits Enemark Due,druskininkai2026,no_lift,YY-,autre_faute_ou_essai_non_termine,0.515,0.475,0.469,0.537,0.503,0.497
+9amBhA7gpQo_sq_046,Daniele Pola,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.756,0.815,0.823,0.76,0.836,0.847
+9amBhA7gpQo_sq_047,Jesper Vogelius,druskininkai2026,good,--R,none,0.499,0.499,0.499,0.538,0.558,0.562
+9amBhA7gpQo_sq_048,Jonah Wiendieck,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.562,0.584,0.588,0.605,0.65,0.659
+9amBhA7gpQo_sq_049,Baruch Sekenofsky,druskininkai2026,good,--R,none,0.46,0.445,0.443,0.482,0.465,0.463
+9amBhA7gpQo_sq_050,Abdul Majeed Sulayman,druskininkai2026,good,-B-,none,0.547,0.556,0.558,0.573,0.596,0.601
+9amBhA7gpQo_sq_051,Mohamed Sahad,druskininkai2026,good,B--,none,0.682,0.7,0.703,0.744,0.79,0.798
+9g2Twr_iYcg_sq_001,Iván Cancel,reno2026,good,,none,0.667,0.702,0.707,0.651,0.689,0.695
+9g2Twr_iYcg_sq_002,Matteo Xaxa,reno2026,no_lift,,profondeur_insuffisante,0.448,0.435,0.431,0.456,0.44,0.436
+9g2Twr_iYcg_sq_003,Bill Tenerelli,reno2026,good,,none,0.337,0.305,0.3,0.364,0.316,0.307
+9g2Twr_iYcg_sq_004,Shawn Frasquillo,reno2026,good,,none,0.329,0.29,0.284,0.332,0.254,0.238
+9g2Twr_iYcg_sq_005,Tsunao Kudou,reno2026,no_lift,,profondeur_insuffisante,0.458,0.444,0.441,0.461,0.421,0.412
+9g2Twr_iYcg_sq_006,Brice Bourdeau,reno2026,good,,none,0.478,0.478,0.479,0.455,0.432,0.428
+9g2Twr_iYcg_sq_007,Iván Cancel,reno2026,good,,none,0.467,0.466,0.466,0.443,0.43,0.428
+9g2Twr_iYcg_sq_008,Matteo Xaxa,reno2026,good,,none,0.524,0.529,0.53,0.484,0.478,0.478
+9g2Twr_iYcg_sq_009,Bill Tenerelli,reno2026,good,,none,0.317,0.259,0.25,0.308,0.205,0.186
+9g2Twr_iYcg_sq_010,Tsunao Kudou,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.57,0.591,0.594,0.598,0.614,0.613
+9g2Twr_iYcg_sq_011,Shawn Frasquillo,reno2026,good,,none,0.507,0.507,0.508,0.463,0.431,0.424
+9g2Twr_iYcg_sq_012,Brice Bourdeau,reno2026,good,,none,0.395,0.37,0.367,0.38,0.32,0.309
+9g2Twr_iYcg_sq_013,Iván Cancel,reno2026,good,,none,0.539,0.515,0.51,0.488,0.443,0.433
+9ukzMorOT9g_sq_001,Yuki Arai,reno2026,good,,none,0.304,0.269,0.264,0.314,0.248,0.235
+9ukzMorOT9g_sq_002,Fabiola Aldana Obreque,reno2026,good,,none,0.273,0.218,0.21,0.29,0.2,0.183
+9ukzMorOT9g_sq_003,Kazuyo Shindo,reno2026,no_lift,,profondeur_insuffisante,0.42,0.399,0.395,0.408,0.369,0.361
+9ukzMorOT9g_sq_005,Helen Frank,reno2026,good,,none,0.294,0.249,0.241,0.303,0.226,0.211
+9ukzMorOT9g_sq_006,Maiko Okamoto,reno2026,good,,none,0.309,0.286,0.284,0.317,0.272,0.264
+9ukzMorOT9g_sq_007,Elise Rummens,reno2026,good,,none,0.323,0.29,0.285,0.336,0.293,0.285
+9ukzMorOT9g_sq_008,Shanee Cesard,reno2026,good,,none,0.323,0.289,0.283,0.327,0.274,0.264
+9ukzMorOT9g_sq_009,Emma Drackford,reno2026,good,,none,0.332,0.287,0.281,0.344,0.263,0.246
+9ukzMorOT9g_sq_010,Maricela Cortez,reno2026,good,,none,0.486,0.487,0.487,0.466,0.442,0.436
+9ukzMorOT9g_sq_011,Yuki Arai,reno2026,good,,none,0.284,0.243,0.237,0.287,0.212,0.198
+9ukzMorOT9g_sq_012,Fabiola Aldana Obreque,reno2026,good,,none,0.329,0.279,0.271,0.326,0.238,0.221
+9ukzMorOT9g_sq_013,Kazuyo Shindo,reno2026,good,,none,0.279,0.235,0.228,0.288,0.219,0.206
+9ukzMorOT9g_sq_014,Maiko Okamoto,reno2026,good,,none,0.442,0.434,0.433,0.446,0.429,0.426
+9ukzMorOT9g_sq_015,Patria Jimenez,reno2026,good,,none,0.372,0.334,0.327,0.357,0.284,0.269
+9ukzMorOT9g_sq_016,Helen Frank,reno2026,good,,none,0.339,0.295,0.287,0.345,0.268,0.252
+9ukzMorOT9g_sq_017,Elise Rummens,reno2026,good,,none,0.351,0.329,0.326,0.35,0.31,0.302
+9ukzMorOT9g_sq_018,Shanee Cesard,reno2026,good,,none,0.439,0.433,0.432,0.418,0.39,0.384
+9ukzMorOT9g_sq_019,Emma Drackford,reno2026,good,,none,0.394,0.357,0.353,0.383,0.308,0.293
+9ukzMorOT9g_sq_020,Maricela Cortez,reno2026,no_lift,,profondeur_insuffisante,0.524,0.539,0.541,0.499,0.51,0.513
+9ukzMorOT9g_sq_021,Yuki Arai,reno2026,good,,none,0.398,0.36,0.354,0.364,0.282,0.266
+9ukzMorOT9g_sq_022,Fabiola Aldana Obreque,reno2026,good,,none,0.392,0.318,0.308,0.375,0.244,0.221
+9ukzMorOT9g_sq_023,Kazuyo Shindo,reno2026,no_lift,,verrouillage_ou_remontee,0.388,0.357,0.352,0.391,0.338,0.327
+9ukzMorOT9g_sq_024,Patria Jimenez,reno2026,good,,none,0.401,0.369,0.363,0.388,0.324,0.31
+9ukzMorOT9g_sq_025,Helen Frank,reno2026,good,,none,0.422,0.39,0.385,0.389,0.325,0.313
+9ukzMorOT9g_sq_026,Maiko Okamoto,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.329,0.303,0.299,0.342,0.305,0.298
+9ukzMorOT9g_sq_027,Elise Rummens,reno2026,no_lift,,profondeur_insuffisante,0.438,0.438,0.438,0.413,0.39,0.386
+9ukzMorOT9g_sq_028,Shanee Cesard,reno2026,no_lift,,profondeur_insuffisante|verrouillage_ou_remontee,0.523,0.517,0.516,0.492,0.47,0.466
+9ukzMorOT9g_sq_029,Emma Drackford,reno2026,no_lift,,verrouillage_ou_remontee,0.458,0.369,0.356,0.434,0.281,0.253
+9ukzMorOT9g_sq_030,Maricela Cortez,reno2026,good,,none,0.367,0.317,0.309,0.374,0.293,0.276
+9ukzMorOT9g_sq_031,Martha Rodriguez,reno2026,good,,none,0.248,0.202,0.196,0.273,0.196,0.183
+9ukzMorOT9g_sq_032,Jessica Kallage-Götze,reno2026,good,,none,0.32,0.282,0.276,0.342,0.283,0.271
+9ukzMorOT9g_sq_033,Meaghan Trovato,reno2026,good,,none,0.31,0.271,0.265,0.312,0.242,0.227
+9ukzMorOT9g_sq_034,Gisele Barbosa Lourenço,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.813,0.865,0.872,0.766,0.848,0.861
+9ukzMorOT9g_sq_035,Catherine Woodward,reno2026,good,,none,0.289,0.244,0.238,0.302,0.222,0.206
+9ukzMorOT9g_sq_036,Morayo Akinsanya,reno2026,good,,none,0.341,0.313,0.309,0.34,0.286,0.274
+9ukzMorOT9g_sq_037,Molly Jones #1,reno2026,good,,none,0.44,0.437,0.437,0.416,0.397,0.393
+9ukzMorOT9g_sq_038,Hannah Yardy,reno2026,good,,none,0.271,0.225,0.219,0.297,0.212,0.196
+9ukzMorOT9g_sq_039,Nataly Martinez Rosas,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.502,0.534,0.539,0.472,0.52,0.535
+9ukzMorOT9g_sq_040,Yvy Llambes,reno2026,good,,none,0.293,0.254,0.248,0.309,0.241,0.228
+9ukzMorOT9g_sq_041,Sahyuri Lalime,reno2026,no_lift,,profondeur_insuffisante,0.409,0.391,0.388,0.397,0.367,0.361
+9ukzMorOT9g_sq_042,Martha Rodriguez,reno2026,good,,none,0.29,0.247,0.24,0.303,0.23,0.215
+9ukzMorOT9g_sq_043,Gisele Barbosa Lourenço,reno2026,no_lift,,profondeur_insuffisante,0.404,0.372,0.366,0.387,0.325,0.312
+9ukzMorOT9g_sq_044,Jessica Kallage-Götze,reno2026,good,,none,0.373,0.339,0.334,0.381,0.322,0.31
+9ukzMorOT9g_sq_045,Meaghan Trovato,reno2026,good,,none,0.395,0.354,0.347,0.373,0.287,0.268
+9ukzMorOT9g_sq_046,Catherine Woodward,reno2026,good,,none,0.4,0.382,0.379,0.382,0.34,0.331
+9ukzMorOT9g_sq_047,Morayo Akinsanya,reno2026,good,,none,0.429,0.411,0.408,0.411,0.374,0.367
+9ukzMorOT9g_sq_048,Nataly Martinez Rosas,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.871,0.911,0.916,0.84,0.908,0.919
+9ukzMorOT9g_sq_049,Molly Jones #1,reno2026,no_lift,,profondeur_insuffisante,0.499,0.509,0.51,0.461,0.457,0.457
+9ukzMorOT9g_sq_050,Hannah Yardy,reno2026,good,,none,0.324,0.287,0.283,0.354,0.287,0.275
+9ukzMorOT9g_sq_051,Yvy Llambes,reno2026,good,,none,0.397,0.37,0.367,0.379,0.305,0.289
+9ukzMorOT9g_sq_052,Sahyuri Lalime,reno2026,no_lift,,profondeur_insuffisante,0.419,0.399,0.396,0.411,0.375,0.367
+9ukzMorOT9g_sq_053,Martha Rodriguez,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.731,0.762,0.766,0.698,0.739,0.747
+9ukzMorOT9g_sq_054,Gisele Barbosa Lourenço,reno2026,good,,none,0.428,0.405,0.401,0.401,0.353,0.343
+9ukzMorOT9g_sq_055,Jessica Kallage-Götze,reno2026,good,,none,0.484,0.48,0.479,0.458,0.447,0.446
+9ukzMorOT9g_sq_056,Meaghan Trovato,reno2026,good,,none,0.602,0.549,0.539,0.51,0.386,0.361
+9ukzMorOT9g_sq_057,Catherine Woodward,reno2026,good,,none,0.473,0.465,0.463,0.45,0.422,0.415
+9ukzMorOT9g_sq_058,Nataly Martinez Rosas,reno2026,good,,none,0.428,0.371,0.363,0.418,0.304,0.282
+9ukzMorOT9g_sq_059,Morayo Akinsanya,reno2026,good,,none,0.334,0.287,0.28,0.35,0.266,0.249
+9ukzMorOT9g_sq_060,Molly Jones #1,reno2026,good,,none,0.422,0.38,0.374,0.39,0.304,0.286
+9ukzMorOT9g_sq_061,Hannah Yardy,reno2026,no_lift,,profondeur_insuffisante,0.533,0.537,0.538,0.5,0.492,0.491
+9ukzMorOT9g_sq_062,Sahyuri Lalime,reno2026,good,,none,0.649,0.686,0.692,0.641,0.686,0.693
+9ukzMorOT9g_sq_063,Yvy Llambes,reno2026,good,,none,0.396,0.358,0.352,0.389,0.321,0.307
+B-10Aml7LEQ_sq_001,Richard Flaum,reno2026,good,,none,0.432,0.419,0.418,0.468,0.42,0.407
+B-10Aml7LEQ_sq_002,Douglas Graham,reno2026,good,,none,0.346,0.322,0.32,0.344,0.289,0.277
+B-10Aml7LEQ_sq_004,Barry Lilley,reno2026,no_lift,,unknown,0.439,0.461,0.465,0.491,0.552,0.573
+B-10Aml7LEQ_sq_005,Ken Levine,reno2026,good,,none,0.405,0.369,0.362,0.383,0.314,0.297
+B-10Aml7LEQ_sq_006,Juán José Ortín Caballé,reno2026,good,,none,0.067,0.032,0.027,0.213,0.196,0.196
+B-10Aml7LEQ_sq_007,Russ Marr,reno2026,good,,none,0.428,0.43,0.43,0.409,0.393,0.39
+B-10Aml7LEQ_sq_008,John Terragni,reno2026,good,,none,0.559,0.573,0.575,0.535,0.55,0.551
+B-10Aml7LEQ_sq_009,Richard Flaum,reno2026,good,,none,0.563,0.582,0.585,0.561,0.578,0.58
+B-10Aml7LEQ_sq_010,Douglas Graham,reno2026,good,,none,0.548,0.556,0.557,0.513,0.513,0.514
+B-10Aml7LEQ_sq_011,Barry Lilley,reno2026,no_lift,,unknown,0.488,0.516,0.52,0.455,0.501,0.515
+B-10Aml7LEQ_sq_012,Barry Patchett,reno2026,unknown,,unknown,0.583,0.609,0.613,0.539,0.571,0.579
+B-10Aml7LEQ_sq_013,Ken Levine,reno2026,good,,none,0.626,0.651,0.655,0.581,0.603,0.607
+B-10Aml7LEQ_sq_014,Juán José Ortín Caballé,reno2026,good,,none,0.328,0.292,0.287,0.328,0.253,0.238
+B-10Aml7LEQ_sq_015,John Terragni,reno2026,no_lift,,unknown,0.414,0.402,0.4,0.398,0.358,0.35
+B-10Aml7LEQ_sq_016,Russ Marr,reno2026,no_lift,,unknown,0.455,0.45,0.449,0.424,0.393,0.386
+B-10Aml7LEQ_sq_017,Richard Flaum,reno2026,no_lift,,unknown,0.553,0.554,0.553,0.495,0.479,0.477
+B-10Aml7LEQ_sq_018,Douglas Graham,reno2026,good,,none,0.656,0.664,0.665,0.568,0.542,0.537
+B-10Aml7LEQ_sq_019,Barry Lilley,reno2026,good,,none,0.428,0.404,0.399,0.421,0.387,0.379
+B-10Aml7LEQ_sq_020,Barry Patchett,reno2026,good,,none,0.631,0.664,0.67,0.579,0.612,0.62
+B-10Aml7LEQ_sq_021,Ken Levine,reno2026,good,,none,0.497,0.489,0.487,0.47,0.444,0.438
+B-10Aml7LEQ_sq_022,Juán José Ortín Caballé,reno2026,good,,none,0.219,0.152,0.142,0.236,0.122,0.103
+B-10Aml7LEQ_sq_023,John Terragni,reno2026,no_lift,,unknown,0.513,0.515,0.515,0.482,0.475,0.474
+B-10Aml7LEQ_sq_024,Russ Marr,reno2026,good,,none,0.43,0.417,0.416,0.399,0.341,0.329
+B-10Aml7LEQ_sq_025,Frank Tucker,reno2026,good,,none,0.81,0.901,0.913,0.886,0.978,0.986
+B-10Aml7LEQ_sq_026,Lorenzo Poletto,reno2026,good,,none,0.44,0.431,0.429,0.431,0.414,0.412
+B-10Aml7LEQ_sq_027,Allen Profitt,reno2026,good,,none,0.301,0.261,0.256,0.31,0.244,0.233
+B-10Aml7LEQ_sq_028,Michael Bitting,reno2026,good,,none,0.572,0.563,0.561,0.512,0.466,0.458
+B-10Aml7LEQ_sq_029,Roger Gedye,reno2026,good,,none,0.448,0.44,0.438,0.424,0.395,0.388
+B-10Aml7LEQ_sq_030,Phil Rosenstern,reno2026,no_lift,,unknown,0.984,0.995,0.996,0.989,0.998,0.999
+B-10Aml7LEQ_sq_031,Dave Schneider #1,reno2026,good,,none,0.573,0.596,0.6,0.526,0.52,0.517
+B-10Aml7LEQ_sq_032,Robert Moore #13,reno2026,good,,none,0.54,0.571,0.577,0.498,0.534,0.543
+B-10Aml7LEQ_sq_033,Valeriy Stepanenko,reno2026,good,,none,0.666,0.7,0.706,0.625,0.682,0.694
+B-10Aml7LEQ_sq_034,Edmond Ims,reno2026,no_lift,,unknown,0.52,0.538,0.541,0.494,0.528,0.538
+B-10Aml7LEQ_sq_035,Frank Tucker,reno2026,good,,none,0.452,0.452,0.452,0.431,0.441,0.445
+B-10Aml7LEQ_sq_036,Lorenzo Poletto,reno2026,no_lift,,unknown,0.577,0.575,0.574,0.539,0.512,0.504
+B-10Aml7LEQ_sq_037,Allen Profitt,reno2026,good,,none,0.747,0.81,0.819,0.725,0.817,0.832
+B-10Aml7LEQ_sq_038,Michael Bitting,reno2026,good,,none,0.562,0.552,0.55,0.545,0.514,0.507
+B-10Aml7LEQ_sq_039,Roger Gedye,reno2026,good,,none,0.379,0.369,0.367,0.357,0.323,0.317
+B-10Aml7LEQ_sq_040,Phil Rosenstern,reno2026,no_lift,,unknown,0.712,0.765,0.774,0.663,0.742,0.758
+B-10Aml7LEQ_sq_041,Robert Moore #13,reno2026,good,,none,0.48,0.48,0.481,0.446,0.429,0.427
+B-10Aml7LEQ_sq_042,Dave Schneider #1,reno2026,no_lift,,unknown,0.493,0.491,0.49,0.462,0.448,0.445
+B-10Aml7LEQ_sq_043,Michael Lobb,reno2026,good,,none,0.42,0.412,0.411,0.382,0.347,0.34
+B-10Aml7LEQ_sq_044,Edmond Ims,reno2026,no_lift,,unknown,0.472,0.465,0.464,0.439,0.401,0.392
+B-10Aml7LEQ_sq_045,Frank Tucker,reno2026,good,,none,0.265,0.223,0.217,0.275,0.204,0.192
+B-10Aml7LEQ_sq_046,Lorenzo Poletto,reno2026,good,,none,0.464,0.432,0.427,0.438,0.369,0.354
+B-10Aml7LEQ_sq_047,Allen Profitt,reno2026,good,,none,0.529,0.525,0.524,0.466,0.431,0.422
+B-10Aml7LEQ_sq_048,Michael Bitting,reno2026,good,,none,0.367,0.319,0.311,0.357,0.268,0.25
+B-10Aml7LEQ_sq_049,Phil Rosenstern,reno2026,no_lift,,unknown,0.674,0.486,0.437,0.743,0.628,0.581
+B-10Aml7LEQ_sq_050,Roger Gedye,reno2026,good,,none,0.415,0.418,0.419,0.387,0.369,0.367
+B-10Aml7LEQ_sq_051,Dave Schneider #1,reno2026,good,,none,0.434,0.398,0.393,0.391,0.305,0.288
+B-10Aml7LEQ_sq_052,Robert Moore #13,reno2026,good,,none,0.531,0.531,0.531,0.472,0.445,0.441
+B-10Aml7LEQ_sq_053,Valeriy Stepanenko,reno2026,no_lift,,unknown,0.617,0.645,0.649,0.556,0.57,0.575
+B-10Aml7LEQ_sq_054,Michael Lobb,reno2026,good,,none,0.584,0.604,0.606,0.537,0.552,0.554
+B-10Aml7LEQ_sq_055,Edmond Ims,reno2026,no_lift,,unknown,0.847,0.898,0.905,0.813,0.896,0.908
+Bgu2BWL8hHY_sq_001,Monika Glatzel,reno2026,good,,none,0.413,0.391,0.386,0.393,0.349,0.339
+Bgu2BWL8hHY_sq_002,Silja Mansikka-Aho,reno2026,good,,none,0.335,0.3,0.295,0.34,0.275,0.262
+Bgu2BWL8hHY_sq_003,Barbara Beaudin,reno2026,good,,none,0.309,0.262,0.255,0.314,0.232,0.216
+Bgu2BWL8hHY_sq_004,Åshild Bjørnerem,reno2026,good,,none,0.418,0.396,0.393,0.41,0.363,0.352
+Bgu2BWL8hHY_sq_005,Gail-Ann Breese,reno2026,good,,none,0.425,0.401,0.397,0.414,0.35,0.334
+Bgu2BWL8hHY_sq_006,Pamela King,reno2026,good,,none,0.363,0.334,0.33,0.357,0.301,0.29
+Bgu2BWL8hHY_sq_007,Frances Angeli,reno2026,good,,none,0.471,0.461,0.46,0.45,0.402,0.391
+Bgu2BWL8hHY_sq_008,Carole Condon,reno2026,good,,none,0.52,0.554,0.559,0.47,0.496,0.503
+Bgu2BWL8hHY_sq_009,Heather Tagg,reno2026,good,,none,0.492,0.485,0.484,0.456,0.426,0.419
+Bgu2BWL8hHY_sq_010,Roberta Carlson #1,reno2026,good,,none,0.463,0.445,0.444,0.442,0.393,0.382
+Bgu2BWL8hHY_sq_011,Monika Glatzel,reno2026,good,,none,0.262,0.212,0.206,0.284,0.196,0.179
+Bgu2BWL8hHY_sq_012,Silja Mansikka-Aho,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.522,0.529,0.53,0.488,0.476,0.473
+Bgu2BWL8hHY_sq_013,Barbara Beaudin,reno2026,good,,none,0.398,0.344,0.336,0.376,0.26,0.236
+Bgu2BWL8hHY_sq_014,Åshild Bjørnerem,reno2026,good,,none,0.452,0.407,0.4,0.402,0.307,0.288
+Bgu2BWL8hHY_sq_015,Gail-Ann Breese,reno2026,good,,none,0.447,0.421,0.417,0.443,0.397,0.385
+Bgu2BWL8hHY_sq_016,Pamela King,reno2026,good,,none,0.436,0.439,0.439,0.407,0.392,0.39
+Bgu2BWL8hHY_sq_017,Frances Angeli,reno2026,no_lift,,profondeur_insuffisante,0.476,0.444,0.438,0.43,0.356,0.341
+Bgu2BWL8hHY_sq_018,Carole Condon,reno2026,no_lift,,profondeur_insuffisante,0.375,0.323,0.316,0.374,0.282,0.262
+Bgu2BWL8hHY_sq_019,Heather Tagg,reno2026,good,,none,0.33,0.294,0.289,0.34,0.279,0.267
+Bgu2BWL8hHY_sq_020,Roberta Carlson #1,reno2026,good,,none,0.444,0.406,0.4,0.408,0.325,0.308
+Bgu2BWL8hHY_sq_021,Monika Glatzel,reno2026,good,,none,0.475,0.486,0.487,0.443,0.448,0.45
+Bgu2BWL8hHY_sq_022,Silja Mansikka-Aho,reno2026,good,,none,0.417,0.386,0.382,0.41,0.346,0.33
+Bgu2BWL8hHY_sq_024,Åshild Bjørnerem,reno2026,good,,none,0.468,0.442,0.438,0.458,0.406,0.396
+Bgu2BWL8hHY_sq_025,Gail-Ann Breese,reno2026,good,,none,0.536,0.533,0.533,0.515,0.492,0.487
+Bgu2BWL8hHY_sq_026,Frances Angeli,reno2026,good,,none,0.47,0.431,0.426,0.415,0.31,0.289
+Bgu2BWL8hHY_sq_027,Pamela King,reno2026,good,,none,0.429,0.412,0.41,0.409,0.351,0.338
+Bgu2BWL8hHY_sq_028,Carole Condon,reno2026,no_lift,,profondeur_insuffisante,0.334,0.289,0.283,0.354,0.28,0.265
+Bgu2BWL8hHY_sq_029,Heather Tagg,reno2026,good,,none,0.574,0.599,0.603,0.516,0.522,0.524
+Bgu2BWL8hHY_sq_030,Roberta Carlson #1,reno2026,good,,none,0.469,0.434,0.429,0.427,0.342,0.325
+Bgu2BWL8hHY_sq_031,Ute Ellringmann,reno2026,no_lift,,profondeur_insuffisante,0.391,0.382,0.38,0.393,0.375,0.372
+Bgu2BWL8hHY_sq_032,Jackie Blasbery,reno2026,good,,none,0.5,0.493,0.493,0.479,0.45,0.444
+Bgu2BWL8hHY_sq_033,Jillian de Coninck,reno2026,good,,none,0.303,0.255,0.248,0.314,0.236,0.221
+Bgu2BWL8hHY_sq_034,Tracy Chipping,reno2026,good,,none,0.523,0.535,0.538,0.523,0.517,0.514
+Bgu2BWL8hHY_sq_035,Marcia Homer,reno2026,good,,none,0.29,0.244,0.237,0.306,0.226,0.21
+Bgu2BWL8hHY_sq_036,Gwendoline Currey,reno2026,good,,none,0.327,0.289,0.284,0.334,0.264,0.25
+Bgu2BWL8hHY_sq_037,Heidi Meeley,reno2026,good,,none,0.3,0.264,0.26,0.306,0.238,0.225
+Bgu2BWL8hHY_sq_038,Brenda Hunter,reno2026,good,,none,0.31,0.265,0.258,0.326,0.252,0.237
+Bgu2BWL8hHY_sq_039,Brenda Billings,reno2026,good,,none,0.408,0.386,0.383,0.405,0.356,0.346
+Bgu2BWL8hHY_sq_040,Åsa Blomgren,reno2026,good,,none,0.301,0.262,0.257,0.301,0.226,0.212
+Bgu2BWL8hHY_sq_041,Elsa Pálsdóttir,reno2026,good,,none,0.415,0.408,0.407,0.399,0.387,0.385
+Bgu2BWL8hHY_sq_042,Katherine Lawrence,reno2026,good,,none,0.357,0.339,0.336,0.351,0.308,0.3
+Bgu2BWL8hHY_sq_043,Ute Ellringmann,reno2026,good,,none,0.445,0.431,0.43,0.421,0.385,0.38
+Bgu2BWL8hHY_sq_044,Jillian de Coninck,reno2026,good,,none,0.393,0.375,0.372,0.379,0.332,0.322
+Bgu2BWL8hHY_sq_045,Jackie Blasbery,reno2026,good,,none,0.402,0.364,0.358,0.368,0.284,0.267
+Bgu2BWL8hHY_sq_046,Tracy Chipping,reno2026,good,,none,0.327,0.303,0.3,0.31,0.243,0.229
+Bgu2BWL8hHY_sq_047,Marcia Homer,reno2026,good,,none,0.37,0.333,0.327,0.356,0.277,0.261
+Bgu2BWL8hHY_sq_048,Gwendoline Currey,reno2026,no_lift,,profondeur_insuffisante,0.522,0.54,0.543,0.485,0.487,0.489
+Bgu2BWL8hHY_sq_049,Brenda Hunter,reno2026,no_lift,,profondeur_insuffisante,0.47,0.468,0.469,0.435,0.405,0.398
+Bgu2BWL8hHY_sq_050,Heidi Meeley,reno2026,good,,none,0.385,0.365,0.362,0.384,0.342,0.333
+Bgu2BWL8hHY_sq_051,Brenda Billings,reno2026,good,,none,0.427,0.401,0.397,0.407,0.347,0.333
+Bgu2BWL8hHY_sq_052,Åsa Blomgren,reno2026,no_lift,,profondeur_insuffisante,0.409,0.411,0.411,0.369,0.339,0.333
+Bgu2BWL8hHY_sq_055,Ute Ellringmann,reno2026,good,,none,0.521,0.529,0.531,0.471,0.453,0.448
+Bgu2BWL8hHY_sq_056,Jillian de Coninck,reno2026,no_lift,,profondeur_insuffisante,0.53,0.546,0.548,0.523,0.532,0.532
+Bgu2BWL8hHY_sq_057,Jackie Blasbery,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.547,0.58,0.586,0.609,0.682,0.7
+Bgu2BWL8hHY_sq_058,Tracy Chipping,reno2026,good,,none,0.425,0.411,0.408,0.402,0.36,0.35
+Bgu2BWL8hHY_sq_059,Marcia Homer,reno2026,good,,none,0.409,0.355,0.346,0.377,0.267,0.244
+Bgu2BWL8hHY_sq_060,Gwendoline Currey,reno2026,good,,none,0.392,0.368,0.366,0.375,0.314,0.301
+Bgu2BWL8hHY_sq_061,Brenda Hunter,reno2026,good,,none,0.347,0.306,0.301,0.343,0.258,0.242
+Bgu2BWL8hHY_sq_062,Heidi Meeley,reno2026,good,,none,0.441,0.42,0.418,0.429,0.38,0.368
+Bgu2BWL8hHY_sq_063,Brenda Billings,reno2026,no_lift,,profondeur_insuffisante,0.539,0.527,0.526,0.503,0.455,0.445
+Bgu2BWL8hHY_sq_064,Åsa Blomgren,reno2026,good,,none,0.355,0.316,0.309,0.352,0.273,0.255
+Bgu2BWL8hHY_sq_065,Elsa Pálsdóttir,reno2026,good,,none,0.522,0.481,0.474,0.454,0.358,0.339
+Bgu2BWL8hHY_sq_066,Katherine Lawrence,reno2026,good,,none,0.39,0.362,0.358,0.39,0.336,0.326
+Bq-Xi243f04_sq_001,David Gurvey,reno2026,good,,none,0.506,0.524,0.528,0.478,0.492,0.497
+Bq-Xi243f04_sq_002,Jay Thompson,reno2026,good,,none,0.465,0.47,0.471,0.435,0.434,0.435
+Bq-Xi243f04_sq_003,Yoshihisa Imai,reno2026,good,,none,0.439,0.434,0.433,0.437,0.447,0.451
+Bq-Xi243f04_sq_004,Raymond Robinson,reno2026,no_lift,,autre_faute_ou_essai_non_termine|verrouillage_ou_remontee,0.517,0.535,0.537,0.504,0.538,0.547
+Bq-Xi243f04_sq_005,James Nahirniak,reno2026,good,,none,0.313,0.277,0.272,0.308,0.237,0.223
+Bq-Xi243f04_sq_006,Michael Feldhaus,reno2026,good,,none,0.477,0.48,0.481,0.452,0.447,0.447
+Bq-Xi243f04_sq_007,Carlos Burgos,reno2026,good,,none,0.687,0.74,0.745,0.657,0.8,0.828
+Bq-Xi243f04_sq_008,Shoichi Watanabe,reno2026,good,,none,0.444,0.441,0.441,0.408,0.391,0.388
+Bq-Xi243f04_sq_009,Joe McCullough,reno2026,good,,none,0.436,0.425,0.424,0.398,0.361,0.353
+Bq-Xi243f04_sq_010,Michael Rodriguez #1,reno2026,no_lift,,profondeur_insuffisante,0.598,0.611,0.613,0.557,0.564,0.566
+Bq-Xi243f04_sq_011,David Gurvey,reno2026,no_lift,,profondeur_insuffisante,0.408,0.377,0.374,0.399,0.325,0.309
+Bq-Xi243f04_sq_012,Jay Thompson,reno2026,good,,none,0.308,0.266,0.261,0.335,0.247,0.23
+Bq-Xi243f04_sq_013,Raymond Robinson,reno2026,good,,none,0.613,0.628,0.63,0.52,0.503,0.5
+Bq-Xi243f04_sq_014,Yoshihisa Imai,reno2026,good,,none,0.507,0.519,0.521,0.484,0.473,0.471
+Bq-Xi243f04_sq_015,James Nahirniak,reno2026,good,,none,0.438,0.425,0.423,0.419,0.404,0.402
+Bq-Xi243f04_sq_016,Michael Feldhaus,reno2026,good,,none,0.414,0.396,0.393,0.41,0.379,0.373
+Bq-Xi243f04_sq_017,Carlos Burgos,reno2026,good,,none,0.26,0.214,0.208,0.292,0.214,0.2
+Bq-Xi243f04_sq_018,Shoichi Watanabe,reno2026,no_lift,,profondeur_insuffisante,0.609,0.622,0.624,0.541,0.548,0.551
+Bq-Xi243f04_sq_019,Joe McCullough,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.764,0.819,0.827,0.726,0.804,0.817
+Bq-Xi243f04_sq_020,Michael Rodriguez #1,reno2026,good,,none,0.59,0.608,0.611,0.519,0.526,0.53
+Bq-Xi243f04_sq_021,David Gurvey,reno2026,good,,none,0.448,0.444,0.444,0.423,0.404,0.402
+Bq-Xi243f04_sq_022,Raymond Robinson,reno2026,good,,none,0.651,0.676,0.679,0.581,0.597,0.6
+Bq-Xi243f04_sq_023,Yoshihisa Imai,reno2026,good,,none,0.447,0.442,0.441,0.42,0.393,0.389
+Bq-Xi243f04_sq_024,Jay Thompson,reno2026,no_lift,,profondeur_insuffisante,0.503,0.506,0.506,0.455,0.435,0.431
+Bq-Xi243f04_sq_025,James Nahirniak,reno2026,no_lift,,profondeur_insuffisante,0.423,0.419,0.418,0.402,0.368,0.36
+Bq-Xi243f04_sq_026,Carlos Burgos,reno2026,good,,none,0.417,0.392,0.388,0.403,0.336,0.319
+Bq-Xi243f04_sq_027,Michael Feldhaus,reno2026,good,,none,0.525,0.519,0.518,0.518,0.493,0.485
+Bq-Xi243f04_sq_028,Shoichi Watanabe,reno2026,good,,none,0.596,0.612,0.615,0.518,0.511,0.513
+Bq-Xi243f04_sq_029,Joe McCullough,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.603,0.627,0.631,0.577,0.566,0.56
+Bq-Xi243f04_sq_030,Michael Rodriguez #1,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.74,0.792,0.799,0.681,0.75,0.763
+Bq-Xi243f04_sq_031,Stéphan Latour,reno2026,good,,none,0.256,0.206,0.199,0.285,0.204,0.19
+Bq-Xi243f04_sq_032,Hans-Erik Maack,reno2026,good,,none,0.355,0.333,0.33,0.346,0.285,0.273
+Bq-Xi243f04_sq_033,Dumas Maugile,reno2026,good,,none,0.336,0.3,0.295,0.343,0.277,0.265
+Bq-Xi243f04_sq_034,Eric Kupperstein,reno2026,good,,none,0.343,0.323,0.323,0.342,0.296,0.288
+Bq-Xi243f04_sq_035,Stephen Varady,reno2026,good,,none,0.272,0.224,0.218,0.292,0.207,0.192
+Bq-Xi243f04_sq_036,Seiji Harada,reno2026,good,,none,0.384,0.357,0.352,0.382,0.323,0.311
+Bq-Xi243f04_sq_038,Grant Sugarman,reno2026,good,,none,0.366,0.346,0.343,0.347,0.287,0.275
+Bq-Xi243f04_sq_039,Sandro D'Angelo,reno2026,good,,none,0.352,0.311,0.305,0.35,0.276,0.26
+Bq-Xi243f04_sq_040,Laddie Gibson,reno2026,good,,none,0.334,0.281,0.274,0.331,0.229,0.208
+Bq-Xi243f04_sq_041,David Kent,reno2026,good,,none,0.366,0.342,0.339,0.363,0.302,0.29
+Bq-Xi243f04_sq_042,Makoto Doi,reno2026,good,,none,0.351,0.333,0.33,0.35,0.32,0.317
+Bq-Xi243f04_sq_043,Stéphan Latour,reno2026,no_lift,,profondeur_insuffisante,0.262,0.216,0.21,0.278,0.199,0.185
+Bq-Xi243f04_sq_044,Hans-Erik Maack,reno2026,good,,none,0.378,0.36,0.357,0.373,0.328,0.319
+Bq-Xi243f04_sq_045,Dumas Maugile,reno2026,good,,none,0.765,0.81,0.816,0.752,0.803,0.808
+Bq-Xi243f04_sq_046,Eric Kupperstein,reno2026,good,,none,0.609,0.657,0.666,0.53,0.549,0.554
+Bq-Xi243f04_sq_047,Seiji Harada,reno2026,good,,none,0.468,0.448,0.444,0.426,0.362,0.349
+Bq-Xi243f04_sq_048,Stephen Varady,reno2026,good,,none,0.447,0.431,0.429,0.414,0.357,0.345
+Bq-Xi243f04_sq_049,Sandro D'Angelo,reno2026,no_lift,,profondeur_insuffisante,0.406,0.395,0.394,0.401,0.372,0.367
+Bq-Xi243f04_sq_050,Laddie Gibson,reno2026,good,,none,0.376,0.354,0.35,0.358,0.297,0.284
+Bq-Xi243f04_sq_051,Grant Sugarman,reno2026,good,,none,0.421,0.408,0.406,0.397,0.353,0.344
+Bq-Xi243f04_sq_053,David Kent,reno2026,good,,none,0.395,0.355,0.349,0.37,0.282,0.265
+Bq-Xi243f04_sq_054,Makoto Doi,reno2026,good,,none,0.336,0.308,0.304,0.332,0.272,0.261
+Bq-Xi243f04_sq_055,Stéphan Latour,reno2026,no_lift,,profondeur_insuffisante,0.558,0.556,0.554,0.502,0.479,0.471
+Bq-Xi243f04_sq_056,Hans-Erik Maack,reno2026,good,,none,0.432,0.408,0.403,0.402,0.337,0.324
+Bq-Xi243f04_sq_057,Dumas Maugile,reno2026,no_lift,,profondeur_insuffisante,0.612,0.613,0.613,0.552,0.519,0.51
+Bq-Xi243f04_sq_058,Stephen Varady,reno2026,no_lift,,profondeur_insuffisante,0.464,0.428,0.423,0.424,0.344,0.328
+Bq-Xi243f04_sq_059,Sandro D'Angelo,reno2026,good,,none,0.422,0.395,0.39,0.402,0.338,0.323
+Bq-Xi243f04_sq_060,Seiji Harada,reno2026,good,,none,0.454,0.424,0.419,0.426,0.361,0.347
+Bq-Xi243f04_sq_061,Eric Kupperstein,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.739,0.796,0.805,0.664,0.743,0.758
+Bq-Xi243f04_sq_062,Laddie Gibson,reno2026,good,,none,0.552,0.567,0.57,0.493,0.49,0.491
+Bq-Xi243f04_sq_063,Grant Sugarman,reno2026,no_lift,,profondeur_insuffisante,0.633,0.662,0.667,0.562,0.582,0.588
+Bq-Xi243f04_sq_065,David Kent,reno2026,good,,none,0.469,0.406,0.396,0.387,0.256,0.232
+Bq-Xi243f04_sq_066,Makoto Doi,reno2026,good,,none,0.614,0.648,0.654,0.561,0.6,0.609
+E5yr-3fF8KM_sq_001,Joanne Clarke,chemnitz2025,good,---,none,0.394,0.366,0.362,0.38,0.346,0.339
+E5yr-3fF8KM_sq_002,Theodora Boumpouka,chemnitz2025,good,---,none,0.452,0.447,0.445,0.446,0.432,0.427
+E5yr-3fF8KM_sq_003,Maria Farrugia,chemnitz2025,good,---,none,0.334,0.3,0.294,0.337,0.29,0.278
+E5yr-3fF8KM_sq_004,Suhana Voskuilen,chemnitz2025,good,---,none,0.338,0.31,0.306,0.328,0.287,0.279
+E5yr-3fF8KM_sq_005,Madelein Canto,chemnitz2025,good,---,none,0.427,0.427,0.427,0.417,0.391,0.382
+E5yr-3fF8KM_sq_006,Alhanouf Altamimi,chemnitz2025,good,---,none,0.511,0.532,0.535,0.483,0.49,0.491
+E5yr-3fF8KM_sq_007,Heather Connor,chemnitz2025,good,---,none,0.407,0.387,0.384,0.411,0.38,0.372
+E5yr-3fF8KM_sq_008,Annalisa Motta,chemnitz2025,good,---,none,0.293,0.253,0.247,0.302,0.254,0.245
+E5yr-3fF8KM_sq_009,Vicky Kijumnuayporn,chemnitz2025,good,---,none,0.344,0.306,0.3,0.37,0.327,0.32
+E5yr-3fF8KM_sq_010,Anežka Miková,chemnitz2025,good,---,none,0.385,0.375,0.373,0.39,0.362,0.354
+E5yr-3fF8KM_sq_011,Tiffany Chapon,chemnitz2025,good,---,none,0.368,0.334,0.328,0.361,0.314,0.301
+E5yr-3fF8KM_sq_012,Joanne Clarke,chemnitz2025,good,---,none,0.283,0.249,0.244,0.276,0.235,0.226
+E5yr-3fF8KM_sq_013,Theodora Boumpouka,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.628,0.656,0.66,0.609,0.635,0.638
+E5yr-3fF8KM_sq_014,Maria Farrugia,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.261,0.216,0.209,0.294,0.244,0.236
+E5yr-3fF8KM_sq_015,Suhana Voskuilen,chemnitz2025,good,---,none,0.316,0.283,0.278,0.317,0.27,0.26
+E5yr-3fF8KM_sq_016,Alhanouf Altamimi,chemnitz2025,good,---,none,0.504,0.512,0.513,0.492,0.489,0.487
+E5yr-3fF8KM_sq_017,Madelein Canto,chemnitz2025,good,--R,none,0.483,0.468,0.466,0.49,0.466,0.459
+E5yr-3fF8KM_sq_018,Simone Lai,chemnitz2025,good,-R-,none,0.484,0.49,0.492,0.474,0.463,0.458
+E5yr-3fF8KM_sq_019,Annalisa Motta,chemnitz2025,good,---,none,0.41,0.398,0.397,0.404,0.375,0.368
+E5yr-3fF8KM_sq_020,Heather Connor,chemnitz2025,good,---,none,0.423,0.405,0.403,0.435,0.412,0.405
+E5yr-3fF8KM_sq_021,Vicky Kijumnuayporn,chemnitz2025,good,---,none,0.398,0.372,0.367,0.386,0.342,0.329
+E5yr-3fF8KM_sq_022,Anežka Miková,chemnitz2025,good,---,none,0.418,0.419,0.42,0.408,0.396,0.393
+E5yr-3fF8KM_sq_024,Theodora Boumpouka,chemnitz2025,good,---,none,0.448,0.414,0.408,0.468,0.427,0.416
+E5yr-3fF8KM_sq_025,Joanne Clarke,chemnitz2025,good,---,none,0.494,0.497,0.497,0.465,0.463,0.462
+E5yr-3fF8KM_sq_026,Maria Farrugia,chemnitz2025,good,---,none,0.418,0.403,0.4,0.418,0.393,0.385
+E5yr-3fF8KM_sq_027,Alhanouf Altamimi,chemnitz2025,good,---,none,0.768,0.777,0.776,0.849,0.893,0.909
+E5yr-3fF8KM_sq_028,Suhana Voskuilen,chemnitz2025,good,---,none,0.415,0.402,0.4,0.405,0.377,0.37
+E5yr-3fF8KM_sq_029,Madelein Canto,chemnitz2025,no_lift,Y(?Y)Y,unknown,0.682,0.722,0.728,0.687,0.72,0.722
+E5yr-3fF8KM_sq_030,Annalisa Motta,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.347,0.33,0.327,0.356,0.332,0.327
+E5yr-3fF8KM_sq_031,Simone Lai,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.47,0.468,0.468,0.472,0.456,0.45
+E5yr-3fF8KM_sq_032,Vicky Kijumnuayporn,chemnitz2025,good,---,none,0.419,0.389,0.383,0.42,0.37,0.356
+E5yr-3fF8KM_sq_033,Heather Connor,chemnitz2025,good,R--,none,0.45,0.436,0.433,0.469,0.451,0.446
+E5yr-3fF8KM_sq_034,Anežka Miková,chemnitz2025,no_lift,Y(?Y)Y,unknown,0.335,0.296,0.29,0.327,0.277,0.266
+E5yr-3fF8KM_sq_035,Tiffany Chapon,chemnitz2025,no_lift,Y(?Y)Y,unknown,0.609,0.621,0.621,0.598,0.597,0.59
+EfFKTdSTrMc_sq_001,Jelena Ivančić,croatia2024,good,---,none,0.359,0.333,0.329,0.36,0.335,0.331
+EfFKTdSTrMc_sq_003,Anna Kronborg Haar,croatia2024,good,---,none,0.56,0.592,0.597,0.573,0.609,0.615
+EfFKTdSTrMc_sq_005,Bianca Sullivan,croatia2024,good,---,none,0.344,0.319,0.315,0.34,0.31,0.304
+EfFKTdSTrMc_sq_006,Katja Jørgensen,croatia2024,good,---,none,0.43,0.395,0.39,0.429,0.394,0.389
+EfFKTdSTrMc_sq_008,Erholove Izobodo-John,croatia2024,good,---,none,0.397,0.389,0.388,0.4,0.393,0.393
+EfFKTdSTrMc_sq_010,Jelena Ivančić,croatia2024,good,R--,none,0.477,0.487,0.488,0.48,0.492,0.494
+EfFKTdSTrMc_sq_012,Anna Kronborg Haar,croatia2024,good,---,none,0.543,0.544,0.544,0.536,0.53,0.529
+EfFKTdSTrMc_sq_014,Bianca Sullivan,croatia2024,good,---,none,0.497,0.497,0.497,0.488,0.483,0.481
+EfFKTdSTrMc_sq_015,Katja Jørgensen,croatia2024,good,--R,none,0.565,0.55,0.548,0.562,0.547,0.546
+EfFKTdSTrMc_sq_017,Erholove Izobodo-John,croatia2024,good,---,none,0.492,0.522,0.529,0.495,0.528,0.536
+EfFKTdSTrMc_sq_019,Jelena Ivančić,croatia2024,no_lift,YYY,autre_faute_ou_essai_non_termine,0.633,0.655,0.658,0.636,0.658,0.662
+EfFKTdSTrMc_sq_021,Anna Kronborg Haar,croatia2024,good,--B,none,0.562,0.594,0.599,0.566,0.595,0.599
+EfFKTdSTrMc_sq_022,Katja Jørgensen,croatia2024,good,---,none,0.617,0.634,0.637,0.61,0.626,0.628
+EfFKTdSTrMc_sq_024,Bianca Sullivan,croatia2024,good,---,none,0.507,0.482,0.477,0.495,0.46,0.453
+EfFKTdSTrMc_sq_026,Erholove Izobodo-John,croatia2024,good,---,none,0.49,0.481,0.48,0.493,0.488,0.488
+EfFKTdSTrMc_sq_028,Mónika Lovas,croatia2024,good,---,none,0.746,0.765,0.767,0.758,0.779,0.782
+EfFKTdSTrMc_sq_029,Þorbjörg Matthíasdóttir,croatia2024,good,---,none,0.4,0.378,0.374,0.399,0.376,0.373
+EfFKTdSTrMc_sq_030,Victoria Cavalier-Hirth,croatia2024,good,---,none,0.76,0.795,0.799,0.769,0.805,0.809
+EfFKTdSTrMc_sq_031,Stefanie Gierlinger,croatia2024,good,--R,none,0.41,0.395,0.393,0.405,0.387,0.383
+EfFKTdSTrMc_sq_032,Matilda Hjälle,croatia2024,good,---,none,0.618,0.619,0.617,0.631,0.632,0.63
+EfFKTdSTrMc_sq_034,Amélie Mierger,croatia2024,good,--R,none,0.411,0.394,0.393,0.411,0.397,0.396
+EfFKTdSTrMc_sq_035,Mónika Lovas,croatia2024,good,---,none,0.48,0.47,0.468,0.478,0.467,0.465
+EfFKTdSTrMc_sq_036,Þorbjörg Matthíasdóttir,croatia2024,no_lift,YYY,autre_faute_ou_essai_non_termine,0.922,0.957,0.961,0.92,0.958,0.962
+EfFKTdSTrMc_sq_037,Victoria Cavalier-Hirth,croatia2024,good,---,none,0.382,0.36,0.357,0.382,0.358,0.354
+EfFKTdSTrMc_sq_038,Stefanie Gierlinger,croatia2024,good,---,none,0.585,0.603,0.606,0.579,0.596,0.598
+EfFKTdSTrMc_sq_039,Matilda Hjälle,croatia2024,good,---,none,0.453,0.45,0.449,0.457,0.454,0.454
+EfFKTdSTrMc_sq_040,Amélie Mierger,croatia2024,good,---,none,0.445,0.429,0.428,0.446,0.432,0.431
+EfFKTdSTrMc_sq_041,Sonita Muluh,croatia2024,good,---,none,0.753,0.765,0.765,0.763,0.774,0.774
+EfFKTdSTrMc_sq_042,Mónika Lovas,croatia2024,good,---,none,0.446,0.422,0.418,0.443,0.416,0.411
+EfFKTdSTrMc_sq_043,Þorbjörg Matthíasdóttir,croatia2024,good,---,none,0.625,0.701,0.713,0.63,0.711,0.723
+EfFKTdSTrMc_sq_044,Victoria Cavalier-Hirth,croatia2024,good,---,none,0.351,0.323,0.319,0.351,0.322,0.317
+EfFKTdSTrMc_sq_045,Stefanie Gierlinger,croatia2024,good,---,none,0.434,0.418,0.415,0.432,0.414,0.411
+EfFKTdSTrMc_sq_046,Matilda Hjälle,croatia2024,good,---,none,0.564,0.56,0.559,0.561,0.556,0.555
+EfFKTdSTrMc_sq_047,Amélie Mierger,croatia2024,good,---,none,0.778,0.794,0.796,0.785,0.801,0.802
+EfFKTdSTrMc_sq_048,Sonita Muluh,croatia2024,good,---,none,0.574,0.608,0.614,0.58,0.618,0.625
+EfFKTdSTrMc_sq_050,Martin Simonsen,croatia2024,good,---,none,0.449,0.434,0.433,0.449,0.435,0.433
+EfFKTdSTrMc_sq_051,Steve Ringoot,croatia2024,good,---,none,0.365,0.324,0.318,0.37,0.334,0.33
+EfFKTdSTrMc_sq_052,Thorsteinn Ottarsson,croatia2024,good,R--,none,0.732,0.789,0.798,0.73,0.786,0.795
+EfFKTdSTrMc_sq_054,Temur Samkharadze,croatia2024,good,---,none,0.401,0.311,0.293,0.386,0.275,0.252
+EfFKTdSTrMc_sq_056,Martin Simonsen,croatia2024,good,---,none,0.497,0.514,0.517,0.499,0.519,0.523
+EfFKTdSTrMc_sq_057,Steve Ringoot,croatia2024,good,---,none,0.414,0.383,0.379,0.417,0.39,0.387
+EfFKTdSTrMc_sq_058,Thorsteinn Ottarsson,croatia2024,no_lift,R-R,profondeur_insuffisante,0.512,0.346,0.312,0.525,0.365,0.331
+EfFKTdSTrMc_sq_060,Temur Samkharadze,croatia2024,good,---,none,0.365,0.341,0.338,0.365,0.343,0.34
+EfFKTdSTrMc_sq_062,Thorsteinn Ottarsson,croatia2024,no_lift,YYY,autre_faute_ou_essai_non_termine,0.566,0.584,0.588,0.57,0.59,0.593
+EfFKTdSTrMc_sq_064,Steve Ringoot,croatia2024,good,---,none,0.492,0.49,0.491,0.497,0.5,0.502
+EfFKTdSTrMc_sq_066,Temur Samkharadze,croatia2024,no_lift,YYY,autre_faute_ou_essai_non_termine,0.664,0.695,0.701,0.662,0.695,0.701
+EzhNEFRBOEY_sq_001,Maria Pezkine,chemnitz2025,good,---,none,0.294,0.254,0.247,0.289,0.244,0.234
+EzhNEFRBOEY_sq_002,Laura Rettig,chemnitz2025,good,---,none,0.487,0.508,0.512,0.463,0.464,0.462
+EzhNEFRBOEY_sq_003,Pia Marangoni,chemnitz2025,good,---,none,0.416,0.405,0.403,0.401,0.38,0.374
+EzhNEFRBOEY_sq_004,Krisztina Lilla Dékány,chemnitz2025,good,---,none,0.425,0.422,0.422,0.416,0.398,0.391
+EzhNEFRBOEY_sq_005,Miki Kuniyoshi,chemnitz2025,good,---,none,0.518,0.549,0.554,0.491,0.506,0.506
+EzhNEFRBOEY_sq_006,Barbora Josková,chemnitz2025,good,---,none,0.407,0.411,0.412,0.393,0.377,0.372
+EzhNEFRBOEY_sq_007,Helene Marie Eckardt,chemnitz2025,good,---,none,0.406,0.404,0.403,0.404,0.389,0.386
+EzhNEFRBOEY_sq_008,Valerie Velemanová,chemnitz2025,good,---,none,0.281,0.226,0.217,0.28,0.226,0.218
+EzhNEFRBOEY_sq_009,Mia Kovacs,chemnitz2025,good,---,none,0.198,0.105,0.092,0.276,0.16,0.139
+EzhNEFRBOEY_sq_010,Maiara Suellen Cabral da Silva,chemnitz2025,good,---,none,0.43,0.44,0.442,0.428,0.429,0.426
+EzhNEFRBOEY_sq_011,Hema Govind,chemnitz2025,good,---,none,0.302,0.266,0.261,0.299,0.253,0.243
+EzhNEFRBOEY_sq_012,Dariya Iskiv,chemnitz2025,good,---,none,0.42,0.41,0.408,0.441,0.433,0.432
+EzhNEFRBOEY_sq_013,Maria Pezkine,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.684,0.74,0.748,0.629,0.668,0.672
+EzhNEFRBOEY_sq_014,Laura Rettig,chemnitz2025,good,---,none,0.336,0.292,0.285,0.364,0.318,0.309
+EzhNEFRBOEY_sq_015,Pia Marangoni,chemnitz2025,good,---,none,0.438,0.424,0.421,0.431,0.408,0.403
+EzhNEFRBOEY_sq_016,Krisztina Lilla Dékány,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.402,0.409,0.41,0.46,0.462,0.459
+EzhNEFRBOEY_sq_017,Miki Kuniyoshi,chemnitz2025,good,---,none,0.434,0.401,0.396,0.446,0.417,0.41
+EzhNEFRBOEY_sq_018,Barbora Josková,chemnitz2025,good,--R,none,0.452,0.466,0.469,0.431,0.421,0.417
+EzhNEFRBOEY_sq_019,Helene Marie Eckardt,chemnitz2025,good,---,none,0.452,0.453,0.453,0.442,0.429,0.425
+EzhNEFRBOEY_sq_020,Valerie Velemanová,chemnitz2025,good,---,none,0.305,0.245,0.236,0.324,0.264,0.254
+EzhNEFRBOEY_sq_021,Mia Kovacs,chemnitz2025,good,---,none,0.507,0.519,0.521,0.496,0.5,0.498
+EzhNEFRBOEY_sq_022,Maiara Suellen Cabral da Silva,chemnitz2025,good,--R,none,0.111,0.144,0.166,0.061,0.034,0.027
+EzhNEFRBOEY_sq_023,Hema Govind,chemnitz2025,good,---,none,0.371,0.341,0.336,0.361,0.32,0.309
+EzhNEFRBOEY_sq_024,Dariya Iskiv,chemnitz2025,no_lift,R--,unknown,0.42,0.413,0.412,0.456,0.45,0.448
+EzhNEFRBOEY_sq_025,Maria Pezkine,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.13,0.05,0.04,0.222,0.109,0.089
+EzhNEFRBOEY_sq_026,Laura Rettig,chemnitz2025,good,---,none,0.4,0.344,0.334,0.424,0.365,0.352
+EzhNEFRBOEY_sq_027,Pia Marangoni,chemnitz2025,good,---,none,0.436,0.415,0.412,0.439,0.415,0.41
+EzhNEFRBOEY_sq_028,Krisztina Lilla Dékány,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.641,0.655,0.657,0.627,0.636,0.638
+EzhNEFRBOEY_sq_029,Miki Kuniyoshi,chemnitz2025,good,---,none,0.581,0.608,0.612,0.58,0.603,0.607
+EzhNEFRBOEY_sq_030,Barbora Josková,chemnitz2025,good,--R,none,0.459,0.475,0.478,0.436,0.423,0.417
+EzhNEFRBOEY_sq_031,Helene Marie Eckardt,chemnitz2025,good,---,none,0.515,0.528,0.531,0.501,0.506,0.507
+EzhNEFRBOEY_sq_032,Valerie Velemanová,chemnitz2025,good,---,none,0.523,0.518,0.518,0.523,0.522,0.523
+EzhNEFRBOEY_sq_033,Mia Kovacs,chemnitz2025,good,---,none,0.454,0.448,0.446,0.448,0.429,0.423
+EzhNEFRBOEY_sq_034,Maiara Suellen Cabral da Silva,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.541,0.556,0.558,0.546,0.563,0.564
+EzhNEFRBOEY_sq_035,Hema Govind,chemnitz2025,good,---,none,0.391,0.348,0.341,0.388,0.347,0.34
+EzhNEFRBOEY_sq_036,Dariya Iskiv,chemnitz2025,good,---,none,0.466,0.474,0.475,0.474,0.475,0.474
+FCTZ73jEeHM_sq_001,Jason Anderson,reno2026,good,,none,0.317,0.283,0.278,0.32,0.257,0.245
+FCTZ73jEeHM_sq_002,Jason Wong,reno2026,good,,none,0.323,0.291,0.287,0.327,0.261,0.248
+FCTZ73jEeHM_sq_003,Paul Doherty,reno2026,good,,none,0.374,0.35,0.347,0.358,0.289,0.275
+FCTZ73jEeHM_sq_004,Didzis Bērziņš,reno2026,good,,none,0.679,0.722,0.728,0.609,0.657,0.668
+FCTZ73jEeHM_sq_005,Matthew Lucas #1,reno2026,no_lift,,profondeur_insuffisante,0.785,0.844,0.851,0.687,0.798,0.819
+FCTZ73jEeHM_sq_006,Reece Smith,reno2026,no_lift,,profondeur_insuffisante,0.32,0.289,0.285,0.339,0.278,0.267
+FCTZ73jEeHM_sq_007,Kimmo Matilainen,reno2026,good,,none,0.526,0.558,0.564,0.495,0.527,0.536
+FCTZ73jEeHM_sq_008,Akira Nakajima,reno2026,no_lift,,verrouillage_ou_remontee|autre_faute_ou_essai_non_termine,0.32,0.285,0.28,0.339,0.278,0.266
+FCTZ73jEeHM_sq_009,Rubén Martínez Hoyo,reno2026,good,,none,0.326,0.293,0.289,0.325,0.261,0.25
+FCTZ73jEeHM_sq_011,Jari Saario,reno2026,good,,none,0.816,0.873,0.881,0.702,0.8,0.82
+FCTZ73jEeHM_sq_012,Michael Tuchscherer,reno2026,good,,none,0.312,0.275,0.27,0.313,0.246,0.233
+FCTZ73jEeHM_sq_013,Jason Anderson,reno2026,good,,none,0.723,0.778,0.786,0.633,0.719,0.739
+FCTZ73jEeHM_sq_014,Matthew Lucas #1,reno2026,good,,none,0.703,0.754,0.761,0.614,0.692,0.71
+FCTZ73jEeHM_sq_015,Jason Wong,reno2026,good,,none,0.377,0.344,0.339,0.363,0.29,0.275
+FCTZ73jEeHM_sq_016,Paul Doherty,reno2026,good,,none,0.414,0.386,0.383,0.393,0.317,0.301
+FCTZ73jEeHM_sq_017,Didzis Bērziņš,reno2026,good,,none,0.394,0.369,0.365,0.399,0.347,0.337
+FCTZ73jEeHM_sq_018,Taras Tarasenko #1,reno2026,good,,none,0.38,0.359,0.357,0.368,0.32,0.31
+FCTZ73jEeHM_sq_019,Kimmo Matilainen,reno2026,good,,none,0.45,0.441,0.44,0.409,0.359,0.349
+FCTZ73jEeHM_sq_020,Reece Smith,reno2026,good,,none,0.414,0.39,0.386,0.4,0.34,0.326
+FCTZ73jEeHM_sq_021,Akira Nakajima,reno2026,good,,none,0.565,0.586,0.59,0.512,0.518,0.521
+FCTZ73jEeHM_sq_022,Jari Saario,reno2026,good,,none,0.451,0.428,0.425,0.419,0.351,0.337
+FCTZ73jEeHM_sq_023,Rubén Martínez Hoyo,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.547,0.565,0.568,0.544,0.544,0.541
+FCTZ73jEeHM_sq_024,Michael Tuchscherer,reno2026,good,,none,0.425,0.401,0.397,0.408,0.351,0.338
+FCTZ73jEeHM_sq_025,Jason Anderson,reno2026,good,,none,0.442,0.408,0.404,0.397,0.318,0.303
+FCTZ73jEeHM_sq_026,Jason Wong,reno2026,good,,none,0.59,0.603,0.605,0.522,0.519,0.519
+FCTZ73jEeHM_sq_027,Paul Doherty,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.516,0.502,0.5,0.476,0.407,0.391
+FCTZ73jEeHM_sq_028,Didzis Bērziņš,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.848,0.904,0.911,0.803,0.884,0.896
+FCTZ73jEeHM_sq_029,Matthew Lucas #1,reno2026,no_lift,,profondeur_insuffisante,0.756,0.795,0.8,0.683,0.755,0.77
+FCTZ73jEeHM_sq_030,Taras Tarasenko #1,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.648,0.693,0.7,0.611,0.657,0.666
+FCTZ73jEeHM_sq_032,Kimmo Matilainen,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.655,0.678,0.683,0.574,0.557,0.553
+FCTZ73jEeHM_sq_033,Jari Saario,reno2026,no_lift,,verrouillage_ou_remontee,0.479,0.449,0.445,0.439,0.36,0.344
+FCTZ73jEeHM_sq_034,Reece Smith,reno2026,good,,none,0.515,0.525,0.527,0.462,0.45,0.449
+FCTZ73jEeHM_sq_035,Akira Nakajima,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.397,0.35,0.344,0.385,0.284,0.264
+FCTZ73jEeHM_sq_036,Michael Tuchscherer,reno2026,no_lift,,profondeur_insuffisante,0.429,0.408,0.405,0.423,0.382,0.372
+FaOpagHT7-M_sq_001,Manteng Ieong,chemnitz2025,good,---,none,0.414,0.401,0.399,0.431,0.416,0.414
+FaOpagHT7-M_sq_002,Kasemsand Senumong,chemnitz2025,good,---,none,0.475,0.467,0.466,0.472,0.454,0.449
+FaOpagHT7-M_sq_003,Chee Wan Lee,chemnitz2025,good,---,none,0.388,0.375,0.373,0.375,0.349,0.343
+FaOpagHT7-M_sq_006,Giang Dickson,chemnitz2025,no_lift,(R?)-(R?),unknown,0.366,0.334,0.329,0.383,0.352,0.346
+FaOpagHT7-M_sq_007,Wei-Chen Huang,chemnitz2025,good,---,none,0.549,0.544,0.543,0.624,0.649,0.656
+FaOpagHT7-M_sq_008,Kyosuke Yoshioka,chemnitz2025,good,---,none,0.526,0.52,0.518,0.599,0.611,0.614
+FaOpagHT7-M_sq_009,Bryann Siong,chemnitz2025,good,-(R?)-,none,0.487,0.496,0.497,0.481,0.484,0.484
+FaOpagHT7-M_sq_010,Iván Campano Díaz,chemnitz2025,good,--(R?),none,0.742,0.761,0.763,0.805,0.854,0.873
+FaOpagHT7-M_sq_011,Kwaku Nyarko,chemnitz2025,good,---,none,0.485,0.501,0.504,0.485,0.498,0.499
+FaOpagHT7-M_sq_012,Antoine Garcia,chemnitz2025,good,---,none,0.762,0.796,0.801,0.817,0.877,0.895
+FaOpagHT7-M_sq_013,Manteng Ieong,chemnitz2025,good,---,none,0.731,0.75,0.751,0.811,0.862,0.881
+FaOpagHT7-M_sq_014,Dion Louie,chemnitz2025,good,---,none,0.774,0.786,0.786,0.851,0.897,0.913
+FaOpagHT7-M_sq_015,Giang Dickson,chemnitz2025,good,--(R?),none,0.394,0.367,0.363,0.411,0.384,0.379
+FaOpagHT7-M_sq_016,Chee Wan Lee,chemnitz2025,good,---,none,0.664,0.69,0.693,0.711,0.748,0.747
+FaOpagHT7-M_sq_018,Wei-Chen Huang,chemnitz2025,good,---,none,0.801,0.857,0.864,0.861,0.907,0.91
+FaOpagHT7-M_sq_019,Bryann Siong,chemnitz2025,no_lift,(R?)(R?)(R?),unknown,0.756,0.77,0.771,0.853,0.902,0.917
+FaOpagHT7-M_sq_020,Iván Campano Díaz,chemnitz2025,good,---,none,0.755,0.771,0.772,0.82,0.867,0.885
+FaOpagHT7-M_sq_021,Kyosuke Yoshioka,chemnitz2025,no_lift,-(R?)-,unknown,0.48,0.487,0.488,0.475,0.471,0.469
+FaOpagHT7-M_sq_022,Kwaku Nyarko,chemnitz2025,good,---,none,0.767,0.783,0.784,0.842,0.892,0.908
+FaOpagHT7-M_sq_023,Antoine Garcia,chemnitz2025,good,---,none,0.768,0.791,0.793,0.832,0.883,0.9
+FaOpagHT7-M_sq_024,Manteng Ieong,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.515,0.532,0.535,0.5,0.5,0.497
+FaOpagHT7-M_sq_025,Giang Dickson,chemnitz2025,good,---,none,0.42,0.395,0.391,0.42,0.395,0.39
+FaOpagHT7-M_sq_026,Chee Wan Lee,chemnitz2025,good,---,none,0.487,0.478,0.477,0.474,0.454,0.449
+FaOpagHT7-M_sq_027,Wei-Chen Huang,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.736,0.8,0.809,0.712,0.771,0.777
+FaOpagHT7-M_sq_028,Bryann Siong,chemnitz2025,no_lift,RR-,profondeur_insuffisante,0.54,0.547,0.548,0.553,0.568,0.57
+FaOpagHT7-M_sq_029,Iván Campano Díaz,chemnitz2025,good,---,none,0.778,0.793,0.794,0.842,0.887,0.904
+FaOpagHT7-M_sq_030,Kyosuke Yoshioka,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.529,0.543,0.545,0.524,0.527,0.526
+FaOpagHT7-M_sq_031,Kwaku Nyarko,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.763,0.78,0.781,0.837,0.887,0.904
+FaOpagHT7-M_sq_032,Antoine Garcia,chemnitz2025,good,---,none,0.79,0.813,0.816,0.852,0.902,0.918
+IzxiCh9mlXI_sq_001,Lisa Weiss #1,reno2026,good,,none,0.272,0.234,0.228,0.275,0.194,0.177
+IzxiCh9mlXI_sq_002,Keiko Fushimi,reno2026,good,,none,0.455,0.441,0.438,0.434,0.392,0.383
+IzxiCh9mlXI_sq_003,Janice Woerner,reno2026,good,,none,0.324,0.286,0.281,0.335,0.268,0.255
+IzxiCh9mlXI_sq_004,Pranee Pascoe,reno2026,good,,none,0.362,0.35,0.348,0.352,0.329,0.326
+IzxiCh9mlXI_sq_005,Denise Bird,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.555,0.6,0.607,0.513,0.568,0.582
+IzxiCh9mlXI_sq_006,Ellen Frissen,reno2026,good,,none,0.404,0.391,0.389,0.399,0.369,0.363
+IzxiCh9mlXI_sq_007,Maureen Rea,reno2026,good,,none,0.384,0.375,0.374,0.372,0.339,0.332
+IzxiCh9mlXI_sq_008,Izumi Komuro,reno2026,good,,none,0.374,0.361,0.359,0.364,0.34,0.337
+IzxiCh9mlXI_sq_009,Linda Jensen,reno2026,good,,none,0.423,0.411,0.409,0.408,0.361,0.35
+IzxiCh9mlXI_sq_010,Barbara Canella,reno2026,good,,none,0.408,0.399,0.398,0.392,0.364,0.358
+IzxiCh9mlXI_sq_011,Lisa Weiss #1,reno2026,good,,none,0.319,0.297,0.294,0.325,0.282,0.275
+IzxiCh9mlXI_sq_012,Janice Woerner,reno2026,good,,none,0.377,0.347,0.343,0.383,0.331,0.321
+IzxiCh9mlXI_sq_013,Denise Bird,reno2026,good,,none,0.488,0.473,0.47,0.46,0.43,0.422
+IzxiCh9mlXI_sq_014,Keiko Fushimi,reno2026,good,,none,0.457,0.445,0.443,0.43,0.39,0.382
+IzxiCh9mlXI_sq_015,Pranee Pascoe,reno2026,good,,none,0.585,0.595,0.595,0.529,0.514,0.509
+IzxiCh9mlXI_sq_016,Maureen Rea,reno2026,good,,none,0.358,0.332,0.328,0.355,0.293,0.279
+IzxiCh9mlXI_sq_017,Linda Jensen,reno2026,good,,none,0.446,0.431,0.429,0.427,0.387,0.381
+IzxiCh9mlXI_sq_018,Izumi Komuro,reno2026,no_lift,,profondeur_insuffisante|verrouillage_ou_remontee,0.457,0.471,0.474,0.423,0.429,0.432
+IzxiCh9mlXI_sq_019,Barbara Canella,reno2026,no_lift,,unknown,0.641,0.662,0.665,0.571,0.562,0.56
+IzxiCh9mlXI_sq_020,Denise Bird,reno2026,good,,none,0.568,0.617,0.625,0.527,0.582,0.595
+IzxiCh9mlXI_sq_021,Lisa Weiss #1,reno2026,good,,none,0.357,0.339,0.336,0.354,0.316,0.309
+IzxiCh9mlXI_sq_022,Keiko Fushimi,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.385,0.365,0.362,0.388,0.342,0.334
+IzxiCh9mlXI_sq_023,Janice Woerner,reno2026,good,,none,0.473,0.436,0.43,0.439,0.362,0.346
+IzxiCh9mlXI_sq_024,Pranee Pascoe,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.258,0.213,0.206,0.259,0.175,0.158
+IzxiCh9mlXI_sq_025,Maureen Rea,reno2026,good,,none,0.405,0.411,0.413,0.385,0.375,0.374
+IzxiCh9mlXI_sq_026,Ellen Frissen,reno2026,good,,none,0.492,0.49,0.489,0.45,0.424,0.42
+IzxiCh9mlXI_sq_027,Izumi Komuro,reno2026,good,,none,0.436,0.436,0.436,0.416,0.401,0.398
+IzxiCh9mlXI_sq_028,Linda Jensen,reno2026,good,,none,0.483,0.473,0.472,0.445,0.407,0.4
+IzxiCh9mlXI_sq_029,Barbara Canella,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.626,0.655,0.659,0.579,0.607,0.612
+IzxiCh9mlXI_sq_030,Chiaki Takada,reno2026,good,,none,0.462,0.491,0.496,0.418,0.448,0.458
+IzxiCh9mlXI_sq_031,Marzia Girardi,reno2026,good,,none,0.317,0.289,0.285,0.324,0.28,0.273
+IzxiCh9mlXI_sq_032,Noriko Tsuji,reno2026,good,,none,0.24,0.193,0.186,0.253,0.17,0.155
+IzxiCh9mlXI_sq_033,Catherine Griffiths,reno2026,good,,none,0.415,0.417,0.417,0.386,0.37,0.368
+IzxiCh9mlXI_sq_034,Satomi Iiyama,reno2026,good,,none,0.489,0.503,0.505,0.458,0.464,0.467
+IzxiCh9mlXI_sq_035,Sophie Aprile,reno2026,good,,none,0.642,0.662,0.663,0.564,0.592,0.593
+IzxiCh9mlXI_sq_036,Annette Taylor,reno2026,no_lift,,profondeur_insuffisante,0.389,0.365,0.362,0.379,0.337,0.328
+IzxiCh9mlXI_sq_037,Sara Soto Guzman,reno2026,good,,none,0.383,0.367,0.365,0.374,0.325,0.316
+IzxiCh9mlXI_sq_038,Christine Nguyen,reno2026,good,,none,0.308,0.279,0.275,0.304,0.25,0.241
+IzxiCh9mlXI_sq_039,Jessica Marshall #1,reno2026,good,,none,0.408,0.396,0.394,0.405,0.375,0.369
+IzxiCh9mlXI_sq_040,Karen Humphreys,reno2026,good,,none,0.32,0.301,0.298,0.316,0.274,0.267
+IzxiCh9mlXI_sq_041,Chiaki Takada,reno2026,good,,none,0.429,0.437,0.438,0.398,0.38,0.377
+IzxiCh9mlXI_sq_042,Marzia Girardi,reno2026,good,,none,0.296,0.268,0.265,0.302,0.252,0.243
+IzxiCh9mlXI_sq_043,Catherine Griffiths,reno2026,no_lift,,profondeur_insuffisante,0.377,0.361,0.359,0.365,0.326,0.318
+IzxiCh9mlXI_sq_044,Noriko Tsuji,reno2026,good,,none,0.289,0.249,0.244,0.305,0.237,0.225
+IzxiCh9mlXI_sq_045,Satomi Iiyama,reno2026,good,,none,0.546,0.568,0.571,0.507,0.524,0.528
+IzxiCh9mlXI_sq_046,Sophie Aprile,reno2026,good,,none,0.298,0.263,0.258,0.305,0.248,0.239
+IzxiCh9mlXI_sq_047,Annette Taylor,reno2026,no_lift,,profondeur_insuffisante,0.424,0.41,0.409,0.408,0.374,0.366
+IzxiCh9mlXI_sq_048,Sara Soto Guzman,reno2026,no_lift,,profondeur_insuffisante|verrouillage_ou_remontee,0.354,0.335,0.333,0.351,0.319,0.314
+IzxiCh9mlXI_sq_049,Christine Nguyen,reno2026,good,,none,0.421,0.417,0.416,0.399,0.378,0.375
+IzxiCh9mlXI_sq_050,Jessica Marshall #1,reno2026,no_lift,,profondeur_insuffisante,0.532,0.55,0.553,0.499,0.486,0.481
+IzxiCh9mlXI_sq_051,Karen Humphreys,reno2026,good,,none,0.587,0.603,0.606,0.526,0.51,0.507
+IzxiCh9mlXI_sq_052,Chiaki Takada,reno2026,good,,none,0.582,0.625,0.633,0.513,0.535,0.541
+IzxiCh9mlXI_sq_053,Marzia Girardi,reno2026,no_lift,,profondeur_insuffisante,0.588,0.611,0.615,0.538,0.562,0.569
+IzxiCh9mlXI_sq_054,Catherine Griffiths,reno2026,good,,none,0.326,0.282,0.277,0.346,0.262,0.246
+IzxiCh9mlXI_sq_055,Satomi Iiyama,reno2026,good,,none,0.6,0.629,0.634,0.537,0.555,0.56
+IzxiCh9mlXI_sq_056,Noriko Tsuji,reno2026,good,,none,0.288,0.256,0.252,0.286,0.226,0.215
+IzxiCh9mlXI_sq_057,Sophie Aprile,reno2026,good,,none,0.319,0.289,0.284,0.312,0.254,0.244
+IzxiCh9mlXI_sq_058,Annette Taylor,reno2026,no_lift,,profondeur_insuffisante,0.486,0.482,0.481,0.444,0.411,0.403
+IzxiCh9mlXI_sq_059,Sara Soto Guzman,reno2026,good,,none,0.39,0.366,0.362,0.387,0.342,0.335
+IzxiCh9mlXI_sq_060,Jessica Marshall #1,reno2026,good,,none,0.507,0.509,0.51,0.508,0.501,0.499
+IzxiCh9mlXI_sq_061,Christine Nguyen,reno2026,good,,none,0.353,0.329,0.326,0.348,0.298,0.289
+IzxiCh9mlXI_sq_062,Karen Humphreys,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.339,0.321,0.318,0.329,0.288,0.28
+JEVTczyf45w_sq_001,Lina Gerutė,druskininkai2026,good,---,none,0.443,0.43,0.428,0.47,0.466,0.464
+JEVTczyf45w_sq_002,Yi Syuen Ong,druskininkai2026,good,---,none,0.52,0.524,0.524,0.542,0.556,0.557
+JEVTczyf45w_sq_004,Mary Dunning,druskininkai2026,good,---,none,0.443,0.446,0.448,0.478,0.497,0.5
+JEVTczyf45w_sq_008,Andria Chatzigianni,druskininkai2026,good,---,none,0.761,0.828,0.837,0.771,0.865,0.879
+JEVTczyf45w_sq_009,Yiqian Zhou,druskininkai2026,good,---,none,0.419,0.424,0.426,0.44,0.458,0.463
+JEVTczyf45w_sq_012,Lina Gerutė,druskininkai2026,good,---,none,0.429,0.387,0.379,0.483,0.454,0.449
+JEVTczyf45w_sq_013,Yi Syuen Ong,druskininkai2026,good,---,none,0.813,0.869,0.876,0.818,0.897,0.908
+JEVTczyf45w_sq_016,Yiqian Zhou,druskininkai2026,good,---,none,0.399,0.379,0.375,0.426,0.412,0.41
+JEVTczyf45w_sq_020,Andria Chatzigianni,druskininkai2026,good,---,none,0.475,0.45,0.446,0.487,0.458,0.453
+JEVTczyf45w_sq_022,Lina Gerutė,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.763,0.808,0.815,0.753,0.82,0.831
+JEVTczyf45w_sq_023,Yi Syuen Ong,druskininkai2026,good,-R-,none,0.42,0.422,0.422,0.377,0.37,0.369
+JEVTczyf45w_sq_025,Mary Dunning,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.717,0.772,0.781,0.733,0.813,0.826
+JEVTczyf45w_sq_026,Andria Chatzigianni,druskininkai2026,good,---,none,0.687,0.709,0.713,0.74,0.796,0.805
+JEVTczyf45w_sq_034,Ewelina Kalinowska,druskininkai2026,good,---,none,0.568,0.606,0.612,0.583,0.646,0.658
+JEVTczyf45w_sq_035,Dominika Jansová,druskininkai2026,good,---,none,0.345,0.315,0.31,0.361,0.329,0.322
+JEVTczyf45w_sq_036,Judith Edith Torres,druskininkai2026,no_lift,R--,unknown,0.513,0.511,0.509,0.552,0.57,0.572
+JEVTczyf45w_sq_037,Jody Stevens,druskininkai2026,good,---,none,0.591,0.616,0.621,0.562,0.599,0.606
+JEVTczyf45w_sq_038,Ana-Maria Visan,druskininkai2026,good,---,none,0.366,0.341,0.337,0.373,0.342,0.336
+JEVTczyf45w_sq_039,Deimantė Žurinskaitė,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.402,0.386,0.383,0.424,0.411,0.408
+JEVTczyf45w_sq_040,Sahyuri Lalime,druskininkai2026,good,---,none,0.477,0.458,0.454,0.521,0.521,0.521
+JEVTczyf45w_sq_041,Sopiko Kvantchiani,druskininkai2026,good,---,none,0.56,0.568,0.569,0.604,0.638,0.644
+JEVTczyf45w_sq_042,Jana Wolf,druskininkai2026,good,---,none,0.547,0.568,0.572,0.593,0.642,0.652
+JEVTczyf45w_sq_044,Ewelina Kalinowska,druskininkai2026,good,---,none,0.671,0.715,0.722,0.694,0.768,0.78
+JEVTczyf45w_sq_045,Judith Edith Torres,druskininkai2026,good,---,none,0.43,0.43,0.43,0.456,0.472,0.474
+JEVTczyf45w_sq_046,Dominika Jansová,druskininkai2026,no_lift,YR-,autre_faute_ou_essai_non_termine|profondeur_insuffisante,0.511,0.515,0.515,0.553,0.581,0.585
+JEVTczyf45w_sq_047,Ana-Maria Visan,druskininkai2026,good,---,none,0.345,0.309,0.303,0.366,0.329,0.323
+JEVTczyf45w_sq_048,Jody Stevens,druskininkai2026,good,---,none,0.759,0.814,0.821,0.757,0.837,0.85
+JEVTczyf45w_sq_049,Deimantė Žurinskaitė,druskininkai2026,good,-R-,none,0.432,0.409,0.404,0.461,0.447,0.443
+JEVTczyf45w_sq_050,Sahyuri Lalime,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.522,0.508,0.504,0.56,0.559,0.558
+JEVTczyf45w_sq_051,Sopiko Kvantchiani,druskininkai2026,good,---,none,0.51,0.518,0.52,0.535,0.548,0.551
+JEVTczyf45w_sq_052,Jana Wolf,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.918,0.958,0.962,0.91,0.968,0.974
+JEVTczyf45w_sq_053,Ewelina Kalinowska,druskininkai2026,good,---,none,0.476,0.472,0.471,0.515,0.531,0.533
+JEVTczyf45w_sq_054,Dominika Jansová,druskininkai2026,good,---,none,0.518,0.52,0.519,0.546,0.573,0.576
+JEVTczyf45w_sq_055,Judith Edith Torres,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.799,0.837,0.842,0.816,0.872,0.881
+JEVTczyf45w_sq_056,Jody Stevens,druskininkai2026,good,---,none,0.779,0.817,0.823,0.783,0.84,0.849
+JEVTczyf45w_sq_057,Ana-Maria Visan,druskininkai2026,good,--Y,none,0.462,0.446,0.442,0.503,0.507,0.506
+JEVTczyf45w_sq_058,Sahyuri Lalime,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.681,0.7,0.702,0.716,0.762,0.77
+JEVTczyf45w_sq_059,Jana Wolf,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.427,0.428,0.427,0.402,0.401,0.401
+JEVTczyf45w_sq_060,Sopiko Kvantchiani,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.766,0.814,0.821,0.77,0.836,0.847
+KVWuV0CyXiM_sq_001,Mario Montaño Camacho,malaga2025,good,---,none,0.279,0.231,0.224,0.28,0.232,0.225
+KVWuV0CyXiM_sq_002,Richard van Bezooijen,malaga2025,good,---,none,0.428,0.414,0.412,0.432,0.418,0.416
+KVWuV0CyXiM_sq_003,Trygve Sletten,malaga2025,good,---,none,0.241,0.187,0.179,0.252,0.197,0.189
+KVWuV0CyXiM_sq_004,William Pickering #1,malaga2025,good,---,none,0.353,0.325,0.322,0.348,0.319,0.315
+KVWuV0CyXiM_sq_005,Sil Maris,malaga2025,good,---,none,0.376,0.356,0.353,0.372,0.351,0.348
+KVWuV0CyXiM_sq_006,Christian Ayandokun,malaga2025,good,---,none,0.433,0.416,0.414,0.443,0.43,0.428
+KVWuV0CyXiM_sq_007,Richmond Baiden,malaga2025,good,---,none,0.252,0.202,0.195,0.261,0.212,0.204
+KVWuV0CyXiM_sq_008,Jakub Sedláček,malaga2025,no_lift,-RR,profondeur_insuffisante,0.362,0.338,0.334,0.359,0.332,0.328
+KVWuV0CyXiM_sq_009,Mario Montaño Camacho,malaga2025,good,---,none,0.46,0.447,0.445,0.466,0.454,0.452
+KVWuV0CyXiM_sq_010,Trygve Sletten,malaga2025,good,---,none,0.321,0.284,0.279,0.331,0.297,0.292
+KVWuV0CyXiM_sq_011,Richard van Bezooijen,malaga2025,good,---,none,0.436,0.391,0.384,0.443,0.398,0.391
+KVWuV0CyXiM_sq_012,Jakub Sedláček,malaga2025,good,---,none,0.392,0.377,0.374,0.386,0.369,0.366
+KVWuV0CyXiM_sq_013,Sil Maris,malaga2025,good,---,none,0.388,0.354,0.349,0.397,0.365,0.36
+KVWuV0CyXiM_sq_014,William Pickering #1,malaga2025,good,---,none,0.387,0.365,0.362,0.38,0.356,0.353
+KVWuV0CyXiM_sq_015,Christian Ayandokun,malaga2025,good,---,none,0.612,0.656,0.664,0.617,0.664,0.672
+KVWuV0CyXiM_sq_016,Richmond Baiden,malaga2025,good,R--,none,0.275,0.238,0.233,0.281,0.243,0.238
+KVWuV0CyXiM_sq_017,Mario Montaño Camacho,malaga2025,good,---,none,0.422,0.39,0.384,0.427,0.395,0.39
+KVWuV0CyXiM_sq_018,Richard van Bezooijen,malaga2025,good,---,none,0.414,0.351,0.342,0.425,0.362,0.353
+KVWuV0CyXiM_sq_019,Trygve Sletten,malaga2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.325,0.302,0.299,0.339,0.319,0.316
+KVWuV0CyXiM_sq_020,Sil Maris,malaga2025,good,---,none,0.401,0.357,0.35,0.407,0.362,0.354
+KVWuV0CyXiM_sq_021,William Pickering #1,malaga2025,good,-R-,none,0.432,0.409,0.406,0.425,0.4,0.397
+KVWuV0CyXiM_sq_022,Christian Ayandokun,malaga2025,good,---,none,0.353,0.309,0.303,0.368,0.327,0.322
+KVWuV0CyXiM_sq_023,Jakub Sedláček,malaga2025,no_lift,RR-,profondeur_insuffisante,0.403,0.385,0.382,0.399,0.38,0.377
+KVWuV0CyXiM_sq_024,Richmond Baiden,malaga2025,good,R--,none,0.303,0.254,0.247,0.313,0.267,0.26
+KVWuV0CyXiM_sq_025,Vladimir Mbassi,malaga2025,good,---,none,0.314,0.277,0.272,0.313,0.276,0.271
+KVWuV0CyXiM_sq_026,Corentin Clément,malaga2025,good,R--,none,0.248,0.191,0.183,0.25,0.193,0.185
+KVWuV0CyXiM_sq_027,Regin SGA Stergakis,malaga2025,no_lift,R-R,profondeur_insuffisante,0.232,0.182,0.174,0.249,0.199,0.192
+KVWuV0CyXiM_sq_028,Toni Johannessen Amengual,malaga2025,no_lift,R-R,profondeur_insuffisante,0.549,0.603,0.612,0.547,0.599,0.608
+KVWuV0CyXiM_sq_029,Ben Pape,malaga2025,good,---,none,0.322,0.289,0.284,0.323,0.289,0.284
+KVWuV0CyXiM_sq_030,Timo Jakobi,malaga2025,good,R--,none,0.354,0.326,0.322,0.351,0.322,0.318
+KVWuV0CyXiM_sq_031,Emil Norling,malaga2025,good,---,none,0.321,0.273,0.266,0.334,0.286,0.279
+KVWuV0CyXiM_sq_032,Vladimir Mbassi,malaga2025,good,---,none,0.405,0.386,0.383,0.408,0.39,0.387
+KVWuV0CyXiM_sq_033,Toni Johannessen Amengual,malaga2025,no_lift,RR-,profondeur_insuffisante,0.42,0.409,0.408,0.42,0.409,0.408
+KVWuV0CyXiM_sq_034,Regin SGA Stergakis,malaga2025,good,---,none,0.327,0.281,0.275,0.345,0.302,0.296
+KVWuV0CyXiM_sq_035,Corentin Clément,malaga2025,good,-R-,none,0.337,0.284,0.276,0.348,0.296,0.288
+KVWuV0CyXiM_sq_036,Ben Pape,malaga2025,good,-R-,none,0.363,0.335,0.331,0.371,0.345,0.342
+KVWuV0CyXiM_sq_037,Antonio Pérez Barros,malaga2025,good,---,none,0.305,0.264,0.258,0.308,0.267,0.261
+KVWuV0CyXiM_sq_038,Timo Jakobi,malaga2025,good,---,none,0.361,0.336,0.332,0.357,0.33,0.327
+KVWuV0CyXiM_sq_039,Emil Norling,malaga2025,good,---,none,0.42,0.41,0.409,0.422,0.411,0.41
+KVWuV0CyXiM_sq_040,Toni Johannessen Amengual,malaga2025,good,---,none,0.616,0.624,0.623,0.591,0.599,0.599
+KVWuV0CyXiM_sq_041,Vladimir Mbassi,malaga2025,good,---,none,0.478,0.456,0.453,0.488,0.467,0.464
+KVWuV0CyXiM_sq_042,Regin SGA Stergakis,malaga2025,good,---,none,0.579,0.606,0.61,0.573,0.598,0.602
+KVWuV0CyXiM_sq_043,Ben Pape,malaga2025,good,---,none,0.421,0.37,0.362,0.443,0.394,0.386
+KVWuV0CyXiM_sq_044,Corentin Clément,malaga2025,good,---,none,0.462,0.418,0.41,0.48,0.441,0.434
+KVWuV0CyXiM_sq_045,Timo Jakobi,malaga2025,no_lift,RRR,profondeur_insuffisante,0.457,0.445,0.444,0.457,0.445,0.443
+KVWuV0CyXiM_sq_046,Emil Norling,malaga2025,good,---,none,0.449,0.429,0.424,0.427,0.403,0.398
+KVWuV0CyXiM_sq_047,Antonio Pérez Barros,malaga2025,good,---,none,0.365,0.332,0.327,0.373,0.342,0.337
+KmJs0mtZOEM_sq_001,Jose Flores #1,druskininkai2026,good,---,none,0.501,0.503,0.503,0.512,0.529,0.532
+KmJs0mtZOEM_sq_002,Ryo Imamura,druskininkai2026,good,---,none,0.383,0.364,0.36,0.41,0.393,0.389
+KmJs0mtZOEM_sq_003,Joenas Madera,druskininkai2026,good,---,none,0.433,0.434,0.434,0.464,0.477,0.48
+KmJs0mtZOEM_sq_004,Kemal Ergin,druskininkai2026,good,---,none,0.637,0.663,0.666,0.677,0.721,0.727
+KmJs0mtZOEM_sq_005,Iván Cancel Castro,druskininkai2026,good,-R-,none,0.471,0.475,0.476,0.509,0.528,0.532
+KmJs0mtZOEM_sq_006,Giorgi Gelashvili,druskininkai2026,good,---,none,0.661,0.692,0.696,0.731,0.787,0.794
+KmJs0mtZOEM_sq_007,Jacopo Santangelo,druskininkai2026,good,---,none,0.31,0.187,0.168,0.244,0.116,0.098
+KmJs0mtZOEM_sq_008,Ángel Cruz,druskininkai2026,good,---,none,0.492,0.498,0.499,0.519,0.541,0.545
+KmJs0mtZOEM_sq_010,Iván Campano Díaz,druskininkai2026,good,---,none,0.376,0.35,0.345,0.39,0.359,0.353
+KmJs0mtZOEM_sq_013,Michael Slabic,druskininkai2026,good,---,none,0.461,0.451,0.449,0.5,0.503,0.503
+KmJs0mtZOEM_sq_017,Yasutaka Takiyama,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.759,0.798,0.803,0.801,0.865,0.875
+KmJs0mtZOEM_sq_021,Ryo Imamura,druskininkai2026,good,--B,none,0.496,0.451,0.443,0.535,0.505,0.499
+KmJs0mtZOEM_sq_023,Iván Cancel Castro,druskininkai2026,good,-R-,none,0.619,0.65,0.655,0.664,0.714,0.722
+KmJs0mtZOEM_sq_024,Joenas Madera,druskininkai2026,good,--B,none,0.461,0.449,0.448,0.487,0.481,0.48
+KmJs0mtZOEM_sq_025,Jacopo Santangelo,druskininkai2026,good,---,none,0.495,0.479,0.476,0.542,0.545,0.546
+KmJs0mtZOEM_sq_028,Wei-Chen Huang,druskininkai2026,good,--B,none,0.455,0.456,0.456,0.488,0.503,0.506
+KmJs0mtZOEM_sq_029,Yao-Wei You,druskininkai2026,good,---,none,0.46,0.477,0.481,0.496,0.537,0.545
+KmJs0mtZOEM_sq_030,Iván Campano Díaz,druskininkai2026,good,---,none,0.553,0.601,0.61,0.4,0.404,0.406
+KmJs0mtZOEM_sq_031,Michael Slabic,druskininkai2026,good,---,none,0.503,0.519,0.522,0.529,0.558,0.564
+KmJs0mtZOEM_sq_032,Kwaku Nyarko,druskininkai2026,good,-Y-,none,0.748,0.771,0.773,0.727,0.731,0.728
+KmJs0mtZOEM_sq_033,Antoine Garcia,druskininkai2026,good,---,none,0.444,0.455,0.457,0.439,0.449,0.452
+KmJs0mtZOEM_sq_034,Jose Flores #1,druskininkai2026,no_lift,R-Y,profondeur_insuffisante|autre_faute_ou_essai_non_termine,0.588,0.617,0.621,0.623,0.672,0.681
+KmJs0mtZOEM_sq_036,Kemal Ergin,druskininkai2026,good,---,none,0.539,0.548,0.55,0.594,0.629,0.636
+KmJs0mtZOEM_sq_039,Ryo Imamura,druskininkai2026,good,---,none,0.752,0.805,0.812,0.766,0.843,0.855
+KmJs0mtZOEM_sq_040,Iván Cancel Castro,druskininkai2026,good,---,none,0.571,0.598,0.603,0.618,0.674,0.685
+KmJs0mtZOEM_sq_041,Joenas Madera,druskininkai2026,good,---,none,0.435,0.422,0.42,0.48,0.471,0.47
+KmJs0mtZOEM_sq_042,Giorgi Gelashvili,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.69,0.737,0.742,0.71,0.767,0.775
+KmJs0mtZOEM_sq_043,Jacopo Santangelo,druskininkai2026,good,---,none,0.507,0.522,0.525,0.543,0.573,0.579
+KmJs0mtZOEM_sq_044,Wei-Chen Huang,druskininkai2026,good,---,none,0.638,0.644,0.645,0.662,0.688,0.693
+KmJs0mtZOEM_sq_045,Yao-Wei You,druskininkai2026,good,---,none,0.597,0.587,0.584,0.617,0.596,0.589
+KmJs0mtZOEM_sq_046,Iván Campano Díaz,druskininkai2026,good,---,none,0.763,0.812,0.818,0.763,0.825,0.835
+KmJs0mtZOEM_sq_047,Yasutaka Takiyama,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.489,0.515,0.519,0.486,0.521,0.529
+KmJs0mtZOEM_sq_048,Michael Slabic,druskininkai2026,good,---,none,0.528,0.535,0.536,0.573,0.603,0.609
+KmJs0mtZOEM_sq_049,Franklin León,druskininkai2026,good,---,none,0.454,0.46,0.461,0.497,0.516,0.521
+KmJs0mtZOEM_sq_050,Kwaku Nyarko,druskininkai2026,good,---,none,0.718,0.753,0.759,0.732,0.793,0.804
+KmJs0mtZOEM_sq_051,Antoine Garcia,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.755,0.815,0.824,0.772,0.855,0.868
+NWIq5HReOvQ_sq_001,Chien-Tang Liao,chemnitz2025,good,R-B,none,0.447,0.45,0.451,0.434,0.421,0.416
+NWIq5HReOvQ_sq_002,Zeyue Wu,chemnitz2025,good,---,none,0.486,0.479,0.478,0.479,0.458,0.452
+NWIq5HReOvQ_sq_003,Sami Siltala,chemnitz2025,good,---,none,0.338,0.301,0.296,0.34,0.303,0.299
+NWIq5HReOvQ_sq_004,Dawid Blacha,chemnitz2025,good,---,none,0.304,0.266,0.261,0.318,0.274,0.265
+NWIq5HReOvQ_sq_005,Ioannis Savva,chemnitz2025,good,---,none,0.45,0.458,0.459,0.451,0.443,0.44
+NWIq5HReOvQ_sq_006,Luka Babić,chemnitz2025,no_lift,YYB,autre_faute_ou_essai_non_termine|verrouillage_ou_remontee,0.372,0.344,0.34,0.365,0.328,0.321
+NWIq5HReOvQ_sq_007,Shawn Farrugia,chemnitz2025,good,---,none,0.605,0.633,0.636,0.639,0.677,0.684
+NWIq5HReOvQ_sq_008,Alain Jost,chemnitz2025,good,---,none,0.331,0.296,0.29,0.334,0.301,0.295
+NWIq5HReOvQ_sq_009,Adel Al Lanqawi,chemnitz2025,good,---,none,0.627,0.656,0.66,0.653,0.673,0.676
+NWIq5HReOvQ_sq_010,Shiva Karout,chemnitz2025,good,---,none,0.387,0.363,0.359,0.378,0.346,0.338
+NWIq5HReOvQ_sq_011,Diego Barquin,chemnitz2025,good,--R,none,0.353,0.328,0.325,0.34,0.311,0.306
+NWIq5HReOvQ_sq_012,John Strachan,chemnitz2025,good,---,none,0.343,0.308,0.302,0.34,0.312,0.308
+NWIq5HReOvQ_sq_013,Tatsuya Kawashima,chemnitz2025,good,---,none,0.399,0.39,0.388,0.402,0.382,0.377
+NWIq5HReOvQ_sq_014,Chien-Tang Liao,chemnitz2025,no_lift,-Y-,unknown,0.407,0.394,0.392,0.404,0.373,0.364
+NWIq5HReOvQ_sq_015,Zeyue Wu,chemnitz2025,good,---,none,0.428,0.425,0.425,0.427,0.422,0.422
+NWIq5HReOvQ_sq_016,Sami Siltala,chemnitz2025,good,---,none,0.395,0.351,0.344,0.408,0.372,0.369
+NWIq5HReOvQ_sq_017,Ioannis Savva,chemnitz2025,good,---,none,0.587,0.617,0.622,0.566,0.592,0.597
+NWIq5HReOvQ_sq_018,Dawid Blacha,chemnitz2025,good,---,none,0.423,0.401,0.397,0.42,0.395,0.389
+NWIq5HReOvQ_sq_019,Luka Babić,chemnitz2025,good,---,none,0.434,0.428,0.428,0.425,0.424,0.427
+NWIq5HReOvQ_sq_020,Shawn Farrugia,chemnitz2025,good,---,none,0.474,0.251,0.213,0.744,0.576,0.548
+NWIq5HReOvQ_sq_021,Adel Al Lanqawi,chemnitz2025,good,-B-,none,0.513,0.516,0.517,0.518,0.52,0.52
+NWIq5HReOvQ_sq_022,Alain Jost,chemnitz2025,good,---,none,0.33,0.296,0.29,0.342,0.306,0.3
+NWIq5HReOvQ_sq_023,Shiva Karout,chemnitz2025,good,-R-,none,0.379,0.345,0.34,0.395,0.363,0.356
+NWIq5HReOvQ_sq_024,John Strachan,chemnitz2025,good,---,none,0.481,0.482,0.483,0.48,0.482,0.484
+NWIq5HReOvQ_sq_025,Diego Barquin,chemnitz2025,good,---,none,0.683,0.734,0.741,0.748,0.803,0.81
+NWIq5HReOvQ_sq_027,Chien-Tang Liao,chemnitz2025,good,R--,none,0.577,0.603,0.607,0.56,0.572,0.571
+NWIq5HReOvQ_sq_028,Zeyue Wu,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.497,0.502,0.502,0.493,0.486,0.482
+NWIq5HReOvQ_sq_029,Ioannis Savva,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.718,0.773,0.782,0.689,0.731,0.736
+NWIq5HReOvQ_sq_030,Dawid Blacha,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.683,0.725,0.731,0.668,0.705,0.708
+NWIq5HReOvQ_sq_031,Luka Babić,chemnitz2025,good,---,none,0.469,0.439,0.432,0.386,0.265,0.23
+NWIq5HReOvQ_sq_032,Adel Al Lanqawi,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.465,0.459,0.458,0.471,0.453,0.448
+NWIq5HReOvQ_sq_033,Shawn Farrugia,chemnitz2025,good,---,none,0.674,0.693,0.695,0.732,0.771,0.779
+NWIq5HReOvQ_sq_034,Alain Jost,chemnitz2025,good,---,none,0.471,0.47,0.47,0.467,0.459,0.456
+NWIq5HReOvQ_sq_035,Shiva Karout,chemnitz2025,good,---,none,0.565,0.534,0.529,0.588,0.577,0.577
+NWIq5HReOvQ_sq_036,John Strachan,chemnitz2025,good,---,none,0.493,0.475,0.472,0.511,0.497,0.495
+NWIq5HReOvQ_sq_037,Tatsuya Kawashima,chemnitz2025,good,-R-,none,0.552,0.578,0.582,0.549,0.563,0.562
+NWIq5HReOvQ_sq_038,Diego Barquin,chemnitz2025,good,---,none,0.733,0.741,0.74,0.82,0.864,0.882
+QVjeY204Pxc_sq_001,Viktória Flávia Tóth,druskininkai2026,good,(BY)--,none,0.392,0.385,0.385,0.398,0.395,0.396
+QVjeY204Pxc_sq_002,Florence Bondy,druskininkai2026,good,--R,none,0.441,0.435,0.433,0.474,0.489,0.491
+QVjeY204Pxc_sq_003,Michelle Lee,druskininkai2026,good,---,none,0.577,0.602,0.605,0.606,0.658,0.667
+QVjeY204Pxc_sq_004,Elise Rummens,druskininkai2026,good,---,none,0.373,0.341,0.335,0.388,0.351,0.344
+QVjeY204Pxc_sq_005,Samantha Kratz,druskininkai2026,good,---,none,0.359,0.325,0.319,0.372,0.321,0.311
+QVjeY204Pxc_sq_006,Anna Boukalová,druskininkai2026,good,---,none,0.397,0.39,0.389,0.432,0.44,0.443
+QVjeY204Pxc_sq_007,Anouk Wandeler,druskininkai2026,good,---,none,0.33,0.284,0.277,0.363,0.317,0.308
+QVjeY204Pxc_sq_008,Mathilde Østergaard,druskininkai2026,good,---,none,0.493,0.504,0.505,0.525,0.549,0.553
+QVjeY204Pxc_sq_009,Katja Babič,druskininkai2026,good,---,none,0.491,0.497,0.498,0.525,0.546,0.551
+QVjeY204Pxc_sq_010,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,---,none,0.38,0.358,0.354,0.395,0.377,0.373
+QVjeY204Pxc_sq_011,Zhiyin Huang,druskininkai2026,good,---,none,0.577,0.62,0.627,0.612,0.678,0.69
+QVjeY204Pxc_sq_012,Marthe Henry,druskininkai2026,good,---,none,0.699,0.749,0.755,0.718,0.788,0.799
+QVjeY204Pxc_sq_013,Lauren Keenan,druskininkai2026,good,---,none,0.628,0.633,0.631,0.683,0.711,0.713
+QVjeY204Pxc_sq_014,Viktória Flávia Tóth,druskininkai2026,good,---,none,0.331,0.306,0.303,0.353,0.328,0.325
+QVjeY204Pxc_sq_015,Florence Bondy,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.423,0.403,0.398,0.473,0.477,0.476
+QVjeY204Pxc_sq_016,Michelle Lee,druskininkai2026,good,---,none,0.547,0.547,0.546,0.59,0.602,0.602
+QVjeY204Pxc_sq_017,Elise Rummens,druskininkai2026,no_lift,-R-,unknown,0.559,0.582,0.586,0.607,0.661,0.671
+QVjeY204Pxc_sq_018,Anouk Wandeler,druskininkai2026,good,---,none,0.452,0.456,0.457,0.486,0.509,0.514
+QVjeY204Pxc_sq_019,Anna Boukalová,druskininkai2026,good,---,none,0.443,0.414,0.408,0.496,0.488,0.486
+QVjeY204Pxc_sq_020,Samantha Kratz,druskininkai2026,good,---,none,0.472,0.475,0.475,0.519,0.55,0.556
+QVjeY204Pxc_sq_021,Katja Babič,druskininkai2026,good,---,none,0.483,0.493,0.494,0.499,0.525,0.53
+QVjeY204Pxc_sq_022,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,--R,none,0.367,0.328,0.322,0.385,0.344,0.336
+QVjeY204Pxc_sq_023,Mathilde Østergaard,druskininkai2026,good,---,none,0.752,0.81,0.818,0.781,0.866,0.879
+QVjeY204Pxc_sq_024,Zhiyin Huang,druskininkai2026,good,--R,none,0.669,0.723,0.731,0.715,0.799,0.813
+QVjeY204Pxc_sq_025,Marthe Henry,druskininkai2026,good,R--,none,0.694,0.734,0.739,0.74,0.805,0.815
+QVjeY204Pxc_sq_026,Lauren Keenan,druskininkai2026,good,---,none,0.535,0.551,0.553,0.582,0.631,0.64
+QVjeY204Pxc_sq_027,Florence Bondy,druskininkai2026,good,--R,none,0.547,0.556,0.556,0.595,0.624,0.628
+QVjeY204Pxc_sq_028,Viktória Flávia Tóth,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.732,0.778,0.785,0.7,0.765,0.776
+QVjeY204Pxc_sq_029,Elise Rummens,druskininkai2026,good,R--,none,0.64,0.662,0.665,0.653,0.679,0.682
+QVjeY204Pxc_sq_030,Michelle Lee,druskininkai2026,good,---,none,0.976,0.991,0.992,0.989,0.999,0.999
+QVjeY204Pxc_sq_031,Anna Boukalová,druskininkai2026,good,---,none,0.575,0.596,0.6,0.615,0.66,0.669
+QVjeY204Pxc_sq_032,Anouk Wandeler,druskininkai2026,good,---,none,0.418,0.372,0.364,0.448,0.407,0.399
+QVjeY204Pxc_sq_033,Samantha Kratz,druskininkai2026,good,---,none,0.608,0.636,0.64,0.643,0.694,0.704
+QVjeY204Pxc_sq_034,Mónica Mercedes De La Torre Velasco,druskininkai2026,good,--R,none,0.501,0.482,0.478,0.542,0.536,0.533
+QVjeY204Pxc_sq_035,Katja Babič,druskininkai2026,good,---,none,0.52,0.535,0.538,0.554,0.599,0.608
+QVjeY204Pxc_sq_036,Mathilde Østergaard,druskininkai2026,good,---,none,0.784,0.829,0.835,0.813,0.878,0.887
+QVjeY204Pxc_sq_037,Marthe Henry,druskininkai2026,good,R--,none,0.629,0.674,0.681,0.666,0.73,0.742
+QVjeY204Pxc_sq_038,Zhiyin Huang,druskininkai2026,good,---,none,0.677,0.692,0.694,0.732,0.777,0.785
+QVjeY204Pxc_sq_039,Lauren Keenan,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.668,0.674,0.675,0.696,0.712,0.715
+RjVXEY8lJvk_sq_001,Abbey Moon,reno2026,good,,none,0.395,0.367,0.363,0.381,0.313,0.299
+RjVXEY8lJvk_sq_002,Gail St. Croix,reno2026,good,,none,0.432,0.409,0.404,0.435,0.414,0.409
+RjVXEY8lJvk_sq_003,Melanie Lester,reno2026,good,,none,0.396,0.361,0.355,0.397,0.337,0.324
+RjVXEY8lJvk_sq_004,Dagmar Agnarsdóttir,reno2026,good,,none,0.264,0.212,0.204,0.275,0.183,0.166
+RjVXEY8lJvk_sq_005,Gale Williams,reno2026,no_lift,,unknown,0.472,0.464,0.462,0.458,0.449,0.446
+RjVXEY8lJvk_sq_006,Edith Guennec,reno2026,good,,none,0.418,0.422,0.422,0.409,0.409,0.412
+RjVXEY8lJvk_sq_007,Anne Nash,reno2026,good,,none,0.399,0.396,0.396,0.385,0.379,0.38
+RjVXEY8lJvk_sq_008,Alma Kimura,reno2026,good,,none,0.387,0.372,0.371,0.38,0.336,0.328
+RjVXEY8lJvk_sq_009,Shelly Stettner,reno2026,good,,none,0.72,0.776,0.784,0.729,0.795,0.804
+RjVXEY8lJvk_sq_010,Abbey Moon,reno2026,no_lift,,unknown,0.45,0.446,0.446,0.418,0.398,0.395
+RjVXEY8lJvk_sq_011,Gail St. Croix,reno2026,good,,none,0.557,0.572,0.573,0.519,0.545,0.551
+RjVXEY8lJvk_sq_012,Melanie Lester,reno2026,good,,none,0.951,0.976,0.978,0.942,0.977,0.981
+RjVXEY8lJvk_sq_013,Dagmar Agnarsdóttir,reno2026,no_lift,,unknown,0.518,0.546,0.55,0.486,0.52,0.529
+RjVXEY8lJvk_sq_014,Gale Williams,reno2026,good,,none,0.347,0.295,0.285,0.442,0.378,0.36
+RjVXEY8lJvk_sq_015,Anne Nash,reno2026,good,,none,0.383,0.338,0.329,0.399,0.336,0.321
+RjVXEY8lJvk_sq_016,Edith Guennec,reno2026,good,,none,0.44,0.439,0.439,0.417,0.387,0.379
+RjVXEY8lJvk_sq_017,Alma Kimura,reno2026,good,,none,0.441,0.428,0.427,0.416,0.376,0.368
+RjVXEY8lJvk_sq_018,Shelly Stettner,reno2026,good,,none,0.358,0.331,0.327,0.356,0.304,0.293
+RjVXEY8lJvk_sq_019,Abbey Moon,reno2026,good,,none,0.368,0.343,0.34,0.368,0.331,0.324
+RjVXEY8lJvk_sq_020,Gail St. Croix,reno2026,no_lift,,unknown,0.33,0.298,0.293,0.336,0.287,0.277
+RjVXEY8lJvk_sq_021,Melanie Lester,reno2026,good,,none,0.555,0.503,0.495,0.478,0.374,0.355
+RjVXEY8lJvk_sq_022,Dagmar Agnarsdóttir,reno2026,no_lift,,unknown,0.542,0.544,0.543,0.546,0.551,0.548
+RjVXEY8lJvk_sq_023,Gale Williams,reno2026,good,,none,0.432,0.379,0.369,0.415,0.34,0.323
+RjVXEY8lJvk_sq_024,Edith Guennec,reno2026,no_lift,,unknown,0.461,0.456,0.455,0.43,0.39,0.381
+RjVXEY8lJvk_sq_025,Anne Nash,reno2026,no_lift,,unknown,0.418,0.426,0.427,0.391,0.384,0.385
+RjVXEY8lJvk_sq_026,Alma Kimura,reno2026,no_lift,,unknown,0.409,0.382,0.378,0.388,0.329,0.317
+RjVXEY8lJvk_sq_027,Shelly Stettner,reno2026,no_lift,,unknown,0.663,0.708,0.714,0.615,0.672,0.684
+RjVXEY8lJvk_sq_028,Tricia Kell,reno2026,good,,none,0.32,0.299,0.297,0.316,0.272,0.265
+RjVXEY8lJvk_sq_029,Constance Crosby,reno2026,good,,none,0.271,0.234,0.23,0.287,0.218,0.206
+RjVXEY8lJvk_sq_030,Linda Boyham,reno2026,no_lift,,unknown,0.39,0.378,0.377,0.367,0.336,0.331
+RjVXEY8lJvk_sq_031,Michele Aldous,reno2026,good,,none,0.334,0.312,0.309,0.325,0.281,0.273
+RjVXEY8lJvk_sq_032,Denise Goddard,reno2026,good,,none,0.333,0.303,0.299,0.328,0.272,0.262
+RjVXEY8lJvk_sq_033,Linda Gorham,reno2026,good,,none,0.429,0.417,0.415,0.4,0.362,0.354
+RjVXEY8lJvk_sq_035,Linda Franklin,reno2026,good,,none,0.315,0.283,0.278,0.322,0.267,0.257
+RjVXEY8lJvk_sq_036,Tricia Kell,reno2026,good,,none,0.227,0.177,0.17,0.245,0.16,0.146
+RjVXEY8lJvk_sq_037,Linda Boyham,reno2026,good,,none,0.347,0.321,0.317,0.348,0.291,0.28
+RjVXEY8lJvk_sq_038,Constance Crosby,reno2026,good,,none,0.35,0.327,0.324,0.343,0.285,0.273
+RjVXEY8lJvk_sq_039,Michele Aldous,reno2026,good,,none,0.343,0.325,0.323,0.326,0.279,0.27
+RjVXEY8lJvk_sq_040,Denise Goddard,reno2026,good,,none,0.342,0.313,0.309,0.336,0.278,0.267
+RjVXEY8lJvk_sq_041,Linda Gorham,reno2026,no_lift,,unknown,0.53,0.537,0.537,0.486,0.483,0.483
+RjVXEY8lJvk_sq_042,Framboise Labat,reno2026,good,,none,0.299,0.267,0.263,0.299,0.236,0.225
+RjVXEY8lJvk_sq_043,Linda Franklin,reno2026,good,,none,0.483,0.488,0.49,0.472,0.453,0.448
+RjVXEY8lJvk_sq_044,Tricia Kell,reno2026,good,,none,0.686,0.735,0.742,0.676,0.74,0.75
+RjVXEY8lJvk_sq_045,Linda Boyham,reno2026,good,,none,0.371,0.347,0.344,0.374,0.331,0.322
+RjVXEY8lJvk_sq_046,Michele Aldous,reno2026,no_lift,,unknown,0.439,0.445,0.446,0.416,0.416,0.418
+RjVXEY8lJvk_sq_047,Constance Crosby,reno2026,no_lift,,unknown,0.363,0.343,0.341,0.365,0.32,0.311
+RjVXEY8lJvk_sq_048,Denise Goddard,reno2026,good,,none,0.413,0.394,0.391,0.396,0.348,0.338
+RjVXEY8lJvk_sq_049,Linda Gorham,reno2026,good,,none,0.383,0.35,0.343,0.38,0.317,0.303
+RjVXEY8lJvk_sq_050,Framboise Labat,reno2026,good,,none,0.524,0.487,0.48,0.516,0.427,0.398
+RjVXEY8lJvk_sq_051,Linda Franklin,reno2026,good,,none,0.362,0.338,0.335,0.376,0.334,0.327
+SaqKhl6U1s4_sq_001,Airidas Klimka,druskininkai2026,good,---,none,0.366,0.34,0.336,0.379,0.343,0.337
+SaqKhl6U1s4_sq_002,Bandile Khuzwayo,druskininkai2026,good,---,none,0.57,0.606,0.613,0.597,0.659,0.67
+SaqKhl6U1s4_sq_003,Duncan Law,druskininkai2026,no_lift,R--,unknown,0.371,0.347,0.343,0.407,0.39,0.386
+SaqKhl6U1s4_sq_004,Ricards Hibsfelds,druskininkai2026,good,---,none,0.413,0.41,0.41,0.422,0.418,0.418
+SaqKhl6U1s4_sq_005,Tom Zabeau,druskininkai2026,good,---,none,0.421,0.41,0.408,0.472,0.479,0.481
+SaqKhl6U1s4_sq_006,Danyil Hapon,druskininkai2026,good,---,none,0.333,0.3,0.295,0.335,0.285,0.276
+SaqKhl6U1s4_sq_007,Daniel Emil Ussing,druskininkai2026,no_lift,--R,unknown,0.422,0.421,0.421,0.438,0.445,0.446
+SaqKhl6U1s4_sq_008,José González Barba,druskininkai2026,no_lift,-RR,profondeur_insuffisante,0.431,0.429,0.43,0.456,0.457,0.457
+SaqKhl6U1s4_sq_009,Guilherme Gortz,druskininkai2026,good,---,none,0.35,0.326,0.323,0.361,0.328,0.323
+SaqKhl6U1s4_sq_010,Jun Won Choi,druskininkai2026,good,RR-,none,0.484,0.482,0.482,0.528,0.547,0.551
+SaqKhl6U1s4_sq_011,Duncan Law,druskininkai2026,good,---,none,0.381,0.359,0.355,0.42,0.406,0.402
+SaqKhl6U1s4_sq_012,Airidas Klimka,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.441,0.398,0.392,0.48,0.441,0.436
+SaqKhl6U1s4_sq_013,Bandile Khuzwayo,druskininkai2026,good,---,none,0.547,0.567,0.571,0.544,0.572,0.577
+SaqKhl6U1s4_sq_014,Ricards Hibsfelds,druskininkai2026,good,---,none,0.494,0.506,0.508,0.528,0.557,0.563
+SaqKhl6U1s4_sq_015,José González Barba,druskininkai2026,good,---,none,0.523,0.54,0.543,0.555,0.593,0.601
+SaqKhl6U1s4_sq_016,Tom Zabeau,druskininkai2026,good,---,none,0.343,0.315,0.312,0.381,0.36,0.356
+SaqKhl6U1s4_sq_017,Danyil Hapon,druskininkai2026,good,---,none,0.429,0.401,0.397,0.454,0.425,0.419
+SaqKhl6U1s4_sq_018,Daniel Emil Ussing,druskininkai2026,good,---,none,0.603,0.637,0.642,0.633,0.699,0.71
+SaqKhl6U1s4_sq_019,Jun Won Choi,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.448,0.418,0.414,0.473,0.443,0.438
+SaqKhl6U1s4_sq_020,Guilherme Gortz,druskininkai2026,good,---,none,0.454,0.428,0.425,0.474,0.45,0.447
+SaqKhl6U1s4_sq_021,Airidas Klimka,druskininkai2026,good,---,none,0.435,0.407,0.403,0.458,0.422,0.416
+SaqKhl6U1s4_sq_022,Bandile Khuzwayo,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.73,0.778,0.786,0.719,0.784,0.795
+SaqKhl6U1s4_sq_023,Duncan Law,druskininkai2026,good,-R-,none,0.486,0.481,0.48,0.529,0.543,0.545
+SaqKhl6U1s4_sq_024,Danyil Hapon,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.647,0.685,0.691,0.65,0.705,0.715
+SaqKhl6U1s4_sq_025,Ricards Hibsfelds,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.576,0.597,0.6,0.616,0.662,0.671
+SaqKhl6U1s4_sq_026,Tom Zabeau,druskininkai2026,good,---,none,0.432,0.412,0.409,0.466,0.455,0.453
+SaqKhl6U1s4_sq_027,José González Barba,druskininkai2026,good,--R,none,0.494,0.471,0.468,0.515,0.494,0.491
+SaqKhl6U1s4_sq_028,Daniel Emil Ussing,druskininkai2026,good,---,none,0.58,0.598,0.601,0.609,0.65,0.658
+SaqKhl6U1s4_sq_029,Jun Won Choi,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.529,0.513,0.51,0.573,0.57,0.569
+SaqKhl6U1s4_sq_030,Guilherme Gortz,druskininkai2026,good,---,none,0.553,0.536,0.534,0.583,0.577,0.576
+SaqKhl6U1s4_sq_031,Kwaku Antwi,druskininkai2026,good,---,none,0.39,0.381,0.38,0.397,0.389,0.389
+SaqKhl6U1s4_sq_032,Leonardo Hermisdorf Ferreira,druskininkai2026,good,---,none,0.391,0.381,0.38,0.4,0.39,0.389
+SaqKhl6U1s4_sq_033,Aaron Blackmore,druskininkai2026,good,---,none,0.419,0.408,0.407,0.423,0.408,0.406
+SaqKhl6U1s4_sq_034,Richard van Bezooijen,druskininkai2026,good,---,none,0.486,0.496,0.498,0.518,0.542,0.548
+SaqKhl6U1s4_sq_035,John Wortel,druskininkai2026,good,---,none,0.551,0.579,0.584,0.59,0.64,0.65
+SaqKhl6U1s4_sq_036,Shimon Tsuruya,druskininkai2026,no_lift,R--,unknown,0.39,0.358,0.354,0.406,0.363,0.356
+SaqKhl6U1s4_sq_037,Christian Ayandokun,druskininkai2026,good,---,none,0.557,0.599,0.607,0.589,0.659,0.672
+SaqKhl6U1s4_sq_038,Emil Krastev,druskininkai2026,good,---,none,0.542,0.576,0.582,0.569,0.624,0.635
+SaqKhl6U1s4_sq_039,William Ball #2,druskininkai2026,good,---,none,0.321,0.292,0.287,0.33,0.29,0.284
+SaqKhl6U1s4_sq_040,Aimene Ibrahim El Khalil Nouari,druskininkai2026,good,-R-,none,0.47,0.467,0.468,0.484,0.477,0.476
+SaqKhl6U1s4_sq_041,Kwaku Antwi,druskininkai2026,good,-R-,none,0.444,0.445,0.445,0.474,0.487,0.489
+SaqKhl6U1s4_sq_042,Leonardo Hermisdorf Ferreira,druskininkai2026,good,---,none,0.571,0.573,0.574,0.623,0.651,0.657
+SaqKhl6U1s4_sq_043,Shimon Tsuruya,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.492,0.491,0.491,0.535,0.544,0.546
+SaqKhl6U1s4_sq_044,John Wortel,druskininkai2026,no_lift,R--,unknown,0.593,0.622,0.628,0.633,0.685,0.695
+SaqKhl6U1s4_sq_045,Richard van Bezooijen,druskininkai2026,good,B--,none,0.489,0.493,0.494,0.519,0.537,0.541
+SaqKhl6U1s4_sq_046,Aaron Blackmore,druskininkai2026,good,---,none,0.423,0.406,0.405,0.456,0.442,0.44
+SaqKhl6U1s4_sq_047,Emil Krastev,druskininkai2026,good,---,none,0.522,0.54,0.543,0.559,0.597,0.604
+SaqKhl6U1s4_sq_048,Christian Ayandokun,druskininkai2026,good,---,none,0.417,0.408,0.408,0.413,0.397,0.395
+SaqKhl6U1s4_sq_049,William Ball #2,druskininkai2026,good,---,none,0.468,0.451,0.448,0.504,0.499,0.5
+SaqKhl6U1s4_sq_050,Aimene Ibrahim El Khalil Nouari,druskininkai2026,good,---,none,0.598,0.602,0.603,0.647,0.677,0.684
+SaqKhl6U1s4_sq_051,Kwaku Antwi,druskininkai2026,good,---,none,0.452,0.442,0.44,0.481,0.482,0.483
+SaqKhl6U1s4_sq_052,Leonardo Hermisdorf Ferreira,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.715,0.775,0.784,0.734,0.82,0.834
+SaqKhl6U1s4_sq_053,Shimon Tsuruya,druskininkai2026,good,---,none,0.51,0.499,0.497,0.544,0.545,0.545
+SaqKhl6U1s4_sq_054,John Wortel,druskininkai2026,good,---,none,0.592,0.604,0.606,0.639,0.676,0.683
+SaqKhl6U1s4_sq_055,Richard van Bezooijen,druskininkai2026,good,---,none,0.704,0.725,0.729,0.739,0.785,0.793
+SaqKhl6U1s4_sq_056,Aaron Blackmore,druskininkai2026,good,---,none,0.593,0.616,0.621,0.596,0.636,0.644
+SaqKhl6U1s4_sq_057,Emil Krastev,druskininkai2026,no_lift,BBB,verrouillage_ou_remontee,0.575,0.573,0.572,0.616,0.631,0.634
+SaqKhl6U1s4_sq_058,Christian Ayandokun,druskininkai2026,good,---,none,0.567,0.563,0.563,0.612,0.63,0.634
+SaqKhl6U1s4_sq_059,William Ball #2,druskininkai2026,good,---,none,0.376,0.343,0.338,0.4,0.362,0.355
+SaqKhl6U1s4_sq_060,Aimene Ibrahim El Khalil Nouari,druskininkai2026,good,---,none,0.53,0.524,0.523,0.561,0.563,0.563
+X7F5HwnYSbw_sq_001,Jeff Olsen,reno2026,good,,none,0.319,0.292,0.288,0.33,0.278,0.269
+X7F5HwnYSbw_sq_002,Kalju Abner,reno2026,good,,none,0.349,0.327,0.325,0.341,0.288,0.278
+X7F5HwnYSbw_sq_003,Clifford MacDuff,reno2026,good,,none,0.251,0.206,0.2,0.263,0.182,0.168
+X7F5HwnYSbw_sq_004,John Richardson #1,reno2026,good,,none,0.231,0.183,0.177,0.249,0.17,0.157
+X7F5HwnYSbw_sq_005,Harri Hagfors,reno2026,no_lift,,profondeur_insuffisante,0.317,0.278,0.273,0.332,0.27,0.259
+X7F5HwnYSbw_sq_006,Privat Madienguela,reno2026,good,,none,0.36,0.334,0.331,0.361,0.303,0.292
+X7F5HwnYSbw_sq_007,David Ricks,reno2026,good,,none,0.339,0.308,0.303,0.335,0.265,0.251
+X7F5HwnYSbw_sq_008,Eric Dumas,reno2026,good,,none,0.303,0.257,0.251,0.31,0.222,0.204
+X7F5HwnYSbw_sq_009,Derek Pomana,reno2026,good,,none,0.508,0.517,0.519,0.471,0.468,0.47
+X7F5HwnYSbw_sq_010,Jose Manuel Selem Ramirez,reno2026,no_lift,,profondeur_insuffisante,0.38,0.365,0.363,0.366,0.325,0.317
+X7F5HwnYSbw_sq_011,Luis Zerpa,reno2026,good,,none,0.566,0.59,0.594,0.511,0.531,0.537
+X7F5HwnYSbw_sq_012,Jeff Olsen,reno2026,good,,none,0.313,0.28,0.276,0.326,0.264,0.252
+X7F5HwnYSbw_sq_014,John Richardson #1,reno2026,good,,none,0.382,0.35,0.346,0.376,0.311,0.299
+X7F5HwnYSbw_sq_015,Kalju Abner,reno2026,good,,none,0.451,0.451,0.452,0.425,0.405,0.402
+X7F5HwnYSbw_sq_016,Clifford MacDuff,reno2026,good,,none,0.364,0.336,0.332,0.359,0.298,0.286
+X7F5HwnYSbw_sq_017,Harri Hagfors,reno2026,good,,none,0.371,0.343,0.339,0.361,0.308,0.299
+X7F5HwnYSbw_sq_018,Eric Dumas,reno2026,good,,none,0.33,0.289,0.283,0.333,0.262,0.248
+X7F5HwnYSbw_sq_019,Privat Madienguela,reno2026,good,,none,0.522,0.527,0.529,0.471,0.45,0.447
+X7F5HwnYSbw_sq_020,David Ricks,reno2026,good,,none,0.561,0.567,0.567,0.491,0.47,0.466
+X7F5HwnYSbw_sq_021,Derek Pomana,reno2026,good,,none,0.49,0.484,0.483,0.464,0.44,0.436
+X7F5HwnYSbw_sq_022,Jose Manuel Selem Ramirez,reno2026,good,,none,0.37,0.366,0.367,0.405,0.411,0.418
+X7F5HwnYSbw_sq_023,Luis Zerpa,reno2026,good,,none,0.365,0.344,0.341,0.357,0.306,0.296
+X7F5HwnYSbw_sq_024,Stokeley Sawyers,reno2026,good,,none,0.368,0.34,0.336,0.36,0.304,0.293
+X7F5HwnYSbw_sq_025,Jeff Olsen,reno2026,good,,none,0.39,0.372,0.369,0.399,0.358,0.35
+X7F5HwnYSbw_sq_026,John Richardson #1,reno2026,no_lift,,profondeur_insuffisante,0.365,0.334,0.33,0.364,0.302,0.29
+X7F5HwnYSbw_sq_027,Kalju Abner,reno2026,good,,none,0.008,0.002,0.002,0.012,0.002,0.001
+X7F5HwnYSbw_sq_028,Harri Hagfors,reno2026,good,,none,0.404,0.378,0.375,0.39,0.345,0.337
+X7F5HwnYSbw_sq_029,Clifford MacDuff,reno2026,good,,none,0.383,0.356,0.352,0.371,0.311,0.299
+X7F5HwnYSbw_sq_030,Eric Dumas,reno2026,no_lift,,profondeur_insuffisante,0.555,0.56,0.561,0.506,0.502,0.502
+X7F5HwnYSbw_sq_031,Privat Madienguela,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.595,0.605,0.606,0.529,0.512,0.509
+X7F5HwnYSbw_sq_032,David Ricks,reno2026,no_lift,,profondeur_insuffisante,0.653,0.674,0.677,0.575,0.586,0.589
+X7F5HwnYSbw_sq_033,Derek Pomana,reno2026,good,,none,0.342,0.312,0.308,0.344,0.283,0.272
+X7F5HwnYSbw_sq_034,Paul Levine,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.401,0.374,0.371,0.387,0.329,0.317
+X7F5HwnYSbw_sq_035,Aldo Muñoz,reno2026,good,,none,0.396,0.381,0.379,0.389,0.353,0.346
+X7F5HwnYSbw_sq_036,David Charnock,reno2026,good,,none,0.559,0.588,0.593,0.507,0.526,0.532
+X7F5HwnYSbw_sq_037,Jukka Kallionkieli,reno2026,good,,none,0.387,0.362,0.358,0.38,0.333,0.323
+X7F5HwnYSbw_sq_038,Bob Sadler,reno2026,good,,none,0.316,0.285,0.281,0.313,0.252,0.24
+X7F5HwnYSbw_sq_039,Denis Bensch,reno2026,good,,none,0.346,0.319,0.316,0.349,0.299,0.29
+X7F5HwnYSbw_sq_040,Jens Vinther,reno2026,good,,none,0.684,0.742,0.751,0.633,0.731,0.755
+X7F5HwnYSbw_sq_041,Harold Veilleux,reno2026,good,,none,0.657,0.702,0.709,0.592,0.664,0.681
+X7F5HwnYSbw_sq_042,Wilson Martinez,reno2026,good,,none,0.614,0.65,0.656,0.534,0.563,0.571
+X7F5HwnYSbw_sq_043,Paul Levine,reno2026,good,,none,0.415,0.392,0.39,0.4,0.347,0.336
+X7F5HwnYSbw_sq_044,Aldo Muñoz,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.368,0.346,0.343,0.353,0.306,0.298
+X7F5HwnYSbw_sq_045,Jukka Kallionkieli,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.474,0.464,0.463,0.439,0.404,0.398
+X7F5HwnYSbw_sq_046,David Charnock,reno2026,good,,none,0.435,0.432,0.432,0.407,0.379,0.374
+X7F5HwnYSbw_sq_047,Bob Sadler,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.486,0.474,0.473,0.486,0.447,0.437
+X7F5HwnYSbw_sq_048,Denis Bensch,reno2026,good,,none,0.516,0.527,0.529,0.471,0.465,0.464
+X7F5HwnYSbw_sq_049,Jens Vinther,reno2026,good,,none,0.555,0.569,0.572,0.499,0.497,0.498
+X7F5HwnYSbw_sq_050,Harold Veilleux,reno2026,no_lift,,profondeur_insuffisante,0.707,0.754,0.761,0.628,0.702,0.719
+X7F5HwnYSbw_sq_051,Wilson Martinez,reno2026,good,,none,0.634,0.667,0.673,0.552,0.574,0.581
+X7F5HwnYSbw_sq_052,Paul Levine,reno2026,no_lift,,profondeur_insuffisante,0.413,0.389,0.386,0.397,0.345,0.334
+X7F5HwnYSbw_sq_053,Aldo Muñoz,reno2026,no_lift,,profondeur_insuffisante,0.448,0.456,0.458,0.421,0.414,0.413
+X7F5HwnYSbw_sq_054,Jukka Kallionkieli,reno2026,good,,none,0.423,0.393,0.388,0.403,0.342,0.329
+X7F5HwnYSbw_sq_055,Bob Sadler,reno2026,no_lift,,profondeur_insuffisante,0.588,0.605,0.608,0.536,0.55,0.554
+X7F5HwnYSbw_sq_056,David Charnock,reno2026,good,,none,0.619,0.654,0.66,0.553,0.583,0.591
+X7F5HwnYSbw_sq_057,Denis Bensch,reno2026,good,,none,0.394,0.373,0.37,0.38,0.33,0.32
+X7F5HwnYSbw_sq_058,Jens Vinther,reno2026,no_lift,,profondeur_insuffisante,0.595,0.62,0.624,0.531,0.55,0.555
+X7F5HwnYSbw_sq_059,Harold Veilleux,reno2026,good,,none,0.66,0.701,0.707,0.584,0.64,0.654
+X7F5HwnYSbw_sq_060,Wilson Martinez,reno2026,good,,none,0.645,0.685,0.692,0.562,0.604,0.615
+b0JSYyOdnQ0_sq_001,Andy Liddle,reno2026,good,,none,0.425,0.399,0.395,0.415,0.367,0.356
+b0JSYyOdnQ0_sq_002,Warren Kikuchi,reno2026,good,,none,0.538,0.559,0.563,0.479,0.471,0.471
+b0JSYyOdnQ0_sq_003,Tomonori Hanaoka,reno2026,good,,none,0.636,0.682,0.69,0.574,0.625,0.638
+b0JSYyOdnQ0_sq_004,Kazuyuki Komobuchi,reno2026,good,,none,0.451,0.442,0.44,0.412,0.371,0.362
+b0JSYyOdnQ0_sq_006,Dirk Verbruggen,reno2026,good,,none,0.589,0.611,0.614,0.527,0.533,0.533
+b0JSYyOdnQ0_sq_007,Richard Brink,reno2026,good,,none,0.59,0.623,0.628,0.518,0.543,0.55
+b0JSYyOdnQ0_sq_008,Jean-Sébastien Rhéaume,reno2026,good,,none,0.315,0.286,0.282,0.321,0.265,0.255
+b0JSYyOdnQ0_sq_009,Andy Liddle,reno2026,good,,none,0.557,0.582,0.586,0.505,0.521,0.526
+b0JSYyOdnQ0_sq_010,Warren Kikuchi,reno2026,good,,none,0.53,0.548,0.551,0.487,0.495,0.497
+b0JSYyOdnQ0_sq_011,Tomonori Hanaoka,reno2026,good,,none,0.602,0.628,0.632,0.55,0.554,0.556
+b0JSYyOdnQ0_sq_012,Kazuyuki Komobuchi,reno2026,good,,none,0.647,0.684,0.69,0.593,0.628,0.635
+b0JSYyOdnQ0_sq_014,Dirk Verbruggen,reno2026,no_lift,,profondeur_insuffisante,0.546,0.528,0.524,0.502,0.471,0.463
+b0JSYyOdnQ0_sq_015,Richard Brink,reno2026,good,,none,0.338,0.308,0.304,0.342,0.282,0.271
+b0JSYyOdnQ0_sq_016,Jean-Sébastien Rhéaume,reno2026,good,,none,0.477,0.457,0.454,0.443,0.387,0.375
+b0JSYyOdnQ0_sq_017,Andy Liddle,reno2026,good,,none,0.631,0.676,0.683,0.554,0.594,0.603
+b0JSYyOdnQ0_sq_018,Warren Kikuchi,reno2026,no_lift,,profondeur_insuffisante,0.607,0.642,0.648,0.556,0.594,0.603
+b0JSYyOdnQ0_sq_019,Tomonori Hanaoka,reno2026,good,,none,0.588,0.598,0.599,0.534,0.522,0.519
+b0JSYyOdnQ0_sq_020,Kazuyuki Komobuchi,reno2026,good,,none,0.526,0.517,0.515,0.462,0.41,0.399
+b0JSYyOdnQ0_sq_021,Dirk Verbruggen,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.716,0.767,0.775,0.659,0.734,0.747
+b0JSYyOdnQ0_sq_023,Richard Brink,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.789,0.848,0.856,0.701,0.785,0.8
+b0JSYyOdnQ0_sq_024,Jean-Sébastien Rhéaume,reno2026,good,,none,0.525,0.52,0.52,0.48,0.452,0.447
+b0JSYyOdnQ0_sq_025,Martin Wedel,reno2026,good,,none,0.359,0.349,0.348,0.341,0.303,0.296
+b0JSYyOdnQ0_sq_027,Johny Paelinck,reno2026,good,,none,0.296,0.257,0.251,0.301,0.222,0.207
+b0JSYyOdnQ0_sq_028,Shun Kwok,reno2026,good,,none,0.505,0.5,0.5,0.466,0.422,0.412
+b0JSYyOdnQ0_sq_029,Seth Stohlmann,reno2026,good,,none,0.42,0.404,0.401,0.39,0.343,0.333
+b0JSYyOdnQ0_sq_030,Bernie McGurk,reno2026,good,,none,0.6,0.639,0.645,0.543,0.576,0.583
+b0JSYyOdnQ0_sq_031,Donald Bigham,reno2026,good,,none,0.355,0.327,0.323,0.347,0.283,0.271
+b0JSYyOdnQ0_sq_032,Marko Forsell,reno2026,good,,none,0.307,0.269,0.264,0.315,0.245,0.231
+b0JSYyOdnQ0_sq_033,Martin Wedel,reno2026,no_lift,,profondeur_insuffisante,0.698,0.751,0.759,0.656,0.72,0.732
+b0JSYyOdnQ0_sq_035,Johny Paelinck,reno2026,good,,none,0.674,0.703,0.707,0.607,0.626,0.629
+b0JSYyOdnQ0_sq_036,Shun Kwok,reno2026,good,,none,0.635,0.662,0.666,0.561,0.573,0.577
+b0JSYyOdnQ0_sq_037,Bernie McGurk,reno2026,good,,none,0.46,0.444,0.442,0.439,0.394,0.386
+b0JSYyOdnQ0_sq_038,Seth Stohlmann,reno2026,good,,none,0.428,0.415,0.414,0.419,0.385,0.378
+b0JSYyOdnQ0_sq_039,Marko Forsell,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.52,0.531,0.534,0.51,0.516,0.517
+b0JSYyOdnQ0_sq_040,Donald Bigham,reno2026,good,,none,0.454,0.413,0.407,0.415,0.323,0.305
+b0JSYyOdnQ0_sq_041,Martin Wedel,reno2026,no_lift,,profondeur_insuffisante,0.64,0.687,0.694,0.582,0.628,0.637
+b0JSYyOdnQ0_sq_044,Shun Kwok,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.697,0.739,0.745,0.636,0.699,0.713
+b0JSYyOdnQ0_sq_045,Bernie McGurk,reno2026,good,,none,0.551,0.536,0.534,0.504,0.456,0.447
+b0JSYyOdnQ0_sq_046,Seth Stohlmann,reno2026,good,,none,0.45,0.437,0.436,0.425,0.385,0.377
+b0JSYyOdnQ0_sq_047,Marko Forsell,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.484,0.479,0.479,0.5,0.475,0.468
+b0JSYyOdnQ0_sq_048,Donald Bigham,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.588,0.623,0.629,0.591,0.624,0.629
+c3miZsS-l68_sq_001,Jan Altersten,reno2026,good,,none,0.364,0.329,0.324,0.384,0.316,0.304
+c3miZsS-l68_sq_002,Roger Rogers,reno2026,no_lift,,profondeur_insuffisante,0.328,0.286,0.28,0.343,0.269,0.254
+c3miZsS-l68_sq_003,Darren Greville,reno2026,good,,none,0.356,0.334,0.332,0.341,0.286,0.275
+c3miZsS-l68_sq_004,Frédéric Spitz,reno2026,good,,none,0.6,0.636,0.643,0.572,0.579,0.576
+c3miZsS-l68_sq_005,Tony Nikkel,reno2026,good,,none,0.423,0.395,0.392,0.389,0.307,0.291
+c3miZsS-l68_sq_006,Pjotr van den Hoek,reno2026,good,,none,0.469,0.456,0.455,0.443,0.377,0.361
+c3miZsS-l68_sq_007,Ryan J Stills,reno2026,good,,none,0.818,0.878,0.886,0.821,0.894,0.905
+c3miZsS-l68_sq_008,Scott Robertson,reno2026,no_lift,,profondeur_insuffisante,0.29,0.25,0.244,0.305,0.235,0.222
+c3miZsS-l68_sq_009,Jan Altersten,reno2026,good,,none,0.3,0.259,0.254,0.301,0.217,0.201
+c3miZsS-l68_sq_010,Roger Rogers,reno2026,no_lift,,profondeur_insuffisante,0.778,0.84,0.849,0.767,0.839,0.849
+c3miZsS-l68_sq_011,Darren Greville,reno2026,good,,none,0.59,0.599,0.601,0.592,0.584,0.579
+c3miZsS-l68_sq_012,Tony Nikkel,reno2026,good,,none,0.335,0.306,0.303,0.329,0.251,0.236
+c3miZsS-l68_sq_013,Frédéric Spitz,reno2026,good,,none,0.729,0.768,0.774,0.704,0.733,0.735
+c3miZsS-l68_sq_014,Pjotr van den Hoek,reno2026,good,,none,0.331,0.285,0.28,0.339,0.24,0.222
+c3miZsS-l68_sq_015,Scott Robertson,reno2026,good,,none,0.341,0.311,0.306,0.341,0.279,0.266
+c3miZsS-l68_sq_016,Ryan J Stills,reno2026,no_lift,,profondeur_insuffisante,0.306,0.258,0.251,0.332,0.251,0.235
+c3miZsS-l68_sq_017,Roger Rogers,reno2026,no_lift,,profondeur_insuffisante,0.31,0.275,0.27,0.321,0.251,0.237
+c3miZsS-l68_sq_018,Jan Altersten,reno2026,good,,none,0.343,0.305,0.299,0.346,0.278,0.265
+c3miZsS-l68_sq_019,Darren Greville,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.617,0.63,0.632,0.603,0.595,0.591
+c3miZsS-l68_sq_020,Tony Nikkel,reno2026,good,,none,0.315,0.263,0.255,0.31,0.209,0.188
+c3miZsS-l68_sq_021,Frédéric Spitz,reno2026,no_lift,,profondeur_insuffisante,0.531,0.505,0.502,0.466,0.376,0.357
+c3miZsS-l68_sq_022,Pjotr van den Hoek,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.781,0.843,0.851,0.675,0.765,0.782
+c3miZsS-l68_sq_023,Ryan J Stills,reno2026,good,,none,0.374,0.346,0.342,0.396,0.351,0.342
+c3miZsS-l68_sq_024,Scott Robertson,reno2026,no_lift,,profondeur_insuffisante,0.396,0.376,0.373,0.387,0.348,0.341
+c3miZsS-l68_sq_025,Ichinnorov Teskhuu,reno2026,good,,none,0.338,0.296,0.29,0.35,0.282,0.268
+c3miZsS-l68_sq_026,Daniel Velazquez,reno2026,good,,none,0.506,0.507,0.508,0.542,0.519,0.508
+c3miZsS-l68_sq_027,Craig McMillan,reno2026,good,,none,0.277,0.239,0.235,0.301,0.23,0.218
+c3miZsS-l68_sq_028,Kenneth Cameron,reno2026,good,,none,0.393,0.38,0.38,0.392,0.347,0.338
+c3miZsS-l68_sq_029,Robert Fuller,reno2026,good,,none,0.438,0.43,0.429,0.432,0.405,0.4
+c3miZsS-l68_sq_030,Dagbjartur Finnsson,reno2026,good,,none,0.436,0.421,0.418,0.417,0.379,0.371
+c3miZsS-l68_sq_031,Nicolás Urioste,reno2026,good,,none,0.377,0.351,0.348,0.379,0.319,0.308
+c3miZsS-l68_sq_032,Darren Scarfe,reno2026,good,,none,0.429,0.41,0.407,0.421,0.386,0.379
+c3miZsS-l68_sq_033,Bob Eucker,reno2026,good,,none,0.28,0.236,0.229,0.284,0.194,0.177
+c3miZsS-l68_sq_034,Karel Rada #1,reno2026,good,,none,0.376,0.355,0.351,0.362,0.31,0.299
+c3miZsS-l68_sq_035,Peter Michaud,reno2026,good,,none,0.615,0.649,0.655,0.632,0.654,0.653
+c3miZsS-l68_sq_036,Sean Manders,reno2026,good,,none,0.275,0.237,0.232,0.296,0.216,0.201
+c3miZsS-l68_sq_037,Ichinnorov Teskhuu,reno2026,no_lift,,profondeur_insuffisante,0.365,0.326,0.32,0.36,0.291,0.277
+c3miZsS-l68_sq_038,Daniel Velazquez,reno2026,good,,none,0.339,0.276,0.267,0.331,0.214,0.192
+c3miZsS-l68_sq_039,Craig McMillan,reno2026,good,,none,0.389,0.36,0.356,0.385,0.308,0.29
+c3miZsS-l68_sq_040,Dagbjartur Finnsson,reno2026,no_lift,,profondeur_insuffisante,0.369,0.339,0.335,0.363,0.296,0.282
+c3miZsS-l68_sq_041,Kenneth Cameron,reno2026,good,,none,0.249,0.208,0.202,0.263,0.184,0.17
+c3miZsS-l68_sq_042,Nicolás Urioste,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.596,0.615,0.619,0.605,0.627,0.631
+c3miZsS-l68_sq_043,Darren Scarfe,reno2026,good,,none,0.541,0.58,0.588,0.511,0.555,0.568
+c3miZsS-l68_sq_044,Bob Eucker,reno2026,no_lift,,profondeur_insuffisante,0.351,0.322,0.319,0.369,0.306,0.295
+c3miZsS-l68_sq_045,Karel Rada #1,reno2026,no_lift,,profondeur_insuffisante,0.368,0.331,0.326,0.364,0.289,0.274
+c3miZsS-l68_sq_046,Sean Manders,reno2026,no_lift,,unknown,0.425,0.404,0.402,0.434,0.382,0.372
+c3miZsS-l68_sq_047,Ichinnorov Teskhuu,reno2026,good,,none,0.444,0.426,0.423,0.458,0.43,0.424
+c3miZsS-l68_sq_048,Daniel Velazquez,reno2026,good,,none,0.585,0.568,0.565,0.581,0.535,0.523
+c3miZsS-l68_sq_049,Craig McMillan,reno2026,good,,none,0.461,0.413,0.406,0.392,0.272,0.249
+c3miZsS-l68_sq_051,Dagbjartur Finnsson,reno2026,good,,none,0.64,0.674,0.68,0.636,0.646,0.641
+c3miZsS-l68_sq_053,Kenneth Cameron,reno2026,good,,none,0.808,0.868,0.876,0.794,0.867,0.876
+c3miZsS-l68_sq_054,Bob Eucker,reno2026,no_lift,,profondeur_insuffisante,0.47,0.454,0.452,0.443,0.394,0.383
+c3miZsS-l68_sq_056,Karel Rada #1,reno2026,good,,none,0.357,0.297,0.288,0.329,0.219,0.198
+c3miZsS-l68_sq_057,Peter Michaud,reno2026,good,,none,0.706,0.736,0.741,0.654,0.654,0.651
+c3miZsS-l68_sq_058,Sean Manders,reno2026,good,,none,0.853,0.902,0.909,0.837,0.887,0.892
+fXIAIFS6FHE_sq_001,Pia Marangoni,druskininkai2026,good,---,none,0.353,0.319,0.313,0.373,0.336,0.328
+fXIAIFS6FHE_sq_003,Selina Wells,druskininkai2026,good,---,none,0.432,0.422,0.42,0.485,0.5,0.502
+fXIAIFS6FHE_sq_004,Denisa Schvandtnerová,druskininkai2026,good,---,none,0.452,0.456,0.456,0.502,0.527,0.532
+fXIAIFS6FHE_sq_005,Danielle Waldeck,druskininkai2026,good,---,none,0.423,0.409,0.406,0.459,0.455,0.454
+fXIAIFS6FHE_sq_006,Gaby Muller,druskininkai2026,good,---,none,0.29,0.254,0.249,0.314,0.273,0.267
+fXIAIFS6FHE_sq_007,Mariska Martens,druskininkai2026,good,---,none,0.44,0.437,0.437,0.487,0.503,0.506
+fXIAIFS6FHE_sq_008,Khatia Khurtsilava,druskininkai2026,good,---,none,0.334,0.274,0.264,0.38,0.311,0.296
+fXIAIFS6FHE_sq_009,Rafaela Reis,druskininkai2026,good,---,none,0.493,0.52,0.526,0.526,0.58,0.591
+fXIAIFS6FHE_sq_010,Chanel Swart,druskininkai2026,good,---,none,0.454,0.456,0.457,0.501,0.528,0.533
+fXIAIFS6FHE_sq_011,Modesta Varillas Maceda,druskininkai2026,good,---,none,0.544,0.551,0.553,0.602,0.641,0.648
+fXIAIFS6FHE_sq_012,Pia Marangoni,druskininkai2026,good,---,none,0.476,0.46,0.457,0.508,0.507,0.506
+fXIAIFS6FHE_sq_014,Selina Wells,druskininkai2026,good,---,none,0.421,0.399,0.395,0.454,0.445,0.443
+fXIAIFS6FHE_sq_015,Gaby Muller,druskininkai2026,good,---,none,0.344,0.293,0.285,0.389,0.338,0.328
+fXIAIFS6FHE_sq_016,Denisa Schvandtnerová,druskininkai2026,good,---,none,0.465,0.459,0.458,0.5,0.505,0.505
+fXIAIFS6FHE_sq_017,Danielle Waldeck,druskininkai2026,good,---,none,0.491,0.483,0.482,0.527,0.538,0.54
+fXIAIFS6FHE_sq_018,Mariska Martens,druskininkai2026,good,---,none,0.361,0.332,0.327,0.365,0.33,0.323
+fXIAIFS6FHE_sq_019,Khatia Khurtsilava,druskininkai2026,no_lift,-R-,unknown,0.118,0.07,0.065,0.085,0.037,0.033
+fXIAIFS6FHE_sq_020,Rafaela Reis,druskininkai2026,good,---,none,0.487,0.501,0.504,0.53,0.568,0.576
+fXIAIFS6FHE_sq_021,Chanel Swart,druskininkai2026,good,---,none,0.435,0.428,0.426,0.476,0.488,0.49
+fXIAIFS6FHE_sq_022,Modesta Varillas Maceda,druskininkai2026,good,---,none,0.523,0.539,0.542,0.556,0.592,0.599
+fXIAIFS6FHE_sq_023,Pia Marangoni,druskininkai2026,good,---,none,0.361,0.305,0.296,0.371,0.303,0.29
+fXIAIFS6FHE_sq_025,Selina Wells,druskininkai2026,no_lift,YRY,autre_faute_ou_essai_non_termine|profondeur_insuffisante,0.456,0.497,0.504,0.176,0.15,0.147
+fXIAIFS6FHE_sq_026,Gaby Muller,druskininkai2026,good,---,none,0.381,0.346,0.341,0.272,0.21,0.2
+fXIAIFS6FHE_sq_027,Danielle Waldeck,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.823,0.886,0.893,0.796,0.885,0.898
+fXIAIFS6FHE_sq_028,Denisa Schvandtnerová,druskininkai2026,good,---,none,0.407,0.367,0.361,0.448,0.414,0.408
+fXIAIFS6FHE_sq_029,Khatia Khurtsilava,druskininkai2026,good,---,none,0.395,0.366,0.361,0.41,0.376,0.369
+fXIAIFS6FHE_sq_030,Mariska Martens,druskininkai2026,good,---,none,0.92,0.968,0.973,0.524,0.626,0.65
+fXIAIFS6FHE_sq_031,Chanel Swart,druskininkai2026,good,---,none,0.438,0.427,0.425,0.479,0.487,0.488
+fXIAIFS6FHE_sq_032,Rafaela Reis,druskininkai2026,good,---,none,0.547,0.571,0.575,0.6,0.657,0.668
+fXIAIFS6FHE_sq_033,Modesta Varillas Maceda,druskininkai2026,no_lift,R-R,profondeur_insuffisante,0.633,0.656,0.659,0.697,0.752,0.762
+fXIAIFS6FHE_sq_034,Kezia Hunte,druskininkai2026,no_lift,R--,unknown,0.389,0.35,0.342,0.475,0.469,0.466
+fXIAIFS6FHE_sq_035,Nino Tchrikishvili,druskininkai2026,good,---,none,0.438,0.443,0.444,0.425,0.43,0.431
+fXIAIFS6FHE_sq_036,Clara Peyraud,druskininkai2026,good,---,none,0.44,0.456,0.459,0.469,0.503,0.51
+fXIAIFS6FHE_sq_037,Ellen Grönlund,druskininkai2026,good,R--,none,0.482,0.493,0.495,0.537,0.571,0.578
+fXIAIFS6FHE_sq_038,Hema Govind,druskininkai2026,good,---,none,0.452,0.46,0.462,0.467,0.489,0.494
+fXIAIFS6FHE_sq_039,Chisom Ezeh,druskininkai2026,good,---,none,0.489,0.497,0.497,0.446,0.455,0.455
+fXIAIFS6FHE_sq_040,Zuzanna Mazur,druskininkai2026,good,---,none,0.409,0.404,0.404,0.431,0.435,0.436
+fXIAIFS6FHE_sq_041,Bettina Hanlon,druskininkai2026,good,---,none,0.392,0.383,0.381,0.443,0.453,0.454
+fXIAIFS6FHE_sq_042,Tessa Ophoff,druskininkai2026,good,R--,none,0.485,0.495,0.497,0.536,0.569,0.576
+fXIAIFS6FHE_sq_043,Justyna Szarek,druskininkai2026,good,---,none,0.459,0.443,0.44,0.481,0.468,0.466
+fXIAIFS6FHE_sq_044,Mara Hames,druskininkai2026,good,---,none,0.345,0.313,0.308,0.354,0.308,0.301
+fXIAIFS6FHE_sq_045,Cranon Worford,druskininkai2026,good,---,none,0.693,0.76,0.77,0.71,0.809,0.825
+fXIAIFS6FHE_sq_046,Nino Tchrikishvili,druskininkai2026,good,---,none,0.462,0.452,0.45,0.462,0.453,0.452
+fXIAIFS6FHE_sq_047,Kezia Hunte,druskininkai2026,no_lift,--R,unknown,0.413,0.387,0.381,0.294,0.24,0.23
+fXIAIFS6FHE_sq_048,Clara Peyraud,druskininkai2026,good,---,none,0.518,0.534,0.537,0.562,0.602,0.61
+fXIAIFS6FHE_sq_049,Hema Govind,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.671,0.722,0.729,0.718,0.803,0.817
+fXIAIFS6FHE_sq_050,Ellen Grönlund,druskininkai2026,good,---,none,0.664,0.712,0.719,0.647,0.715,0.726
+fXIAIFS6FHE_sq_051,Chisom Ezeh,druskininkai2026,good,---,none,0.42,0.406,0.403,0.459,0.456,0.454
+fXIAIFS6FHE_sq_052,Tessa Ophoff,druskininkai2026,good,---,none,0.511,0.53,0.534,0.56,0.604,0.612
+fXIAIFS6FHE_sq_053,Justyna Szarek,druskininkai2026,no_lift,-R-,unknown,0.467,0.455,0.453,0.495,0.488,0.486
+fXIAIFS6FHE_sq_054,Bettina Hanlon,druskininkai2026,good,---,none,0.392,0.381,0.379,0.424,0.42,0.419
+fXIAIFS6FHE_sq_055,Zuzanna Mazur,druskininkai2026,good,---,none,0.507,0.532,0.537,0.555,0.605,0.615
+fXIAIFS6FHE_sq_056,Mara Hames,druskininkai2026,good,---,none,0.476,0.476,0.478,0.493,0.492,0.492
+fXIAIFS6FHE_sq_057,Cranon Worford,druskininkai2026,good,---,none,0.459,0.466,0.468,0.484,0.506,0.51
+fXIAIFS6FHE_sq_058,Kezia Hunte,druskininkai2026,good,---,none,0.476,0.467,0.467,0.503,0.498,0.499
+fXIAIFS6FHE_sq_059,Nino Tchrikishvili,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.837,0.9,0.907,0.498,0.539,0.547
+fXIAIFS6FHE_sq_060,Clara Peyraud,druskininkai2026,good,---,none,0.563,0.591,0.595,0.599,0.65,0.66
+fXIAIFS6FHE_sq_061,Hema Govind,druskininkai2026,good,---,none,0.541,0.556,0.559,0.581,0.623,0.631
+fXIAIFS6FHE_sq_062,Justyna Szarek,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.497,0.5,0.501,0.52,0.532,0.535
+fXIAIFS6FHE_sq_063,Ellen Grönlund,druskininkai2026,good,---,none,0.632,0.618,0.615,0.612,0.587,0.58
+fXIAIFS6FHE_sq_064,Chisom Ezeh,druskininkai2026,good,-B-,none,0.421,0.391,0.385,0.46,0.438,0.433
+fXIAIFS6FHE_sq_065,Tessa Ophoff,druskininkai2026,good,---,none,0.242,0.114,0.097,0.24,0.095,0.076
+fXIAIFS6FHE_sq_066,Bettina Hanlon,druskininkai2026,good,---,none,0.703,0.767,0.777,0.731,0.822,0.836
+fXIAIFS6FHE_sq_067,Zuzanna Mazur,druskininkai2026,good,---,none,0.709,0.768,0.777,0.746,0.833,0.847
+fXIAIFS6FHE_sq_068,Mara Hames,druskininkai2026,good,---,none,0.388,0.359,0.356,0.405,0.366,0.36
+fXIAIFS6FHE_sq_069,Cranon Worford,druskininkai2026,good,---,none,0.312,0.274,0.268,0.312,0.264,0.256
+huO-oHQcm_4_sq_001,Tommy Johansson,reno2026,good,,none,0.412,0.376,0.37,0.416,0.343,0.326
+huO-oHQcm_4_sq_002,Alejandro Morales,reno2026,good,,none,0.398,0.381,0.379,0.389,0.347,0.339
+huO-oHQcm_4_sq_003,Jimmy De Jesus,reno2026,good,,none,0.361,0.341,0.338,0.358,0.325,0.32
+huO-oHQcm_4_sq_004,Craig Strong,reno2026,good,,none,0.353,0.332,0.33,0.355,0.309,0.3
+huO-oHQcm_4_sq_005,Eduardo Carneiro de Assis,reno2026,good,,none,0.405,0.385,0.382,0.387,0.333,0.322
+huO-oHQcm_4_sq_006,Jeroen Winnen,reno2026,good,,none,0.321,0.292,0.288,0.321,0.265,0.255
+huO-oHQcm_4_sq_007,Julien Razananjariny,reno2026,good,,none,0.321,0.29,0.285,0.325,0.269,0.259
+huO-oHQcm_4_sq_008,Jaime Velasquez,reno2026,good,,none,0.802,0.894,0.907,0.863,0.968,0.979
+huO-oHQcm_4_sq_009,Simon Gee #1,reno2026,good,,none,0.346,0.324,0.321,0.332,0.281,0.272
+huO-oHQcm_4_sq_010,Kiril Valchanov,reno2026,good,,none,0.395,0.391,0.392,0.376,0.344,0.34
+huO-oHQcm_4_sq_011,Makoto Sakagami,reno2026,no_lift,,profondeur_insuffisante,0.379,0.354,0.351,0.359,0.308,0.297
+huO-oHQcm_4_sq_012,Steve Cormier #1,reno2026,good,,none,0.279,0.242,0.237,0.287,0.217,0.205
+huO-oHQcm_4_sq_013,Tommy Johansson,reno2026,good,,none,0.303,0.269,0.265,0.291,0.209,0.193
+huO-oHQcm_4_sq_014,Alejandro Morales,reno2026,good,,none,0.401,0.381,0.379,0.386,0.323,0.31
+huO-oHQcm_4_sq_015,Jimmy De Jesus,reno2026,good,,none,0.334,0.292,0.285,0.327,0.25,0.234
+huO-oHQcm_4_sq_016,Craig Strong,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.665,0.72,0.729,0.59,0.655,0.67
+huO-oHQcm_4_sq_017,Eduardo Carneiro de Assis,reno2026,good,,none,0.489,0.471,0.469,0.463,0.414,0.404
+huO-oHQcm_4_sq_018,Jeroen Winnen,reno2026,good,,none,0.281,0.235,0.228,0.287,0.212,0.198
+huO-oHQcm_4_sq_019,Makoto Sakagami,reno2026,good,,none,0.446,0.422,0.418,0.423,0.373,0.363
+huO-oHQcm_4_sq_020,Julien Razananjariny,reno2026,good,,none,0.758,0.809,0.816,0.761,0.817,0.822
+huO-oHQcm_4_sq_021,Simon Gee #1,reno2026,good,,none,0.371,0.351,0.348,0.367,0.322,0.314
+huO-oHQcm_4_sq_022,Jaime Velasquez,reno2026,good,,none,0.471,0.462,0.46,0.467,0.459,0.457
+huO-oHQcm_4_sq_023,Steve Cormier #1,reno2026,good,,none,0.312,0.28,0.276,0.317,0.252,0.239
+huO-oHQcm_4_sq_024,Kiril Valchanov,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.665,0.723,0.732,0.601,0.672,0.688
+huO-oHQcm_4_sq_025,Tommy Johansson,reno2026,good,,none,0.323,0.292,0.288,0.322,0.257,0.245
+huO-oHQcm_4_sq_026,Alejandro Morales,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.643,0.68,0.685,0.591,0.639,0.65
+huO-oHQcm_4_sq_027,Jimmy De Jesus,reno2026,no_lift,,unknown,0.435,0.412,0.409,0.395,0.329,0.317
+huO-oHQcm_4_sq_028,Craig Strong,reno2026,good,,none,0.559,0.569,0.571,0.508,0.499,0.499
+huO-oHQcm_4_sq_029,Eduardo Carneiro de Assis,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.525,0.523,0.523,0.507,0.484,0.479
+huO-oHQcm_4_sq_030,Jeroen Winnen,reno2026,good,,none,0.398,0.387,0.385,0.381,0.344,0.337
+huO-oHQcm_4_sq_031,Makoto Sakagami,reno2026,no_lift,,unknown,0.475,0.471,0.471,0.477,0.47,0.471
+huO-oHQcm_4_sq_032,Julien Razananjariny,reno2026,good,,none,0.444,0.414,0.409,0.424,0.364,0.353
+huO-oHQcm_4_sq_033,Kiril Valchanov,reno2026,good,,none,0.453,0.456,0.459,0.421,0.394,0.39
+huO-oHQcm_4_sq_034,Jaime Velasquez,reno2026,good,,none,0.479,0.489,0.491,0.434,0.424,0.423
+huO-oHQcm_4_sq_035,Steve Cormier #1,reno2026,good,,none,0.47,0.462,0.461,0.447,0.402,0.392
+huO-oHQcm_4_sq_036,Simon Gee #1,reno2026,good,,none,0.375,0.356,0.354,0.364,0.311,0.3
+huO-oHQcm_4_sq_037,Mārtiņš Lielups,reno2026,good,,none,0.273,0.231,0.226,0.285,0.208,0.193
+huO-oHQcm_4_sq_038,Tsuyoshi Hidaka,reno2026,good,,none,0.354,0.32,0.315,0.35,0.284,0.271
+huO-oHQcm_4_sq_039,Liam Snusher,reno2026,good,,none,0.361,0.343,0.341,0.341,0.301,0.295
+huO-oHQcm_4_sq_040,Axel Raymond,reno2026,no_lift,,unknown,0.264,0.219,0.213,0.285,0.212,0.199
+huO-oHQcm_4_sq_041,Jussi Harmaala,reno2026,good,,none,0.221,0.173,0.167,0.251,0.164,0.149
+huO-oHQcm_4_sq_042,Robin Vis,reno2026,good,,none,0.4,0.392,0.391,0.372,0.347,0.344
+huO-oHQcm_4_sq_043,Nathan Kulas,reno2026,good,,none,0.404,0.402,0.402,0.379,0.353,0.349
+huO-oHQcm_4_sq_044,Mārtiņš Lielups,reno2026,good,,none,0.291,0.247,0.24,0.295,0.216,0.2
+huO-oHQcm_4_sq_045,Tsuyoshi Hidaka,reno2026,no_lift,,profondeur_insuffisante,0.418,0.402,0.399,0.398,0.357,0.348
+huO-oHQcm_4_sq_046,Liam Snusher,reno2026,good,,none,0.378,0.357,0.354,0.371,0.318,0.307
+huO-oHQcm_4_sq_047,Jussi Harmaala,reno2026,good,,none,0.618,0.599,0.597,0.552,0.497,0.487
+huO-oHQcm_4_sq_048,Axel Raymond,reno2026,good,,none,0.436,0.409,0.406,0.417,0.357,0.345
+huO-oHQcm_4_sq_049,Robin Vis,reno2026,good,,none,0.373,0.353,0.351,0.37,0.327,0.319
+huO-oHQcm_4_sq_050,Nathan Kulas,reno2026,good,,none,0.4,0.394,0.394,0.376,0.345,0.34
+huO-oHQcm_4_sq_051,Mārtiņš Lielups,reno2026,good,,none,0.488,0.474,0.47,0.501,0.477,0.469
+huO-oHQcm_4_sq_052,Tsuyoshi Hidaka,reno2026,good,,none,0.615,0.615,0.614,0.545,0.54,0.54
+huO-oHQcm_4_sq_053,Liam Snusher,reno2026,good,,none,0.537,0.556,0.56,0.517,0.541,0.551
+huO-oHQcm_4_sq_054,Jussi Harmaala,reno2026,good,,none,0.597,0.574,0.571,0.526,0.468,0.457
+huO-oHQcm_4_sq_055,Axel Raymond,reno2026,good,,none,0.441,0.419,0.417,0.412,0.359,0.35
+huO-oHQcm_4_sq_056,Robin Vis,reno2026,good,,none,0.368,0.346,0.343,0.359,0.306,0.296
+huO-oHQcm_4_sq_057,Nathan Kulas,reno2026,good,,none,0.414,0.401,0.4,0.402,0.355,0.346
+jmJI3xfxC00_sq_001,Jorge Tejeda,reno2026,good,,none,0.731,0.785,0.793,0.72,0.787,0.797
+jmJI3xfxC00_sq_002,Junichi Yokogi,reno2026,good,,none,0.4,0.383,0.38,0.372,0.313,0.3
+jmJI3xfxC00_sq_003,David Spencer,reno2026,good,,none,0.309,0.266,0.259,0.305,0.227,0.211
+jmJI3xfxC00_sq_004,Kevin Steiger,reno2026,good,,none,0.319,0.282,0.276,0.332,0.258,0.244
+jmJI3xfxC00_sq_005,Rajeev Rajagopal,reno2026,good,,none,0.402,0.396,0.396,0.391,0.371,0.369
+jmJI3xfxC00_sq_006,Albin Markwardt,reno2026,good,,none,0.237,0.185,0.178,0.261,0.173,0.157
+jmJI3xfxC00_sq_008,Jesus Fragoso,reno2026,good,,none,0.53,0.539,0.54,0.489,0.492,0.495
+jmJI3xfxC00_sq_009,Karim Houas,reno2026,good,,none,0.434,0.433,0.432,0.391,0.362,0.356
+jmJI3xfxC00_sq_010,Diego Sevilla Marín,reno2026,good,,none,0.488,0.493,0.494,0.457,0.442,0.44
+jmJI3xfxC00_sq_011,Junichi Yokogi,reno2026,no_lift,,profondeur_insuffisante|verrouillage_ou_remontee,0.495,0.48,0.478,0.459,0.411,0.401
+jmJI3xfxC00_sq_012,Jorge Tejeda,reno2026,no_lift,,profondeur_insuffisante,0.465,0.458,0.457,0.442,0.404,0.395
+jmJI3xfxC00_sq_013,Rajeev Rajagopal,reno2026,good,,none,0.608,0.643,0.649,0.535,0.563,0.57
+jmJI3xfxC00_sq_014,Kevin Steiger,reno2026,good,,none,0.537,0.569,0.575,0.566,0.637,0.657
+jmJI3xfxC00_sq_015,Albin Markwardt,reno2026,good,,none,0.313,0.28,0.276,0.321,0.252,0.238
+jmJI3xfxC00_sq_016,David Spencer,reno2026,good,,none,0.575,0.602,0.606,0.521,0.548,0.555
+jmJI3xfxC00_sq_018,Jesus Fragoso,reno2026,good,,none,0.389,0.334,0.325,0.386,0.289,0.267
+jmJI3xfxC00_sq_019,Karim Houas,reno2026,good,,none,0.628,0.661,0.666,0.575,0.625,0.637
+jmJI3xfxC00_sq_020,Diego Sevilla Marín,reno2026,good,,none,0.484,0.484,0.486,0.453,0.43,0.426
+jmJI3xfxC00_sq_021,Junichi Yokogi,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.609,0.632,0.636,0.545,0.558,0.562
+jmJI3xfxC00_sq_022,Jorge Tejeda,reno2026,no_lift,,unknown,0.475,0.446,0.441,0.426,0.345,0.327
+jmJI3xfxC00_sq_023,Rajeev Rajagopal,reno2026,good,,none,0.585,0.612,0.617,0.521,0.535,0.539
+jmJI3xfxC00_sq_024,Kevin Steiger,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.593,0.583,0.581,0.546,0.499,0.488
+jmJI3xfxC00_sq_025,Albin Markwardt,reno2026,good,,none,0.352,0.337,0.335,0.342,0.305,0.299
+jmJI3xfxC00_sq_027,David Spencer,reno2026,no_lift,,profondeur_insuffisante,0.602,0.641,0.648,0.536,0.579,0.589
+jmJI3xfxC00_sq_028,Jesus Fragoso,reno2026,good,,none,0.59,0.585,0.584,0.528,0.509,0.507
+jmJI3xfxC00_sq_029,Karim Houas,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.736,0.785,0.792,0.663,0.73,0.744
+jmJI3xfxC00_sq_030,Diego Sevilla Marín,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.673,0.705,0.71,0.61,0.63,0.634
+jmJI3xfxC00_sq_031,Edson Kamogawa,reno2026,good,,none,0.269,0.234,0.229,0.275,0.219,0.21
+jmJI3xfxC00_sq_032,Jóhann Tómas Sigurðsson,reno2026,good,,none,0.373,0.341,0.336,0.36,0.294,0.28
+jmJI3xfxC00_sq_034,Edward Ruland,reno2026,good,,none,0.408,0.39,0.388,0.416,0.38,0.374
+jmJI3xfxC00_sq_035,Sean Minto,reno2026,good,,none,0.503,0.505,0.505,0.474,0.464,0.463
+jmJI3xfxC00_sq_037,Brad McKim,reno2026,good,,none,0.543,0.552,0.553,0.497,0.501,0.503
+jmJI3xfxC00_sq_038,Fabrice Houbre,reno2026,good,,none,0.382,0.374,0.373,0.362,0.341,0.339
+jmJI3xfxC00_sq_039,Junichi Inui,reno2026,good,,none,0.485,0.477,0.476,0.459,0.43,0.424
+jmJI3xfxC00_sq_040,Alessandro Cuoghi,reno2026,good,,none,0.513,0.518,0.52,0.475,0.463,0.462
+jmJI3xfxC00_sq_041,Edson Kamogawa,reno2026,good,,none,0.31,0.282,0.279,0.316,0.263,0.254
+jmJI3xfxC00_sq_042,Jóhann Tómas Sigurðsson,reno2026,good,,none,0.39,0.36,0.356,0.365,0.29,0.273
+jmJI3xfxC00_sq_044,Edward Ruland,reno2026,good,,none,0.441,0.433,0.432,0.423,0.394,0.389
+jmJI3xfxC00_sq_045,Sean Minto,reno2026,good,,none,0.552,0.561,0.563,0.516,0.517,0.519
+jmJI3xfxC00_sq_047,Brad McKim,reno2026,good,,none,0.586,0.602,0.604,0.546,0.55,0.55
+jmJI3xfxC00_sq_048,Fabrice Houbre,reno2026,good,,none,0.435,0.442,0.443,0.408,0.403,0.404
+jmJI3xfxC00_sq_049,Junichi Inui,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.596,0.628,0.633,0.549,0.583,0.591
+jmJI3xfxC00_sq_050,Alessandro Cuoghi,reno2026,good,,none,0.487,0.483,0.482,0.455,0.43,0.425
+jmJI3xfxC00_sq_051,Edson Kamogawa,reno2026,good,,none,0.417,0.416,0.417,0.402,0.388,0.387
+jmJI3xfxC00_sq_052,Jóhann Tómas Sigurðsson,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.662,0.691,0.695,0.63,0.666,0.672
+jmJI3xfxC00_sq_054,Sean Minto,reno2026,good,,none,0.525,0.522,0.522,0.487,0.468,0.464
+jmJI3xfxC00_sq_055,Edward Ruland,reno2026,good,,none,0.478,0.479,0.48,0.463,0.461,0.463
+jmJI3xfxC00_sq_057,Brad McKim,reno2026,good,,none,0.568,0.556,0.554,0.503,0.452,0.443
+jmJI3xfxC00_sq_058,Junichi Inui,reno2026,no_lift,,verrouillage_ou_remontee,0.489,0.506,0.508,0.443,0.444,0.445
+jmJI3xfxC00_sq_059,Fabrice Houbre,reno2026,good,,none,0.425,0.429,0.43,0.395,0.385,0.384
+jmJI3xfxC00_sq_060,Alessandro Cuoghi,reno2026,good,,none,0.48,0.48,0.48,0.444,0.422,0.418
+kB-pq-8VMqM_sq_001,Jorill Nese,malaga2025,good,---,none,0.252,0.217,0.213,0.272,0.235,0.23
+kB-pq-8VMqM_sq_002,Emma Maria Proserpio,malaga2025,good,--R,none,0.295,0.247,0.24,0.3,0.253,0.246
+kB-pq-8VMqM_sq_004,Zuzanna Mazur,malaga2025,good,---,none,0.22,0.16,0.152,0.229,0.17,0.161
+kB-pq-8VMqM_sq_005,Temitope Nuga,malaga2025,good,---,none,0.399,0.373,0.369,0.399,0.373,0.368
+kB-pq-8VMqM_sq_006,Bettina Hanlon,malaga2025,good,---,none,0.403,0.391,0.389,0.401,0.387,0.384
+kB-pq-8VMqM_sq_007,Eleonora Spisni,malaga2025,good,---,none,0.515,0.519,0.519,0.523,0.528,0.529
+kB-pq-8VMqM_sq_008,Agnes Rudin,malaga2025,good,---,none,0.323,0.293,0.289,0.328,0.299,0.295
+kB-pq-8VMqM_sq_009,Clara Peyraud,malaga2025,good,---,none,0.312,0.277,0.272,0.316,0.281,0.276
+kB-pq-8VMqM_sq_010,Tessa Ophoff,malaga2025,good,---,none,0.509,0.516,0.516,0.517,0.525,0.526
+kB-pq-8VMqM_sq_011,Ellen Grönlund,malaga2025,good,---,none,0.4,0.386,0.384,0.407,0.395,0.393
+kB-pq-8VMqM_sq_012,Mara Hames,malaga2025,good,--R,none,0.407,0.395,0.394,0.417,0.408,0.406
+kB-pq-8VMqM_sq_013,Lucie Stefaniková,malaga2025,good,---,none,0.244,0.194,0.187,0.254,0.205,0.198
+kB-pq-8VMqM_sq_014,Jorill Nese,malaga2025,good,---,none,0.01,0.004,0.004,0.02,0.009,0.008
+kB-pq-8VMqM_sq_015,Emma Maria Proserpio,malaga2025,good,---,none,0.7,0.743,0.749,0.707,0.752,0.759
+kB-pq-8VMqM_sq_016,Laura Mautalen,malaga2025,good,---,none,0.208,0.154,0.147,0.209,0.154,0.147
+kB-pq-8VMqM_sq_017,Temitope Nuga,malaga2025,good,--Y,none,0.756,0.802,0.809,0.759,0.802,0.808
+kB-pq-8VMqM_sq_018,Eleonora Spisni,malaga2025,good,---,none,0.605,0.631,0.635,0.607,0.636,0.641
+kB-pq-8VMqM_sq_019,Zuzanna Mazur,malaga2025,good,---,none,0.509,0.507,0.507,0.521,0.524,0.524
+kB-pq-8VMqM_sq_020,Bettina Hanlon,malaga2025,good,---,none,0.413,0.397,0.394,0.413,0.396,0.392
+kB-pq-8VMqM_sq_021,Clara Peyraud,malaga2025,good,---,none,0.384,0.353,0.348,0.401,0.372,0.368
+kB-pq-8VMqM_sq_022,Tessa Ophoff,malaga2025,good,---,none,0.493,0.475,0.471,0.505,0.485,0.481
+kB-pq-8VMqM_sq_023,Ellen Grönlund,malaga2025,good,---,none,0.493,0.499,0.501,0.5,0.507,0.509
+kB-pq-8VMqM_sq_024,Agnes Rudin,malaga2025,good,---,none,0.434,0.415,0.412,0.445,0.426,0.423
+kB-pq-8VMqM_sq_026,Lucie Stefaniková,malaga2025,good,---,none,0.331,0.268,0.259,0.357,0.296,0.287
+kB-pq-8VMqM_sq_027,Jorill Nese,malaga2025,good,---,none,0.291,0.251,0.246,0.301,0.261,0.256
+kB-pq-8VMqM_sq_028,Emma Maria Proserpio,malaga2025,good,---,none,0.411,0.407,0.407,0.399,0.395,0.395
+kB-pq-8VMqM_sq_029,Laura Mautalen,malaga2025,good,---,none,0.349,0.308,0.301,0.36,0.318,0.311
+kB-pq-8VMqM_sq_030,Temitope Nuga,malaga2025,good,--R,none,0.476,0.428,0.42,0.488,0.442,0.433
+kB-pq-8VMqM_sq_031,Clara Peyraud,malaga2025,good,---,none,0.431,0.421,0.42,0.44,0.431,0.43
+kB-pq-8VMqM_sq_032,Eleonora Spisni,malaga2025,good,---,none,0.792,0.848,0.855,0.795,0.851,0.859
+kB-pq-8VMqM_sq_033,Tessa Ophoff,malaga2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.753,0.81,0.819,0.756,0.815,0.824
+kB-pq-8VMqM_sq_034,Bettina Hanlon,malaga2025,good,---,none,0.601,0.607,0.607,0.603,0.607,0.607
+kB-pq-8VMqM_sq_035,Zuzanna Mazur,malaga2025,good,---,none,0.441,0.41,0.406,0.454,0.425,0.421
+kB-pq-8VMqM_sq_036,Ellen Grönlund,malaga2025,good,---,none,0.71,0.744,0.749,0.698,0.726,0.73
+kB-pq-8VMqM_sq_037,Agnes Rudin,malaga2025,good,--B,none,0.549,0.572,0.576,0.537,0.559,0.563
+kB-pq-8VMqM_sq_038,Lucie Stefaniková,malaga2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.762,0.801,0.808,0.775,0.821,0.828
+kB-pq-8VMqM_sq_039,Andrew Blackwood,malaga2025,good,---,none,0.348,0.317,0.313,0.349,0.318,0.313
+kB-pq-8VMqM_sq_040,Siim Salin,malaga2025,good,---,none,0.301,0.262,0.257,0.305,0.265,0.259
+kB-pq-8VMqM_sq_041,Mateusz Grzesik,malaga2025,good,---,none,0.518,0.522,0.524,0.523,0.527,0.529
+kB-pq-8VMqM_sq_042,Kristóf Bence Budai,malaga2025,good,---,none,0.346,0.318,0.315,0.347,0.318,0.314
+kB-pq-8VMqM_sq_043,Nicolas Peyraud,malaga2025,good,---,none,0.411,0.402,0.401,0.41,0.4,0.399
+kB-pq-8VMqM_sq_044,Nonso Chinye,malaga2025,good,---,none,0.275,0.231,0.225,0.285,0.241,0.234
+kB-pq-8VMqM_sq_045,Taras Melnichuk,malaga2025,good,---,none,0.474,0.446,0.442,0.482,0.454,0.45
+kB-pq-8VMqM_sq_046,Baruch Sekenofsky,malaga2025,good,---,none,0.369,0.344,0.341,0.365,0.34,0.337
+kB-pq-8VMqM_sq_047,Víctor Vázquez Hernández-Carrillo,malaga2025,no_lift,--R,unknown,0.721,0.735,0.736,0.705,0.725,0.727
+kB-pq-8VMqM_sq_048,Andrew Blackwood,malaga2025,good,---,none,0.393,0.363,0.358,0.4,0.37,0.366
+kB-pq-8VMqM_sq_049,Siim Salin,malaga2025,good,---,none,0.325,0.273,0.266,0.338,0.287,0.279
+kB-pq-8VMqM_sq_050,Mateusz Grzesik,malaga2025,good,---,none,0.462,0.449,0.448,0.471,0.46,0.459
+kB-pq-8VMqM_sq_051,Taras Melnichuk,malaga2025,good,---,none,0.452,0.405,0.398,0.47,0.422,0.414
+kB-pq-8VMqM_sq_052,Kristóf Bence Budai,malaga2025,good,---,none,0.429,0.416,0.414,0.435,0.421,0.419
+kB-pq-8VMqM_sq_053,Nicolas Peyraud,malaga2025,good,---,none,0.465,0.459,0.459,0.47,0.466,0.465
+kB-pq-8VMqM_sq_054,Víctor Vázquez Hernández-Carrillo,malaga2025,good,--R,none,0.394,0.375,0.373,0.395,0.376,0.374
+kB-pq-8VMqM_sq_055,Nonso Chinye,malaga2025,good,---,none,0.4,0.381,0.378,0.412,0.395,0.393
+kB-pq-8VMqM_sq_056,Baruch Sekenofsky,malaga2025,no_lift,R-R,profondeur_insuffisante,0.412,0.391,0.388,0.411,0.39,0.387
+kB-pq-8VMqM_sq_057,Andrew Blackwood,malaga2025,good,---,none,0.772,0.852,0.863,0.746,0.828,0.838
+kB-pq-8VMqM_sq_058,Siim Salin,malaga2025,good,---,none,0.416,0.394,0.391,0.42,0.398,0.395
+kB-pq-8VMqM_sq_059,Mateusz Grzesik,malaga2025,good,---,none,0.426,0.393,0.389,0.439,0.406,0.402
+kB-pq-8VMqM_sq_060,Taras Melnichuk,malaga2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.655,0.692,0.697,0.656,0.694,0.7
+kB-pq-8VMqM_sq_061,Kristóf Bence Budai,malaga2025,good,---,none,0.566,0.573,0.574,0.543,0.548,0.548
+kB-pq-8VMqM_sq_062,Baruch Sekenofsky,malaga2025,good,R--,none,0.434,0.42,0.419,0.434,0.419,0.418
+kB-pq-8VMqM_sq_063,Nicolas Peyraud,malaga2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.657,0.693,0.699,0.663,0.702,0.708
+kB-pq-8VMqM_sq_064,Víctor Vázquez Hernández-Carrillo,malaga2025,good,---,none,0.497,0.479,0.476,0.502,0.484,0.482
+kB-pq-8VMqM_sq_065,Nonso Chinye,malaga2025,good,---,none,0.524,0.526,0.526,0.537,0.542,0.543
+kq6KUshvl1A_sq_001,Alex Dennis,chemnitz2025,good,---,none,0.389,0.366,0.363,0.375,0.333,0.323
+kq6KUshvl1A_sq_002,Wei-Te Lee,chemnitz2025,good,---,none,0.298,0.263,0.258,0.293,0.248,0.24
+kq6KUshvl1A_sq_003,Giorgos Stylianoudis,chemnitz2025,good,---,none,0.387,0.348,0.342,0.4,0.364,0.358
+kq6KUshvl1A_sq_004,Tak Kan Law,chemnitz2025,good,---,none,0.423,0.406,0.403,0.438,0.416,0.412
+kq6KUshvl1A_sq_005,Juan Pereyra #2,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.4,0.392,0.391,0.404,0.393,0.392
+kq6KUshvl1A_sq_006,Jethro Shaw,chemnitz2025,good,---,none,0.841,0.9,0.907,0.907,0.949,0.951
+kq6KUshvl1A_sq_007,Youngmin Seo,chemnitz2025,good,-R-,none,0.743,0.747,0.745,0.835,0.877,0.893
+kq6KUshvl1A_sq_008,Ian Pace,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.545,0.583,0.59,0.539,0.574,0.581
+kq6KUshvl1A_sq_009,Leon Piskač,chemnitz2025,good,---,none,0.46,0.473,0.475,0.455,0.465,0.469
+kq6KUshvl1A_sq_010,Nkosinathi Ntuli,chemnitz2025,good,---,none,0.443,0.444,0.445,0.437,0.436,0.436
+kq6KUshvl1A_sq_011,Aimene Ibrahim El Khalil Nouari,chemnitz2025,good,---,none,0.362,0.332,0.327,0.339,0.285,0.273
+kq6KUshvl1A_sq_012,Alex Dennis,chemnitz2025,good,---,none,0.336,0.295,0.289,0.328,0.279,0.27
+kq6KUshvl1A_sq_013,Wei-Te Lee,chemnitz2025,good,---,none,0.343,0.312,0.308,0.332,0.295,0.288
+kq6KUshvl1A_sq_014,Giorgos Stylianoudis,chemnitz2025,good,---,none,0.313,0.279,0.273,0.331,0.292,0.285
+kq6KUshvl1A_sq_015,Juan Pereyra #2,chemnitz2025,good,--R,none,0.688,0.742,0.75,0.733,0.79,0.798
+kq6KUshvl1A_sq_016,Tak Kan Law,chemnitz2025,good,R--,none,0.47,0.478,0.479,0.471,0.476,0.476
+kq6KUshvl1A_sq_017,Youngmin Seo,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.775,0.831,0.838,0.833,0.886,0.893
+kq6KUshvl1A_sq_018,Jethro Shaw,chemnitz2025,good,---,none,0.663,0.689,0.692,0.731,0.769,0.773
+kq6KUshvl1A_sq_019,Ian Pace,chemnitz2025,good,R--,none,0.457,0.46,0.461,0.441,0.438,0.437
+kq6KUshvl1A_sq_020,Nkosinathi Ntuli,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.532,0.54,0.541,0.517,0.529,0.525
+kq6KUshvl1A_sq_021,Leon Piskač,chemnitz2025,good,---,none,0.428,0.422,0.421,0.425,0.422,0.422
+kq6KUshvl1A_sq_022,Aimene Ibrahim El Khalil Nouari,chemnitz2025,good,R--,none,0.433,0.409,0.406,0.442,0.423,0.421
+kq6KUshvl1A_sq_023,Alex Dennis,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.601,0.627,0.631,0.542,0.546,0.542
+kq6KUshvl1A_sq_024,Wei-Te Lee,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.615,0.647,0.652,0.589,0.608,0.608
+kq6KUshvl1A_sq_026,Juan Pereyra #2,chemnitz2025,no_lift,--R,unknown,0.471,0.469,0.469,0.479,0.483,0.485
+kq6KUshvl1A_sq_027,Youngmin Seo,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.697,0.748,0.756,0.675,0.724,0.729
+kq6KUshvl1A_sq_028,Jethro Shaw,chemnitz2025,good,R--,none,0.369,0.328,0.322,0.375,0.334,0.328
+kq6KUshvl1A_sq_029,Tak Kan Law,chemnitz2025,good,---,none,0.477,0.465,0.463,0.481,0.471,0.469
+kq6KUshvl1A_sq_030,Nkosinathi Ntuli,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.658,0.698,0.703,0.646,0.687,0.691
+kq6KUshvl1A_sq_031,Ian Pace,chemnitz2025,good,---,none,0.427,0.418,0.417,0.418,0.403,0.4
+kq6KUshvl1A_sq_032,Leon Piskač,chemnitz2025,good,---,none,0.465,0.473,0.475,0.457,0.467,0.47
+kq6KUshvl1A_sq_033,Aimene Ibrahim El Khalil Nouari,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.569,0.609,0.616,0.578,0.623,0.63
+kq6KUshvl1A_sq_034,Mohammed Alrefadi,chemnitz2025,good,---,none,0.466,0.478,0.48,0.456,0.454,0.452
+kq6KUshvl1A_sq_035,Andrew Rubinstein,chemnitz2025,good,---,none,0.326,0.286,0.281,0.332,0.292,0.288
+kq6KUshvl1A_sq_036,Jurgen Dalli,chemnitz2025,good,---,none,0.373,0.349,0.345,0.371,0.339,0.332
+kq6KUshvl1A_sq_037,Harrison Asena Kidaha,chemnitz2025,good,---,none,0.368,0.352,0.349,0.373,0.356,0.354
+kq6KUshvl1A_sq_038,Rafael Dio,chemnitz2025,good,---,none,0.39,0.373,0.37,0.371,0.338,0.33
+kq6KUshvl1A_sq_039,Leonardo Hermisdorf Ferreira,chemnitz2025,good,---,none,0.361,0.342,0.34,0.362,0.336,0.332
+kq6KUshvl1A_sq_040,Mikaele Kise,chemnitz2025,good,---,none,0.399,0.389,0.388,0.394,0.377,0.374
+kq6KUshvl1A_sq_041,Karlo Međugorac,chemnitz2025,good,--R,none,0.814,0.767,0.746,0.966,0.973,0.973
+kq6KUshvl1A_sq_042,Kyriakos Michail,chemnitz2025,good,---,none,0.414,0.41,0.41,0.429,0.427,0.428
+kq6KUshvl1A_sq_043,Miroslav Nečas,chemnitz2025,good,---,none,0.332,0.305,0.301,0.341,0.315,0.312
+kq6KUshvl1A_sq_044,Shimon Tsuruya,chemnitz2025,good,---,none,0.357,0.327,0.322,0.37,0.334,0.328
+kq6KUshvl1A_sq_045,Mohammed Alrefadi,chemnitz2025,good,Y--,none,0.446,0.449,0.449,0.437,0.424,0.418
+kq6KUshvl1A_sq_046,Andrew Rubinstein,chemnitz2025,good,---,none,0.35,0.312,0.307,0.355,0.315,0.309
+kq6KUshvl1A_sq_047,Harrison Asena Kidaha,chemnitz2025,good,---,none,0.362,0.341,0.339,0.368,0.344,0.341
+kq6KUshvl1A_sq_048,Jurgen Dalli,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.458,0.43,0.425,0.475,0.449,0.443
+kq6KUshvl1A_sq_049,Leonardo Hermisdorf Ferreira,chemnitz2025,no_lift,RR-,profondeur_insuffisante,0.408,0.399,0.398,0.419,0.404,0.401
+kq6KUshvl1A_sq_050,Rafael Dio,chemnitz2025,good,---,none,0.509,0.516,0.518,0.487,0.481,0.479
+kq6KUshvl1A_sq_051,Mikaele Kise,chemnitz2025,good,---,none,0.397,0.383,0.381,0.392,0.366,0.36
+kq6KUshvl1A_sq_052,Miroslav Nečas,chemnitz2025,good,---,none,0.346,0.32,0.317,0.357,0.338,0.336
+kq6KUshvl1A_sq_053,Kyriakos Michail,chemnitz2025,no_lift,YYB,autre_faute_ou_essai_non_termine|verrouillage_ou_remontee,0.47,0.474,0.475,0.475,0.482,0.483
+kq6KUshvl1A_sq_054,Shimon Tsuruya,chemnitz2025,good,---,none,0.337,0.296,0.29,0.353,0.311,0.302
+kq6KUshvl1A_sq_055,Jurgen Dalli,chemnitz2025,good,---,none,0.537,0.539,0.539,0.542,0.547,0.55
+kq6KUshvl1A_sq_056,Andrew Rubinstein,chemnitz2025,good,---,none,0.328,0.279,0.273,0.347,0.294,0.286
+kq6KUshvl1A_sq_057,Mohammed Alrefadi,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.435,0.283,0.131,0.487,0.242,0.023
+kq6KUshvl1A_sq_058,Leonardo Hermisdorf Ferreira,chemnitz2025,good,R--,none,0.412,0.399,0.398,0.421,0.409,0.408
+kq6KUshvl1A_sq_059,Rafael Dio,chemnitz2025,no_lift,R--,unknown,0.538,0.507,0.502,0.567,0.553,0.553
+kq6KUshvl1A_sq_060,Harrison Asena Kidaha,chemnitz2025,good,---,none,0.453,0.454,0.455,0.448,0.445,0.445
+kq6KUshvl1A_sq_061,Karlo Međugorac,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.756,0.8,0.806,0.752,0.798,0.805
+kq6KUshvl1A_sq_062,Mikaele Kise,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.299,0.268,0.264,0.307,0.268,0.261
+kq6KUshvl1A_sq_063,Miroslav Nečas,chemnitz2025,good,---,none,0.406,0.395,0.394,0.415,0.412,0.414
+kq6KUshvl1A_sq_064,Kyriakos Michail,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.603,0.634,0.639,0.575,0.608,0.614
+kq6KUshvl1A_sq_065,Shimon Tsuruya,chemnitz2025,good,---,none,0.395,0.369,0.365,0.405,0.379,0.374
+kq6KUshvl1A_sq_066,Daniel Emil Ussing,chemnitz2025,good,---,none,0.425,0.423,0.423,0.418,0.407,0.404
+kq6KUshvl1A_sq_068,Alexander Örn Kárason,chemnitz2025,no_lift,-R-,unknown,0.372,0.353,0.351,0.374,0.349,0.344
+kq6KUshvl1A_sq_069,Thomas Jost #1,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.276,0.226,0.218,0.3,0.249,0.241
+kq6KUshvl1A_sq_070,Mohamad Tarek El Assi,chemnitz2025,good,---,none,0.405,0.382,0.379,0.421,0.403,0.402
+kq6KUshvl1A_sq_071,Alexander Wei Rui Ang,chemnitz2025,good,--R,none,0.365,0.348,0.346,0.364,0.344,0.342
+kq6KUshvl1A_sq_072,Jakub Bellak,chemnitz2025,no_lift,--R,unknown,0.408,0.4,0.399,0.41,0.398,0.396
+kq6KUshvl1A_sq_073,Aaron Blackmore,chemnitz2025,good,---,none,0.645,0.69,0.697,0.698,0.753,0.763
+kq6KUshvl1A_sq_074,Cian Madden,chemnitz2025,good,---,none,0.333,0.306,0.303,0.343,0.316,0.312
+kq6KUshvl1A_sq_075,Adam Jones #1,chemnitz2025,no_lift,R--,unknown,0.444,0.445,0.445,0.439,0.429,0.425
+kq6KUshvl1A_sq_076,Edoardo Mazzucchielli,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.322,0.293,0.289,0.333,0.307,0.305
+kq6KUshvl1A_sq_077,Ilyes Bentalha,chemnitz2025,good,---,none,0.4,0.387,0.385,0.388,0.362,0.356
+kq6KUshvl1A_sq_078,Daniel Emil Ussing,chemnitz2025,good,---,none,0.858,0.913,0.919,0.915,0.955,0.958
+kq6KUshvl1A_sq_079,Thomas Jost #1,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.346,0.312,0.307,0.356,0.319,0.313
+kq6KUshvl1A_sq_080,Jakub Bellak,chemnitz2025,good,-R-,none,0.805,0.869,0.877,0.855,0.908,0.914
+kq6KUshvl1A_sq_082,Alexander Örn Kárason,chemnitz2025,good,---,none,0.405,0.393,0.392,0.393,0.373,0.369
+kq6KUshvl1A_sq_083,Mohamad Tarek El Assi,chemnitz2025,good,---,none,0.432,0.416,0.414,0.441,0.421,0.417
+kq6KUshvl1A_sq_084,Alexander Wei Rui Ang,chemnitz2025,good,R-R,none,0.412,0.403,0.403,0.403,0.39,0.388
+kq6KUshvl1A_sq_085,Aaron Blackmore,chemnitz2025,good,R--,none,0.372,0.356,0.354,0.374,0.354,0.351
+kq6KUshvl1A_sq_086,Edoardo Mazzucchielli,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.364,0.346,0.343,0.369,0.353,0.353
+kq6KUshvl1A_sq_087,Adam Jones #1,chemnitz2025,no_lift,-R-,unknown,0.628,0.665,0.671,0.659,0.686,0.686
+kq6KUshvl1A_sq_088,Cian Madden,chemnitz2025,good,---,none,0.447,0.446,0.446,0.452,0.45,0.451
+kq6KUshvl1A_sq_089,Ilyes Bentalha,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.717,0.767,0.774,0.666,0.707,0.711
+kq6KUshvl1A_sq_090,Daniel Emil Ussing,chemnitz2025,good,---,none,0.608,0.515,0.488,0.843,0.825,0.81
+kq6KUshvl1A_sq_091,Thomas Jost #1,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.35,0.319,0.315,0.36,0.327,0.321
+kq6KUshvl1A_sq_092,Mohamad Tarek El Assi,chemnitz2025,no_lift,--R,unknown,0.42,0.407,0.406,0.421,0.409,0.408
+kq6KUshvl1A_sq_094,Alexander Örn Kárason,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.583,0.611,0.616,0.547,0.562,0.564
+kq6KUshvl1A_sq_095,Jakub Bellak,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.441,0.441,0.441,0.448,0.445,0.444
+kq6KUshvl1A_sq_096,Edoardo Mazzucchielli,chemnitz2025,good,---,none,0.243,0.196,0.189,0.254,0.205,0.198
+kq6KUshvl1A_sq_097,Adam Jones #1,chemnitz2025,good,R--,none,0.277,0.228,0.221,0.281,0.227,0.217
+kq6KUshvl1A_sq_098,Alexander Wei Rui Ang,chemnitz2025,good,--R,none,0.658,0.703,0.71,0.703,0.754,0.763
+kq6KUshvl1A_sq_099,Aaron Blackmore,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.64,0.678,0.684,0.619,0.661,0.667
+kq6KUshvl1A_sq_100,Cian Madden,chemnitz2025,good,---,none,0.689,0.742,0.749,0.724,0.774,0.78
+kq6KUshvl1A_sq_101,Ilyes Bentalha,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.713,0.762,0.77,0.675,0.723,0.729
+mA3bN8JZaGE_sq_001,Magdalena Szymkowiak,druskininkai2026,good,-R-,none,0.356,0.326,0.322,0.358,0.314,0.307
+mA3bN8JZaGE_sq_002,Comfort Adedokun,druskininkai2026,good,---,none,0.405,0.384,0.382,0.445,0.432,0.43
+mA3bN8JZaGE_sq_003,Shaniele Suitauloa,druskininkai2026,good,---,none,0.458,0.461,0.461,0.49,0.512,0.515
+mA3bN8JZaGE_sq_004,Carla Sanchez Jorge,druskininkai2026,good,---,none,0.554,0.59,0.597,0.582,0.647,0.66
+mA3bN8JZaGE_sq_006,Rosa Erimo Sabadell,druskininkai2026,good,---,none,0.351,0.33,0.327,0.365,0.341,0.337
+mA3bN8JZaGE_sq_007,Regitze Letting,druskininkai2026,good,---,none,0.45,0.459,0.461,0.483,0.505,0.509
+mA3bN8JZaGE_sq_008,Nour Abouassi,druskininkai2026,good,---,none,0.602,0.64,0.648,0.617,0.681,0.694
+mA3bN8JZaGE_sq_009,Jenna Laitinen,druskininkai2026,good,-Y-,none,0.34,0.302,0.295,0.353,0.302,0.293
+mA3bN8JZaGE_sq_010,Yan-Fei Zhao,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.738,0.797,0.806,0.746,0.833,0.846
+mA3bN8JZaGE_sq_011,Nicole Coopoosamy,druskininkai2026,good,---,none,0.439,0.436,0.435,0.484,0.498,0.5
+mA3bN8JZaGE_sq_012,Miyu Matsuda,druskininkai2026,good,---,none,0.585,0.614,0.619,0.615,0.669,0.679
+mA3bN8JZaGE_sq_013,Agnes Rudin,druskininkai2026,good,---,none,0.507,0.53,0.534,0.546,0.589,0.597
+mA3bN8JZaGE_sq_014,Liudmyla Bychok,druskininkai2026,good,---,none,0.697,0.742,0.747,0.732,0.792,0.8
+mA3bN8JZaGE_sq_015,Magdalena Szymkowiak,druskininkai2026,good,---,none,0.5,0.478,0.474,0.526,0.512,0.51
+mA3bN8JZaGE_sq_016,Comfort Adedokun,druskininkai2026,good,---,none,0.61,0.62,0.622,0.623,0.651,0.657
+mA3bN8JZaGE_sq_017,Shaniele Suitauloa,druskininkai2026,good,---,none,0.461,0.472,0.474,0.478,0.505,0.51
+mA3bN8JZaGE_sq_019,Carla Sanchez Jorge,druskininkai2026,good,--R,none,0.361,0.332,0.327,0.375,0.342,0.336
+mA3bN8JZaGE_sq_020,Yan-Fei Zhao,druskininkai2026,good,---,none,0.432,0.429,0.429,0.469,0.481,0.483
+mA3bN8JZaGE_sq_021,Regitze Letting,druskininkai2026,good,---,none,0.452,0.452,0.452,0.485,0.496,0.498
+mA3bN8JZaGE_sq_022,Rosa Erimo Sabadell,druskininkai2026,good,---,none,0.539,0.539,0.538,0.504,0.505,0.505
+mA3bN8JZaGE_sq_023,Nour Abouassi,druskininkai2026,good,---,none,0.418,0.402,0.401,0.443,0.436,0.436
+mA3bN8JZaGE_sq_024,Jenna Laitinen,druskininkai2026,good,---,none,0.607,0.626,0.629,0.636,0.685,0.694
+mA3bN8JZaGE_sq_025,Nicole Coopoosamy,druskininkai2026,good,---,none,0.49,0.499,0.5,0.516,0.54,0.544
+mA3bN8JZaGE_sq_026,Miyu Matsuda,druskininkai2026,good,---,none,0.604,0.626,0.63,0.646,0.694,0.703
+mA3bN8JZaGE_sq_027,Liudmyla Bychok,druskininkai2026,good,---,none,0.57,0.602,0.608,0.582,0.63,0.639
+mA3bN8JZaGE_sq_028,Agnes Rudin,druskininkai2026,good,---,none,0.493,0.5,0.501,0.522,0.542,0.546
+mA3bN8JZaGE_sq_029,Magdalena Szymkowiak,druskininkai2026,good,---,none,0.598,0.585,0.582,0.623,0.629,0.63
+mA3bN8JZaGE_sq_030,Comfort Adedokun,druskininkai2026,no_lift,RR-,profondeur_insuffisante,0.542,0.514,0.509,0.585,0.571,0.568
+mA3bN8JZaGE_sq_031,Shaniele Suitauloa,druskininkai2026,good,---,none,0.459,0.431,0.426,0.492,0.479,0.476
+mA3bN8JZaGE_sq_033,Regitze Letting,druskininkai2026,no_lift,RRR,profondeur_insuffisante,0.503,0.512,0.513,0.544,0.571,0.576
+mA3bN8JZaGE_sq_034,Rosa Erimo Sabadell,druskininkai2026,good,---,none,0.718,0.76,0.766,0.713,0.781,0.793
+mA3bN8JZaGE_sq_035,Yan-Fei Zhao,druskininkai2026,good,---,none,0.458,0.465,0.467,0.477,0.494,0.497
+mA3bN8JZaGE_sq_036,Carla Sanchez Jorge,druskininkai2026,good,--R,none,0.498,0.52,0.524,0.534,0.579,0.588
+mA3bN8JZaGE_sq_037,Nour Abouassi,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.837,0.894,0.901,0.817,0.895,0.906
+mA3bN8JZaGE_sq_038,Jenna Laitinen,druskininkai2026,good,---,none,0.587,0.581,0.58,0.631,0.651,0.655
+mA3bN8JZaGE_sq_039,Miyu Matsuda,druskininkai2026,good,R--,none,0.541,0.535,0.534,0.58,0.595,0.597
+mA3bN8JZaGE_sq_040,Agnes Rudin,druskininkai2026,good,-R-,none,0.52,0.536,0.538,0.577,0.623,0.631
+mA3bN8JZaGE_sq_041,Nicole Coopoosamy,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.462,0.46,0.457,0.427,0.424,0.422
+mA3bN8JZaGE_sq_042,Liudmyla Bychok,druskininkai2026,good,---,none,0.603,0.633,0.638,0.645,0.699,0.709
+mYEfLA5VBYE_sq_001,Christoph Würflinger,tartu2023,good,---,none,0.426,0.419,0.419,0.428,0.421,0.42
+mYEfLA5VBYE_sq_002,Martin Simonsen,tartu2023,good,---,none,0.506,0.54,0.545,0.508,0.543,0.549
+mYEfLA5VBYE_sq_004,Nuutti Mansukoski,tartu2023,good,-R-,none,0.354,0.329,0.325,0.355,0.329,0.326
+mYEfLA5VBYE_sq_005,Steve Ringoot,tartu2023,good,---,none,0.366,0.329,0.324,0.366,0.329,0.324
+mYEfLA5VBYE_sq_006,Jacek Juszczyk,tartu2023,good,---,none,0.51,0.538,0.543,0.506,0.534,0.539
+mYEfLA5VBYE_sq_009,Stanley Odin,tartu2023,good,---,none,0.6,0.634,0.64,0.6,0.634,0.639
+mYEfLA5VBYE_sq_010,Cenk Koçak,tartu2023,good,---,none,0.356,0.324,0.321,0.355,0.323,0.319
+mYEfLA5VBYE_sq_011,Aaron Thompson #1,tartu2023,good,R--,none,0.314,0.275,0.269,0.315,0.276,0.27
+mYEfLA5VBYE_sq_012,Temur Samkharadze,tartu2023,good,---,none,0.328,0.293,0.287,0.327,0.29,0.284
+mYEfLA5VBYE_sq_013,Christoph Würflinger,tartu2023,good,---,none,0.405,0.385,0.382,0.406,0.386,0.383
+mYEfLA5VBYE_sq_014,Martin Simonsen,tartu2023,good,---,none,0.342,0.312,0.308,0.343,0.312,0.308
+mYEfLA5VBYE_sq_016,Steve Ringoot,tartu2023,good,---,none,0.351,0.308,0.302,0.352,0.309,0.302
+mYEfLA5VBYE_sq_017,Jacek Juszczyk,tartu2023,good,---,none,0.434,0.423,0.421,0.434,0.422,0.42
+mYEfLA5VBYE_sq_018,Nuutti Mansukoski,tartu2023,good,---,none,0.389,0.371,0.368,0.39,0.372,0.369
+mYEfLA5VBYE_sq_019,Jari Saario,tartu2023,good,---,none,0.545,0.576,0.58,0.546,0.577,0.582
+mYEfLA5VBYE_sq_020,Stanley Odin,tartu2023,good,---,none,0.752,0.813,0.821,0.751,0.812,0.821
+mYEfLA5VBYE_sq_021,Cenk Koçak,tartu2023,good,---,none,0.455,0.442,0.441,0.453,0.439,0.438
+mYEfLA5VBYE_sq_022,Aaron Thompson #1,tartu2023,good,---,none,0.517,0.515,0.516,0.516,0.514,0.515
+mYEfLA5VBYE_sq_023,Temur Samkharadze,tartu2023,good,---,none,0.426,0.389,0.383,0.425,0.386,0.38
+mYEfLA5VBYE_sq_024,Christoph Würflinger,tartu2023,good,---,none,0.524,0.521,0.521,0.522,0.519,0.518
+mYEfLA5VBYE_sq_025,Martin Simonsen,tartu2023,good,---,none,0.369,0.342,0.339,0.369,0.341,0.337
+mYEfLA5VBYE_sq_026,Steve Ringoot,tartu2023,no_lift,--R,unknown,0.455,0.419,0.414,0.454,0.417,0.412
+mYEfLA5VBYE_sq_028,Jacek Juszczyk,tartu2023,good,---,none,0.907,0.952,0.957,0.903,0.949,0.954
+mYEfLA5VBYE_sq_029,Nuutti Mansukoski,tartu2023,good,---,none,0.392,0.366,0.362,0.392,0.364,0.36
+mYEfLA5VBYE_sq_030,Jari Saario,tartu2023,good,-R-,none,0.503,0.471,0.466,0.502,0.469,0.464
+mYEfLA5VBYE_sq_032,Stanley Odin,tartu2023,good,---,none,0.378,0.35,0.346,0.378,0.349,0.345
+mYEfLA5VBYE_sq_033,Cenk Koçak,tartu2023,good,---,none,0.4,0.368,0.364,0.399,0.366,0.361
+mYEfLA5VBYE_sq_034,Aaron Thompson #1,tartu2023,no_lift,YYY,autre_faute_ou_essai_non_termine,0.534,0.532,0.532,0.537,0.537,0.537
+mYEfLA5VBYE_sq_035,Temur Samkharadze,tartu2023,good,---,none,0.439,0.424,0.422,0.44,0.425,0.423
+ob8CMXwB5IA_sq_001,Selma Chauvin,reno2026,good,,none,0.345,0.312,0.307,0.339,0.278,0.265
+ob8CMXwB5IA_sq_002,Stefanie Glanzmann,reno2026,no_lift,,unknown,0.462,0.455,0.453,0.44,0.433,0.433
+ob8CMXwB5IA_sq_003,Sheri Miles,reno2026,good,,none,0.23,0.182,0.176,0.257,0.173,0.158
+ob8CMXwB5IA_sq_004,Alexis Salkin-Hayto,reno2026,good,,none,0.638,0.666,0.672,0.654,0.672,0.674
+ob8CMXwB5IA_sq_005,Alexis Goldstein,reno2026,good,,none,0.648,0.688,0.694,0.653,0.692,0.695
+ob8CMXwB5IA_sq_006,Sandi Klempner,reno2026,good,,none,0.241,0.192,0.185,0.255,0.166,0.15
+ob8CMXwB5IA_sq_007,Lina Strinnholm,reno2026,good,,none,0.29,0.248,0.242,0.292,0.219,0.205
+ob8CMXwB5IA_sq_008,Lisa Retallack,reno2026,no_lift,,profondeur_insuffisante,0.44,0.441,0.441,0.419,0.411,0.411
+ob8CMXwB5IA_sq_009,Iolanda Costa Zolyome,reno2026,good,,none,0.323,0.287,0.282,0.321,0.25,0.236
+ob8CMXwB5IA_sq_010,Stefanie Glanzmann,reno2026,good,,none,0.631,0.671,0.677,0.67,0.713,0.717
+ob8CMXwB5IA_sq_011,Selma Chauvin,reno2026,good,,none,0.276,0.244,0.239,0.282,0.225,0.215
+ob8CMXwB5IA_sq_012,Alexis Salkin-Hayto,reno2026,good,,none,0.31,0.255,0.248,0.323,0.225,0.207
+ob8CMXwB5IA_sq_013,Sheri Miles,reno2026,good,,none,0.314,0.272,0.267,0.347,0.273,0.258
+ob8CMXwB5IA_sq_014,Alexis Goldstein,reno2026,good,,none,0.384,0.366,0.364,0.369,0.326,0.318
+ob8CMXwB5IA_sq_015,Lisa Retallack,reno2026,good,,none,0.436,0.413,0.411,0.454,0.403,0.391
+ob8CMXwB5IA_sq_016,Sandi Klempner,reno2026,good,,none,0.258,0.208,0.201,0.277,0.197,0.183
+ob8CMXwB5IA_sq_017,Lina Strinnholm,reno2026,good,,none,0.399,0.349,0.341,0.392,0.298,0.278
+ob8CMXwB5IA_sq_018,Iolanda Costa Zolyome,reno2026,good,,none,0.316,0.278,0.273,0.346,0.267,0.251
+ob8CMXwB5IA_sq_019,Stefanie Glanzmann,reno2026,good,,none,0.367,0.327,0.321,0.391,0.315,0.299
+ob8CMXwB5IA_sq_020,Selma Chauvin,reno2026,good,,none,0.296,0.265,0.261,0.304,0.245,0.234
+ob8CMXwB5IA_sq_021,Alexis Salkin-Hayto,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.604,0.635,0.639,0.583,0.62,0.625
+ob8CMXwB5IA_sq_022,Sheri Miles,reno2026,good,,none,0.332,0.29,0.284,0.351,0.275,0.26
+ob8CMXwB5IA_sq_023,Alexis Goldstein,reno2026,good,,none,0.507,0.516,0.518,0.478,0.467,0.464
+ob8CMXwB5IA_sq_024,Lisa Retallack,reno2026,no_lift,,profondeur_insuffisante,0.578,0.602,0.606,0.537,0.559,0.566
+ob8CMXwB5IA_sq_025,Sandi Klempner,reno2026,good,,none,0.338,0.311,0.307,0.34,0.283,0.272
+ob8CMXwB5IA_sq_026,Lina Strinnholm,reno2026,good,,none,0.405,0.353,0.345,0.392,0.3,0.28
+ob8CMXwB5IA_sq_027,Iolanda Costa Zolyome,reno2026,good,,none,0.504,0.513,0.515,0.479,0.469,0.466
+ob8CMXwB5IA_sq_028,Brydie Anderson,reno2026,good,,none,0.384,0.369,0.367,0.38,0.34,0.332
+ob8CMXwB5IA_sq_029,Nga Te Ahuru,reno2026,good,,none,0.19,0.124,0.115,0.283,0.213,0.201
+ob8CMXwB5IA_sq_030,Kristine Bayntun,reno2026,good,,none,0.247,0.203,0.197,0.255,0.171,0.156
+ob8CMXwB5IA_sq_031,Carmen Hernandez,reno2026,no_lift,,profondeur_insuffisante|autre_faute_ou_essai_non_termine,0.429,0.423,0.423,0.414,0.378,0.371
+ob8CMXwB5IA_sq_032,Inara Kuisele,reno2026,good,,none,0.224,0.173,0.167,0.242,0.156,0.141
+ob8CMXwB5IA_sq_033,Claire Roberts,reno2026,good,,none,0.327,0.299,0.295,0.324,0.264,0.253
+ob8CMXwB5IA_sq_034,Zuzana Bitterová,reno2026,good,,none,0.314,0.284,0.281,0.322,0.267,0.258
+ob8CMXwB5IA_sq_035,Laititia Hinaata Teriinoho,reno2026,good,,none,0.22,0.174,0.168,0.242,0.17,0.159
+ob8CMXwB5IA_sq_036,Maria Taccone,reno2026,good,,none,0.376,0.36,0.358,0.351,0.308,0.3
+ob8CMXwB5IA_sq_037,Brydie Anderson,reno2026,good,,none,0.381,0.364,0.362,0.38,0.339,0.331
+ob8CMXwB5IA_sq_038,Nga Te Ahuru,reno2026,good,,none,0.402,0.381,0.378,0.391,0.342,0.333
+ob8CMXwB5IA_sq_039,Carmen Hernandez,reno2026,good,,none,0.455,0.448,0.448,0.464,0.437,0.43
+ob8CMXwB5IA_sq_040,Kristine Bayntun,reno2026,good,,none,0.374,0.349,0.347,0.364,0.307,0.295
+ob8CMXwB5IA_sq_041,Inara Kuisele,reno2026,good,,none,0.408,0.394,0.392,0.417,0.394,0.391
+ob8CMXwB5IA_sq_042,Laititia Hinaata Teriinoho,reno2026,good,,none,0.355,0.333,0.33,0.372,0.338,0.334
+ob8CMXwB5IA_sq_043,Claire Roberts,reno2026,good,,none,0.303,0.268,0.263,0.303,0.242,0.231
+ob8CMXwB5IA_sq_044,Zuzana Bitterová,reno2026,good,,none,0.338,0.295,0.288,0.355,0.295,0.282
+ob8CMXwB5IA_sq_045,Maria Taccone,reno2026,good,,none,0.385,0.368,0.366,0.367,0.322,0.313
+ob8CMXwB5IA_sq_046,Brydie Anderson,reno2026,good,,none,0.393,0.38,0.378,0.38,0.346,0.339
+ob8CMXwB5IA_sq_047,Nga Te Ahuru,reno2026,good,,none,0.423,0.401,0.397,0.419,0.367,0.356
+ob8CMXwB5IA_sq_048,Carmen Hernandez,reno2026,good,,none,0.38,0.352,0.347,0.376,0.314,0.301
+ob8CMXwB5IA_sq_049,Kristine Bayntun,reno2026,good,,none,0.357,0.329,0.325,0.357,0.299,0.288
+ob8CMXwB5IA_sq_050,Inara Kuisele,reno2026,good,,none,0.324,0.285,0.279,0.355,0.302,0.292
+ob8CMXwB5IA_sq_051,Claire Roberts,reno2026,good,,none,0.398,0.375,0.371,0.386,0.328,0.315
+ob8CMXwB5IA_sq_052,Laititia Hinaata Teriinoho,reno2026,good,,none,0.432,0.407,0.404,0.422,0.365,0.354
+ob8CMXwB5IA_sq_053,Zuzana Bitterová,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.434,0.405,0.4,0.428,0.372,0.359
+ob8CMXwB5IA_sq_054,Maria Taccone,reno2026,good,,none,0.337,0.307,0.303,0.341,0.28,0.268
+saKUqe3Kdh8_sq_001,Yim Chee Liang,chemnitz2025,good,---,none,0.513,0.535,0.539,0.49,0.496,0.494
+saKUqe3Kdh8_sq_002,Eri Inoue,chemnitz2025,good,---,none,0.298,0.262,0.256,0.303,0.254,0.244
+saKUqe3Kdh8_sq_003,Rachel Tan Li Ting,chemnitz2025,good,---,none,0.289,0.253,0.248,0.295,0.255,0.248
+saKUqe3Kdh8_sq_004,Andria Chatzigianni,chemnitz2025,good,---,none,0.446,0.442,0.441,0.431,0.405,0.397
+saKUqe3Kdh8_sq_005,Lindiwe Mchunu,chemnitz2025,good,---,none,0.294,0.258,0.253,0.287,0.237,0.227
+saKUqe3Kdh8_sq_006,Lea Žunić,chemnitz2025,good,R--,none,0.44,0.434,0.433,0.415,0.39,0.383
+saKUqe3Kdh8_sq_007,Hinano Miura,chemnitz2025,good,---,none,0.402,0.383,0.379,0.398,0.375,0.369
+saKUqe3Kdh8_sq_008,Xiyao Liu,chemnitz2025,good,---,none,0.4,0.391,0.39,0.395,0.375,0.37
+saKUqe3Kdh8_sq_009,Deimantė Žurinskaitė,chemnitz2025,no_lift,RR-,profondeur_insuffisante,0.521,0.543,0.546,0.511,0.514,0.51
+saKUqe3Kdh8_sq_010,Ewelina Kalinowska,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.404,0.39,0.387,0.399,0.369,0.36
+saKUqe3Kdh8_sq_011,Yim Chee Liang,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.586,0.63,0.637,0.577,0.609,0.612
+saKUqe3Kdh8_sq_012,Rachel Tan Li Ting,chemnitz2025,good,---,none,0.384,0.375,0.374,0.382,0.36,0.353
+saKUqe3Kdh8_sq_013,Eri Inoue,chemnitz2025,good,---,none,0.39,0.372,0.369,0.378,0.344,0.336
+saKUqe3Kdh8_sq_014,Andria Chatzigianni,chemnitz2025,good,---,none,0.48,0.492,0.494,0.461,0.445,0.438
+saKUqe3Kdh8_sq_015,Lea Žunić,chemnitz2025,good,---,none,0.465,0.458,0.457,0.482,0.477,0.476
+saKUqe3Kdh8_sq_016,Lindiwe Mchunu,chemnitz2025,good,B--,none,0.298,0.263,0.258,0.288,0.244,0.236
+saKUqe3Kdh8_sq_017,Hinano Miura,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.687,0.74,0.747,0.73,0.785,0.792
+saKUqe3Kdh8_sq_018,Deimantė Žurinskaitė,chemnitz2025,good,---,none,0.575,0.6,0.603,0.555,0.563,0.561
+saKUqe3Kdh8_sq_019,Xiyao Liu,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.508,0.529,0.533,0.492,0.494,0.49
+saKUqe3Kdh8_sq_020,Ewelina Kalinowska,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.492,0.504,0.506,0.491,0.495,0.494
+saKUqe3Kdh8_sq_021,Yim Chee Liang,chemnitz2025,no_lift,-RR,profondeur_insuffisante,0.606,0.656,0.664,0.592,0.626,0.629
+saKUqe3Kdh8_sq_022,Rachel Tan Li Ting,chemnitz2025,good,---,none,0.493,0.506,0.509,0.479,0.474,0.47
+saKUqe3Kdh8_sq_023,Eri Inoue,chemnitz2025,good,---,none,0.411,0.392,0.388,0.404,0.373,0.364
+saKUqe3Kdh8_sq_024,Andria Chatzigianni,chemnitz2025,good,---,none,0.502,0.516,0.519,0.474,0.463,0.457
+saKUqe3Kdh8_sq_025,Lea Žunić,chemnitz2025,good,---,none,0.51,0.513,0.514,0.506,0.503,0.501
+saKUqe3Kdh8_sq_026,Hinano Miura,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.396,0.385,0.383,0.409,0.391,0.387
+saKUqe3Kdh8_sq_027,Lindiwe Mchunu,chemnitz2025,good,---,none,0.293,0.256,0.25,0.3,0.257,0.249
+saKUqe3Kdh8_sq_028,Ewelina Kalinowska,chemnitz2025,good,--R,none,0.392,0.376,0.373,0.385,0.358,0.351
+saKUqe3Kdh8_sq_029,Xiyao Liu,chemnitz2025,no_lift,BB-,verrouillage_ou_remontee,0.557,0.565,0.567,0.534,0.521,0.514
+saKUqe3Kdh8_sq_030,Deimantė Žurinskaitė,chemnitz2025,good,---,none,0.552,0.577,0.581,0.528,0.529,0.525
+saKUqe3Kdh8_sq_031,Catherine Kilmartin,chemnitz2025,good,---,none,0.291,0.247,0.24,0.298,0.248,0.24
+saKUqe3Kdh8_sq_032,Érica Batista Bueno,chemnitz2025,good,---,none,0.455,0.454,0.454,0.477,0.478,0.478
+saKUqe3Kdh8_sq_033,Katja Aeschbacher,chemnitz2025,good,---,none,0.46,0.467,0.468,0.447,0.43,0.424
+saKUqe3Kdh8_sq_034,Amanda Seow,chemnitz2025,good,---,none,0.397,0.384,0.381,0.412,0.401,0.399
+saKUqe3Kdh8_sq_035,Clara Haulot,chemnitz2025,good,---,none,0.291,0.252,0.246,0.281,0.226,0.214
+saKUqe3Kdh8_sq_036,Nataliia Zhukovska,chemnitz2025,good,R--,none,0.561,0.581,0.584,0.541,0.559,0.562
+saKUqe3Kdh8_sq_037,Jone Maguregi Rodriguez,chemnitz2025,good,---,none,0.36,0.339,0.335,0.352,0.307,0.295
+saKUqe3Kdh8_sq_038,Martine Ingemann Joergensen,chemnitz2025,good,---,none,0.325,0.307,0.304,0.31,0.274,0.264
+saKUqe3Kdh8_sq_039,Helena Mariella Decker,chemnitz2025,good,---,none,0.473,0.485,0.487,0.467,0.476,0.478
+saKUqe3Kdh8_sq_040,Kateřina Procházková,chemnitz2025,good,---,none,0.494,0.511,0.513,0.47,0.463,0.457
+saKUqe3Kdh8_sq_041,Catherine Kilmartin,chemnitz2025,good,---,none,0.421,0.407,0.406,0.406,0.38,0.375
+saKUqe3Kdh8_sq_042,Érica Batista Bueno,chemnitz2025,good,R--,none,0.514,0.439,0.422,0.505,0.396,0.363
+saKUqe3Kdh8_sq_043,Katja Aeschbacher,chemnitz2025,good,---,none,0.583,0.61,0.614,0.567,0.577,0.575
+saKUqe3Kdh8_sq_044,Amanda Seow,chemnitz2025,good,---,none,0.445,0.445,0.445,0.445,0.434,0.43
+saKUqe3Kdh8_sq_045,Nataliia Zhukovska,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.46,0.469,0.47,0.468,0.468,0.466
+saKUqe3Kdh8_sq_046,Clara Haulot,chemnitz2025,good,---,none,0.356,0.321,0.315,0.347,0.303,0.292
+saKUqe3Kdh8_sq_047,Jone Maguregi Rodriguez,chemnitz2025,good,---,none,0.423,0.412,0.411,0.412,0.385,0.377
+saKUqe3Kdh8_sq_048,Martine Ingemann Joergensen,chemnitz2025,good,---,none,0.475,0.453,0.449,0.477,0.46,0.456
+saKUqe3Kdh8_sq_049,Helena Mariella Decker,chemnitz2025,good,---,none,0.446,0.437,0.436,0.472,0.493,0.499
+saKUqe3Kdh8_sq_050,Catherine Kilmartin,chemnitz2025,good,---,none,0.457,0.437,0.433,0.453,0.438,0.435
+saKUqe3Kdh8_sq_051,Érica Batista Bueno,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.496,0.503,0.504,0.511,0.521,0.522
+saKUqe3Kdh8_sq_052,Katja Aeschbacher,chemnitz2025,good,---,none,0.304,0.282,0.288,0.439,0.338,0.303
+saKUqe3Kdh8_sq_053,Nataliia Zhukovska,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.553,0.575,0.579,0.557,0.569,0.569
+saKUqe3Kdh8_sq_054,Amanda Seow,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.788,0.851,0.86,0.742,0.798,0.804
+saKUqe3Kdh8_sq_055,Jone Maguregi Rodriguez,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.355,0.338,0.336,0.35,0.314,0.304
+saKUqe3Kdh8_sq_056,Clara Haulot,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.501,0.483,0.479,0.477,0.446,0.435
+saKUqe3Kdh8_sq_057,Martine Ingemann Joergensen,chemnitz2025,good,---,none,0.567,0.559,0.557,0.566,0.559,0.554
+saKUqe3Kdh8_sq_058,Helena Mariella Decker,chemnitz2025,good,---,none,0.539,0.55,0.552,0.536,0.543,0.543
+vwoCgTdPq04_sq_001,Tania Reiher,reno2026,no_lift,,profondeur_insuffisante,0.433,0.437,0.438,0.406,0.398,0.398
+vwoCgTdPq04_sq_002,Maare Kauppinen,reno2026,good,,none,0.377,0.356,0.353,0.366,0.327,0.319
+vwoCgTdPq04_sq_003,Amelie Mayo,reno2026,good,,none,0.459,0.455,0.455,0.446,0.418,0.412
+vwoCgTdPq04_sq_004,Kylie Dwyer,reno2026,good,,none,0.301,0.263,0.258,0.303,0.235,0.222
+vwoCgTdPq04_sq_005,Bobby-Jo Williamson,reno2026,good,,none,0.301,0.27,0.265,0.314,0.259,0.249
+vwoCgTdPq04_sq_007,Siri Hoogen,reno2026,good,,none,0.314,0.272,0.265,0.323,0.246,0.23
+vwoCgTdPq04_sq_008,Joah Iannotta,reno2026,good,,none,0.247,0.21,0.204,0.247,0.176,0.164
+vwoCgTdPq04_sq_009,Tania Reiher,reno2026,no_lift,,unknown,0.445,0.453,0.454,0.432,0.445,0.451
+vwoCgTdPq04_sq_010,Maare Kauppinen,reno2026,no_lift,,unknown,0.432,0.425,0.423,0.414,0.395,0.391
+vwoCgTdPq04_sq_011,Amelie Mayo,reno2026,good,,none,0.415,0.391,0.388,0.392,0.332,0.32
+vwoCgTdPq04_sq_012,Kylie Dwyer,reno2026,good,,none,0.403,0.378,0.375,0.394,0.339,0.328
+vwoCgTdPq04_sq_013,Bobby-Jo Williamson,reno2026,good,,none,0.28,0.245,0.239,0.283,0.227,0.217
+vwoCgTdPq04_sq_015,Siri Hoogen,reno2026,good,,none,0.333,0.296,0.291,0.337,0.262,0.246
+vwoCgTdPq04_sq_016,Joah Iannotta,reno2026,good,,none,0.324,0.296,0.292,0.327,0.267,0.255
+vwoCgTdPq04_sq_017,Tania Reiher,reno2026,good,,none,0.378,0.365,0.363,0.371,0.345,0.341
+vwoCgTdPq04_sq_018,Maare Kauppinen,reno2026,good,,none,0.348,0.326,0.324,0.35,0.286,0.273
+vwoCgTdPq04_sq_019,Kylie Dwyer,reno2026,no_lift,,unknown,0.431,0.4,0.395,0.41,0.342,0.329
+vwoCgTdPq04_sq_020,Amelie Mayo,reno2026,no_lift,,autre_faute_ou_essai_non_termine,0.651,0.693,0.7,0.618,0.666,0.676
+vwoCgTdPq04_sq_021,Bobby-Jo Williamson,reno2026,good,,none,0.304,0.273,0.268,0.311,0.266,0.259
+vwoCgTdPq04_sq_023,Siri Hoogen,reno2026,good,,none,0.364,0.32,0.313,0.361,0.279,0.262
+vwoCgTdPq04_sq_024,Joah Iannotta,reno2026,good,,none,0.265,0.231,0.225,0.271,0.205,0.193
+wQkrGcbSMko_sq_001,Ding Kai Tan,chemnitz2025,good,---,none,0.332,0.303,0.3,0.333,0.298,0.293
+wQkrGcbSMko_sq_002,Daniel Duke #1,chemnitz2025,good,---,none,0.352,0.331,0.328,0.345,0.313,0.307
+wQkrGcbSMko_sq_003,Marin Milikić,chemnitz2025,good,---,none,0.435,0.437,0.438,0.417,0.406,0.401
+wQkrGcbSMko_sq_004,Alexandros Kinanis,chemnitz2025,good,---,none,0.475,0.477,0.477,0.466,0.447,0.441
+wQkrGcbSMko_sq_005,Jaco Jacobsz,chemnitz2025,good,---,none,0.464,0.456,0.455,0.459,0.45,0.449
+wQkrGcbSMko_sq_006,Arturo Axel Arredondo Carrasco,chemnitz2025,good,---,none,0.29,0.246,0.239,0.284,0.235,0.228
+wQkrGcbSMko_sq_007,Benjamin Sacco,chemnitz2025,good,---,none,0.491,0.492,0.492,0.487,0.479,0.477
+wQkrGcbSMko_sq_008,Winston Ang,chemnitz2025,good,---,none,0.289,0.246,0.24,0.293,0.255,0.25
+wQkrGcbSMko_sq_009,Bernardo Ibañez Pawahton,chemnitz2025,no_lift,RB-,profondeur_insuffisante|verrouillage_ou_remontee,0.705,0.69,0.686,0.818,0.855,0.873
+wQkrGcbSMko_sq_010,Daniel Duke #1,chemnitz2025,good,---,none,0.425,0.418,0.42,0.414,0.4,0.403
+wQkrGcbSMko_sq_011,Ding Kai Tan,chemnitz2025,good,---,none,0.418,0.408,0.407,0.417,0.395,0.389
+wQkrGcbSMko_sq_012,Marin Milikić,chemnitz2025,good,-R-,none,0.79,0.843,0.85,0.851,0.902,0.909
+wQkrGcbSMko_sq_013,Alexandros Kinanis,chemnitz2025,no_lift,RR-,profondeur_insuffisante,0.627,0.642,0.643,0.681,0.712,0.724
+wQkrGcbSMko_sq_014,Jaco Jacobsz,chemnitz2025,good,---,none,0.542,0.548,0.549,0.534,0.532,0.531
+wQkrGcbSMko_sq_016,Arturo Axel Arredondo Carrasco,chemnitz2025,good,---,none,0.752,0.832,0.843,0.869,0.923,0.923
+wQkrGcbSMko_sq_017,Benjamin Sacco,chemnitz2025,good,-B-,none,0.445,0.431,0.428,0.442,0.431,0.43
+wQkrGcbSMko_sq_018,Winston Ang,chemnitz2025,unknown,---,unknown,0.433,0.427,0.426,0.435,0.426,0.424
+wQkrGcbSMko_sq_019,Bernardo Ibañez Pawahton,chemnitz2025,good,R--,none,0.407,0.386,0.383,0.395,0.366,0.361
+wQkrGcbSMko_sq_021,Daniel Duke #1,chemnitz2025,good,---,none,0.465,0.407,0.398,0.495,0.45,0.443
+wQkrGcbSMko_sq_022,Marin Milikić,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.729,0.777,0.784,0.703,0.748,0.755
+wQkrGcbSMko_sq_023,Ding Kai Tan,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.741,0.733,0.729,0.85,0.89,0.905
+wQkrGcbSMko_sq_024,Alexandros Kinanis,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.425,0.416,0.415,0.41,0.395,0.393
+wQkrGcbSMko_sq_026,Jaco Jacobsz,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.732,0.772,0.778,0.685,0.726,0.734
+wQkrGcbSMko_sq_027,Arturo Axel Arredondo Carrasco,chemnitz2025,good,---,none,0.39,0.371,0.368,0.39,0.368,0.364
+wQkrGcbSMko_sq_028,Benjamin Sacco,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.54,0.541,0.541,0.545,0.549,0.549
+wQkrGcbSMko_sq_030,Winston Ang,chemnitz2025,no_lift,R-R,profondeur_insuffisante,0.498,0.497,0.497,0.496,0.499,0.501
+wQkrGcbSMko_sq_031,Bernardo Ibañez Pawahton,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.709,0.762,0.771,0.636,0.677,0.684
+wQkrGcbSMko_sq_032,Vít Okrouhlý,chemnitz2025,good,---,none,0.473,0.495,0.5,0.446,0.451,0.45
+wQkrGcbSMko_sq_033,Abdallah Mohamed,chemnitz2025,good,---,none,0.606,0.606,0.604,0.671,0.686,0.685
+wQkrGcbSMko_sq_034,Jonathan Akagha,chemnitz2025,good,---,none,0.452,0.457,0.458,0.45,0.454,0.456
+wQkrGcbSMko_sq_035,Adrian Świerczyński,chemnitz2025,good,---,none,0.337,0.298,0.292,0.366,0.345,0.341
+wQkrGcbSMko_sq_036,Hung Phan,chemnitz2025,good,---,none,0.334,0.303,0.298,0.335,0.296,0.288
+wQkrGcbSMko_sq_037,Uroš Pihler,chemnitz2025,good,--R,none,0.475,0.459,0.455,0.524,0.543,0.514
+wQkrGcbSMko_sq_038,Jonathan Celis,chemnitz2025,good,---,none,0.365,0.359,0.359,0.38,0.374,0.378
+wQkrGcbSMko_sq_040,Matteo Marzolla,chemnitz2025,no_lift,RRR,profondeur_insuffisante,0.481,0.503,0.507,0.473,0.489,0.492
+wQkrGcbSMko_sq_041,Tomáš Schránil,chemnitz2025,no_lift,B-R,verrouillage_ou_remontee|profondeur_insuffisante,0.552,0.557,0.557,0.564,0.565,0.564
+wQkrGcbSMko_sq_042,Ayuto Motoki,chemnitz2025,good,---,none,0.345,0.324,0.321,0.348,0.326,0.323
+wQkrGcbSMko_sq_043,Fares Sboui,chemnitz2025,good,---,none,0.39,0.366,0.363,0.378,0.348,0.343
+wQkrGcbSMko_sq_044,Timo Jakobi,chemnitz2025,good,---,none,0.388,0.377,0.376,0.394,0.374,0.37
+wQkrGcbSMko_sq_045,Vít Okrouhlý,chemnitz2025,good,---,none,0.28,0.229,0.221,0.291,0.246,0.24
+wQkrGcbSMko_sq_046,Abdallah Mohamed,chemnitz2025,good,---,none,0.361,0.331,0.326,0.358,0.326,0.321
+wQkrGcbSMko_sq_047,Jonathan Akagha,chemnitz2025,good,---,none,0.544,0.567,0.571,0.537,0.557,0.56
+wQkrGcbSMko_sq_049,Matteo Marzolla,chemnitz2025,good,--R,none,0.415,0.412,0.412,0.416,0.408,0.407
+wQkrGcbSMko_sq_050,Hung Phan,chemnitz2025,good,R--,none,0.428,0.418,0.416,0.426,0.409,0.404
+wQkrGcbSMko_sq_051,Uroš Pihler,chemnitz2025,good,---,none,0.537,0.545,0.546,0.541,0.549,0.55
+wQkrGcbSMko_sq_052,Tomáš Schránil,chemnitz2025,good,R--,none,0.45,0.448,0.448,0.455,0.454,0.456
+wQkrGcbSMko_sq_053,Adrian Świerczyński,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.703,0.757,0.765,0.706,0.762,0.771
+wQkrGcbSMko_sq_054,Jonathan Celis,chemnitz2025,good,-R-,none,0.431,0.43,0.43,0.437,0.432,0.432
+wQkrGcbSMko_sq_055,Ayuto Motoki,chemnitz2025,good,---,none,0.381,0.368,0.366,0.378,0.364,0.362
+wQkrGcbSMko_sq_056,Fares Sboui,chemnitz2025,good,---,none,0.134,0.011,0.007,0.806,0.293,0.188
+wQkrGcbSMko_sq_057,Timo Jakobi,chemnitz2025,good,R--,none,0.739,0.748,0.747,0.825,0.869,0.887
+wQkrGcbSMko_sq_058,Vít Okrouhlý,chemnitz2025,good,---,none,0.475,0.486,0.489,0.457,0.462,0.462
+wQkrGcbSMko_sq_059,Jonathan Akagha,chemnitz2025,good,---,none,0.443,0.428,0.426,0.445,0.429,0.426
+wQkrGcbSMko_sq_060,Abdallah Mohamed,chemnitz2025,good,---,none,0.522,0.538,0.541,0.503,0.508,0.509
+wQkrGcbSMko_sq_061,Hung Phan,chemnitz2025,good,---,none,0.449,0.434,0.431,0.463,0.448,0.444
+wQkrGcbSMko_sq_062,Uroš Pihler,chemnitz2025,no_lift,YYY,autre_faute_ou_essai_non_termine,0.716,0.73,0.731,0.808,0.859,0.877
+wQkrGcbSMko_sq_064,Matteo Marzolla,chemnitz2025,no_lift,--R,unknown,0.507,0.517,0.519,0.509,0.517,0.517
+wQkrGcbSMko_sq_065,Tomáš Schránil,chemnitz2025,good,--R,none,0.482,0.472,0.47,0.487,0.485,0.487
+wQkrGcbSMko_sq_066,Jonathan Celis,chemnitz2025,good,---,none,0.423,0.414,0.413,0.428,0.422,0.423
+wQkrGcbSMko_sq_067,Ayuto Motoki,chemnitz2025,no_lift,BB-,verrouillage_ou_remontee,0.438,0.434,0.434,0.434,0.427,0.425
+wQkrGcbSMko_sq_068,Fares Sboui,chemnitz2025,good,---,none,0.36,0.323,0.323,0.322,0.251,0.242
+wQkrGcbSMko_sq_069,Timo Jakobi,chemnitz2025,good,-R-,none,0.453,0.451,0.45,0.463,0.458,0.456
+wxxHK8ndIvc_sq_002,Patrik Tomko,druskininkai2026,good,---,none,0.49,0.511,0.515,0.535,0.578,0.587
+wxxHK8ndIvc_sq_003,Dominic Boss,druskininkai2026,good,---,none,0.441,0.433,0.432,0.448,0.441,0.44
+wxxHK8ndIvc_sq_004,Martynas Norkus,druskininkai2026,good,---,none,0.398,0.383,0.381,0.4,0.382,0.378
+wxxHK8ndIvc_sq_005,Vitor de Paula,druskininkai2026,good,---,none,0.468,0.479,0.482,0.521,0.552,0.558
+wxxHK8ndIvc_sq_007,Hynek Fránek,druskininkai2026,good,---,none,0.398,0.391,0.39,0.418,0.416,0.416
+wxxHK8ndIvc_sq_008,Erik Mata,druskininkai2026,good,---,none,0.621,0.667,0.675,0.636,0.705,0.718
+wxxHK8ndIvc_sq_009,Rodrigo Jamar Santanna,druskininkai2026,good,---,none,0.497,0.499,0.499,0.529,0.54,0.543
+wxxHK8ndIvc_sq_011,Siwoo Jung,druskininkai2026,good,---,none,0.524,0.541,0.544,0.562,0.598,0.604
+wxxHK8ndIvc_sq_012,Patrik Tomko,druskininkai2026,good,---,none,0.411,0.395,0.392,0.436,0.419,0.416
+wxxHK8ndIvc_sq_013,Dominic Boss,druskininkai2026,good,R--,none,0.534,0.562,0.567,0.576,0.631,0.642
+wxxHK8ndIvc_sq_014,Martynas Norkus,druskininkai2026,good,---,none,0.5,0.487,0.485,0.518,0.509,0.507
+wxxHK8ndIvc_sq_015,Vitor de Paula,druskininkai2026,good,---,none,0.54,0.541,0.541,0.553,0.569,0.573
+wxxHK8ndIvc_sq_016,Erik Mata,druskininkai2026,good,--R,none,0.615,0.657,0.665,0.666,0.731,0.743
+wxxHK8ndIvc_sq_017,Rodrigo Jamar Santanna,druskininkai2026,no_lift,Y(RY)Y,autre_faute_ou_essai_non_termine|profondeur_insuffisante,0.766,0.819,0.826,0.804,0.878,0.89
+wxxHK8ndIvc_sq_018,Hynek Fránek,druskininkai2026,good,---,none,0.411,0.408,0.408,0.429,0.433,0.434
+wxxHK8ndIvc_sq_020,Siwoo Jung,druskininkai2026,good,---,none,0.682,0.707,0.711,0.751,0.81,0.819
+wxxHK8ndIvc_sq_021,Dominic Boss,druskininkai2026,good,---,none,0.485,0.468,0.466,0.485,0.468,0.465
+wxxHK8ndIvc_sq_022,Martynas Norkus,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.68,0.72,0.727,0.668,0.719,0.728
+wxxHK8ndIvc_sq_023,Vitor de Paula,druskininkai2026,good,---,none,0.604,0.576,0.572,0.642,0.625,0.622
+wxxHK8ndIvc_sq_024,Patrik Tomko,druskininkai2026,good,---,none,0.447,0.421,0.417,0.486,0.465,0.46
+wxxHK8ndIvc_sq_025,Rodrigo Jamar Santanna,druskininkai2026,no_lift,YYY,autre_faute_ou_essai_non_termine,0.697,0.726,0.73,0.72,0.766,0.773
+wxxHK8ndIvc_sq_026,Erik Mata,druskininkai2026,good,R--,none,0.734,0.782,0.789,0.753,0.82,0.831
+wxxHK8ndIvc_sq_027,Hynek Fránek,druskininkai2026,good,---,none,0.501,0.522,0.525,0.534,0.577,0.586
+wxxHK8ndIvc_sq_028,Samuel Forsberg,druskininkai2026,good,---,none,0.402,0.39,0.388,0.433,0.43,0.43
+wxxHK8ndIvc_sq_029,Kenneth Nwaezeigwe,druskininkai2026,good,---,none,0.522,0.529,0.531,0.552,0.573,0.577
+wxxHK8ndIvc_sq_030,Matthew Henry #1,druskininkai2026,good,---,none,0.368,0.346,0.342,0.383,0.36,0.355
+wxxHK8ndIvc_sq_031,Alexander Örn Kárason,druskininkai2026,good,---,none,0.386,0.371,0.369,0.407,0.392,0.39
+wxxHK8ndIvc_sq_032,Jacob Slump,druskininkai2026,good,---,none,0.422,0.409,0.407,0.417,0.401,0.398
+wxxHK8ndIvc_sq_033,Imad Hamich,druskininkai2026,good,-R-,none,0.429,0.416,0.414,0.46,0.454,0.453
+wxxHK8ndIvc_sq_034,Bjarne Dücker,druskininkai2026,good,---,none,0.514,0.546,0.552,0.543,0.598,0.609
+wxxHK8ndIvc_sq_035,Jonathan Celis,druskininkai2026,good,---,none,0.461,0.473,0.475,0.486,0.508,0.512
+wxxHK8ndIvc_sq_036,Ilyes Bentalha,druskininkai2026,good,---,none,0.416,0.411,0.41,0.442,0.442,0.443
+wxxHK8ndIvc_sq_037,Samuel Forsberg,druskininkai2026,good,---,none,0.41,0.396,0.394,0.448,0.442,0.441
+wxxHK8ndIvc_sq_038,Kenneth Nwaezeigwe,druskininkai2026,good,---,none,0.442,0.397,0.39,0.454,0.406,0.399
+wxxHK8ndIvc_sq_039,Matthew Henry #1,druskininkai2026,good,---,none,0.394,0.373,0.369,0.407,0.383,0.378
+wxxHK8ndIvc_sq_040,Jacob Slump,druskininkai2026,good,---,none,0.545,0.577,0.582,0.581,0.635,0.645
+wxxHK8ndIvc_sq_041,Alexander Örn Kárason,druskininkai2026,good,---,none,0.411,0.397,0.395,0.428,0.414,0.412
+wxxHK8ndIvc_sq_042,Imad Hamich,druskininkai2026,good,---,none,0.347,0.291,0.282,0.353,0.266,0.249
+wxxHK8ndIvc_sq_043,Bjarne Dücker,druskininkai2026,good,---,none,0.524,0.553,0.558,0.562,0.613,0.623
+wxxHK8ndIvc_sq_044,Jonathan Celis,druskininkai2026,good,---,none,0.494,0.492,0.492,0.542,0.559,0.563
+wxxHK8ndIvc_sq_045,Ilyes Bentalha,druskininkai2026,good,---,none,0.554,0.582,0.587,0.578,0.624,0.633
+wxxHK8ndIvc_sq_046,Kenneth Nwaezeigwe,druskininkai2026,good,---,none,0.587,0.569,0.566,0.631,0.631,0.631
+wxxHK8ndIvc_sq_047,Samuel Forsberg,druskininkai2026,good,---,none,0.462,0.439,0.435,0.5,0.485,0.482
+wxxHK8ndIvc_sq_048,Jacob Slump,druskininkai2026,good,---,none,0.448,0.437,0.435,0.477,0.477,0.477
+wxxHK8ndIvc_sq_049,Matthew Henry #1,druskininkai2026,good,---,none,0.493,0.5,0.501,0.52,0.543,0.547
+wxxHK8ndIvc_sq_050,Alexander Örn Kárason,druskininkai2026,good,---,none,0.583,0.574,0.573,0.656,0.68,0.684
+wxxHK8ndIvc_sq_051,Imad Hamich,druskininkai2026,good,---,none,0.477,0.46,0.457,0.522,0.519,0.519
+wxxHK8ndIvc_sq_052,Bjarne Dücker,druskininkai2026,good,---,none,0.563,0.584,0.588,0.608,0.654,0.663
+wxxHK8ndIvc_sq_053,Jonathan Celis,druskininkai2026,good,---,none,0.517,0.528,0.53,0.555,0.582,0.587
+wxxHK8ndIvc_sq_054,Ilyes Bentalha,druskininkai2026,good,--B,none,0.587,0.606,0.609,0.618,0.655,0.662

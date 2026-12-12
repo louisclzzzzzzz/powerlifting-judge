@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_060",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "311909c8-2253-4d3c-b3a2-e548c310cd11",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se stabilise face caméra puis entame sa descente vers 16,5 s. Il atteint le point le plus bas à 19,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":21.5,\"t_move_start\":16.5}\n",
+    "duration_seconds": 15.236303,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se stabilise face caméra puis entame sa descente vers 16,5 s. Il atteint le point le plus bas à 19,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 21.5,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18421,
+      "output_tokens": 2873,
+      "thinking_tokens": 2475,
+      "cache_read_tokens": 13174,
+      "total_tokens": 21294
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se stabilise face caméra puis entame sa descente vers 16,5 s. Il atteint le point le plus bas à 19,0 s et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 21.5,
+    "t_move_start": 16.5
+  }
+}

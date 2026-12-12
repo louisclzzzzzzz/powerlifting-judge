@@ -1,0 +1,71 @@
+{
+  "clip_id": "KmJs0mtZOEM_sq_051",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 34.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "81911d6b-8484-485e-b1ef-74a9a92c086c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et se stabilise debout avant d'amorcer sa descente entre 18,5 s et 19,0 s jusqu'au point le plus bas à 20,5 s. Il reste bloqué à mi-remontée entre 21,5 s et 22,5 s, puis les suiveurs reprennent la barre à 23,0 s pour l'aider à se relever.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.7}\n",
+    "duration_seconds": 32.541654,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et se stabilise debout avant d'amorcer sa descente entre 18,5 s et 19,0 s jusqu'au point le plus bas à 20,5 s. Il reste bloqué à mi-remontée entre 21,5 s et 22,5 s, puis les suiveurs reprennent la barre à 23,0 s pour l'aider à se relever.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18644,
+      "output_tokens": 4143,
+      "thinking_tokens": 3708,
+      "cache_read_tokens": 13174,
+      "total_tokens": 22787
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et se stabilise debout avant d'amorcer sa descente entre 18,5 s et 19,0 s jusqu'au point le plus bas à 20,5 s. Il reste bloqué à mi-remontée entre 21,5 s et 22,5 s, puis les suiveurs reprennent la barre à 23,0 s pour l'aider à se relever.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.7
+  }
+}

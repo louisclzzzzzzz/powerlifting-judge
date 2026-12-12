@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "ea14e141cf227378e43734bb591af5360d90111e",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/ea14e141cf227378e43734bb591af5360d90111e/meet-data/ipf/2605/entries.csv",
+      "sha256": "a737d3c7a9462bed20533ba1e83621158040544e07162af2772593e308f5f80b"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/ea14e141cf227378e43734bb591af5360d90111e/meet-data/ipf/2605/meet.csv",
+      "sha256": "6ec2dc816c3d9c20dbd7b957d51f76b4ec8701df109a1f37c79a3158fc400d94"
+    }
+  },
+  "meet": {
+    "Federation": "IPF",
+    "Date": "2026-10-14",
+    "MeetCountry": "USA",
+    "MeetState": "",
+    "MeetTown": "Reno",
+    "MeetName": "World Masters Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-08T16:32:54+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "57",
+    "division": "Masters 3",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 6,
+  "n_attempts": 18,
+  "consistency_issues": []
+}

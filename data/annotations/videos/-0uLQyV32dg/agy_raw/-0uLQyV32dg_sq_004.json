@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_004",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6d9fcf2f-ded2-4083-a3b4-3a195ffeb160",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et recule pour se mettre en position. Elle entame la descente du squat juste après 20,5 s, atteint le point le plus bas à 21,5 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 20.681046,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et recule pour se mettre en position. Elle entame la descente du squat juste après 20,5 s, atteint le point le plus bas à 21,5 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18775,
+      "output_tokens": 3694,
+      "thinking_tokens": 3293,
+      "cache_read_tokens": 13293,
+      "total_tokens": 22469
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et recule pour se mettre en position. Elle entame la descente du squat juste après 20,5 s, atteint le point le plus bas à 21,5 s, puis remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

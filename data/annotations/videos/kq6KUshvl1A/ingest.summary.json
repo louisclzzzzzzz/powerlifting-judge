@@ -1,0 +1,131 @@
+{
+  "video_id": "kq6KUshvl1A",
+  "broadcast": "chemnitz2025",
+  "meet": "ipf/2503",
+  "category": "M 93 Open",
+  "section": {
+    "n_all": 297,
+    "n_squat": 101,
+    "squat_first_t": 729.1,
+    "squat_last_t": 7331.867,
+    "next_section_t": 8148.467
+  },
+  "aligned_agreement": {
+    "agree": 90,
+    "total": 98,
+    "rate": 0.9184,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 64,
+        "opl_no_lift": 7
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 26
+      }
+    }
+  },
+  "n_low_confidence": 6,
+  "unmatched_detections": [
+    67.0,
+    81.0,
+    93.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 26.0,
+      "t_verdict_hms": "0:38:31.53",
+      "athlete": "Juan Pereyra #2",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 59.0,
+      "t_verdict_hms": "1:16:15.73",
+      "athlete": "Rafael Dio",
+      "attempt": 3.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 68.0,
+      "t_verdict_hms": "1:26:43.53",
+      "athlete": "Alexander Örn Kárason",
+      "attempt": 1.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 72.0,
+      "t_verdict_hms": "1:30:58.50",
+      "athlete": "Jakub Bellak",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 75.0,
+      "t_verdict_hms": "1:33:44.97",
+      "athlete": "Adam Jones #1",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 84.0,
+      "t_verdict_hms": "1:43:44.90",
+      "athlete": "Alexander Wei Rui Ang",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 87.0,
+      "t_verdict_hms": "1:46:42.43",
+      "athlete": "Adam Jones #1",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 92.0,
+      "t_verdict_hms": "1:52:27.53",
+      "athlete": "Mohamad Tarek El Assi",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 98,
+  "results": {
+    "good": 65,
+    "no_lift": 33
+  },
+  "lights": {
+    "WWW": 50,
+    "RRR": 20,
+    "RWW": 10,
+    "WWR": 7,
+    "WRW": 4,
+    "WRR": 3,
+    "RWR": 3,
+    "RRW": 1
+  }
+}

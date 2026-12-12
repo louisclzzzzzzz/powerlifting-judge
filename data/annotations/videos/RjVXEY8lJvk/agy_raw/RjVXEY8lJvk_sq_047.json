@@ -1,0 +1,71 @@
+{
+  "clip_id": "RjVXEY8lJvk_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "7e3d462b-41c1-49c2-8d71-5d23082ccdf8",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Constance Crosby, Canada) s'installe sous la barre, la déracke et recule pour se placer. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 16.294026,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Constance Crosby, Canada) s'installe sous la barre, la déracke et recule pour se placer. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18336,
+      "output_tokens": 2973,
+      "thinking_tokens": 2569,
+      "cache_read_tokens": 13171,
+      "total_tokens": 21309
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Constance Crosby, Canada) s'installe sous la barre, la déracke et recule pour se placer. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

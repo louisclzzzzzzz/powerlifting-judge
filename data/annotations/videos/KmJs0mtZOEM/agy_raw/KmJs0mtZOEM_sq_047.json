@@ -1,0 +1,71 @@
+{
+  "clip_id": "KmJs0mtZOEM_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 30.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "2862c095-ef04-4354-9f1f-ed264858d7f7",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se positionne sous la barre et reste debout à se préparer jusqu'à 20,5 s, puis entame sa descente jusqu'au point le plus bas à 22,0 s. Il ne parvient pas à remonter seul et les suiveurs reprennent la barre vers 23,0 s pour la ramener en haut à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 28.633755,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se positionne sous la barre et reste debout à se préparer jusqu'à 20,5 s, puis entame sa descente jusqu'au point le plus bas à 22,0 s. Il ne parvient pas à remonter seul et les suiveurs reprennent la barre vers 23,0 s pour la ramener en haut à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18653,
+      "output_tokens": 3385,
+      "thinking_tokens": 2970,
+      "cache_read_tokens": 13171,
+      "total_tokens": 22038
+    }
+  },
+  "answer": {
+    "description": "L'athlète se positionne sous la barre et reste debout à se préparer jusqu'à 20,5 s, puis entame sa descente jusqu'au point le plus bas à 22,0 s. Il ne parvient pas à remonter seul et les suiveurs reprennent la barre vers 23,0 s pour la ramener en haut à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

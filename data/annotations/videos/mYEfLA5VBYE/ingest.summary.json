@@ -1,0 +1,60 @@
+{
+  "video_id": "mYEfLA5VBYE",
+  "broadcast": "tartu2023",
+  "meet": "epf/2310",
+  "category": "M 120+ Open",
+  "section": {
+    "n_all": 104,
+    "n_squat": 35,
+    "squat_first_t": 290.5,
+    "squat_last_t": 2605.067,
+    "next_section_t": 3868.133
+  },
+  "aligned_agreement": {
+    "agree": 29,
+    "total": 30,
+    "rate": 0.9667,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 1
+      }
+    }
+  },
+  "n_low_confidence": 8,
+  "unmatched_detections": [
+    3,
+    8,
+    15,
+    27,
+    31
+  ],
+  "disagreements": [
+    {
+      "det_id": 26,
+      "t_verdict_hms": "0:33:40.10",
+      "athlete": "Steve Ringoot",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 30,
+  "results": {
+    "good": 28,
+    "no_lift": 2
+  },
+  "lights": {
+    "WWW": 24,
+    "WRW": 3,
+    "RWW": 1,
+    "WWR": 1,
+    "RRR": 1
+  }
+}

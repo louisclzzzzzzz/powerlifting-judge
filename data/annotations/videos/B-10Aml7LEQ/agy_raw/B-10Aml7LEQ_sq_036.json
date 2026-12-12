@@ -1,0 +1,71 @@
+{
+  "clip_id": "B-10Aml7LEQ_sq_036",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 26.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "59f560f5-1896-4dfc-99a1-2efca719e89a",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se met en place avec la barre sur le dos puis entame sa descente en squat vers 15,7 s (entre 15,5 s et 16,0 s), atteint le point le plus bas vers 18,5 s, et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s.\",\"essai_termine\":true,\"t_bottom\":18.5,\"t_move_end\":21.5,\"t_move_start\":15.7}\n",
+    "duration_seconds": 24.677723,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se met en place avec la barre sur le dos puis entame sa descente en squat vers 15,7 s (entre 15,5 s et 16,0 s), atteint le point le plus bas vers 18,5 s, et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s.",
+      "essai_termine": true,
+      "t_bottom": 18.5,
+      "t_move_end": 21.5,
+      "t_move_start": 15.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18701,
+      "output_tokens": 4696,
+      "thinking_tokens": 4285,
+      "cache_read_tokens": 13165,
+      "total_tokens": 23397
+    }
+  },
+  "answer": {
+    "description": "L'athlète se met en place avec la barre sur le dos puis entame sa descente en squat vers 15,7 s (entre 15,5 s et 16,0 s), atteint le point le plus bas vers 18,5 s, et remonte complètement seul jusqu'au verrouillage des genoux à 21,5 s.",
+    "essai_termine": true,
+    "t_bottom": 18.5,
+    "t_move_end": 21.5,
+    "t_move_start": 15.7
+  }
+}

@@ -1,0 +1,35 @@
+# Bandeau d'athlète de la retransmission EPF European Open Classic 2026, Malte (epf/2604).
+# Géométrie mesurée sur 7_90qt_-zOE (1280x720) à 1745 s (Mara Hames, 3e squat, record d'Europe) :
+#
+#   [-76kg]        RANK 4 to 1                     [01:00]
+#   [GER drapeau]  Mara / Hames
+#        [202.5 rouge] [202.5 vert]  215.5          [202.5 jaune]
+#   [MANIAK]                                      MALTA 2026
+#
+# Ancre : le texte « MALTA 2026 » du bas (674, 671)-(758, 691). Champs relatifs à son coin haut-gauche.
+# Cases : vert = valide, rouge = refusé, texte blanc sans case = essai en cours, jaune = meilleur.
+# Fond des cases : noir (pas de background_hue).
+video_id: 7_90qt_-zOE
+anchor:
+  template_video: data/raw/7_90qt_-zOE.mp4
+  ref_time: 1745.0
+  rect_xyxy: [674, 671, 758, 691]
+  match_min: 0.8
+  search_xyxy: [60, 540, 1000, 720]   # doit contenir tous les champs (coordonnées relatives à la zone)
+fields:
+  rank: [-569, -108, -234, -86]   # « -76kg  RANK 4 to 1 »
+  country: [-549, -68, -494, -44]
+  name: [-439, -61, -244, -38]    # nom de famille seul (ligne du bas)
+  slot1: [-437, -30, -371, -7]
+  slot2: [-337, -30, -272, -7]
+  slot3: [-237, -30, -171, -7]
+  best: [-9, -30, 56, -7]
+slot_colors:
+  good: [40, 85]
+  no_lift: [[0, 10], [165, 180]]
+  best: [15, 35]
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan: {fps: 2, frames_per_banner: 6}

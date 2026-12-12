@@ -1,0 +1,71 @@
+{
+  "clip_id": "c3miZsS-l68_sq_022",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0da619b1-91e2-4396-896f-02cc16469a4b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 9,0 s, recule et se stabilise jusqu'à 20,5 s, puis entame sa descente. Il atteint le point le plus bas vers 22,0 s et reste bloqué en bas ; les suiveurs reprennent la barre vers 22,5 s et l'aident à remonter jusqu'à la fin de l'extrait (23,5 s).\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":22.5,\"t_move_start\":20.5}\n",
+    "duration_seconds": 14.216766,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 9,0 s, recule et se stabilise jusqu'à 20,5 s, puis entame sa descente. Il atteint le point le plus bas vers 22,0 s et reste bloqué en bas ; les suiveurs reprennent la barre vers 22,5 s et l'aident à remonter jusqu'à la fin de l'extrait (23,5 s).",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 22.5,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18351,
+      "output_tokens": 2339,
+      "thinking_tokens": 1914,
+      "cache_read_tokens": 13168,
+      "total_tokens": 20690
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 9,0 s, recule et se stabilise jusqu'à 20,5 s, puis entame sa descente. Il atteint le point le plus bas vers 22,0 s et reste bloqué en bas ; les suiveurs reprennent la barre vers 22,5 s et l'aident à remonter jusqu'à la fin de l'extrait (23,5 s).",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 22.5,
+    "t_move_start": 20.5
+  }
+}

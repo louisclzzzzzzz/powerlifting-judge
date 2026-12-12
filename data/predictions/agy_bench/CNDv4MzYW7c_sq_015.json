@@ -1,0 +1,71 @@
+{
+  "clip_id": "CNDv4MzYW7c_sq_015",
+  "model": "gemini-4-neon-medium",
+  "seconds": 58.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8164471d-60ee-4f08-9602-cc5c66c17d24",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète décharge la barre vers 16,0 s, recule pour se placer puis entame sa descente juste après 20,5 s jusqu'au point le plus bas à 22,0 s. Elle amorce légèrement la remontée à 22,5 s mais reste bloquée en bas et les suiveurs interviennent pour reprendre la barre vers 23,5 s.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":20.7}\n",
+    "duration_seconds": 56.46369,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète décharge la barre vers 16,0 s, recule pour se placer puis entame sa descente juste après 20,5 s jusqu'au point le plus bas à 22,0 s. Elle amorce légèrement la remontée à 22,5 s mais reste bloquée en bas et les suiveurs interviennent pour reprendre la barre vers 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 20.7
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 17859,
+      "output_tokens": 4665,
+      "thinking_tokens": 4251,
+      "cache_read_tokens": 12458,
+      "total_tokens": 22524
+    }
+  },
+  "answer": {
+    "description": "L'athlète décharge la barre vers 16,0 s, recule pour se placer puis entame sa descente juste après 20,5 s jusqu'au point le plus bas à 22,0 s. Elle amorce légèrement la remontée à 22,5 s mais reste bloquée en bas et les suiveurs interviennent pour reprendre la barre vers 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 20.7
+  }
+}

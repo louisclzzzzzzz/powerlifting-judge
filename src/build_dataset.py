@@ -95,6 +95,35 @@ def derive_reason(result: str, lights: str, cards: str, mapping: dict) -> tuple[
     return "|".join(reasons), notes
 
 
+# Motifs affichés en clair par le badge de Reno 2026 (barre rouge, après « NO LIFT ») →
+# codes de configs/card_mapping.yaml. Mots-clés, dans l'ordre de priorité.
+BADGE_REASONS = [
+    ("RED CARD", "profondeur_insuffisante"),
+    ("BLUE CARD", "verrouillage_ou_remontee"),
+    ("YELLOW CARD", "autre_faute_ou_essai_non_termine"),
+    ("DEEP", "profondeur_insuffisante"),
+    ("DEPTH", "profondeur_insuffisante"),
+    ("DOWNWARD", "verrouillage_ou_remontee"),
+    ("UPRIGHT", "verrouillage_ou_remontee"),
+    ("LOCK", "verrouillage_ou_remontee"),
+    ("KNEE", "verrouillage_ou_remontee"),
+]
+
+
+def badge_reason(text: str) -> str | None:
+    """« NO LIFT / NOT DEEP ENOUGH » → profondeur_insuffisante ; texte non reconnu → None."""
+    parts = [t.strip() for t in str(text or "").split("/") if t.strip()]
+    motifs = [t for t in parts if "GOOD" not in t and t != "NO LIFT"]
+    if not motifs:
+        return None
+    found = []
+    for m in motifs:
+        code = next((c for k, c in BADGE_REASONS if k in m), "autre_faute_ou_essai_non_termine")
+        if code not in found:
+            found.append(code)
+    return "|".join(found)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--clips", type=Path, default=ANN / "clips.csv")
@@ -102,6 +131,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--mapping", type=Path, default=ROOT / "configs" / "card_mapping.yaml")
     p.add_argument("--out", type=Path, default=ANN / "squats_v0.csv")
     p.add_argument("--force", action="store_true", help="écraser un squats_v0.csv déjà revu")
+    p.add_argument("--verdicts", type=Path, help="verdicts_detected.csv ; sa colonne badge_text (Reno 2026) "
+                   "donne le motif en clair quand il n'y a pas de cartons")
     args = p.parse_args(argv)
 
     if args.out.exists() and not args.force:
@@ -115,6 +146,12 @@ def main(argv: list[str] | None = None) -> int:
     al = pd.read_csv(args.aligned)
     al = al[al.det_id.notna()].astype({"det_id": int})
     df = clips.merge(al, on="det_id", how="left", suffixes=("", "_al"))
+    if args.verdicts is not None:
+        ver = pd.read_csv(args.verdicts)
+        if "badge_text" in ver:
+            df = df.merge(ver[["det_id", "badge_text"]], on="det_id", how="left")
+    if "badge_text" not in df:
+        df["badge_text"] = ""
     missing = df[df.athlete_al.isna()]
     if len(missing):
         sys.exit(f"clips sans alignement : {missing.clip_id.tolist()}")
@@ -126,8 +163,20 @@ def main(argv: list[str] | None = None) -> int:
         if r.banner_result in ("good", "no_lift") and r.banner_result != result:
             notes.append(f"bandeau ({r.banner_result}) ≠ OPL ({result})")
             result = "unknown"
-        reason, rnotes = derive_reason(result, r.lights, r.cards, mapping)
-        notes += rnotes
+        btxt = r.badge_text if isinstance(r.badge_text, str) else ""
+        if btxt:
+            # Badge (pas de cartons) : motif lu en clair quand la majorité est rouge.
+            notes.append(f"badge : {btxt}")
+            breason = badge_reason(btxt)
+            if result == "good":
+                reason = "none"
+            elif result == "no_lift" and r.lights.count("R") >= 2 and breason:
+                reason = breason
+            else:
+                reason = "unknown"
+        else:
+            reason, rnotes = derive_reason(result, r.lights, r.cards, mapping)
+            notes += rnotes
         if result == "no_lift" and r.lights.count("R") < 2:
             notes.append("refus confirmé par le bandeau suivant (case rouge)" if r.banner_result == "no_lift"
                          else "refus attesté par OPL seulement (pas de bandeau ultérieur)")

@@ -1,0 +1,76 @@
+{
+  "n_detected": 36,
+  "n_opl_attempts_group": 36,
+  "n_aligned": 36,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 35,
+    "total": 36,
+    "rate": 0.9722,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 30,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 21,
+    "total": 21
+  },
+  "disagreements": [
+    {
+      "det_id": 24,
+      "t_verdict_hms": "0:38:41.80",
+      "athlete": "Dariya Iskiv",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Maria Pezkine",
+      "Laura Rettig",
+      "Pia Marangoni",
+      "Krisztina Lilla Dékány",
+      "Miki Kuniyoshi",
+      "Barbora Josková",
+      "Mia Kovacs",
+      "Maiara Suellen Cabral da Silva",
+      "Hema Govind",
+      "Helene Marie Eckardt",
+      "Valerie Velemanová",
+      "Dariya Iskiv"
+    ]
+  ],
+  "not_in_video": [
+    "Bruna Bisol",
+    "Cranon Worford",
+    "Ellen Grönlund",
+    "Jorill Nese",
+    "Karlina Tongotea",
+    "Laura Mautalen",
+    "Mara Hames",
+    "Sophia Ellis",
+    "Zuzanna Mazur"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 135 kg entre Maria Pezkine, Laura Rettig → ordre observé",
+    "vague 1, round 1 : égalité à 177.5 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé",
+    "vague 1, round 2 : égalité à 142.5 kg entre Maria Pezkine, Laura Rettig → ordre observé",
+    "vague 1, round 2 : égalité à 175 kg entre Helene Marie Eckardt, Valerie Velemanová, Mia Kovacs → ordre observé",
+    "vague 1, round 2 : égalité à 187.5 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé",
+    "vague 1, round 3 : égalité à 180 kg entre Valerie Velemanová, Mia Kovacs → ordre observé",
+    "vague 1, round 3 : égalité à 190 kg entre Maiara Suellen Cabral da Silva, Hema Govind → ordre observé",
+    "vague 1, round 1 : égalité à 167.5 kg entre Mia Kovacs, Valerie Velemanová → ordre NON observé (tirage inconnu), choisi par l'alignement : Valerie Velemanová, Mia Kovacs"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

@@ -1,0 +1,126 @@
+$ src.opl_results --meet epf/2310 --sex M --weight-class 120+ --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/opl_squats_M120+.csv
+12 athlètes, 36 essais → data/annotations/videos/mYEfLA5VBYE/opl_squats_M120+.csv
+résultats : {'good': 34, 'no_lift': 2}
+source : opl-data raw @ f2fa0b269c0111f41ce9a78938afaf6221927b80
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/mYEfLA5VBYE.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/tartu2023/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+[h264 @ 0x8a318ed80] mmco: unref short failure
+[h264 @ 0x8a318ed80] mmco: unref short failure
+[h264 @ 0x8a318e680] mmco: unref short failure
+[h264 @ 0x8a318e680] mmco: unref short failure
+[h264 @ 0x8a318e680] mmco: unref short failure
+19942 frames lues, 104 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/mYEfLA5VBYE.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/banners_ocr.csv
+#  1 0:04:50.50  AUS | WUERFLINGER | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  2 0:05:59.50  DEN | SIMONSEN | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+#  3 0:07:01.03  ITAL | CRAVEDI | essai 1 @ 292.5 | curr:292.5 empt:- empt:-
+#  4 0:08:12.03  FINL | MANSUKOSKI | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  5 0:09:01.33  BEL | RINGOOT | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  6 0:09:50.50  POL | JUSZCZYK | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  7 0:10:49.00  FINL | SAARIO | essai 1 @ 310.0 | curr:310.0 empt:- empt:-
+#  8 0:11:44.50  ESTC | RAST | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+#  9 0:12:58.00  FRA | ODIN | essai 1 @ 340.0 | curr:340.0 empt:- empt:-
+# 10 0:13:59.50  TUR | KOCAK | essai 1 @ 345.0 | curr:345.0 empt:- empt:-
+# 11 0:15:22.03  GRE | THOMPSON | essai 1 @ 370.0 | curr:370.0 empt:- empt:-
+# 12 0:16:23.53  GEO | SAMKHARADZE | essai 1 @ 380.0 | curr:380.0 empt:- empt:-
+# 13 0:17:38.60  AUS | WUERFLINGER | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-
+# 14 0:18:50.53  DEN | SIMONSEN | essai 2 @ 305.0 | good:- curr:305.0 empt:-
+# 15 0:19:53.50  ITAL | CRAVEDI | essai 2 @ 307.5 | good:- curr:307.5 empt:-
+# 16 0:21:02.50  BEL | RINGOOT | essai 2 @ 310.0 | good:300.0 curr:310.0 empt:-
+# 17 0:22:07.00  POL | JUSZCZYK | essai 2 @ 315.0 | good:300.0 curr:315.0 empt:-
+# 18 0:23:17.53  FINL | MANSUKOSKI | essai 2 @ 320.0 | good:300.0 curr:320.0 empt:-
+# 19 0:25:25.03  ESTC | RAST | essai 2 @ 340.0 | good:320.0 curr:340.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 20 0:26:28.03  FRA | warsewees | essai 2 @ 365.0 | good:- curr:365.0 empt:-
+# 21 0:27:32.53  TUR | KOCAK | essai 2 @ 365.0 | good:345.0 curr:365.0 empt:-
+# 22 0:28:52.03  GRE | THOMPSON | essai 2 @ 390.0 | good:- curr:390.0 empt:-
+# 23 0:29:59.57  GEO | SAMKHARADZE | essai 2 @ 404.0 | good:380.0 curr:404.0 empt:-
+# 24 0:31:22.07  AUS | WUERFLINGER | essai 3 @ 305.0 | good:280.0 good:295.0 curr:305.0
+# 25 0:32:35.53  DEN | SIMONSEN | essai 3 @ 315.0 | good:290.0 good:305.0 curr:315.0
+# 26 0:33:40.10  BEL | RINGOOT | essai 3 @ 320.0 | good:300.0 good:310.0 curr:320.0
+# 27 0:34:47.53  ITAL | CRAVED! | essai 3 @ 320.0 | good:- good:307.5 curr:320.0
+# 28 0:35:49.03  POL | JUSZCZYK | essai 3 @ 320.0 | good:300.0 good:315.0 curr:320.0
+# 29 0:36:53.53  FINL | MANSUKOSKI | essai 3 @ 340.0 | good:300.0 good:320.0 curr:340.0
+# 30 0:37:50.53  FINL | SAARIO | essai 3 @ 350.0 | good:310.0 good:335.0 curr:350.0
+# 31 0:38:43.07  ESTC | RAST | essai 3 @ 350.0 | good:320.0 good:340.0 curr:350.0
+# 32 0:39:52.03  FRA |  | essai 3 @ 375.0 | good:340.0 good:365.0 curr:375.0
+# 33 0:40:53.57  TUR | KOCAK | essai 3 @ 375.0 | good:- good:365.0 curr:375.0
+# 34 0:42:23.53  GRE | THOMPSON | essai 3 @ 405.5 | good:- good:390.0 curr:405.5
+# 35 0:43:25.07  GEO | SAMKHARADZE | essai 3 @ 410.0 | good:380.0 good:- curr:410.0
+→ data/annotations/videos/mYEfLA5VBYE/banners_ocr.csv  (35/35 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/aligned.csv --video-url https://www.youtube.com/watch?v=mYEfLA5VBYE
+vagues : [10] athlètes → 30 essais OPL attendus ; 35 verdicts détectés
+  vague 1 : Christoph Würflinger, Martin Simonsen, Nuutti Mansukoski, Steve Ringoot, Jacek Juszczyk, Jari Saario, Stanley Odin, Cenk Koçak, Aaron Thompson #1, Temur Samkharadze
+alignés : 30 ; confiance < 0.8 : 8
+accord détection ↔ OPL : 29/30 = 96.7%
+cases du bandeau ↔ OPL : 20/20
+  désaccord #26 0:33:40.10 Steve Ringoot essai 3 : WWR/--R → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 300 kg entre Nuutti Mansukoski, Steve Ringoot, Jacek Juszczyk → ordre observé
+  note : vague 1, round 3 : égalité à 320 kg entre Steve Ringoot, Jacek Juszczyk → ordre observé
+  note : vague 1, round 2 : égalité à 365 kg entre Cenk Koçak, Stanley Odin → ordre NON observé (tirage inconnu), choisi par l'alignement : Stanley Odin, Cenk Koçak
+  note : vague 1, round 3 : égalité à 375 kg entre Cenk Koçak, Stanley Odin → ordre NON observé (tirage inconnu), choisi par l'alignement : Stanley Odin, Cenk Koçak
+trous : [3, 8, 15, 27, 31] []
+→ data/annotations/videos/mYEfLA5VBYE/aligned.csv, data/annotations/videos/mYEfLA5VBYE/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/mYEfLA5VBYE.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/tartu2023/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/clips.csv
+[h264 @ 0xbcad09f80] mmco: unref short failure
+[h264 @ 0xbcad09f80] mmco: unref short failure
+[h264 @ 0xbcad09f80] mmco: unref short failure
+[h264 @ 0xbcad09f80] mmco: unref short failure
+[h264 @ 0xbcad09f80] mmco: unref short failure
+mYEfLA5VBYE_sq_001  0:04:25.50 → 0:04:49.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_002  0:05:34.50 → 0:05:58.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_003  0:06:36.03 → 0:07:00.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_004  0:07:47.03 → 0:08:11.03  (24.0 s, pre)  [panneau de verdict visible dans le clip à 23.0s]
+mYEfLA5VBYE_sq_005  0:08:36.33 → 0:09:00.33  (24.0 s, pre)
+mYEfLA5VBYE_sq_006  0:09:25.50 → 0:09:49.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_007  0:10:24.00 → 0:10:48.00  (24.0 s, pre)
+mYEfLA5VBYE_sq_008  0:11:19.50 → 0:11:43.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_009  0:12:33.00 → 0:12:57.00  (24.0 s, pre)
+mYEfLA5VBYE_sq_010  0:13:34.50 → 0:13:58.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_011  0:14:57.03 → 0:15:21.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_012  0:15:58.53 → 0:16:22.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_013  0:17:13.60 → 0:17:37.60  (24.0 s, pre)
+mYEfLA5VBYE_sq_014  0:18:25.53 → 0:18:49.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_015  0:19:28.50 → 0:19:52.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_016  0:20:37.50 → 0:21:01.50  (24.0 s, pre)
+mYEfLA5VBYE_sq_017  0:21:42.00 → 0:22:06.00  (24.0 s, pre)
+mYEfLA5VBYE_sq_018  0:22:52.53 → 0:23:16.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_019  0:25:00.03 → 0:25:24.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_020  0:26:03.03 → 0:26:27.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_021  0:27:07.53 → 0:27:31.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_022  0:28:27.03 → 0:28:51.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_023  0:29:34.60 → 0:29:58.60  (24.0 s, pre)
+mYEfLA5VBYE_sq_024  0:30:57.10 → 0:31:21.10  (24.0 s, pre)
+mYEfLA5VBYE_sq_025  0:32:10.53 → 0:32:34.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_026  0:33:15.10 → 0:33:39.10  (24.0 s, pre)
+mYEfLA5VBYE_sq_027  0:34:22.53 → 0:34:46.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_028  0:35:24.03 → 0:35:48.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_029  0:36:28.53 → 0:36:52.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_030  0:37:25.53 → 0:37:49.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_031  0:38:18.10 → 0:38:42.10  (24.0 s, pre)
+mYEfLA5VBYE_sq_032  0:39:27.03 → 0:39:51.03  (24.0 s, pre)
+mYEfLA5VBYE_sq_033  0:40:28.60 → 0:40:52.60  (24.0 s, pre)
+mYEfLA5VBYE_sq_034  0:41:58.53 → 0:42:22.53  (24.0 s, pre)
+mYEfLA5VBYE_sq_035  0:43:00.10 → 0:43:24.10  (24.0 s, pre)
+→ data/annotations/videos/mYEfLA5VBYE/clips.csv (35 clips, 14.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/squats.csv
+30 clips → data/annotations/videos/mYEfLA5VBYE/squats.csv
+result : {'good': 28, 'no_lift': 2}  (refusés : 2/30 = 7%)
+reason : {'none': 28, 'unknown': 1, 'autre_faute_ou_essai_non_termine': 1}
+confidence min : 0.314

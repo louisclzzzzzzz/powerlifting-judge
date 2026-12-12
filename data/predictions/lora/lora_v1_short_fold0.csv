@@ -1,0 +1,62 @@
+fold,clip_id,athlete,broadcast,result,lights,lights_majority,reversed,expected_fault,pred_decision,pred_fault,pred_depth,pred_completed,explanation,raw,seconds,prompt_tokens
+0,CNDv4MzYW7c_sq_001,Kristl Kannemeyer,chemnitz2025,good,WRW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,CNDv4MzYW7c_sq_003,Monika Kulicka,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.4,1664
+0,CNDv4MzYW7c_sq_012,Monika Kulicka,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.4,1664
+0,CNDv4MzYW7c_sq_017,Kristl Kannemeyer,chemnitz2025,no_lift,WRR,no_lift,False,profondeur_insuffisante,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",4.0,1664
+0,CNDv4MzYW7c_sq_025,Lucie Peterová,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,CNDv4MzYW7c_sq_026,Yu Nomura,chemnitz2025,good,WRW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,CNDv4MzYW7c_sq_042,Jordan Bright,chemnitz2025,no_lift,WRW,good,True,unknown,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,CNDv4MzYW7c_sq_045,Yu Nomura,chemnitz2025,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,CNDv4MzYW7c_sq_047,Kaya Goossens,chemnitz2025,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,CNDv4MzYW7c_sq_051,Jordan Bright,chemnitz2025,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,1wQjFCpjhyQ_sq_007,Kristýna Bedleková,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664
+0,1wQjFCpjhyQ_sq_010,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_017,Kristýna Bedleková,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,1wQjFCpjhyQ_sq_022,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,1wQjFCpjhyQ_sq_030,Kristýna Bedleková,chemnitz2025,good,WWR,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_035,Mariana Coelho da Silva,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,1wQjFCpjhyQ_sq_038,Anastasia Njergeš Orčik,chemnitz2025,no_lift,WWR,good,True,unknown,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,1wQjFCpjhyQ_sq_039,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,1wQjFCpjhyQ_sq_040,Fuka Kondo,chemnitz2025,good,RWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_048,Elena Zuccaro,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_050,Anastasia Njergeš Orčik,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_051,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",4.1,1664
+0,1wQjFCpjhyQ_sq_052,Fuka Kondo,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664
+0,1wQjFCpjhyQ_sq_060,Elena Zuccaro,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,1wQjFCpjhyQ_sq_062,Anastasia Njergeš Orčik,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,1wQjFCpjhyQ_sq_063,Mathilde Østergaard,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,1wQjFCpjhyQ_sq_065,Fuka Kondo,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,1wQjFCpjhyQ_sq_072,Elena Zuccaro,chemnitz2025,good,WWR,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664
+0,NWIq5HReOvQ_sq_002,Zeyue Wu,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,NWIq5HReOvQ_sq_007,Shawn Farrugia,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,NWIq5HReOvQ_sq_009,Adel Al Lanqawi,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,NWIq5HReOvQ_sq_011,Diego Barquin,chemnitz2025,good,WWR,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,NWIq5HReOvQ_sq_015,Zeyue Wu,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,NWIq5HReOvQ_sq_020,Shawn Farrugia,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,NWIq5HReOvQ_sq_021,Adel Al Lanqawi,chemnitz2025,good,WRW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,NWIq5HReOvQ_sq_025,Diego Barquin,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.4,1664
+0,NWIq5HReOvQ_sq_028,Zeyue Wu,chemnitz2025,no_lift,WRR,no_lift,False,profondeur_insuffisante,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,NWIq5HReOvQ_sq_032,Adel Al Lanqawi,chemnitz2025,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,NWIq5HReOvQ_sq_033,Shawn Farrugia,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,NWIq5HReOvQ_sq_038,Diego Barquin,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,QVjeY204Pxc_sq_001,Viktória Flávia Tóth,druskininkai2026,good,RWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,QVjeY204Pxc_sq_002,Florence Bondy,druskininkai2026,good,WWR,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,QVjeY204Pxc_sq_008,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,QVjeY204Pxc_sq_014,Viktória Flávia Tóth,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,QVjeY204Pxc_sq_015,Florence Bondy,druskininkai2026,no_lift,WRR,no_lift,False,profondeur_insuffisante,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,QVjeY204Pxc_sq_023,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.9,1664
+0,QVjeY204Pxc_sq_027,Florence Bondy,druskininkai2026,good,WWR,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,QVjeY204Pxc_sq_028,Viktória Flávia Tóth,druskininkai2026,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,QVjeY204Pxc_sq_036,Mathilde Østergaard,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,wQkrGcbSMko_sq_008,Winston Ang,chemnitz2025,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664
+0,wxxHK8ndIvc_sq_002,Patrik Tomko,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,wxxHK8ndIvc_sq_003,Dominic Boss,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,wxxHK8ndIvc_sq_007,Hynek Fránek,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.7,1664
+0,wxxHK8ndIvc_sq_011,Siwoo Jung,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,wxxHK8ndIvc_sq_012,Patrik Tomko,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664
+0,wxxHK8ndIvc_sq_013,Dominic Boss,druskininkai2026,good,RWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,wxxHK8ndIvc_sq_018,Hynek Fránek,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",4.3,1664
+0,wxxHK8ndIvc_sq_020,Siwoo Jung,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",4.0,1664
+0,wxxHK8ndIvc_sq_021,Dominic Boss,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.5,1664
+0,wxxHK8ndIvc_sq_024,Patrik Tomko,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.6,1664
+0,wxxHK8ndIvc_sq_027,Hynek Fránek,druskininkai2026,good,WWW,good,False,none,good,none,,,,"{""decision"": ""good"", ""faute"": ""none""}",3.8,1664

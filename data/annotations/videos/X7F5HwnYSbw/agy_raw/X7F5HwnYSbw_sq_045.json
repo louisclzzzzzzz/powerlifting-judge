@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_045",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "71c23b6d-0201-46eb-86e0-f4e898b75f7d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule pour se placer et reste immobile debout avant de commencer sa descente après 16,5 s. Il atteint le point le plus bas du squat à 18,5 s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à 22,0 s avant de reposer la barre sur les supports.\",\"essai_termine\":true,\"t_bottom\":18.5,\"t_move_end\":22,\"t_move_start\":16.5}\n",
+    "duration_seconds": 15.792025,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule pour se placer et reste immobile debout avant de commencer sa descente après 16,5 s. Il atteint le point le plus bas du squat à 18,5 s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à 22,0 s avant de reposer la barre sur les supports.",
+      "essai_termine": true,
+      "t_bottom": 18.5,
+      "t_move_end": 22,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18603,
+      "output_tokens": 2840,
+      "thinking_tokens": 2430,
+      "cache_read_tokens": 13171,
+      "total_tokens": 21443
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule pour se placer et reste immobile debout avant de commencer sa descente après 16,5 s. Il atteint le point le plus bas du squat à 18,5 s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à 22,0 s avant de reposer la barre sur les supports.",
+    "essai_termine": true,
+    "t_bottom": 18.5,
+    "t_move_end": 22,
+    "t_move_start": 16.5
+  }
+}

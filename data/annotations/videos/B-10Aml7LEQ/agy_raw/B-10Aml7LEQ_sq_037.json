@@ -1,0 +1,71 @@
+{
+  "clip_id": "B-10Aml7LEQ_sq_037",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "009cc0a9-f82f-4a36-b912-5e4a08248f10",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place et commence sa descente en squat à 18,0 s. Il atteint le point le plus bas vers 20,5 s puis remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18}\n",
+    "duration_seconds": 20.146564,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place et commence sa descente en squat à 18,0 s. Il atteint le point le plus bas vers 20,5 s puis remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18327,
+      "output_tokens": 3650,
+      "thinking_tokens": 3257,
+      "cache_read_tokens": 13174,
+      "total_tokens": 21977
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place et commence sa descente en squat à 18,0 s. Il atteint le point le plus bas vers 20,5 s puis remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18
+  }
+}

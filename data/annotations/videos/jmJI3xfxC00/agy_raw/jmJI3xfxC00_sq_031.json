@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_031",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b18725a9-4fa0-4e88-af54-b4164894b4de",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke vers 14,0 s et se place en position de départ (plan frontal à partir de 17,5 s). Il entame sa descente entre 19,0 s et 19,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet debout à 22,0 s avant de reposer la barre sur les montants.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22,\"t_move_start\":19.2}\n",
+    "duration_seconds": 18.362987,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke vers 14,0 s et se place en position de départ (plan frontal à partir de 17,5 s). Il entame sa descente entre 19,0 s et 19,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet debout à 22,0 s avant de reposer la barre sur les montants.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22,
+      "t_move_start": 19.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18488,
+      "output_tokens": 3251,
+      "thinking_tokens": 2818,
+      "cache_read_tokens": 13164,
+      "total_tokens": 21739
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke vers 14,0 s et se place en position de départ (plan frontal à partir de 17,5 s). Il entame sa descente entre 19,0 s et 19,5 s, atteint le point le plus bas à 20,5 s, puis remonte seul jusqu'au verrouillage complet debout à 22,0 s avant de reposer la barre sur les montants.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22,
+    "t_move_start": 19.2
+  }
+}

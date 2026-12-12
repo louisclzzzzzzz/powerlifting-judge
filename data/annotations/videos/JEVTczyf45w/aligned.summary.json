@@ -1,0 +1,124 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 41,
+  "n_aligned": 41,
+  "n_low_confidence": 36,
+  "verdict_agreement": {
+    "agree": 38,
+    "total": 41,
+    "rate": 0.9268,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 2
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 25,
+    "total": 25
+  },
+  "disagreements": [
+    {
+      "det_id": 15,
+      "t_verdict_hms": "0:17:35.47",
+      "athlete": "Mary Dunning",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 30,
+      "t_verdict_hms": "0:30:31.87",
+      "athlete": "Yiqian Zhou",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": "YYY",
+      "opl_result": "good",
+      "banner_result": ""
+    },
+    {
+      "det_id": 36,
+      "t_verdict_hms": "0:36:13.50",
+      "athlete": "Judith Edith Torres",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Yiqian Zhou",
+      "Lina Gerutė",
+      "Yi Syuen Ong",
+      "Mary Dunning",
+      "Andria Chatzigianni"
+    ],
+    [
+      "Dominika Jansová",
+      "Judith Edith Torres",
+      "Jody Stevens",
+      "Ana-Maria Visan",
+      "Sahyuri Lalime",
+      "Jana Wolf",
+      "Ewelina Kalinowska",
+      "Deimantė Žurinskaitė",
+      "Sopiko Kvantchiani"
+    ]
+  ],
+  "not_in_video": [
+    "Alba Boström",
+    "Betty Aborah",
+    "Cara Wenn",
+    "Cecilie Duus",
+    "Chiara Bernardi",
+    "Clara Isabelle Häberer",
+    "Jone Maguregi Rodriguez",
+    "Kristýna Vacková",
+    "Lea Žunić",
+    "Leah Mamane",
+    "Makeda Vidal",
+    "Natalie Tiong",
+    "Natela Meshveliani",
+    "Romy van Vianen",
+    "Yim Chee Liang"
+  ],
+  "tie_notes": [
+    "vague 2, round 3 : égalité à 155 kg entre Ewelina Kalinowska, Dominika Jansová → ordre observé",
+    "vague 1, round 1 : égalité à 115 kg entre Lina Gerutė, Yi Syuen Ong → ordre NON observé (tirage inconnu), choisi par l'alignement : Lina Gerutė, Yi Syuen Ong",
+    "vague 1, round 2 : égalité à 135 kg entre Yiqian Zhou, Andria Chatzigianni → ordre NON observé (tirage inconnu), choisi par l'alignement : Yiqian Zhou, Andria Chatzigianni",
+    "vague 2, round 1 : égalité à 145 kg entre Dominika Jansová, Ewelina Kalinowska → ordre NON observé (tirage inconnu), choisi par l'alignement : Ewelina Kalinowska, Dominika Jansová",
+    "vague 2, round 2 : égalité à 165 kg entre Jody Stevens, Deimantė Žurinskaitė, Ana-Maria Visan → ordre NON observé (tirage inconnu), choisi par l'alignement : Ana-Maria Visan, Jody Stevens, Deimantė Žurinskaitė",
+    "vague 2, round 3 : égalité à 182.5 kg entre Jana Wolf, Sopiko Kvantchiani → ordre NON observé (tirage inconnu), choisi par l'alignement : Jana Wolf, Sopiko Kvantchiani"
+  ],
+  "unmatched_detections": [
+    3,
+    5,
+    6,
+    7,
+    10,
+    11,
+    14,
+    17,
+    18,
+    19,
+    21,
+    24,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    43
+  ],
+  "unmatched_opl": []
+}

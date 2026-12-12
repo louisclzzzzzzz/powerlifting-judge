@@ -1,0 +1,31 @@
+# Lumières de la retransmission Commonwealth Classic 2026, Winnipeg (commonwealthpf/2601), vidéo kHoc8AY4bgo.
+# Pas de panneau noir : 3 disques posés sur l'image (sol clair derrière). Mesurés le 9 déc. 2026
+# sur les images à 2066 s (RWW, carton rouge) et 2114 s (WWW) : centres (570, 641), (628, 641),
+# (686, 641), rayon ≈ 22-23 px. Sous un disque rouge : pastille sombre (y 659-673) avec un point
+# de la couleur du carton (y 662-671, centré sous le disque). Hors verdict : 3 contours pâles.
+# Classifieur : FloatingClassifier (kind: floating) dans src/detect_verdicts.py.
+kind: floating
+video_id: kHoc8AY4bgo
+frame_size: [1280, 720]
+panel_xywh: [545, 616, 166, 58]   # boîte englobante des 3 disques et des pastilles (bande des cartons)
+crop_xywh: [540, 612, 176, 66]
+lights_center_xy: [[570.0, 641.0], [628.0, 641.0], [686.0, 641.0]]
+light_radius_px: 22.0
+card_band: {y: 668.0, half_h: 2}  # sous le bas des disques (y 663) : lignes 666-670
+card_slots_dx: {red: 0.0, blue: 0.0, yellow: 0.0}   # point centré : la couleur seule décide
+thresholds:
+  white_min_v: 225
+  white_max_sat: 45
+  red_min_v: 150
+  red_min_sat: 120
+  max_v_std: 25        # disque plein et uniforme ; le sol et les contours pâles sont texturés
+  dot_min_sat: 90
+  dot_min_v: 70
+  dot_min_pixels: 8
+  slot_tol_px: 4.0
+  dot_max_abs_dx: 8    # le point du carton est centré (|dx| ≤ 2 vu) ; à 12-17 px, c’est le décor
+card_hues:
+  red: [[0, 12], [165, 180]]
+  yellow: [[18, 40]]
+  blue: [[95, 135]]
+validated: false

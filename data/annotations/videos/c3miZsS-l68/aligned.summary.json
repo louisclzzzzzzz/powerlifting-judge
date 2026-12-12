@@ -1,0 +1,90 @@
+{
+  "n_detected": 58,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 58,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 56,
+    "total": 58,
+    "rate": 0.9655,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 39,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 17
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 38,
+    "total": 38
+  },
+  "disagreements": [
+    {
+      "det_id": 46.0,
+      "t_verdict_hms": "0:56:05.27",
+      "athlete": "Sean Manders",
+      "attempt": 2,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 48.0,
+      "t_verdict_hms": "0:58:49.83",
+      "athlete": "Daniel Velazquez",
+      "attempt": 3,
+      "lights": "RRW",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jan Altersten",
+      "Darren Greville",
+      "Frédéric Spitz",
+      "Tony Nikkel",
+      "Pjotr van den Hoek",
+      "Ryan J Stills",
+      "Scott Robertson",
+      "Roger Rogers"
+    ],
+    [
+      "Daniel Velazquez",
+      "Craig McMillan",
+      "Kenneth Cameron",
+      "Robert Fuller",
+      "Dagbjartur Finnsson",
+      "Nicolás Urioste",
+      "Darren Scarfe",
+      "Bob Eucker",
+      "Karel Rada #1",
+      "Peter Michaud",
+      "Sean Manders",
+      "Ichinnorov Teskhuu"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 2, round 3 : égalité à 240 kg entre Robert Fuller, Dagbjartur Finnsson → ordre observé",
+    "vague 1, round 1 : égalité à 232.5 kg entre Darren Greville, Roger Rogers → ordre NON observé (tirage inconnu), choisi par l'alignement : Roger Rogers, Darren Greville",
+    "vague 2, round 2 : égalité à 240 kg entre Kenneth Cameron, Robert Fuller → ordre NON observé (tirage inconnu), choisi par l'alignement : Kenneth Cameron, Robert Fuller"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Robert Fuller",
+      "attempt": 2
+    },
+    {
+      "athlete": "Peter Michaud",
+      "attempt": 2
+    }
+  ]
+}

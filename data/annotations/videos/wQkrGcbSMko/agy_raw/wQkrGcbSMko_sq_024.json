@@ -1,0 +1,71 @@
+{
+  "clip_id": "wQkrGcbSMko_sq_024",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "66411955-e9aa-4a20-8fc1-82c5de0550ac",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Alexandros Kinanis) sort la barre des supports vers 10,0 s, se stabilise puis entame sa descente vers 17,5 s pour atteindre le point le plus bas à 19,5 s. Il remonte ensuite seul jusqu'à la position debout, genoux verrouillés, à 22,5 s avant de reposer la barre avec l'aide des suiveurs.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":22.5,\"t_move_start\":17.5}\n",
+    "duration_seconds": 16.171051,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Alexandros Kinanis) sort la barre des supports vers 10,0 s, se stabilise puis entame sa descente vers 17,5 s pour atteindre le point le plus bas à 19,5 s. Il remonte ensuite seul jusqu'à la position debout, genoux verrouillés, à 22,5 s avant de reposer la barre avec l'aide des suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 22.5,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18425,
+      "output_tokens": 3179,
+      "thinking_tokens": 2750,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21604
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Alexandros Kinanis) sort la barre des supports vers 10,0 s, se stabilise puis entame sa descente vers 17,5 s pour atteindre le point le plus bas à 19,5 s. Il remonte ensuite seul jusqu'à la position debout, genoux verrouillés, à 22,5 s avant de reposer la barre avec l'aide des suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 22.5,
+    "t_move_start": 17.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "ob8CMXwB5IA_sq_029",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d4f094c9-7089-41ce-a231-9069aea87f6c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack et se place pendant les 20 premières secondes, puis entame sa descente vers 20,5 s, atteint le point le plus bas du squat à 21,5 s et remonte complètement seule jusqu'à verrouiller les genoux à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":20.5}\n",
+    "duration_seconds": 15.641653,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack et se place pendant les 20 premières secondes, puis entame sa descente vers 20,5 s, atteint le point le plus bas du squat à 21,5 s et remonte complètement seule jusqu'à verrouiller les genoux à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18246,
+      "output_tokens": 2443,
+      "thinking_tokens": 2050,
+      "cache_read_tokens": 13161,
+      "total_tokens": 20689
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack et se place pendant les 20 premières secondes, puis entame sa descente vers 20,5 s, atteint le point le plus bas du squat à 21,5 s et remonte complètement seule jusqu'à verrouiller les genoux à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 20.5
+  }
+}

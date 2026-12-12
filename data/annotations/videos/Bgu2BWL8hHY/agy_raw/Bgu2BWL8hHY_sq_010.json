@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_010",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "1d9f56d9-cb4d-4597-ba7e-c955bb1f3434",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente après 18,5 s, d'atteindre le point le plus bas vers 20,5 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 18.063341,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente après 18,5 s, d'atteindre le point le plus bas vers 20,5 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18376,
+      "output_tokens": 3265,
+      "thinking_tokens": 2863,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21641
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la sort du rack puis se stabilise debout avant d'entamer sa descente après 18,5 s, d'atteindre le point le plus bas vers 20,5 s et de remonter complètement seule jusqu'au verrouillage des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

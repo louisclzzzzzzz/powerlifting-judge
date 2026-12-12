@@ -1,0 +1,71 @@
+{
+  "clip_id": "1wQjFCpjhyQ_sq_057",
+  "model": "gemini-4-neon-medium",
+  "seconds": 47.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "9de3d98e-b7dd-4827-8bcd-fdff8013924a",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et attend immobile le signal, puis entame sa descente vers 18,2 s jusqu'au point le plus bas à 20,5 s. Elle remonte ensuite complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.2}\n",
+    "duration_seconds": 45.448943,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et attend immobile le signal, puis entame sa descente vers 18,2 s jusqu'au point le plus bas à 20,5 s. Elle remonte ensuite complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 17862,
+      "output_tokens": 4781,
+      "thinking_tokens": 4386,
+      "cache_read_tokens": 12443,
+      "total_tokens": 22643
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et attend immobile le signal, puis entame sa descente vers 18,2 s jusqu'au point le plus bas à 20,5 s. Elle remonte ensuite complètement seule jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.2
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "video_id": "8HyLg6L1Nyo",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "M 74 Open",
+  "section": {
+    "n_all": 138,
+    "n_squat": 44,
+    "squat_first_t": 241.667,
+    "squat_last_t": 2673.833,
+    "next_section_t": 3319.5
+  },
+  "aligned_agreement": {
+    "agree": 32,
+    "total": 32,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 26,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 21,
+  "unmatched_detections": [
+    25.0,
+    27.0,
+    28.0,
+    29.0,
+    31.0,
+    32.0,
+    33.0,
+    36.0,
+    38.0,
+    39.0,
+    40.0,
+    44.0
+  ],
+  "disagreements": [],
+  "n_clips": 32,
+  "results": {
+    "good": 26,
+    "no_lift": 6
+  },
+  "lights": {
+    "WWW": 24,
+    "RRR": 4,
+    "WRW": 1,
+    "RWR": 1,
+    "RWW": 1,
+    "WRR": 1
+  }
+}

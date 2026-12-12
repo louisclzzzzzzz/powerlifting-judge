@@ -1,0 +1,71 @@
+{
+  "clip_id": "B-10Aml7LEQ_sq_028",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 23.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0473c9dc-fe98-499f-82c6-b0bb46f26060",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre des supports entre t=5,5s et t=7,0s, se stabilise debout, puis amorce sa descente juste après t=16,5s. Il atteint le point le plus bas vers t=19,0s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=22,5s sans intervention des suiveurs.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":22.5,\"t_move_start\":16.5}\n",
+    "duration_seconds": 21.447252,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre des supports entre t=5,5s et t=7,0s, se stabilise debout, puis amorce sa descente juste après t=16,5s. Il atteint le point le plus bas vers t=19,0s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=22,5s sans intervention des suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 22.5,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18569,
+      "output_tokens": 3768,
+      "thinking_tokens": 3351,
+      "cache_read_tokens": 13165,
+      "total_tokens": 22337
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre des supports entre t=5,5s et t=7,0s, se stabilise debout, puis amorce sa descente juste après t=16,5s. Il atteint le point le plus bas vers t=19,0s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=22,5s sans intervention des suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 22.5,
+    "t_move_start": 16.5
+  }
+}

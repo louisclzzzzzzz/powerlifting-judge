@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_055",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "c9a33edd-5df8-4b91-9ab9-d502d0eae913",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"De 0,0 s à 14,5 s, une première athlète en singlet bleu reste immobile devant le rack, puis la vidéo coupe à 15,0 s vers une autre athlète en singlet noir qui se place barre sur le dos (15,0 s à 16,5 s) avant un écran noir de 17,0 s à 18,0 s masquant le début de la descente. À la reprise à 18,5 s, l'athlète est déjà proche du point le plus bas (atteint vers 19,0–19,5 s), puis elle remonte seule jusqu'à être complètement debout, genoux verrouillés, à 22,0 s avant de reposer la barre à 23,0–23,5 s.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":22,\"t_move_start\":17}\n",
+    "duration_seconds": 20.01954,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "De 0,0 s à 14,5 s, une première athlète en singlet bleu reste immobile devant le rack, puis la vidéo coupe à 15,0 s vers une autre athlète en singlet noir qui se place barre sur le dos (15,0 s à 16,5 s) avant un écran noir de 17,0 s à 18,0 s masquant le début de la descente. À la reprise à 18,5 s, l'athlète est déjà proche du point le plus bas (atteint vers 19,0–19,5 s), puis elle remonte seule jusqu'à être complètement debout, genoux verrouillés, à 22,0 s avant de reposer la barre à 23,0–23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 22,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18643,
+      "output_tokens": 3906,
+      "thinking_tokens": 3404,
+      "cache_read_tokens": 13155,
+      "total_tokens": 22549
+    }
+  },
+  "answer": {
+    "description": "De 0,0 s à 14,5 s, une première athlète en singlet bleu reste immobile devant le rack, puis la vidéo coupe à 15,0 s vers une autre athlète en singlet noir qui se place barre sur le dos (15,0 s à 16,5 s) avant un écran noir de 17,0 s à 18,0 s masquant le début de la descente. À la reprise à 18,5 s, l'athlète est déjà proche du point le plus bas (atteint vers 19,0–19,5 s), puis elle remonte seule jusqu'à être complètement debout, genoux verrouillés, à 22,0 s avant de reposer la barre à 23,0–23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 22,
+    "t_move_start": 17
+  }
+}

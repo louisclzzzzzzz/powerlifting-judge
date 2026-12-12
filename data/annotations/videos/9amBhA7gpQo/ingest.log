@@ -1,0 +1,164 @@
+$ src.opl_results --meet ipf/2603 --sex M --weight-class 120 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/opl_squats_120.csv
+25 athlètes, 75 essais → data/annotations/videos/9amBhA7gpQo/opl_squats_120.csv
+résultats : {'good': 54, 'no_lift': 21}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9amBhA7gpQo.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+[h264 @ 0xac9f7c000] mmco: unref short failure
+[h264 @ 0xac9f7c000] mmco: unref short failure
+[h264 @ 0xac9f7c000] mmco: unref short failure
+[h264 @ 0xac9f7c000] mmco: unref short failure
+[h264 @ 0xac9f7c000] mmco: unref short failure
+20120 frames lues, 154 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9amBhA7gpQo.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/banners_ocr.csv
+#  1 0:04:32.67  RSA | Simon RAW | essai 1 @ 245.0 | curr:245.0 empt:- empt:-
+#  2 0:05:21.53  IRL | Mark STELL | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+#  3 0:06:14.23  SUI | Thomas THOMA | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+#  4 0:07:11.00  GEO | KARKUSASHVILI | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+#  5 0:08:23.67  ISL | Helgi SIGURDSSON | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  6 0:09:15.27  HUN | Cseszko KRISZTIAN | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  7 0:10:19.43  IRL | PENCO | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  8 0:11:08.23  LAT | Maris JUZUPS | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+#  9 0:12:04.87  JPN | Ayuto MOTOKI | essai 1 @ 310.0 | curr:310.0 empt:- empt:-
+# 10 0:13:08.47  RSA | RAW | essai 2 @ 257.5 | good:245.0 curr:257.5 empt:-
+# 11 0:14:06.13  SUI | Thomas THOMA | essai 2 @ 262.5 | good:250.0 curr:262.5 empt:-
+# 12 0:14:56.93  IRL | Mark STELL | essai 2 @ 265.0 | good:250.0 curr:265.0 empt:-
+# 13 0:15:47.80  GEO | KARKUSASHVILI | essai 2 @ 270.0 | good:260.0 curr:270.0 empt:-
+# 14 0:16:56.03  IRL | PENCO | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:17:47.90  HUN | Cseszko KRISZTIAN | essai 2 @ 297.5 | good:280.0 curr:297.5 empt:-
+# 16 0:18:59.73  ISL | Helgi SIGURDSSON | essai 2 @ 302.5 | good:280.0 curr:302.5 empt:-
+# 17 0:19:49.87  LAT | Maris JUZUPS | essai 2 @ 320.0 | good:305.0 curr:320.0 empt:-
+# 18 0:20:54.50  JPN | Ayuto MOTOKI | essai 2 @ 330.0 | good:310.0 curr:330.0 empt:-
+# 19 0:21:55.20  RSA | Simon RAW | essai 3 @ 257.5 | good:245.0 no_l:257.5 curr:257.5
+# 20 0:22:44.60  IRL | Mark STELL | essai 3 @ 265.0 | good:250.0 no_l:265.0 curr:265.0
+# 21 0:23:52.33  SUI | Thomas THOMA | essai 3 @ 270.0 | good:250.0 good:262.5 curr:270.0
+# 22 0:24:48.60  GEO | KARKUSASHVILI | essai 3 @ 280.0 | good:260.0 no_l:270.0 curr:280.0
+# 23 0:25:43.27  HUN | Cseszko KRISZTIAN | essai 3 @ 305.0 | good:280.0 good:297.5 curr:305.0
+# 24 0:26:41.63   | | | essai None @ None | empt:- empt:- empt:-  [essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 25 0:27:51.70  ISL | Helgi SIGURDSSON | essai 3 @ 312.5 | good:280.0 good:302.5 curr:312.5
+# 26 0:28:37.87  LAT | Maris JUZUPS | essai 3 @ 320.0 | good:305.0 no_l:320.0 curr:320.0
+# 27 0:29:53.67  JPN | Ayuto MOTOKI | essai 3 @ 350.0 | good:310.0 good:330.0 curr:350.0
+# 28 0:31:06.70  SUI | Daniele POLA | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 29 0:31:56.10  DEN | SUE Enemark | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 30 0:32:46.87  NZL | GRAHAM | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 31 0:33:38.83  GER | WIENDIECK | essai 1 @ 322.5 | curr:322.5 empt:- empt:-
+# 32 0:34:48.73  GBR | SULAYMAN | essai 1 @ 330.0 | curr:330.0 empt:- empt:-
+# 33 0:35:59.33  ISR | SEKENOFSKY | essai 1 @ 330.0 | curr:330.0 empt:- empt:-
+# 34 0:36:58.17  DEN | VOGELIUS | essai 1 @ 330.0 | curr:330.0 empt:- empt:-
+# 35 0:38:03.40  ALG | SAHAD | essai 1 @ 360.0 | curr:360.0 empt:- empt:-
+# 36 0:39:04.57  NZL | GRAHAM | essai 2 @ 295.0 | no_l:295.0 curr:295.0 empt:-
+# 37 0:40:11.70  SUI | POLA | essai 2 @ 307.5 | good:290.0 curr:307.5 empt:-
+# 38 0:41:09.00  DEN | SUE Enemark | essai 2 @ 315.0 | good:295.0 curr:315.0 empt:-
+# 39 0:42:00.93  GER | WIENDIECK | essai 2 @ 342.5 | good:322.5 curr:342.5 empt:-
+# 40 0:43:00.57  bandeau non trouvé
+# 41 0:44:19.70  ISR | SEKENOFSKY | essai 2 @ 347.5 | good:330.0 curr:347.5 empt:-
+# 42 0:45:19.17  GBR | SULAYMAN | essai 2 @ 360.0 | good:330.0 curr:360.0 empt:-
+# 43 0:46:36.17  ALG | SAHAD | essai 2 @ 375.0 | no_l:360.0 curr:375.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 44 0:47:42.20  NZL | GRAHAM | essai 3 @ 310.0 | no_l:295.0 good:295.0 curr:310.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 45 0:48:43.70  DEN | DUE Enemark | essai 3 @ 325.0 | good:295.0 good:315.0 curr:325.0
+# 46 0:49:41.13  SUI | Bota | essai 3 @ 325.0 | good:290.0 good:307.5 curr:325.0
+# 47 0:50:40.57  DEN | VOGELIUS | essai 3 @ 350.0 | good:330.0 good:345.0 curr:350.0
+# 48 0:51:22.10  GER | WIENDIECK | essai 3 @ 352.5 | good:322.5 good:342.5 curr:352.5
+# 49 0:52:27.93  ISR | SEKENOFSKY | essai 3 @ 355.0 | good:330.0 no_l:347.5 curr:355.0
+# 50 0:53:26.30  GBR | SULAYMAN | essai 3 @ 365.0 | good:330.0 no_l:360.0 curr:365.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 51 0:54:34.63  ALG | SAHAD | essai 3 @ 375.0 | no_l:360.0 no_l:375.0 curr:375.0
+→ data/annotations/videos/9amBhA7gpQo/banners_ocr.csv  (50/51 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/aligned.csv --video-url https://www.youtube.com/watch?v=9amBhA7gpQo
+vagues : [9, 8] athlètes → 51 essais OPL attendus ; 51 verdicts détectés
+  vague 1 : Simon Raw, Mark Stell, Tom Thoma, Rubeni Karkusashvili, Helgi Sigurðsson, Krisztián Cseszkó, Joseph Penco, Māris Juzups, Ayuto Motoki
+  vague 2 : Daniele Pola, Laurits Enemark Due, Heath Graham, Jonah Wiendieck, Abdul Majeed Sulayman, Baruch Sekenofsky, Jesper Vogelius, Mohamed Sahad
+alignés : 51 ; confiance < 0.8 : 2
+accord détection ↔ OPL : 46/51 = 90.2%
+cases du bandeau ↔ OPL : 33/33
+  désaccord #13 0:15:47.80 Rubeni Karkusashvili essai 2 : WRW/-Y- → OPL no_lift, bandeau no_lift
+  désaccord #35 0:38:03.40 Mohamed Sahad essai 1 : WRW/-B- → OPL no_lift, bandeau no_lift
+  désaccord #42 0:45:19.17 Abdul Majeed Sulayman essai 2 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #43 0:46:36.17 Mohamed Sahad essai 2 : RWW/B-- → OPL no_lift, bandeau no_lift
+  désaccord #44 0:47:42.20 Heath Graham essai 3 : WRW/-R- → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 250 kg entre Mark Stell, Tom Thoma → ordre observé
+  note : vague 1, round 1 : égalité à 280 kg entre Helgi Sigurðsson, Krisztián Cseszkó, Joseph Penco → ordre observé
+  note : vague 2, round 1 : égalité à 295 kg entre Laurits Enemark Due, Heath Graham → ordre observé
+  note : vague 2, round 1 : égalité à 330 kg entre Abdul Majeed Sulayman, Baruch Sekenofsky, Jesper Vogelius → ordre observé
+  note : vague 2, round 3 : égalité à 325 kg entre Laurits Enemark Due, Daniele Pola → ordre observé
+  note : vague 1, round 3 : égalité à 305 kg entre Krisztián Cseszkó, Joseph Penco → ordre NON observé (tirage inconnu), choisi par l'alignement : Krisztián Cseszkó, Joseph Penco
+→ data/annotations/videos/9amBhA7gpQo/aligned.csv, data/annotations/videos/9amBhA7gpQo/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/9amBhA7gpQo.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/clips.csv
+[h264 @ 0x724c61f80] mmco: unref short failure
+[h264 @ 0xb10ff9c00] mmco: unref short failure
+[h264 @ 0xb10ff9c00] mmco: unref short failure
+[h264 @ 0xb10ff9c00] mmco: unref short failure
+[h264 @ 0xb10ff9c00] mmco: unref short failure
+[h264 @ 0xb10ff9c00] mmco: unref short failure
+9amBhA7gpQo_sq_001  0:04:07.68 → 0:04:31.68  (24.0 s, pre)
+9amBhA7gpQo_sq_002  0:04:56.53 → 0:05:20.53  (24.0 s, pre)
+9amBhA7gpQo_sq_003  0:05:49.23 → 0:06:13.23  (24.0 s, pre)
+9amBhA7gpQo_sq_004  0:06:46.00 → 0:07:10.00  (24.0 s, pre)
+9amBhA7gpQo_sq_005  0:07:58.68 → 0:08:22.68  (24.0 s, pre)
+9amBhA7gpQo_sq_006  0:08:50.28 → 0:09:14.28  (24.0 s, pre)
+9amBhA7gpQo_sq_007  0:09:54.43 → 0:10:18.43  (24.0 s, pre)
+9amBhA7gpQo_sq_008  0:10:43.23 → 0:11:07.23  (24.0 s, pre)
+9amBhA7gpQo_sq_009  0:11:39.88 → 0:12:03.88  (24.0 s, pre)
+9amBhA7gpQo_sq_010  0:12:43.48 → 0:13:07.48  (24.0 s, pre)
+9amBhA7gpQo_sq_011  0:13:41.13 → 0:14:05.13  (24.0 s, pre)
+9amBhA7gpQo_sq_012  0:14:31.93 → 0:14:55.93  (24.0 s, pre)
+9amBhA7gpQo_sq_013  0:15:22.80 → 0:15:46.80  (24.0 s, pre)
+9amBhA7gpQo_sq_014  0:16:31.03 → 0:16:55.03  (24.0 s, pre)
+9amBhA7gpQo_sq_015  0:17:22.90 → 0:17:46.90  (24.0 s, pre)
+9amBhA7gpQo_sq_016  0:18:34.73 → 0:18:58.73  (24.0 s, pre)
+9amBhA7gpQo_sq_017  0:19:24.88 → 0:19:48.88  (24.0 s, pre)
+9amBhA7gpQo_sq_018  0:20:29.50 → 0:20:53.50  (24.0 s, pre)
+9amBhA7gpQo_sq_019  0:21:30.20 → 0:21:54.20  (24.0 s, pre)
+9amBhA7gpQo_sq_020  0:22:19.60 → 0:22:43.60  (24.0 s, pre)
+9amBhA7gpQo_sq_021  0:23:27.33 → 0:23:51.33  (24.0 s, pre)
+9amBhA7gpQo_sq_022  0:24:23.60 → 0:24:47.60  (24.0 s, pre)
+9amBhA7gpQo_sq_023  0:25:18.28 → 0:25:42.28  (24.0 s, pre)
+9amBhA7gpQo_sq_024  0:26:16.63 → 0:26:40.63  (24.0 s, pre)
+9amBhA7gpQo_sq_025  0:27:26.70 → 0:27:50.70  (24.0 s, pre)
+9amBhA7gpQo_sq_026  0:28:12.88 → 0:28:36.88  (24.0 s, pre)
+9amBhA7gpQo_sq_027  0:29:28.68 → 0:29:52.68  (24.0 s, pre)
+9amBhA7gpQo_sq_028  0:30:41.70 → 0:31:05.70  (24.0 s, pre)
+9amBhA7gpQo_sq_029  0:31:31.10 → 0:31:55.10  (24.0 s, pre)
+9amBhA7gpQo_sq_030  0:32:21.88 → 0:32:45.88  (24.0 s, pre)
+9amBhA7gpQo_sq_031  0:33:13.83 → 0:33:37.83  (24.0 s, pre)
+9amBhA7gpQo_sq_032  0:34:23.73 → 0:34:47.73  (24.0 s, pre)
+9amBhA7gpQo_sq_033  0:35:34.33 → 0:35:58.33  (24.0 s, pre)
+9amBhA7gpQo_sq_034  0:36:33.18 → 0:36:57.18  (24.0 s, pre)
+9amBhA7gpQo_sq_035  0:37:38.40 → 0:38:02.40  (24.0 s, pre)
+9amBhA7gpQo_sq_036  0:38:39.58 → 0:39:03.58  (24.0 s, pre)
+9amBhA7gpQo_sq_037  0:39:46.70 → 0:40:10.70  (24.0 s, pre)
+9amBhA7gpQo_sq_038  0:40:44.00 → 0:41:08.00  (24.0 s, pre)
+9amBhA7gpQo_sq_039  0:41:35.93 → 0:41:59.93  (24.0 s, pre)
+9amBhA7gpQo_sq_040  0:42:35.58 → 0:42:59.58  (24.0 s, pre)
+9amBhA7gpQo_sq_041  0:43:54.70 → 0:44:18.70  (24.0 s, pre)
+9amBhA7gpQo_sq_042  0:44:54.18 → 0:45:18.18  (24.0 s, pre)
+9amBhA7gpQo_sq_043  0:46:11.18 → 0:46:35.18  (24.0 s, pre)
+9amBhA7gpQo_sq_044  0:47:17.20 → 0:47:41.20  (24.0 s, pre)
+9amBhA7gpQo_sq_045  0:48:18.70 → 0:48:42.70  (24.0 s, pre)
+9amBhA7gpQo_sq_046  0:49:16.13 → 0:49:40.13  (24.0 s, pre)
+9amBhA7gpQo_sq_047  0:50:15.58 → 0:50:39.58  (24.0 s, pre)
+9amBhA7gpQo_sq_048  0:51:01.50 → 0:51:21.10  (19.6 s, apres_volet_replay)  [début repoussé de 4.4 s (apres volet replay)]
+9amBhA7gpQo_sq_049  0:52:02.93 → 0:52:26.93  (24.0 s, pre)
+9amBhA7gpQo_sq_050  0:53:01.30 → 0:53:25.30  (24.0 s, pre)
+9amBhA7gpQo_sq_051  0:54:09.63 → 0:54:33.63  (24.0 s, pre)
+→ data/annotations/videos/9amBhA7gpQo/clips.csv (51 clips, 20.3 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/9amBhA7gpQo/squats.csv
+51 clips → data/annotations/videos/9amBhA7gpQo/squats.csv
+result : {'good': 35, 'no_lift': 16}  (refusés : 16/51 = 31%)
+reason : {'none': 35, 'profondeur_insuffisante': 6, 'unknown': 5, 'autre_faute_ou_essai_non_termine': 5}
+confidence min : 0.000

@@ -1,0 +1,27 @@
+{
+  "n": 30,
+  "valid": 30,
+  "median_seconds_per_clip": 47.55,
+  "median_tokens_per_clip": 21478.5,
+  "t_move_start": {
+    "n": 30,
+    "mae_s": 0.19,
+    "median_abs_s": 0.15,
+    "within_0.5s": 1.0,
+    "within_1s": 1.0
+  },
+  "t_bottom": {
+    "n": 30,
+    "mae_s": 0.14,
+    "median_abs_s": 0.1,
+    "within_0.5s": 0.967,
+    "within_1s": 1.0
+  },
+  "t_move_end": {
+    "n": 30,
+    "mae_s": 0.48,
+    "median_abs_s": 0.5,
+    "within_0.5s": 0.6,
+    "within_1s": 0.9
+  }
+}

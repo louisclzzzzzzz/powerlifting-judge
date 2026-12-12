@@ -1,0 +1,74 @@
+{
+  "n_detected": 54,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 53,
+    "total": 54,
+    "rate": 0.9815,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 48,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [
+    {
+      "det_id": 2,
+      "t_verdict_hms": "0:04:14.07",
+      "athlete": "Stefanie Glanzmann",
+      "attempt": 1,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Selma Chauvin",
+      "Stefanie Glanzmann",
+      "Sheri Miles",
+      "Alexis Salkin-Hayto",
+      "Alexis Goldstein",
+      "Sandi Klempner",
+      "Lina Strinnholm",
+      "Lisa Retallack",
+      "Iolanda Costa Zolyome"
+    ],
+    [
+      "Brydie Anderson",
+      "Nga Te Ahuru",
+      "Kristine Bayntun",
+      "Carmen Hernandez",
+      "Inara Kuisele",
+      "Claire Roberts",
+      "Zuzana Bitterová",
+      "Laititia Hinaata Teriinoho",
+      "Maria Taccone"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 3 : égalité à 170 kg entre Lisa Retallack, Sandi Klempner → ordre observé",
+    "vague 2, round 1 : égalité à 150 kg entre Brydie Anderson, Nga Te Ahuru → ordre observé",
+    "vague 2, round 1 : égalité à 185 kg entre Zuzana Bitterová, Laititia Hinaata Teriinoho → ordre observé",
+    "vague 2, round 2 : égalité à 157.5 kg entre Brydie Anderson, Nga Te Ahuru → ordre observé",
+    "vague 2, round 3 : égalité à 162.5 kg entre Brydie Anderson, Nga Te Ahuru → ordre observé",
+    "vague 2, round 3 : égalité à 197.5 kg entre Claire Roberts, Laititia Hinaata Teriinoho → ordre observé",
+    "vague 1, round 2 : égalité à 155 kg entre Sheri Miles, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Sheri Miles",
+    "vague 1, round 3 : égalité à 160 kg entre Sheri Miles, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Sheri Miles"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

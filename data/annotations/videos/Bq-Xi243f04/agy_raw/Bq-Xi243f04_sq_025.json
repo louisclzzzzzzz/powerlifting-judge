@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_025",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "14535170-c5d7-4a16-ab98-6fe685d529b5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète entre sur le plateau, se place sous la barre et la sort du rack vers 14,5 s. Il amorce sa descente vers 20,0 s, atteint le point le plus bas à 21,0 s et remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":20}\n",
+    "duration_seconds": 15.877723,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète entre sur le plateau, se place sous la barre et la sort du rack vers 14,5 s. Il amorce sa descente vers 20,0 s, atteint le point le plus bas à 21,0 s et remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18381,
+      "output_tokens": 2592,
+      "thinking_tokens": 2189,
+      "cache_read_tokens": 13171,
+      "total_tokens": 20973
+    }
+  },
+  "answer": {
+    "description": "L'athlète entre sur le plateau, se place sous la barre et la sort du rack vers 14,5 s. Il amorce sa descente vers 20,0 s, atteint le point le plus bas à 21,0 s et remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 20
+  }
+}

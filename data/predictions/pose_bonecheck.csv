@@ -1,0 +1,13 @@
+version,retransmission,redescente_faux_refus,redescente_rappel_jaunes,non_termine_rappel_jaunes,regle_redescente_prec_eq,prec_eq,auc
+actuel,tous,0.062,0.6,0.238,0.622,,
+actuel,chemnitz2025,0.012,0.525,0.23,0.636,,
+actuel,druskininkai2026,0.112,0.718,0.179,0.622,,
+actuel,reno2026,0.022,0.6,0.8,0.583,,
+actuel,logreg CV athlete,,,,,0.663,0.694
+actuel,logreg CV broadcast,,,,,0.63,0.661
+contrôle segments,tous,0.06,0.581,0.229,0.618,,
+contrôle segments,chemnitz2025,0.012,0.492,0.213,0.627,,
+contrôle segments,druskininkai2026,0.107,0.718,0.179,0.625,,
+contrôle segments,reno2026,0.022,0.6,0.8,0.583,,
+contrôle segments,logreg CV athlete,,,,,0.666,0.7
+contrôle segments,logreg CV broadcast,,,,,0.635,0.672

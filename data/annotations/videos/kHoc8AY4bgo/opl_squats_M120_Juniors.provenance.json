@@ -1,0 +1,35 @@
+{
+  "source": "opl-data raw",
+  "ref": "22c26ec9878eb77436e297eb08ec76585baedc55",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/22c26ec9878eb77436e297eb08ec76585baedc55/meet-data/commonwealthpf/2601/entries.csv",
+      "sha256": "0f5419706af78a0ca8b8d62e4eadc993336c817ca4bf2b8d4735d54b2d3287e2"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/22c26ec9878eb77436e297eb08ec76585baedc55/meet-data/commonwealthpf/2601/meet.csv",
+      "sha256": "bda4b32ceda9263aa72dc2cb8ae0991c085a01dbf37c7c7275085229c9bf8f2d"
+    }
+  },
+  "meet": {
+    "Federation": "CommonwealthPF",
+    "Date": "2026-09-18",
+    "MeetCountry": "Canada",
+    "MeetState": "",
+    "MeetTown": "Winnipeg",
+    "MeetName": "Commonwealth Championships"
+  },
+  "retrieved_utc": "2026-12-09T21:11:41+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "120",
+    "division": "Juniors",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 11,
+  "n_attempts": 33,
+  "consistency_issues": [
+    "Ty Humphries: max des essais valides=282.5 ≠ Best3SquatKg=∅"
+  ]
+}

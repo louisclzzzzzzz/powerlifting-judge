@@ -1,0 +1,69 @@
+{
+  "video_id": "kHoc8AY4bgo",
+  "broadcast": "commonwealth2026",
+  "meet": "commonwealthpf/2601",
+  "category": "M,M,M,M,M 105,105,120,120+,120+ Sub-Juniors,Juniors,Juniors,Juniors,Sub-Juniors",
+  "section": {
+    "n_all": 234,
+    "n_squat": 78,
+    "squat_first_t": 926.433,
+    "squat_last_t": 5421.8,
+    "next_section_t": 6100.267
+  },
+  "aligned_agreement": {
+    "agree": 75,
+    "total": 77,
+    "rate": 0.974,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 64,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "n_low_confidence": 18,
+  "unmatched_detections": [
+    51.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 33.0,
+      "t_verdict_hms": "0:44:04.07",
+      "athlete": "Joshua Hely",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 47.0,
+      "t_verdict_hms": "0:57:38.67",
+      "athlete": "Sennen Coleman",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": "B(RY)B",
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 77,
+  "results": {
+    "good": 66,
+    "no_lift": 11
+  },
+  "lights": {
+    "WWW": 56,
+    "RRR": 10,
+    "WWR": 4,
+    "RWW": 2,
+    "WRW": 2,
+    "RWR": 1,
+    "RRW": 1,
+    "WRR": 1
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "n_detected": 67,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 59,
+  "n_low_confidence": 13,
+  "verdict_agreement": {
+    "agree": 58,
+    "total": 59,
+    "rate": 0.9831,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 54,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 4
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 39,
+    "total": 39
+  },
+  "disagreements": [
+    {
+      "det_id": 47.0,
+      "t_verdict_hms": "0:51:10.27",
+      "athlete": "Víctor Vázquez Hernández-Carrillo",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Jorill Nese",
+      "Emma Maria Proserpio",
+      "Laura Mautalen",
+      "Zuzanna Mazur",
+      "Temitope Nuga",
+      "Bettina Hanlon",
+      "Eleonora Spisni",
+      "Agnes Rudin",
+      "Tessa Ophoff",
+      "Ellen Grönlund",
+      "Mara Hames",
+      "Lucie Stefaniková"
+    ],
+    [
+      "Andrew Blackwood",
+      "Siim Salin",
+      "Mateusz Grzesik",
+      "Nonso Chinye",
+      "Taras Melnichuk",
+      "Baruch Sekenofsky",
+      "Víctor Vázquez Hernández-Carrillo",
+      "Kristóf Bence Budai"
+    ]
+  ],
+  "not_in_video": [
+    "Argo Erit",
+    "Barbora Josková",
+    "Cassio Gois",
+    "Clara Peyraud",
+    "Cátia Vinagre",
+    "Daniele Pola",
+    "Enikő Tóth",
+    "Fanni Petresevics",
+    "Helene Marie Eckardt",
+    "Helgi Sigurðsson",
+    "Jesper Vogelius",
+    "Justyna Szarek",
+    "Krisztián Cseszkó",
+    "Linda Suna",
+    "Marino Josip Katalinić",
+    "Marta Lopes",
+    "Mia Kovacs",
+    "Natalja Kurusina",
+    "Nicolas Peyraud",
+    "Nuša Železnik",
+    "Percy Covic",
+    "Rosa Erimo Sabadell",
+    "Tadej Kovačič",
+    "Tin Valinčić",
+    "Valerie Velemanová"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 182.5 kg entre Temitope Nuga, Bettina Hanlon → ordre observé",
+    "vague 1, round 1 : égalité à 185 kg entre Eleonora Spisni, Agnes Rudin → ordre observé",
+    "vague 1, round 2 : égalité à 192.5 kg entre Temitope Nuga, Eleonora Spisni, Zuzanna Mazur, Bettina Hanlon → ordre observé",
+    "vague 1, round 2 : égalité à 200 kg entre Ellen Grönlund, Agnes Rudin → ordre observé",
+    "vague 1, round 3 : égalité à 200 kg entre Eleonora Spisni, Tessa Ophoff, Bettina Hanlon → ordre observé",
+    "vague 2, round 3 : égalité à 322.5 kg entre Siim Salin, Mateusz Grzesik → ordre observé",
+    "vague 2, round 3 : égalité à 342.5 kg entre Kristóf Bence Budai, Baruch Sekenofsky → ordre observé",
+    "vague 2, round 2 : égalité à 340 kg entre Baruch Sekenofsky, Nonso Chinye → ordre NON observé (tirage inconnu), choisi par l'alignement : Nonso Chinye, Baruch Sekenofsky"
+  ],
+  "unmatched_detections": [
+    9.0,
+    21.0,
+    31.0,
+    43.0,
+    53.0,
+    63.0,
+    66.0,
+    67.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Mara Hames",
+      "attempt": 3.0
+    }
+  ]
+}

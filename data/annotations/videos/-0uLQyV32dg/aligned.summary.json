@@ -1,0 +1,71 @@
+{
+  "n_detected": 42,
+  "n_opl_attempts_group": 39,
+  "n_aligned": 39,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 38,
+    "total": 39,
+    "rate": 0.9744,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 31,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 23,
+    "total": 23
+  },
+  "disagreements": [
+    {
+      "det_id": 23,
+      "t_verdict_hms": "0:26:14.93",
+      "athlete": "Thao Pham",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Katie Paskin",
+      "Becky Revalk",
+      "Britt Kapteina",
+      "Hatsumi Inui",
+      "Claudia Sherman",
+      "Kana Koyama",
+      "Tiffany Tran",
+      "Thao Pham",
+      "Yuka Ueno",
+      "Megumi Saito",
+      "Martina Pisano",
+      "Elisa Guidi",
+      "Stef Kean"
+    ]
+  ],
+  "not_in_video": [
+    "Johanna Arevalo"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 90 kg entre Katie Paskin, Becky Revalk → ordre observé",
+    "vague 1, round 2 : égalité à 95 kg entre Katie Paskin, Becky Revalk → ordre observé",
+    "vague 1, round 2 : égalité à 112.5 kg entre Tiffany Tran, Kana Koyama → ordre observé",
+    "vague 1, round 3 : égalité à 100 kg entre Katie Paskin, Becky Revalk → ordre observé",
+    "vague 1, round 3 : égalité à 115 kg entre Tiffany Tran, Thao Pham, Claudia Sherman, Kana Koyama → ordre observé",
+    "vague 1, round 3 : égalité à 127.5 kg entre Megumi Saito, Yuka Ueno → ordre observé"
+  ],
+  "unmatched_detections": [
+    1,
+    15,
+    30
+  ],
+  "unmatched_opl": []
+}

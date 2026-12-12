@@ -1,0 +1,88 @@
+{
+  "n_detected": 58,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 58,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 58,
+    "total": 58,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 43,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 15
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Eri Inoue",
+      "Rachel Tan Li Ting",
+      "Andria Chatzigianni",
+      "Lindiwe Mchunu",
+      "Lea Žunić",
+      "Hinano Miura",
+      "Xiyao Liu",
+      "Deimantė Žurinskaitė",
+      "Ewelina Kalinowska",
+      "Yim Chee Liang"
+    ],
+    [
+      "Catherine Kilmartin",
+      "Érica Batista Bueno",
+      "Clara Haulot",
+      "Nataliia Zhukovska",
+      "Jone Maguregi Rodriguez",
+      "Helena Mariella Decker",
+      "Kateřina Procházková",
+      "Katja Aeschbacher",
+      "Amanda Seow",
+      "Martine Ingemann Joergensen"
+    ]
+  ],
+  "not_in_video": [
+    "Abby Drummond",
+    "Alba Boström",
+    "Betty Aborah",
+    "Chiara Bernardi",
+    "Clara Isabelle Häberer",
+    "Emily zur Linden",
+    "Inmaculada Soto Ruiz",
+    "Kaylee-Sue Danies",
+    "Meghan Scanlon #1",
+    "Sabrina Downes",
+    "Sahyuri Lalime",
+    "Schae Zarew"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 125 kg entre Andria Chatzigianni, Lindiwe Mchunu → ordre observé",
+    "vague 1, round 2 : égalité à 145 kg entre Deimantė Žurinskaitė, Xiyao Liu → ordre observé",
+    "vague 1, round 3 : égalité à 137.5 kg entre Andria Chatzigianni, Lea Žunić → ordre observé",
+    "vague 2, round 1 : égalité à 160 kg entre Helena Mariella Decker, Kateřina Procházková → ordre observé",
+    "vague 2, round 2 : égalité à 152.5 kg entre Érica Batista Bueno, Katja Aeschbacher → ordre observé",
+    "vague 2, round 2 : égalité à 165 kg entre Jone Maguregi Rodriguez, Martine Ingemann Joergensen → ordre observé",
+    "vague 2, round 1 : égalité à 145 kg entre Érica Batista Bueno, Katja Aeschbacher → ordre NON observé (tirage inconnu), choisi par l'alignement : Érica Batista Bueno, Katja Aeschbacher",
+    "vague 2, round 3 : égalité à 155 kg entre Érica Batista Bueno, Katja Aeschbacher → ordre NON observé (tirage inconnu), choisi par l'alignement : Érica Batista Bueno, Katja Aeschbacher",
+    "vague 2, round 3 : égalité à 170 kg entre Clara Haulot, Martine Ingemann Joergensen → ordre NON observé (tirage inconnu), choisi par l'alignement : Clara Haulot, Martine Ingemann Joergensen"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Kateřina Procházková",
+      "attempt": 2
+    },
+    {
+      "athlete": "Kateřina Procházková",
+      "attempt": 3
+    }
+  ]
+}

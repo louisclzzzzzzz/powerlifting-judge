@@ -1,0 +1,122 @@
+{
+  "n_detected": 61,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 60,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 55,
+    "total": 60,
+    "rate": 0.9167,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 45,
+        "opl_no_lift": 4
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 39,
+    "total": 39
+  },
+  "disagreements": [
+    {
+      "det_id": 3,
+      "t_verdict_hms": "0:06:33.83",
+      "athlete": "Duncan Law",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 7,
+      "t_verdict_hms": "0:10:06.20",
+      "athlete": "Daniel Emil Ussing",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 10,
+      "t_verdict_hms": "0:13:00.20",
+      "athlete": "Jun Won Choi",
+      "attempt": 1.0,
+      "lights": "RRW",
+      "cards": "RR-",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 36,
+      "t_verdict_hms": "0:37:19.33",
+      "athlete": "Shimon Tsuruya",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:44:51.77",
+      "athlete": "John Wortel",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Airidas Klimka",
+      "Bandile Khuzwayo",
+      "Duncan Law",
+      "Ricards Hibsfelds",
+      "Tom Zabeau",
+      "Danyil Hapon",
+      "Daniel Emil Ussing",
+      "José González Barba",
+      "Guilherme Gortz",
+      "Jun Won Choi"
+    ],
+    [
+      "Kwaku Antwi",
+      "Leonardo Hermisdorf Ferreira",
+      "Aaron Blackmore",
+      "Richard van Bezooijen",
+      "John Wortel",
+      "Shimon Tsuruya",
+      "Christian Ayandokun",
+      "Emil Krastev",
+      "William Ball #2",
+      "Aimene Ibrahim El Khalil Nouari"
+    ]
+  ],
+  "not_in_video": [
+    "Richmond Baiden"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 230 kg entre Airidas Klimka, Bandile Khuzwayo → ordre observé",
+    "vague 1, round 1 : égalité à 245 kg entre Ricards Hibsfelds, Tom Zabeau → ordre observé",
+    "vague 1, round 1 : égalité à 260 kg entre Daniel Emil Ussing, José González Barba → ordre observé",
+    "vague 1, round 1 : égalité à 270 kg entre Guilherme Gortz, Jun Won Choi → ordre observé",
+    "vague 1, round 2 : égalité à 245 kg entre Duncan Law, Airidas Klimka → ordre observé",
+    "vague 1, round 2 : égalité à 260 kg entre José González Barba, Tom Zabeau, Danyil Hapon → ordre observé",
+    "vague 1, round 3 : égalité à 267.5 kg entre Ricards Hibsfelds, Tom Zabeau → ordre observé",
+    "vague 2, round 1 : égalité à 285 kg entre Richard van Bezooijen, John Wortel → ordre observé",
+    "vague 2, round 2 : égalité à 297.5 kg entre Richard van Bezooijen, Aaron Blackmore → ordre observé",
+    "vague 2, round 1 : égalité à 292.5 kg entre Emil Krastev, Christian Ayandokun → ordre NON observé (tirage inconnu), choisi par l'alignement : Christian Ayandokun, Emil Krastev"
+  ],
+  "unmatched_detections": [
+    61
+  ],
+  "unmatched_opl": []
+}

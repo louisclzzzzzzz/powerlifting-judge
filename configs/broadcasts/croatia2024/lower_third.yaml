@@ -1,0 +1,36 @@
+# Bandeau d'athlète de la retransmission EPF European Open Classic 2024, Velika Gorica (epf/2403).
+# Géométrie mesurée sur EfFKTdSTrMc (1280x720), image clé n° 290 (≈ 38:40, Monika Lovas, 2e squat) :
+#
+#   [84+KG OPEN] [      SQUAT RANK 7      ] [00:53]
+#   [drapeau] HUN   MONIKA / LOVAS
+#        [SBD]  [165.0 vert] 172.5  [    ]        [165.0 jaune]
+#
+# Ancre : le logo SBD blanc du bas (262, 660)-(330, 690). Champs relatifs à son coin haut-gauche.
+# Cases : vert = valide, rouge = refusé, texte blanc sans case = essai en cours, jaune = meilleur.
+video_id: EfFKTdSTrMc
+anchor:
+  template_video: data/raw/EfFKTdSTrMc.mp4
+  ref_time: 2306.0     # bandeau de Monika Lovas visible de 2303 à 2309 s
+  rect_xyxy: [262, 660, 330, 690]
+  match_min: 0.8       # vrais bandeaux : 0,97-1,0 sur 231 images clés ; décor : < 0,4
+  search_xyxy: [100, 560, 900, 720]
+fields:
+  rank: [73, -82, 258, -56]   # « SQUAT RANK 7 » ou « BENCH PRESS RANK 2 TO 1 » : le mouvement est écrit
+  country: [-17, -40, 18, -18]
+  name: [43, -40, 378, -12]   # nom de famille seul (ligne du bas) : lu 5/5 ; les 2 lignes ensemble ratent « LOVAS »
+  slot1: [96, 1, 154, 29]
+  slot2: [170, 1, 228, 29]
+  slot3: [244, 1, 302, 29]
+  best: [357, 1, 428, 29]
+slot_colors:
+  good: [40, 85]
+  no_lift: [[0, 10], [165, 180]]
+  best: [15, 35]
+  background_hue: [95, 125]   # fond bleu du bandeau, ignoré (src/read_banners.py)
+  min_sat: 80
+  min_val: 90
+  min_colored_frac: 0.35
+  min_text_frac: 0.03
+scan:
+  fps: 2
+  frames_per_banner: 6

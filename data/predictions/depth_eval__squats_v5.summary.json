@@ -1,0 +1,218 @@
+{
+ "dataset": "squats_v5.csv",
+ "date": "2026-12-09 23:05",
+ "population": {
+  "n": 1675,
+  "refus_profondeur": 161,
+  "n_depth": {
+   "0": 1303,
+   "1": 214,
+   "2": 111,
+   "3": 47
+  },
+  "par_retransmission": {
+   "chemnitz2025": {
+    "size": 367,
+    "sum": 30
+   },
+   "croatia2024": {
+    "size": 42,
+    "sum": 1
+   },
+   "druskininkai2026": {
+    "size": 409,
+    "sum": 34
+   },
+   "malaga2025": {
+    "size": 104,
+    "sum": 7
+   },
+   "reno2026": {
+    "size": 726,
+    "sum": 89
+   },
+   "tartu2023": {
+    "size": 27,
+    "sum": 0
+   }
+  }
+ },
+ "resultats": [
+  {
+   "modele": "n_essai",
+   "cv": "-",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.613,
+   "M2_auc": 0.619,
+   "M3_spearman": 0.128,
+   "M1_chemnitz2025": 0.619,
+   "M1_croatia2024": 0.537,
+   "M1_druskininkai2026": 0.628,
+   "M1_malaga2025": 0.458,
+   "M1_reno2026": 0.618,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "squelette_depth_max",
+   "cv": "-",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.641,
+   "M2_auc": 0.652,
+   "M3_spearman": 0.162,
+   "M1_chemnitz2025": 0.665,
+   "M1_croatia2024": 0.902,
+   "M1_druskininkai2026": 0.661,
+   "M1_malaga2025": 0.661,
+   "M1_reno2026": 0.707,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "squelette_angle_cuisse",
+   "cv": "-",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.644,
+   "M2_auc": 0.655,
+   "M3_spearman": 0.162,
+   "M1_chemnitz2025": 0.668,
+   "M1_croatia2024": 0.951,
+   "M1_druskininkai2026": 0.66,
+   "M1_malaga2025": 0.63,
+   "M1_reno2026": 0.72,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "juge_actuel_p_nolift",
+   "cv": "athlete",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.708,
+   "M2_auc": 0.721,
+   "M3_spearman": 0.226,
+   "M1_chemnitz2025": 0.769,
+   "M1_croatia2024": 0.073,
+   "M1_druskininkai2026": 0.685,
+   "M1_malaga2025": 0.782,
+   "M1_reno2026": 0.677,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "juge_actuel_p_nolift",
+   "cv": "broadcast",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.682,
+   "M2_auc": 0.695,
+   "M3_spearman": 0.207,
+   "M1_chemnitz2025": 0.701,
+   "M1_croatia2024": 0.11,
+   "M1_druskininkai2026": 0.669,
+   "M1_malaga2025": 0.566,
+   "M1_reno2026": 0.677,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "vitl-crop__logit_C0.01",
+   "cv": "athlete",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.7,
+   "M2_auc": 0.708,
+   "M3_spearman": 0.191,
+   "M1_chemnitz2025": 0.742,
+   "M1_croatia2024": 0.39,
+   "M1_druskininkai2026": 0.556,
+   "M1_malaga2025": 0.86,
+   "M1_reno2026": 0.697,
+   "M1_tartu2023": null,
+   "M1_pe": 0.628
+  },
+  {
+   "modele": "vitl-crop__logit_C0.1",
+   "cv": "athlete",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.692,
+   "M2_auc": 0.703,
+   "M3_spearman": 0.2,
+   "M1_chemnitz2025": 0.743,
+   "M1_croatia2024": 0.61,
+   "M1_druskininkai2026": 0.546,
+   "M1_malaga2025": 0.785,
+   "M1_reno2026": 0.694,
+   "M1_tartu2023": null,
+   "M1_pe": 0.61
+  },
+  {
+   "modele": "vitl-crop__ridge_C1000",
+   "cv": "athlete",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.699,
+   "M2_auc": 0.709,
+   "M3_spearman": 0.207,
+   "M1_chemnitz2025": 0.746,
+   "M1_croatia2024": 0.634,
+   "M1_druskininkai2026": 0.591,
+   "M1_malaga2025": 0.733,
+   "M1_reno2026": 0.685,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  },
+  {
+   "modele": "vitl-crop__logit_C0.01",
+   "cv": "broadcast",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.665,
+   "M2_auc": 0.672,
+   "M3_spearman": 0.164,
+   "M1_chemnitz2025": 0.666,
+   "M1_croatia2024": 0.488,
+   "M1_druskininkai2026": 0.577,
+   "M1_malaga2025": 0.692,
+   "M1_reno2026": 0.685,
+   "M1_tartu2023": null,
+   "M1_pe": 0.613
+  },
+  {
+   "modele": "vitl-crop__logit_C0.1",
+   "cv": "broadcast",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.656,
+   "M2_auc": 0.664,
+   "M3_spearman": 0.165,
+   "M1_chemnitz2025": 0.646,
+   "M1_croatia2024": 0.512,
+   "M1_druskininkai2026": 0.568,
+   "M1_malaga2025": 0.682,
+   "M1_reno2026": 0.662,
+   "M1_tartu2023": null,
+   "M1_pe": 0.614
+  },
+  {
+   "modele": "vitl-crop__ridge_C1000",
+   "cv": "broadcast",
+   "n": 1675,
+   "n_refus": 161,
+   "M1_auc": 0.67,
+   "M2_auc": 0.676,
+   "M3_spearman": 0.159,
+   "M1_chemnitz2025": 0.702,
+   "M1_croatia2024": 0.634,
+   "M1_druskininkai2026": 0.633,
+   "M1_malaga2025": 0.66,
+   "M1_reno2026": 0.656,
+   "M1_tartu2023": null,
+   "M1_pe": NaN
+  }
+ ]
+}

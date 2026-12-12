@@ -1,0 +1,168 @@
+{
+ "dataset": "squats_v1.csv",
+ "vjepa": "vitl-crop",
+ "C": 0.1,
+ "seeds": 5,
+ "results": [
+  {
+   "exp": "A_reno",
+   "autres_retransmissions": true,
+   "n_sessions": 0.0,
+   "auc": 0.844,
+   "auc_sd": NaN,
+   "ba": 0.731,
+   "ba_sd": NaN,
+   "n": 1
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "chemnitz2025",
+   "fraction_athletes": 0.1,
+   "auc": 0.687,
+   "auc_sd": 0.06,
+   "ba": 0.603,
+   "ba_sd": 0.064,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "chemnitz2025",
+   "fraction_athletes": 0.25,
+   "auc": 0.755,
+   "auc_sd": 0.023,
+   "ba": 0.646,
+   "ba_sd": 0.027,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "chemnitz2025",
+   "fraction_athletes": 0.5,
+   "auc": 0.738,
+   "auc_sd": 0.017,
+   "ba": 0.654,
+   "ba_sd": 0.025,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "chemnitz2025",
+   "fraction_athletes": 0.75,
+   "auc": 0.763,
+   "auc_sd": 0.014,
+   "ba": 0.694,
+   "ba_sd": 0.024,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "chemnitz2025",
+   "fraction_athletes": 1.0,
+   "auc": 0.767,
+   "auc_sd": NaN,
+   "ba": 0.686,
+   "ba_sd": NaN,
+   "n": 1
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "druskininkai2026",
+   "fraction_athletes": 0.1,
+   "auc": 0.701,
+   "auc_sd": 0.024,
+   "ba": 0.602,
+   "ba_sd": 0.057,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "druskininkai2026",
+   "fraction_athletes": 0.25,
+   "auc": 0.728,
+   "auc_sd": 0.045,
+   "ba": 0.594,
+   "ba_sd": 0.063,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "druskininkai2026",
+   "fraction_athletes": 0.5,
+   "auc": 0.74,
+   "auc_sd": 0.019,
+   "ba": 0.622,
+   "ba_sd": 0.037,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "druskininkai2026",
+   "fraction_athletes": 0.75,
+   "auc": 0.752,
+   "auc_sd": 0.012,
+   "ba": 0.638,
+   "ba_sd": 0.031,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "druskininkai2026",
+   "fraction_athletes": 1.0,
+   "auc": 0.76,
+   "auc_sd": NaN,
+   "ba": 0.668,
+   "ba_sd": NaN,
+   "n": 1
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "reno2026",
+   "fraction_athletes": 0.1,
+   "auc": 0.735,
+   "auc_sd": 0.113,
+   "ba": 0.576,
+   "ba_sd": 0.093,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "reno2026",
+   "fraction_athletes": 0.25,
+   "auc": 0.807,
+   "auc_sd": 0.022,
+   "ba": 0.601,
+   "ba_sd": 0.089,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "reno2026",
+   "fraction_athletes": 0.5,
+   "auc": 0.858,
+   "auc_sd": 0.014,
+   "ba": 0.664,
+   "ba_sd": 0.095,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "reno2026",
+   "fraction_athletes": 0.75,
+   "auc": 0.842,
+   "auc_sd": 0.024,
+   "ba": 0.685,
+   "ba_sd": 0.111,
+   "n": 5
+  },
+  {
+   "exp": "B_cv_retransmission",
+   "test": "reno2026",
+   "fraction_athletes": 1.0,
+   "auc": 0.844,
+   "auc_sd": NaN,
+   "ba": 0.731,
+   "ba_sd": NaN,
+   "n": 1
+  }
+ ]
+}

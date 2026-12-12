@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ukzMorOT9g_sq_032",
+  "model": "gemini-4-neon-medium",
+  "seconds": 35.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "2cd806f2-554c-4320-81a7-dc7ad0290bf5",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après un changement de plan à 11,5 s, l'athlète sort la barre du rack, recule pour se placer et se stabilise debout. Elle entame la descente à 20,0 s, atteint le point le plus bas à 21,5 s puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20}\n",
+    "duration_seconds": 33.596553,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après un changement de plan à 11,5 s, l'athlète sort la barre du rack, recule pour se placer et se stabilise debout. Elle entame la descente à 20,0 s, atteint le point le plus bas à 21,5 s puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7468,
+      "output_tokens": 3809,
+      "thinking_tokens": 3400,
+      "cache_read_tokens": 22849,
+      "total_tokens": 11277
+    }
+  },
+  "answer": {
+    "description": "Après un changement de plan à 11,5 s, l'athlète sort la barre du rack, recule pour se placer et se stabilise debout. Elle entame la descente à 20,0 s, atteint le point le plus bas à 21,5 s puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20
+  }
+}

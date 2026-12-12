@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_046",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "7fcd9878-8aab-4268-8115-72ff046330f2",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place en position de départ puis entame sa descente vers 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 20.457829,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place en position de départ puis entame sa descente vers 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18535,
+      "output_tokens": 3520,
+      "thinking_tokens": 3118,
+      "cache_read_tokens": 13159,
+      "total_tokens": 22055
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place en position de départ puis entame sa descente vers 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 22,5 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

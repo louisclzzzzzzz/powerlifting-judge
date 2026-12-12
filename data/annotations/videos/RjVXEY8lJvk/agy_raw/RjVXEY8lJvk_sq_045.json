@@ -1,0 +1,71 @@
+{
+  "clip_id": "RjVXEY8lJvk_sq_045",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "1b1efaab-b884-4d8e-b5d7-9746e7f84f19",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke vers 9,5–10,0 s, recule pour se placer puis attend immobile. Elle amorce la descente à 18,5 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage des genoux à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.5}\n",
+    "duration_seconds": 17.184044,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke vers 9,5–10,0 s, recule pour se placer puis attend immobile. Elle amorce la descente à 18,5 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage des genoux à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18375,
+      "output_tokens": 3376,
+      "thinking_tokens": 2959,
+      "cache_read_tokens": 13171,
+      "total_tokens": 21751
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke vers 9,5–10,0 s, recule pour se placer puis attend immobile. Elle amorce la descente à 18,5 s, atteint le point le plus bas à 20,0 s et remonte seule jusqu'au verrouillage des genoux à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.5
+  }
+}

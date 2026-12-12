@@ -1,0 +1,71 @@
+{
+  "clip_id": "5A8hwM41emk_sq_048",
+  "model": "gemini-4-neon-medium",
+  "seconds": 57.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "49d4ab2d-47ca-4c68-8fbe-02999728a2b4",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 13,5 s, recule pour se placer et amorce sa descente vers 20,3 s jusqu'au point le plus bas à 22,0 s. Bloquée en bas du mouvement sans parvenir à remonter, elle est reprise par les trois suiveurs à 22,5 s qui remontent la barre et la reposent sur le rack.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":22.5,\"t_move_start\":20.3}\n",
+    "duration_seconds": 56.068375,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 13,5 s, recule pour se placer et amorce sa descente vers 20,3 s jusqu'au point le plus bas à 22,0 s. Bloquée en bas du mouvement sans parvenir à remonter, elle est reprise par les trois suiveurs à 22,5 s qui remontent la barre et la reposent sur le rack.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 22.5,
+      "t_move_start": 20.3
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7541,
+      "output_tokens": 5179,
+      "thinking_tokens": 4757,
+      "cache_read_tokens": 22854,
+      "total_tokens": 12720
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 13,5 s, recule pour se placer et amorce sa descente vers 20,3 s jusqu'au point le plus bas à 22,0 s. Bloquée en bas du mouvement sans parvenir à remonter, elle est reprise par les trois suiveurs à 22,5 s qui remontent la barre et la reposent sur le rack.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 22.5,
+    "t_move_start": 20.3
+  }
+}

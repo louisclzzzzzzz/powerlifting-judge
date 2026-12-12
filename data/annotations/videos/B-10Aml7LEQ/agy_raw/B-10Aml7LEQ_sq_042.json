@@ -1,0 +1,71 @@
+{
+  "clip_id": "B-10Aml7LEQ_sq_042",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "a7037928-d905-4ce8-8a4e-4b1f7ce3d4b1",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, ajuste longuement sa position de pieds puis entame la descente vers 18,0 s. Il atteint le point le plus bas vers 20,0 s, remonte seul jusqu'au verrouillage complet des genoux à 23,0 s, puis commence à reracker la barre à 23,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18}\n",
+    "duration_seconds": 15.39564,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, ajuste longuement sa position de pieds puis entame la descente vers 18,0 s. Il atteint le point le plus bas vers 20,0 s, remonte seul jusqu'au verrouillage complet des genoux à 23,0 s, puis commence à reracker la barre à 23,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18415,
+      "output_tokens": 2809,
+      "thinking_tokens": 2406,
+      "cache_read_tokens": 13167,
+      "total_tokens": 21224
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, ajuste longuement sa position de pieds puis entame la descente vers 18,0 s. Il atteint le point le plus bas vers 20,0 s, remonte seul jusqu'au verrouillage complet des genoux à 23,0 s, puis commence à reracker la barre à 23,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18
+  }
+}

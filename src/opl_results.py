@@ -218,7 +218,7 @@ def main(argv: list[str] | None = None) -> int:
     prov_path.write_text(json.dumps(prov, indent=2, ensure_ascii=False) + "\n")
 
     counts = att["result"].value_counts().to_dict()
-    shown = args.out.relative_to(ROOT) if args.out.resolve().is_relative_to(ROOT) else args.out
+    shown = args.out.resolve().relative_to(ROOT) if args.out.resolve().is_relative_to(ROOT) else args.out
     print(f"{sel.shape[0]} athlètes, {att.shape[0]} essais → {shown}")
     print(f"résultats : {counts}")
     print(f"source : {prov['source']} @ {prov.get('ref', prov.get('url'))}")

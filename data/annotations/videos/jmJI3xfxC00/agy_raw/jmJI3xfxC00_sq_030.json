@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_030",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 29.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "75b479f0-75aa-4b6d-885e-62a3306d49fa",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la sort du rack et recule pour se stabiliser, puis amorce sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Après un début de remontée suivi d'un blocage entre 22,0 s et 23,0 s, les suiveurs interviennent sur la barre à 23,5 s avant que l'athlète ne revienne debout genoux verrouillés.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23.5,\"t_move_start\":19}\n",
+    "duration_seconds": 27.249169,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la sort du rack et recule pour se stabiliser, puis amorce sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Après un début de remontée suivi d'un blocage entre 22,0 s et 23,0 s, les suiveurs interviennent sur la barre à 23,5 s avant que l'athlète ne revienne debout genoux verrouillés.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18576,
+      "output_tokens": 5046,
+      "thinking_tokens": 4609,
+      "cache_read_tokens": 13168,
+      "total_tokens": 23622
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la sort du rack et recule pour se stabiliser, puis amorce sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Après un début de remontée suivi d'un blocage entre 22,0 s et 23,0 s, les suiveurs interviennent sur la barre à 23,5 s avant que l'athlète ne revienne debout genoux verrouillés.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19
+  }
+}

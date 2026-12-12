@@ -1,0 +1,71 @@
+{
+  "clip_id": "ob8CMXwB5IA_sq_045",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 32.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "dde35b45-ecf4-4104-bb60-aadbdf046021",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après un premier fléchissement rapide entre 5,5 s et 7,0 s puis une longue phase de placement et d'attente avec la barre sur le dos (spotters en position à partir de 16,5 s), l'athlète entame sa descente de squat à 19,0 s, atteint le point le plus bas vers 21,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 30.607076,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après un premier fléchissement rapide entre 5,5 s et 7,0 s puis une longue phase de placement et d'attente avec la barre sur le dos (spotters en position à partir de 16,5 s), l'athlète entame sa descente de squat à 19,0 s, atteint le point le plus bas vers 21,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18531,
+      "output_tokens": 5709,
+      "thinking_tokens": 5288,
+      "cache_read_tokens": 13147,
+      "total_tokens": 24240
+    }
+  },
+  "answer": {
+    "description": "Après un premier fléchissement rapide entre 5,5 s et 7,0 s puis une longue phase de placement et d'attente avec la barre sur le dos (spotters en position à partir de 16,5 s), l'athlète entame sa descente de squat à 19,0 s, atteint le point le plus bas vers 21,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

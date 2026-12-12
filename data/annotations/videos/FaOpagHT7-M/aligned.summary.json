@@ -1,0 +1,85 @@
+{
+  "n_detected": 32,
+  "n_opl_attempts_group": 33,
+  "n_aligned": 29,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 28,
+    "total": 29,
+    "rate": 0.9655,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 21,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 19,
+    "total": 19
+  },
+  "disagreements": [
+    {
+      "det_id": 21.0,
+      "t_verdict_hms": "0:27:20.57",
+      "athlete": "Kyosuke Yoshioka",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-(R?)-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Kasemsand Senumong",
+      "Chee Wan Lee",
+      "Giang Dickson",
+      "Wei-Chen Huang",
+      "Kyosuke Yoshioka",
+      "Bryann Siong",
+      "Iván Campano Díaz",
+      "Kwaku Nyarko",
+      "Antoine Garcia",
+      "Manteng Ieong",
+      "Dion Louie"
+    ]
+  ],
+  "not_in_video": [
+    "Hsin-Mu Hsieh"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 200 kg entre Bryann Siong, Iván Campano Díaz → ordre observé",
+    "vague 1, round 2 : égalité à 185 kg entre Giang Dickson, Chee Wan Lee → ordre observé",
+    "vague 1, round 2 : égalité à 210 kg entre Bryann Siong, Iván Campano Díaz, Kyosuke Yoshioka → ordre observé",
+    "vague 1, round 3 : égalité à 192.5 kg entre Giang Dickson, Chee Wan Lee → ordre observé",
+    "vague 1, round 3 : égalité à 215 kg entre Iván Campano Díaz, Kyosuke Yoshioka → ordre observé"
+  ],
+  "unmatched_detections": [
+    4.0,
+    5.0,
+    17.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Dion Louie",
+      "attempt": 1.0
+    },
+    {
+      "athlete": "Kasemsand Senumong",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Kasemsand Senumong",
+      "attempt": 3.0
+    },
+    {
+      "athlete": "Dion Louie",
+      "attempt": 3.0
+    }
+  ]
+}

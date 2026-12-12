@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_036",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "25df14fe-e28e-4fd3-87d9-a4b037647a91",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers t=2.0s, recule et ajuste sa position jusqu'à t=18.0s, puis entame la descente du squat. Elle atteint le point le plus bas à t=20.0s et remonte seule jusqu'à la position debout, genoux verrouillés, à t=23.0s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18}\n",
+    "duration_seconds": 17.478809,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers t=2.0s, recule et ajuste sa position jusqu'à t=18.0s, puis entame la descente du squat. Elle atteint le point le plus bas à t=20.0s et remonte seule jusqu'à la position debout, genoux verrouillés, à t=23.0s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18550,
+      "output_tokens": 3114,
+      "thinking_tokens": 2709,
+      "cache_read_tokens": 13165,
+      "total_tokens": 21664
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers t=2.0s, recule et ajuste sa position jusqu'à t=18.0s, puis entame la descente du squat. Elle atteint le point le plus bas à t=20.0s et remonte seule jusqu'à la position debout, genoux verrouillés, à t=23.0s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18
+  }
+}

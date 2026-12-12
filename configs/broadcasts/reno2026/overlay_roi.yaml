@@ -1,0 +1,26 @@
+# Badge de verdict de la retransmission IPF World Masters 2026 (Reno), caméra latérale fixe.
+# Mesuré sur 9ukzMorOT9g (1280x720) : en haut à gauche, à la place du logo « RENO 26 ».
+#   [ ✓ ][ ✓ ][ ✓ ]   disques blancs + coche = valide, rouges + croix = refus
+#   [  GOOD LIFT  ]   barre verte ; ou rouge « NO LIFT » puis le motif (« NOT DEEP ENOUGH »)
+kind: badge
+video_id: 9ukzMorOT9g
+frame_size: [1280, 720]
+crop_xywh: [24, 40, 200, 100]
+panel_xywh: [27, 44, 194, 94]
+lights_center_xy:
+- [73.4, 66.0]
+- [122.8, 66.0]
+- [172.2, 66.0]
+light_radius_px: 20.5
+bar_xyxy: [30, 108, 218, 137]
+thresholds:
+  white_max_sat: 60
+  white_min_v: 190
+  red_min_sat: 140
+  red_min_v: 140
+  disk_min_frac: 0.6       # disque plein (la coche/croix noire occupe ~15 %) ; les lettres du logo restent loin
+  bar_min_frac: 0.5
+validated: false
+# Phrases de la barre (pour ramener les variantes d'OCR à la bonne phrase). Observées :
+# GOOD LIFT, NO LIFT, NOT DEEP ENOUGH (barre rouge), YELLOW CARD (barre jaune) ; BLUE CARD supposée.
+badge_phrases: [GOOD LIFT, NO LIFT, NOT DEEP ENOUGH, YELLOW CARD, BLUE CARD, RED CARD]

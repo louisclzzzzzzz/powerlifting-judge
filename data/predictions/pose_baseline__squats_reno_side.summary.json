@@ -1,0 +1,293 @@
+{
+  "run": "pose_baseline__squats_reno_side",
+  "dataset": "squats_reno_side.csv",
+  "pose": {
+    "det": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/yolox_m_8xb8-300e_humanart-c2c7a14a.zip",
+    "pose": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-m_simcc-body7_pt-body7_420e-256x192-e48f03d0_20230504.zip",
+    "segment": "movement, pad 0.5 s / 1.0 s (clips_table)",
+    "input": "data/clips/<clip_id>.mp4 (source 720p)",
+    "max_persons": 8,
+    "stride": 2,
+    "det_every": 3
+  },
+  "n_clips": 62,
+  "class_balance_official": {
+    "good": 46,
+    "no_lift": 16
+  },
+  "rules": {
+    "depth": [
+      "depth_max",
+      "<",
+      0.0
+    ],
+    "not_finished_recovery": [
+      "recovery",
+      "<",
+      0.85
+    ],
+    "not_finished_knee": [
+      "knee_ext_end",
+      "<",
+      150.0
+    ],
+    "downward": [
+      "v_min_ascent",
+      "<",
+      -0.5
+    ]
+  },
+  "features": [
+    "depth_max",
+    "thigh_ratio_min",
+    "knee_angle_min",
+    "descent",
+    "recovery",
+    "knee_ext_end",
+    "ascent_time",
+    "v_up_max",
+    "v_down_max",
+    "v_min_ascent",
+    "n_stalls",
+    "others_near_end"
+  ],
+  "results": [
+    {
+      "cv": "none",
+      "features": "rule_depth",
+      "C": NaN,
+      "accuracy": 0.677,
+      "balanced_accuracy": 0.701,
+      "auc": 0.701,
+      "recall_no_lift": 0.75,
+      "recall_good": 0.652
+    },
+    {
+      "cv": "none",
+      "features": "rule_not_finished",
+      "C": NaN,
+      "accuracy": 0.806,
+      "balanced_accuracy": 0.625,
+      "auc": 0.625,
+      "recall_no_lift": 0.25,
+      "recall_good": 1.0
+    },
+    {
+      "cv": "none",
+      "features": "rule_downward",
+      "C": NaN,
+      "accuracy": 0.774,
+      "balanced_accuracy": 0.583,
+      "auc": 0.583,
+      "recall_no_lift": 0.188,
+      "recall_good": 0.978
+    },
+    {
+      "cv": "none",
+      "features": "rule_no_lift",
+      "C": NaN,
+      "accuracy": 0.71,
+      "balanced_accuracy": 0.764,
+      "auc": 0.764,
+      "recall_no_lift": 0.875,
+      "recall_good": 0.652
+    },
+    {
+      "cv": "athlete",
+      "features": "pose_logreg",
+      "C": 0.01,
+      "accuracy": 0.742,
+      "balanced_accuracy": 0.663,
+      "auc": 0.732,
+      "recall_no_lift": 0.5,
+      "recall_good": 0.826
+    },
+    {
+      "cv": "athlete",
+      "features": "pose_logreg",
+      "C": 0.1,
+      "accuracy": 0.758,
+      "balanced_accuracy": 0.715,
+      "auc": 0.72,
+      "recall_no_lift": 0.625,
+      "recall_good": 0.804
+    },
+    {
+      "cv": "athlete",
+      "features": "pose_logreg",
+      "C": 1.0,
+      "accuracy": 0.694,
+      "balanced_accuracy": 0.651,
+      "auc": 0.709,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.739
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl_mean",
+      "C": 0.01,
+      "accuracy": 0.629,
+      "balanced_accuracy": 0.607,
+      "auc": 0.627,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.652
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl_mean",
+      "C": 0.1,
+      "accuracy": 0.71,
+      "balanced_accuracy": 0.662,
+      "auc": 0.69,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.761
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl_mean",
+      "C": 1.0,
+      "accuracy": 0.71,
+      "balanced_accuracy": 0.662,
+      "auc": 0.745,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.761
+    },
+    {
+      "cv": "athlete",
+      "features": "mean(pose, vjepa2_vitl)",
+      "C": 0.1,
+      "accuracy": 0.726,
+      "balanced_accuracy": 0.652,
+      "auc": 0.757,
+      "recall_no_lift": 0.5,
+      "recall_good": 0.804
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl)",
+      "C": 0.01,
+      "accuracy": 0.742,
+      "balanced_accuracy": 0.683,
+      "auc": 0.735,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.804
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl)",
+      "C": 0.1,
+      "accuracy": 0.726,
+      "balanced_accuracy": 0.673,
+      "auc": 0.721,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.783
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl)",
+      "C": 1.0,
+      "accuracy": 0.694,
+      "balanced_accuracy": 0.63,
+      "auc": 0.705,
+      "recall_no_lift": 0.5,
+      "recall_good": 0.761
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl-diving48_mean",
+      "C": 0.01,
+      "accuracy": 0.629,
+      "balanced_accuracy": 0.607,
+      "auc": 0.639,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.652
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl-diving48_mean",
+      "C": 0.1,
+      "accuracy": 0.677,
+      "balanced_accuracy": 0.62,
+      "auc": 0.675,
+      "recall_no_lift": 0.5,
+      "recall_good": 0.739
+    },
+    {
+      "cv": "athlete",
+      "features": "vjepa2_vitl-diving48_mean",
+      "C": 1.0,
+      "accuracy": 0.742,
+      "balanced_accuracy": 0.683,
+      "auc": 0.698,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.804
+    },
+    {
+      "cv": "athlete",
+      "features": "mean(pose, vjepa2_vitl-diving48)",
+      "C": 0.1,
+      "accuracy": 0.694,
+      "balanced_accuracy": 0.651,
+      "auc": 0.731,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.739
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl-diving48)",
+      "C": 0.01,
+      "accuracy": 0.742,
+      "balanced_accuracy": 0.663,
+      "auc": 0.735,
+      "recall_no_lift": 0.5,
+      "recall_good": 0.826
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl-diving48)",
+      "C": 0.1,
+      "accuracy": 0.774,
+      "balanced_accuracy": 0.726,
+      "auc": 0.713,
+      "recall_no_lift": 0.625,
+      "recall_good": 0.826
+    },
+    {
+      "cv": "athlete",
+      "features": "stack(pose + logit vjepa2_vitl-diving48)",
+      "C": 1.0,
+      "accuracy": 0.71,
+      "balanced_accuracy": 0.662,
+      "auc": 0.69,
+      "recall_no_lift": 0.562,
+      "recall_good": 0.761
+    }
+  ],
+  "depth_vs_red_cards": {
+    "all": {
+      "n": 62,
+      "n_with_depth_flag": 21,
+      "auc_depth_max_vs_depth_flag": 0.705,
+      "auc_thigh_angle_vs_depth_flag": 0.714,
+      "auc_thigh_ratio_vs_depth_flag": 0.497,
+      "spearman_depth_max_vs_n_depth_refs": -0.391
+    },
+    "reno2026": {
+      "n": 62,
+      "n_with_depth_flag": 21,
+      "auc_depth_max_vs_depth_flag": 0.705,
+      "auc_thigh_angle_vs_depth_flag": 0.714,
+      "auc_thigh_ratio_vs_depth_flag": 0.497,
+      "spearman_depth_max_vs_n_depth_refs": -0.391
+    }
+  },
+  "not_finished": {
+    "n_yellow_majority": 5,
+    "rule_not_finished_recall_on_yellow": 0.8,
+    "rule_not_finished_rate_on_good": 0.0
+  },
+  "pose_quality": {
+    "track_frac_median": 1.0,
+    "conf_legs_median": 0.6444850118639459
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_017",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 18.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "adf365bf-9476-436e-abac-ea64c48ecd5d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers t=2.5s, se stabilise et attend (changement d'angle de caméra de côté à de face à t=17.5s). Il amorce la descente juste après t=19.0s, atteint le point le plus bas à t=20.5s, puis remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=23.0s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 16.749068,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers t=2.5s, se stabilise et attend (changement d'angle de caméra de côté à de face à t=17.5s). Il amorce la descente juste après t=19.0s, atteint le point le plus bas à t=20.5s, puis remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=23.0s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18463,
+      "output_tokens": 2389,
+      "thinking_tokens": 1958,
+      "cache_read_tokens": 13156,
+      "total_tokens": 20852
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers t=2.5s, se stabilise et attend (changement d'angle de caméra de côté à de face à t=17.5s). Il amorce la descente juste après t=19.0s, atteint le point le plus bas à t=20.5s, puis remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à t=23.0s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

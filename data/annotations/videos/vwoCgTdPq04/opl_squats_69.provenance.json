@@ -1,0 +1,25 @@
+{
+  "source": "opl bulk csv",
+  "url": "https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip",
+  "file": "openpowerlifting-2026-12-05/openpowerlifting-2026-12-05-80016dd6.csv",
+  "sha256_zip": "527931126a1e331cbfc762ee867c4b13c027ef3047a31668299b0216371d10b7",
+  "meet": {
+    "Federation": "IPF",
+    "Date": "2026-10-14",
+    "MeetCountry": "USA",
+    "MeetState": "",
+    "MeetTown": "Reno",
+    "MeetName": "World Masters Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-08T15:43:27+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "69",
+    "division": "Masters 2",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 12,
+  "n_attempts": 36,
+  "consistency_issues": []
+}

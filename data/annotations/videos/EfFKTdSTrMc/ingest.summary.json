@@ -1,0 +1,59 @@
+{
+  "video_id": "EfFKTdSTrMc",
+  "broadcast": "croatia2024",
+  "meet": "epf/2403",
+  "category": "F,F,M 84,84+,120+ Open",
+  "section": {
+    "n_all": 195,
+    "n_squat": 66,
+    "squat_first_t": 274.633,
+    "squat_last_t": 4692.767,
+    "next_section_t": 5342.467
+  },
+  "aligned_agreement": {
+    "agree": 51,
+    "total": 51,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 46,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "n_low_confidence": 22,
+  "unmatched_detections": [
+    2,
+    4,
+    7,
+    11,
+    13,
+    16,
+    20,
+    23,
+    25,
+    49,
+    53,
+    55,
+    59,
+    61,
+    65
+  ],
+  "disagreements": [],
+  "n_clips": 51,
+  "results": {
+    "good": 46,
+    "no_lift": 5
+  },
+  "lights": {
+    "WWW": 40,
+    "WWR": 4,
+    "RRR": 4,
+    "RWW": 2,
+    "RWR": 1
+  }
+}

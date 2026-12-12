@@ -1,0 +1,94 @@
+{
+  "n_detected": 24,
+  "n_opl_attempts_group": 21,
+  "n_aligned": 21,
+  "n_low_confidence": 4,
+  "verdict_agreement": {
+    "agree": 18,
+    "total": 21,
+    "rate": 0.8571,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 16,
+        "opl_no_lift": 3
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 2
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 12,
+    "total": 12
+  },
+  "disagreements": [
+    {
+      "det_id": 9,
+      "t_verdict_hms": "0:48:32.87",
+      "athlete": "Tania Reiher",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 10,
+      "t_verdict_hms": "0:49:38.23",
+      "athlete": "Maare Kauppinen",
+      "attempt": 2.0,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 19,
+      "t_verdict_hms": "0:58:47.63",
+      "athlete": "Kylie Dwyer",
+      "attempt": 3.0,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Tania Reiher",
+      "Maare Kauppinen",
+      "Amelie Mayo",
+      "Kylie Dwyer",
+      "Bobby-Jo Williamson",
+      "Siri Hoogen",
+      "Joah Iannotta"
+    ]
+  ],
+  "not_in_video": [
+    "Amy Suzan",
+    "Anne Turunen",
+    "Carolyn McAulay",
+    "Cicera Batista Tavares",
+    "Claudia Beatty",
+    "Dana Singleton-Kaplan",
+    "Emiko Sakurai",
+    "Emmannuelle Archambault",
+    "Florence Leccese",
+    "Sigríður Snorradóttir",
+    "Sylvia Atkinson",
+    "Terrie Redmore",
+    "Veronica Caorsi"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 115 kg entre Maare Kauppinen, Amelie Mayo → ordre observé",
+    "vague 1, round 2 : égalité à 122.5 kg entre Maare Kauppinen, Amelie Mayo → ordre observé",
+    "vague 1, round 3 : égalité à 130 kg entre Kylie Dwyer, Amelie Mayo → ordre observé"
+  ],
+  "unmatched_detections": [
+    6,
+    14,
+    22
+  ],
+  "unmatched_opl": []
+}

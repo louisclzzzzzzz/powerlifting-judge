@@ -1,0 +1,45 @@
+{
+  "video_id": "9ukzMorOT9g",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 57,63 Masters 1",
+  "section": {
+    "n_all": 187,
+    "n_squat": 63,
+    "squat_first_t": 671.767,
+    "squat_last_t": 4006.5,
+    "next_section_t": 4674.8
+  },
+  "aligned_agreement": {
+    "agree": 63,
+    "total": 63,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 16
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 63,
+  "results": {
+    "good": 47,
+    "no_lift": 16
+  },
+  "lights": {
+    "WWW": 34,
+    "WRW": 12,
+    "RRR": 7,
+    "WRR": 5,
+    "RRW": 3,
+    "RWR": 1,
+    "WWR": 1
+  }
+}

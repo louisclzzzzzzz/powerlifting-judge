@@ -1,0 +1,71 @@
+{
+  "clip_id": "B-10Aml7LEQ_sq_041",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "76cccd49-f3c3-4a5f-8af7-a6f262d23c55",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule pour se placer et reste immobile jusqu'à t=19.0s, où il entame sa descente jusqu'au point le plus bas à t=20.5s. Il remonte ensuite seul sans assistance jusqu'à revenir debout, genoux verrouillés, à t=22.5s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 14.611769,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule pour se placer et reste immobile jusqu'à t=19.0s, où il entame sa descente jusqu'au point le plus bas à t=20.5s. Il remonte ensuite seul sans assistance jusqu'à revenir debout, genoux verrouillés, à t=22.5s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18225,
+      "output_tokens": 2511,
+      "thinking_tokens": 2106,
+      "cache_read_tokens": 13165,
+      "total_tokens": 20736
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule pour se placer et reste immobile jusqu'à t=19.0s, où il entame sa descente jusqu'au point le plus bas à t=20.5s. Il remonte ensuite seul sans assistance jusqu'à revenir debout, genoux verrouillés, à t=22.5s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

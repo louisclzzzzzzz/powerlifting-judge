@@ -1,0 +1,71 @@
+{
+  "clip_id": "fXIAIFS6FHE_sq_010",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "f433dfe9-866c-41e1-86a4-e9140bb7ffe7",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Chanel Swart) se prépare derrière la barre, passe dessous, la déracke et se stabilise debout. Elle commence à descendre entre 19,5 s et 20,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.8}\n",
+    "duration_seconds": 20.293359,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Chanel Swart) se prépare derrière la barre, passe dessous, la déracke et se stabilise debout. Elle commence à descendre entre 19,5 s et 20,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.8
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31433,
+      "output_tokens": 3159,
+      "thinking_tokens": 2748,
+      "cache_read_tokens": 0,
+      "total_tokens": 34592
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Chanel Swart) se prépare derrière la barre, passe dessous, la déracke et se stabilise debout. Elle commence à descendre entre 19,5 s et 20,0 s, atteint le point le plus bas à 21,0 s, puis remonte seule jusqu'au verrouillage complet des genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.8
+  }
+}

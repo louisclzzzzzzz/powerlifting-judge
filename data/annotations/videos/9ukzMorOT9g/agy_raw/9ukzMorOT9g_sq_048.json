@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ukzMorOT9g_sq_048",
+  "model": "gemini-4-neon-medium",
+  "seconds": 45.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "c9e5fbd3-a576-4a57-8069-946b2fb31cf6",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 11,0 s, se place puis entame la descente vers 17,5 s jusqu'au point le plus bas à 19,5 s. Elle commence à remonter mais reste bloquée à mi-hauteur vers 21,5 s, redescend et les suiveurs reprennent la barre à 23,5 s.\",\"essai_termine\":false,\"t_bottom\":19.5,\"t_move_end\":23.5,\"t_move_start\":17.5}\n",
+    "duration_seconds": 43.489997,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 11,0 s, se place puis entame la descente vers 17,5 s jusqu'au point le plus bas à 19,5 s. Elle commence à remonter mais reste bloquée à mi-hauteur vers 21,5 s, redescend et les suiveurs reprennent la barre à 23,5 s.",
+      "essai_termine": false,
+      "t_bottom": 19.5,
+      "t_move_end": 23.5,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7645,
+      "output_tokens": 5633,
+      "thinking_tokens": 5212,
+      "cache_read_tokens": 22851,
+      "total_tokens": 13278
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 11,0 s, se place puis entame la descente vers 17,5 s jusqu'au point le plus bas à 19,5 s. Elle commence à remonter mais reste bloquée à mi-hauteur vers 21,5 s, redescend et les suiveurs reprennent la barre à 23,5 s.",
+    "essai_termine": false,
+    "t_bottom": 19.5,
+    "t_move_end": 23.5,
+    "t_move_start": 17.5
+  }
+}

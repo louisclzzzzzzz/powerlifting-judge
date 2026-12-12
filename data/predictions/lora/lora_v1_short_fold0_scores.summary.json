@@ -1,0 +1,12 @@
+{
+  "test": {
+    "n": 59,
+    "auc": 0.48
+  },
+  "train": {
+    "n": 237,
+    "auc": 0.503
+  },
+  "threshold_from_train": 0.24509,
+  "test_balanced_accuracy_at_train_threshold": 0.52
+}

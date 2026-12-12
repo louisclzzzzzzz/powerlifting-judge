@@ -1,0 +1,23 @@
+cv,modele,accuracy,balanced_accuracy,auc,recall_no_lift,recall_good,auc_chemnitz2025,auc_druskininkai2026,auc_malaga2025,auc_reno2026
+athlete,moyenne squelette + vitl,0.789,0.726,0.81,0.613,0.839,0.879,0.775,0.787,0.783
+athlete,fusion imbriquée squelette + vitl,0.759,0.731,0.812,0.68,0.781,0.877,0.774,0.758,0.793
+athlete,moyenne squelette + vitl-crop,0.788,0.729,0.803,0.623,0.835,0.859,0.794,0.843,0.765
+athlete,fusion imbriquée squelette + vitl-crop,0.752,0.73,0.805,0.69,0.77,0.859,0.781,0.869,0.773
+athlete,fusion imbriquée squelette + vitl + vitl-crop,0.758,0.741,0.822,0.712,0.771,0.886,0.782,0.86,0.794
+athlete,fusion imbriquée vitl + vitl-crop (sans squelette),0.762,0.744,0.811,0.712,0.776,0.88,0.78,0.837,0.772
+athlete,V-JEPA vitl,0.785,0.729,0.8,0.631,0.828,0.873,0.767,0.718,0.768
+athlete,V-JEPA vitl-crop,0.778,0.724,0.798,0.628,0.82,0.863,0.776,0.882,0.75
+athlete,squelette,0.674,0.64,0.688,0.579,0.701,0.701,0.71,0.694,0.691
+athlete,fusion biaisée squelette + vitl,0.761,0.729,0.811,0.672,0.786,0.877,0.771,0.749,0.792
+athlete,fusion biaisée squelette + vitl-crop,0.758,0.729,0.805,0.677,0.78,0.861,0.78,0.872,0.772
+broadcast,moyenne squelette + vitl,0.626,0.624,0.703,0.621,0.627,0.784,0.717,0.734,0.66
+broadcast,fusion imbriquée squelette + vitl,0.598,0.625,0.7,0.672,0.577,0.792,0.711,0.716,0.654
+broadcast,moyenne squelette + vitl-crop,0.674,0.685,0.757,0.704,0.666,0.797,0.769,0.711,0.725
+broadcast,fusion imbriquée squelette + vitl-crop,0.641,0.68,0.763,0.749,0.611,0.8,0.764,0.794,0.728
+broadcast,fusion imbriquée squelette + vitl + vitl-crop,0.619,0.661,0.736,0.734,0.587,0.818,0.745,0.808,0.688
+broadcast,fusion imbriquée vitl + vitl-crop (sans squelette),0.611,0.649,0.723,0.717,0.582,0.829,0.737,0.787,0.67
+broadcast,V-JEPA vitl,0.621,0.618,0.669,0.613,0.623,0.799,0.684,0.684,0.627
+broadcast,V-JEPA vitl-crop,0.652,0.67,0.749,0.702,0.638,0.821,0.753,0.79,0.707
+broadcast,squelette,0.672,0.626,0.668,0.544,0.708,0.698,0.691,0.681,0.702
+broadcast,fusion biaisée squelette + vitl,0.638,0.632,0.694,0.621,0.643,0.745,0.716,0.741,0.668
+broadcast,fusion biaisée squelette + vitl-crop,0.698,0.695,0.757,0.69,0.701,0.787,0.759,0.783,0.727

@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bq-Xi243f04_sq_030",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d4b56a9a-b591-4251-a379-7a5d2f59b5d2",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, recule pour se positionner et commence sa descente à 17,0 s jusqu'au point le plus bas à 20,0 s. Après une brève remontée partielle, il ne parvient pas à verrouiller l'essai et les suiveurs reprennent la barre à partir de 22,5 s.\",\"essai_termine\":false,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":17}\n",
+    "duration_seconds": 18.71672,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, recule pour se positionner et commence sa descente à 17,0 s jusqu'au point le plus bas à 20,0 s. Après une brève remontée partielle, il ne parvient pas à verrouiller l'essai et les suiveurs reprennent la barre à partir de 22,5 s.",
+      "essai_termine": false,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18608,
+      "output_tokens": 3605,
+      "thinking_tokens": 3195,
+      "cache_read_tokens": 13176,
+      "total_tokens": 22213
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, recule pour se positionner et commence sa descente à 17,0 s jusqu'au point le plus bas à 20,0 s. Après une brève remontée partielle, il ne parvient pas à verrouiller l'essai et les suiveurs reprennent la barre à partir de 22,5 s.",
+    "essai_termine": false,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 17
+  }
+}

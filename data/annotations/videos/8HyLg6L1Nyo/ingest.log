@@ -1,0 +1,133 @@
+$ src.opl_results --meet ipf/2603 --sex M --weight-class 74 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/opl_squats_74.csv
+23 athlètes, 69 essais → data/annotations/videos/8HyLg6L1Nyo/opl_squats_74.csv
+résultats : {'good': 56, 'no_lift': 13}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/8HyLg6L1Nyo.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+18010 frames lues, 138 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/8HyLg6L1Nyo.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/banners_ocr.csv
+#  1 0:04:01.67  POL | MARECKI | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+#  2 0:05:03.23  POR | CRUZ | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+#  3 0:05:56.40  LAT | DAMLAMAJANS | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+#  4 0:06:38.83  RT |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  5 0:07:34.63  LTU | BLEBIs | essai 1 @ 210.0 | curr:210.0 empt:- empt:-
+#  6 0:08:27.07  LTU | PACERINSKIS | essai 1 @ 215.0 | curr:215.0 empt:- empt:-
+#  7 0:09:27.23  NZL | RICHARDS | essai 1 @ 215.0 | curr:215.0 empt:- empt:-
+#  8 0:10:35.97   |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  9 0:11:30.73  POL | MARECKI | essai 2 @ 190.0 | good:170.0 curr:190.0 empt:-
+# 10 0:12:18.07  POR | ERUZ | essai 2 @ 197.5 | good:190.0 curr:197.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 11 0:13:11.93  LAT | BAMLAMAJANS | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-
+# 12 0:13:56.10  GEO | MAISURADZE | essai 2 @ 220.0 | no_l:210.0 curr:220.0 empt:-
+# 13 0:14:52.90  NZL | RICHARDS | essai 2 @ 220.0 | good:215.0 curr:220.0 empt:-
+# 14 0:15:51.13  LTU | BLEBis | essai 2 @ 225.0 | good:210.0 curr:225.0 empt:-
+# 15 0:16:41.77  LTU | PACERINSKIS | essai 2 @ 230.0 | good:215.0 curr:230.0 empt:-
+# 16 0:17:54.13  CYP | KONSTANTINOU | essai 2 @ 282.5 | good:272.5 curr:282.5 empt:-
+# 17 0:18:48.47  POR | Leonardo CRUZ | essai 3 @ 205.0 | good:190.0 good:197.5 curr:205.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 18 0:19:42.37  LAT | DAMLAMAJANS | essai 3 @ 215.0 | good:195.0 good:205.0 curr:215.0
+# 19 0:20:26.77  POL | Mateusz MARECKI | essai 3 @ 215.0 | good:170.0 good:190.0 curr:215.0
+# 20 0:21:25.37  NZL | Lachlan RICHARDS | essai 3 @ 220.0 | good:215.0 no_l:220.0 curr:220.0
+# 21 0:22:13.97  GEO | Giorgi MAISURADZE | essai 3 @ 230.0 | no_l:210.0 good:220.0 curr:230.0
+# 22 0:23:03.97  LTU | PACERINSKIS | essai 3 @ 235.0 | good:215.0 good:230.0 curr:235.0
+# 23 0:24:04.87  LTU | Gintaras BLEDIS | essai 3 @ 235.0 | good:210.0 good:225.0 curr:235.0
+# 24 0:26:16.27  IRL | Joshua OLA | essai 1 @ 220.0 | curr:220.0 empt:- empt:-  [5 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 25 0:27:00.90   |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 26 0:27:55.00  SAPA | ! fa | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 27 0:28:32.53  A | Roe rd | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 28 0:29:34.87   | -- : ™ ~ -_ ‘ , fo ” ‘ ” | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 29 0:30:30.33  A | -— 2 | ; | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 30 0:31:50.20  ALG | MEDJAHED | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 31 0:32:47.77  RSPAS |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 32 0:33:32.53  A | — = @ : | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 33 0:34:23.80  APWIA | . ee | Pa | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 34 0:35:08.50  SSBP |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 35 0:36:07.90  ESP | Alberto HERRAIZ FRANCES | essai 2 @ 252.5 | good:242.5 curr:252.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 36 0:37:08.00  ROSATI | ee 7 | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 37 0:38:07.97  ALG | MEDJAHED | essai 2 @ 310.0 | good:290.0 curr:310.0 empt:-
+# 38 0:39:07.30  A | ae a = —_ | | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 39 0:40:01.40  SGP | Cheng Wen CHEONG | essai 3 @ 245.0 | good:225.0 good:240.0 curr:245.0
+# 40 0:40:50.37  FESBFSB |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 41 0:41:38.27  IRL | Joshua OLA | essai 3 @ 250.0 | good:220.0 good:240.0 curr:250.0
+# 42 0:42:40.40  ESP | Alberto HERRAIZ FRANCES | essai 3 @ 260.0 | good:242.5 good:252.5 curr:260.0
+# 43 0:43:37.97  TPE | Yu- Jui CHENG | essai 3 @ 290.0 | good:260.0 good:280.0 curr:290.0
+# 44 0:44:33.83   | a 2 | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+→ data/annotations/videos/8HyLg6L1Nyo/banners_ocr.csv  (44/44 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/aligned.csv --video-url https://www.youtube.com/watch?v=8HyLg6L1Nyo
+vagues : [9, 3] athlètes → 36 essais OPL attendus ; 44 verdicts détectés
+  vague 1 : Mateusz Marecki, Leonardo Cruz #1, Marats Damlamajans, Marius Pačerinskis, Lachlan Rickards, Chun-Chia Fan, Giorgi Maisuradze, Christos Konstantinou, Gintaras Blėdis
+  vague 2 : Joshua Ola, Yacine Medjahed, Alberto Herraiz Francés
+alignés : 32 ; confiance < 0.8 : 21
+accord détection ↔ OPL : 32/32 = 100.0%
+cases du bandeau ↔ OPL : 21/21
+  note : vague 1, round 1 : égalité à 215 kg entre Marius Pačerinskis, Lachlan Rickards → ordre observé
+  note : vague 1, round 2 : égalité à 220 kg entre Giorgi Maisuradze, Lachlan Rickards → ordre observé
+  note : vague 1, round 3 : égalité à 215 kg entre Marats Damlamajans, Mateusz Marecki → ordre observé
+  note : vague 1, round 3 : égalité à 235 kg entre Marius Pačerinskis, Gintaras Blėdis → ordre observé
+  note : vague 1, round 1 : égalité à 210 kg entre Gintaras Blėdis, Giorgi Maisuradze → ordre NON observé (tirage inconnu), choisi par l'alignement : Giorgi Maisuradze, Gintaras Blėdis
+trous : [25.0, 27.0, 28.0, 29.0, 31.0, 32.0, 33.0, 36.0, 38.0, 39.0, 40.0, 44.0] [{'athlete': 'Christos Konstantinou', 'attempt': 1.0}, {'athlete': 'Chun-Chia Fan', 'attempt': 2.0}, {'athlete': 'Chun-Chia Fan', 'attempt': 3.0}, {'athlete': 'Christos Konstantinou', 'attempt': 3.0}]
+→ data/annotations/videos/8HyLg6L1Nyo/aligned.csv, data/annotations/videos/8HyLg6L1Nyo/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/8HyLg6L1Nyo.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/clips.csv
+8HyLg6L1Nyo_sq_001  0:03:36.68 → 0:04:00.68  (24.0 s, pre)
+8HyLg6L1Nyo_sq_002  0:04:38.23 → 0:05:02.23  (24.0 s, pre)
+8HyLg6L1Nyo_sq_003  0:05:31.40 → 0:05:55.40  (24.0 s, pre)
+8HyLg6L1Nyo_sq_004  0:06:13.83 → 0:06:37.83  (24.0 s, pre)
+8HyLg6L1Nyo_sq_005  0:07:09.63 → 0:07:33.63  (24.0 s, pre)
+8HyLg6L1Nyo_sq_006  0:08:02.08 → 0:08:26.08  (24.0 s, pre)
+8HyLg6L1Nyo_sq_007  0:09:02.23 → 0:09:26.23  (24.0 s, pre)
+8HyLg6L1Nyo_sq_008  0:10:10.98 → 0:10:34.98  (24.0 s, pre)
+8HyLg6L1Nyo_sq_009  0:11:05.73 → 0:11:29.73  (24.0 s, pre)
+8HyLg6L1Nyo_sq_010  0:11:53.08 → 0:12:17.08  (24.0 s, pre)
+8HyLg6L1Nyo_sq_011  0:12:46.93 → 0:13:10.93  (24.0 s, pre)
+8HyLg6L1Nyo_sq_012  0:13:31.10 → 0:13:55.10  (24.0 s, pre)
+8HyLg6L1Nyo_sq_013  0:14:27.90 → 0:14:51.90  (24.0 s, pre)
+8HyLg6L1Nyo_sq_014  0:15:26.13 → 0:15:50.13  (24.0 s, pre)
+8HyLg6L1Nyo_sq_015  0:16:16.78 → 0:16:40.78  (24.0 s, pre)
+8HyLg6L1Nyo_sq_016  0:17:29.13 → 0:17:53.13  (24.0 s, pre)
+8HyLg6L1Nyo_sq_017  0:18:23.48 → 0:18:47.48  (24.0 s, pre)
+8HyLg6L1Nyo_sq_018  0:19:17.38 → 0:19:41.38  (24.0 s, pre)
+8HyLg6L1Nyo_sq_019  0:20:01.78 → 0:20:25.78  (24.0 s, pre)
+8HyLg6L1Nyo_sq_020  0:21:00.38 → 0:21:24.38  (24.0 s, pre)
+8HyLg6L1Nyo_sq_021  0:21:48.98 → 0:22:12.98  (24.0 s, pre)
+8HyLg6L1Nyo_sq_022  0:22:38.98 → 0:23:02.98  (24.0 s, pre)
+8HyLg6L1Nyo_sq_023  0:23:39.88 → 0:24:03.88  (24.0 s, pre)
+8HyLg6L1Nyo_sq_024  0:25:51.28 → 0:26:15.28  (24.0 s, pre)
+8HyLg6L1Nyo_sq_025  0:26:35.90 → 0:26:59.90  (24.0 s, pre)
+8HyLg6L1Nyo_sq_026  0:27:30.00 → 0:27:54.00  (24.0 s, pre)
+8HyLg6L1Nyo_sq_027  0:28:17.73 → 0:28:31.53  (13.8 s, apres_volet_replay)  [début repoussé de 10.2 s (apres volet replay)]
+8HyLg6L1Nyo_sq_028  0:29:09.88 → 0:29:33.88  (24.0 s, pre)
+8HyLg6L1Nyo_sq_029  0:30:05.33 → 0:30:29.33  (24.0 s, pre)
+8HyLg6L1Nyo_sq_030  0:31:25.20 → 0:31:49.20  (24.0 s, pre)
+8HyLg6L1Nyo_sq_031  0:32:22.78 → 0:32:46.78  (24.0 s, pre)
+8HyLg6L1Nyo_sq_032  0:33:07.53 → 0:33:31.53  (24.0 s, pre)
+8HyLg6L1Nyo_sq_033  0:33:58.80 → 0:34:22.80  (24.0 s, pre)
+8HyLg6L1Nyo_sq_034  0:34:43.50 → 0:35:07.50  (24.0 s, pre)
+8HyLg6L1Nyo_sq_035  0:35:42.90 → 0:36:06.90  (24.0 s, pre)
+8HyLg6L1Nyo_sq_036  0:36:43.00 → 0:37:07.00  (24.0 s, pre)
+8HyLg6L1Nyo_sq_037  0:37:42.98 → 0:38:06.98  (24.0 s, pre)
+8HyLg6L1Nyo_sq_038  0:38:42.30 → 0:39:06.30  (24.0 s, pre)
+8HyLg6L1Nyo_sq_039  0:39:36.40 → 0:40:00.40  (24.0 s, pre)
+8HyLg6L1Nyo_sq_040  0:40:25.38 → 0:40:49.38  (24.0 s, pre)
+8HyLg6L1Nyo_sq_041  0:41:13.28 → 0:41:37.28  (24.0 s, pre)
+8HyLg6L1Nyo_sq_042  0:42:15.40 → 0:42:39.40  (24.0 s, pre)
+8HyLg6L1Nyo_sq_043  0:43:12.98 → 0:43:36.98  (24.0 s, pre)
+8HyLg6L1Nyo_sq_044  0:44:08.83 → 0:44:32.83  (24.0 s, pre)
+→ data/annotations/videos/8HyLg6L1Nyo/clips.csv (44 clips, 17.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/8HyLg6L1Nyo/squats.csv
+32 clips → data/annotations/videos/8HyLg6L1Nyo/squats.csv
+result : {'good': 26, 'no_lift': 6}  (refusés : 6/32 = 19%)
+reason : {'none': 26, 'profondeur_insuffisante': 2, 'autre_faute_ou_essai_non_termine': 2, 'profondeur_insuffisante|autre_faute_ou_essai_non_termine': 1, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.062

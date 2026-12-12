@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_049",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "bca2686b-6b56-4712-b518-3c24e15d551d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et ajuste sa position jusqu'à t=20.0s, puis entame sa descente jusqu'au point le plus bas à t=21.5s. Elle remonte ensuite seule sans assistance des suiveurs et verrouille les genoux debout à t=23.5s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 18.357681,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et ajuste sa position jusqu'à t=20.0s, puis entame sa descente jusqu'au point le plus bas à t=21.5s. Elle remonte ensuite seule sans assistance des suiveurs et verrouille les genoux debout à t=23.5s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18822,
+      "output_tokens": 3456,
+      "thinking_tokens": 3048,
+      "cache_read_tokens": 13171,
+      "total_tokens": 22278
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et ajuste sa position jusqu'à t=20.0s, puis entame sa descente jusqu'au point le plus bas à t=21.5s. Elle remonte ensuite seule sans assistance des suiveurs et verrouille les genoux debout à t=23.5s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

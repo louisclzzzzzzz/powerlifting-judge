@@ -1,0 +1,261 @@
+{
+  "run": "judge__vitl-crop__squats_v3",
+  "vjepa": "vitl-crop",
+  "C": 0.1,
+  "n": 1742,
+  "class_balance": {
+    "good": 1349,
+    "no_lift": 393
+  },
+  "faults": {
+    "remontee": 158,
+    "profondeur": 139,
+    "inconnu/mêlé": 96
+  },
+  "results": [
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "vjepa",
+      "n": 1742,
+      "accuracy": 0.777,
+      "balanced_accuracy": 0.727,
+      "auc": 0.792,
+      "recall_no_lift": 0.636,
+      "recall_good": 0.818,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.809,
+          "balanced_accuracy": 0.781,
+          "auc": 0.859,
+          "recall_no_lift": 0.726,
+          "recall_good": 0.837
+        },
+        "druskininkai2026": {
+          "accuracy": 0.84,
+          "balanced_accuracy": 0.773,
+          "auc": 0.781,
+          "recall_no_lift": 0.667,
+          "recall_good": 0.88
+        },
+        "reno2026": {
+          "accuracy": 0.725,
+          "balanced_accuracy": 0.671,
+          "auc": 0.749,
+          "recall_no_lift": 0.57,
+          "recall_good": 0.772
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "squelette",
+      "n": 1742,
+      "accuracy": 0.673,
+      "balanced_accuracy": 0.639,
+      "auc": 0.684,
+      "recall_no_lift": 0.578,
+      "recall_good": 0.701,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.709,
+          "balanced_accuracy": 0.667,
+          "auc": 0.698,
+          "recall_no_lift": 0.584,
+          "recall_good": 0.751
+        },
+        "druskininkai2026": {
+          "accuracy": 0.608,
+          "balanced_accuracy": 0.662,
+          "auc": 0.715,
+          "recall_no_lift": 0.747,
+          "recall_good": 0.576
+        },
+        "reno2026": {
+          "accuracy": 0.69,
+          "balanced_accuracy": 0.623,
+          "auc": 0.689,
+          "recall_no_lift": 0.497,
+          "recall_good": 0.749
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "athlete",
+      "modele": "juge (moyenne)",
+      "n": 1742,
+      "accuracy": 0.786,
+      "balanced_accuracy": 0.727,
+      "auc": 0.797,
+      "recall_no_lift": 0.618,
+      "recall_good": 0.835,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.816,
+          "balanced_accuracy": 0.774,
+          "auc": 0.856,
+          "recall_no_lift": 0.69,
+          "recall_good": 0.858
+        },
+        "druskininkai2026": {
+          "accuracy": 0.801,
+          "balanced_accuracy": 0.736,
+          "auc": 0.802,
+          "recall_no_lift": 0.632,
+          "recall_good": 0.84
+        },
+        "reno2026": {
+          "accuracy": 0.763,
+          "balanced_accuracy": 0.695,
+          "auc": 0.762,
+          "recall_no_lift": 0.57,
+          "recall_good": 0.821
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "vjepa",
+      "n": 1742,
+      "accuracy": 0.685,
+      "balanced_accuracy": 0.675,
+      "auc": 0.734,
+      "recall_no_lift": 0.656,
+      "recall_good": 0.693,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.782,
+          "balanced_accuracy": 0.74,
+          "auc": 0.805,
+          "recall_no_lift": 0.655,
+          "recall_good": 0.825
+        },
+        "druskininkai2026": {
+          "accuracy": 0.805,
+          "balanced_accuracy": 0.681,
+          "auc": 0.75,
+          "recall_no_lift": 0.483,
+          "recall_good": 0.88
+        },
+        "reno2026": {
+          "accuracy": 0.565,
+          "balanced_accuracy": 0.625,
+          "auc": 0.703,
+          "recall_no_lift": 0.736,
+          "recall_good": 0.513
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "squelette",
+      "n": 1742,
+      "accuracy": 0.664,
+      "balanced_accuracy": 0.615,
+      "auc": 0.663,
+      "recall_no_lift": 0.527,
+      "recall_good": 0.703,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.736,
+          "balanced_accuracy": 0.676,
+          "auc": 0.698,
+          "recall_no_lift": 0.558,
+          "recall_good": 0.795
+        },
+        "druskininkai2026": {
+          "accuracy": 0.487,
+          "balanced_accuracy": 0.605,
+          "auc": 0.699,
+          "recall_no_lift": 0.793,
+          "recall_good": 0.416
+        },
+        "reno2026": {
+          "accuracy": 0.723,
+          "balanced_accuracy": 0.606,
+          "auc": 0.699,
+          "recall_no_lift": 0.389,
+          "recall_good": 0.824
+        }
+      }
+    },
+    {
+      "tache": "verdict",
+      "cv": "broadcast",
+      "modele": "juge (moyenne)",
+      "n": 1742,
+      "accuracy": 0.701,
+      "balanced_accuracy": 0.694,
+      "auc": 0.754,
+      "recall_no_lift": 0.679,
+      "recall_good": 0.708,
+      "par_retransmission": {
+        "chemnitz2025": {
+          "accuracy": 0.787,
+          "balanced_accuracy": 0.758,
+          "auc": 0.815,
+          "recall_no_lift": 0.699,
+          "recall_good": 0.816
+        },
+        "druskininkai2026": {
+          "accuracy": 0.788,
+          "balanced_accuracy": 0.697,
+          "auc": 0.77,
+          "recall_no_lift": 0.552,
+          "recall_good": 0.843
+        },
+        "reno2026": {
+          "accuracy": 0.607,
+          "balanced_accuracy": 0.648,
+          "auc": 0.716,
+          "recall_no_lift": 0.725,
+          "recall_good": 0.571
+        }
+      }
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "vjepa",
+      "n": 297,
+      "accuracy": 0.899,
+      "balanced_accuracy": 0.9,
+      "auc": 0.949,
+      "recall_no_lift": 0.921,
+      "recall_good": 0.88
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "squelette",
+      "n": 297,
+      "accuracy": 0.791,
+      "balanced_accuracy": 0.795,
+      "auc": 0.845,
+      "recall_no_lift": 0.856,
+      "recall_good": 0.734
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "athlete",
+      "modele": "juge (moyenne)",
+      "n": 297,
+      "accuracy": 0.912,
+      "balanced_accuracy": 0.915,
+      "auc": 0.954,
+      "recall_no_lift": 0.95,
+      "recall_good": 0.88
+    },
+    {
+      "tache": "motif profondeur vs remontee",
+      "cv": "aucune (mesure brute)",
+      "modele": "profondeur mesurée seule",
+      "n": 297,
+      "auc": 0.638
+    }
+  ]
+}

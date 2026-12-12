@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_048",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "bf3e44ea-20da-408c-b27c-e9295a715480",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se met en place et se stabilise jusqu'à t=20.5s avant d'entamer sa descente jusqu'au point le plus bas à t=22.0s. Il reste bloqué en bas et ne parvient pas à remonter seul ; les suiveurs interviennent et reprennent la barre entre t=23.0s et t=23.5s.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":20.5}\n",
+    "duration_seconds": 14.780705,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se met en place et se stabilise jusqu'à t=20.5s avant d'entamer sa descente jusqu'au point le plus bas à t=22.0s. Il reste bloqué en bas et ne parvient pas à remonter seul ; les suiveurs interviennent et reprennent la barre entre t=23.0s et t=23.5s.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18325,
+      "output_tokens": 2608,
+      "thinking_tokens": 2183,
+      "cache_read_tokens": 13167,
+      "total_tokens": 20933
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se met en place et se stabilise jusqu'à t=20.5s avant d'entamer sa descente jusqu'au point le plus bas à t=22.0s. Il reste bloqué en bas et ne parvient pas à remonter seul ; les suiveurs interviennent et reprennent la barre entre t=23.0s et t=23.5s.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 20.5
+  }
+}

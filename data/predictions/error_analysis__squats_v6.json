@@ -1,0 +1,228 @@
+{
+ "modele": "fusion imbriquée squelette + vitl-crop",
+ "n": 1985,
+ "seuil_0.5__cv_athlete": {
+  "tous": {
+   "faux_refus": 0.223,
+   "n_valides": 1562,
+   "rappel_profondeur": "0.50 (76/151)",
+   "rappel_remontee": "0.95 (165/173)",
+   "rappel_inconnu/mêlé": "0.60 (59/99)"
+  },
+  "chemnitz2025": {
+   "faux_refus": 0.24,
+   "n_valides": 337,
+   "rappel_profondeur": "0.50 (14/28)",
+   "rappel_remontee": "0.95 (55/58)",
+   "rappel_inconnu/mêlé": "0.67 (18/27)"
+  },
+  "croatia2024": {
+   "faux_refus": 0.049,
+   "n_valides": 41,
+   "rappel_profondeur": "0.00 (0/1)",
+   "rappel_remontee": "1.00 (3/3)"
+  },
+  "druskininkai2026": {
+   "faux_refus": 0.243,
+   "n_valides": 375,
+   "rappel_profondeur": "0.50 (14/28)",
+   "rappel_remontee": "1.00 (37/37)",
+   "rappel_inconnu/mêlé": "0.50 (11/22)"
+  },
+  "malaga2025": {
+   "faux_refus": 0.041,
+   "n_valides": 97,
+   "rappel_profondeur": "0.43 (3/7)",
+   "rappel_remontee": "0.80 (4/5)",
+   "rappel_inconnu/mêlé": "1.00 (1/1)"
+  },
+  "malta2026": {
+   "faux_refus": 0.224,
+   "n_valides": 49,
+   "rappel_profondeur": "0.75 (3/4)",
+   "rappel_remontee": "1.00 (6/6)",
+   "rappel_inconnu/mêlé": "1.00 (1/1)"
+  },
+  "reno2026": {
+   "faux_refus": 0.251,
+   "n_valides": 637,
+   "rappel_profondeur": "0.51 (42/83)",
+   "rappel_remontee": "0.94 (59/63)",
+   "rappel_inconnu/mêlé": "0.60 (28/47)"
+  },
+  "tartu2023": {
+   "faux_refus": 0.0,
+   "n_valides": 26,
+   "rappel_remontee": "1.00 (1/1)",
+   "rappel_inconnu/mêlé": "0.00 (0/1)"
+  }
+ },
+ "seuil_0.5__cv_broadcast": {
+  "tous": {
+   "faux_refus": 0.35,
+   "n_valides": 1562,
+   "rappel_profondeur": "0.65 (98/151)",
+   "rappel_remontee": "0.95 (165/173)",
+   "rappel_inconnu/mêlé": "0.53 (52/99)"
+  },
+  "chemnitz2025": {
+   "faux_refus": 0.294,
+   "n_valides": 337,
+   "rappel_profondeur": "0.68 (19/28)",
+   "rappel_remontee": "0.95 (55/58)",
+   "rappel_inconnu/mêlé": "0.59 (16/27)"
+  },
+  "croatia2024": {
+   "faux_refus": 0.049,
+   "n_valides": 41,
+   "rappel_profondeur": "0.00 (0/1)",
+   "rappel_remontee": "1.00 (3/3)"
+  },
+  "druskininkai2026": {
+   "faux_refus": 0.261,
+   "n_valides": 375,
+   "rappel_profondeur": "0.46 (13/28)",
+   "rappel_remontee": "0.95 (35/37)",
+   "rappel_inconnu/mêlé": "0.45 (10/22)"
+  },
+  "malaga2025": {
+   "faux_refus": 0.01,
+   "n_valides": 97,
+   "rappel_profondeur": "0.00 (0/7)",
+   "rappel_remontee": "0.80 (4/5)",
+   "rappel_inconnu/mêlé": "1.00 (1/1)"
+  },
+  "malta2026": {
+   "faux_refus": 0.673,
+   "n_valides": 49,
+   "rappel_profondeur": "1.00 (4/4)",
+   "rappel_remontee": "1.00 (6/6)",
+   "rappel_inconnu/mêlé": "1.00 (1/1)"
+  },
+  "reno2026": {
+   "faux_refus": 0.491,
+   "n_valides": 637,
+   "rappel_profondeur": "0.75 (62/83)",
+   "rappel_remontee": "0.97 (61/63)",
+   "rappel_inconnu/mêlé": "0.51 (24/47)"
+  },
+  "tartu2023": {
+   "faux_refus": 0.0,
+   "n_valides": 26,
+   "rappel_remontee": "1.00 (1/1)",
+   "rappel_inconnu/mêlé": "0.00 (0/1)"
+  }
+ },
+ "zone_incertain": [
+  {
+   "part_visee": 0.0,
+   "cv": "athlete",
+   "seuil_bas": 0.5,
+   "seuil_haut": 0.5,
+   "part_humain": 0.0,
+   "erreurs_auto": 0.238,
+   "refus_valides_a_tort": 0.223,
+   "refus_manques": 0.291,
+   "refus_vus_par_humain": 0.0
+  },
+  {
+   "part_visee": 0.0,
+   "cv": "broadcast",
+   "seuil_bas": 0.5,
+   "seuil_haut": 0.5,
+   "part_humain": 0.0,
+   "erreurs_auto": 0.329,
+   "refus_valides_a_tort": 0.35,
+   "refus_manques": 0.255,
+   "refus_vus_par_humain": 0.0
+  },
+  {
+   "part_visee": 0.2,
+   "cv": "athlete",
+   "seuil_bas": 0.438,
+   "seuil_haut": 0.585,
+   "part_humain": 0.2,
+   "erreurs_auto": 0.185,
+   "refus_valides_a_tort": 0.128,
+   "refus_manques": 0.22,
+   "refus_vus_par_humain": 0.187
+  },
+  {
+   "part_visee": 0.2,
+   "cv": "broadcast",
+   "seuil_bas": 0.438,
+   "seuil_haut": 0.585,
+   "part_humain": 0.203,
+   "erreurs_auto": 0.278,
+   "refus_valides_a_tort": 0.23,
+   "refus_manques": 0.191,
+   "refus_vus_par_humain": 0.151
+  },
+  {
+   "part_visee": 0.3,
+   "cv": "athlete",
+   "seuil_bas": 0.416,
+   "seuil_haut": 0.637,
+   "part_humain": 0.301,
+   "erreurs_auto": 0.149,
+   "refus_valides_a_tort": 0.082,
+   "refus_manques": 0.187,
+   "refus_vus_par_humain": 0.284
+  },
+  {
+   "part_visee": 0.3,
+   "cv": "broadcast",
+   "seuil_bas": 0.416,
+   "seuil_haut": 0.637,
+   "part_humain": 0.299,
+   "erreurs_auto": 0.236,
+   "refus_valides_a_tort": 0.164,
+   "refus_manques": 0.173,
+   "refus_vus_par_humain": 0.234
+  },
+  {
+   "part_visee": 0.4,
+   "cv": "athlete",
+   "seuil_bas": 0.39,
+   "seuil_haut": 0.701,
+   "part_humain": 0.401,
+   "erreurs_auto": 0.113,
+   "refus_valides_a_tort": 0.044,
+   "refus_manques": 0.158,
+   "refus_vus_par_humain": 0.407
+  },
+  {
+   "part_visee": 0.4,
+   "cv": "broadcast",
+   "seuil_bas": 0.39,
+   "seuil_haut": 0.701,
+   "part_humain": 0.402,
+   "erreurs_auto": 0.199,
+   "refus_valides_a_tort": 0.111,
+   "refus_manques": 0.149,
+   "refus_vus_par_humain": 0.357
+  },
+  {
+   "part_visee": 0.5,
+   "cv": "athlete",
+   "seuil_bas": 0.359,
+   "seuil_haut": 0.787,
+   "part_humain": 0.5,
+   "erreurs_auto": 0.08,
+   "refus_valides_a_tort": 0.013,
+   "refus_manques": 0.137,
+   "refus_vus_par_humain": 0.551
+  },
+  {
+   "part_visee": 0.5,
+   "cv": "broadcast",
+   "seuil_bas": 0.359,
+   "seuil_haut": 0.787,
+   "part_humain": 0.513,
+   "erreurs_auto": 0.149,
+   "refus_valides_a_tort": 0.06,
+   "refus_manques": 0.118,
+   "refus_vus_par_humain": 0.511
+  }
+ ]
+}

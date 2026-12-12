@@ -1,0 +1,116 @@
+{
+  "n_detected": 78,
+  "n_opl_attempts_group": 78,
+  "n_aligned": 77,
+  "n_low_confidence": 18,
+  "verdict_agreement": {
+    "agree": 75,
+    "total": 77,
+    "rate": 0.974,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 64,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 52,
+    "total": 52
+  },
+  "disagreements": [
+    {
+      "det_id": 33.0,
+      "t_verdict_hms": "0:44:04.07",
+      "athlete": "Joshua Hely",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "R-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 47.0,
+      "t_verdict_hms": "0:57:38.67",
+      "athlete": "Sennen Coleman",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": "B(RY)B",
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Nico Vrachliotis",
+      "Freddie Warren",
+      "William Thorogood",
+      "Henry Zhang",
+      "Oscar Whitfield",
+      "Jack Hallett"
+    ],
+    [
+      "Ford McDougall",
+      "Morgan Howard-Browne",
+      "Aidan Connealy",
+      "Kyle Colella",
+      "Joshua Hely",
+      "Ghawi-jamil Ghaoui",
+      "Leo Wright #1",
+      "Sennen Coleman",
+      "Bryce Thornhill",
+      "Peter Scofield",
+      "Joshua Mcsween"
+    ],
+    [
+      "Ty Humphries",
+      "Matthew Andrews",
+      "Ethan Akerman",
+      "Ryan Davies",
+      "Idris Taylor",
+      "Zachary Beros",
+      "Sebastian Nock",
+      "Gerard Murphy #1",
+      "Joseph McDonald #1"
+    ]
+  ],
+  "not_in_video": [
+    "Aidan McDowell",
+    "Alexander James Brown",
+    "Cameron Scott",
+    "Cian Cassidy-Baxter",
+    "Ethan Taylor #4",
+    "Jay Hudson",
+    "Lachlan Bond",
+    "Max Gregory",
+    "Nathaniel Clarke",
+    "Noah Tremblett",
+    "Riley Bresky",
+    "Timothy Lee #4",
+    "Tom Easter"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 237.5 kg entre Henry Zhang, Oscar Whitfield → ordre observé",
+    "vague 1, round 3 : égalité à 257.5 kg entre Henry Zhang, Oscar Whitfield → ordre observé",
+    "vague 2, round 1 : égalité à 247.5 kg entre Kyle Colella, Joshua Hely → ordre observé",
+    "vague 2, round 1 : égalité à 275 kg entre Bryce Thornhill, Peter Scofield → ordre observé",
+    "vague 2, round 2 : égalité à 265 kg entre Kyle Colella, Joshua Hely → ordre observé",
+    "vague 2, round 2 : égalité à 292.5 kg entre Bryce Thornhill, Peter Scofield → ordre observé",
+    "vague 3, round 1 : égalité à 260 kg entre Matthew Andrews, Ethan Akerman → ordre observé",
+    "vague 3, round 3 : égalité à 290 kg entre Matthew Andrews, Ethan Akerman → ordre observé",
+    "vague 2, round 3 : égalité à 300 kg entre Bryce Thornhill, Peter Scofield → ordre NON observé (tirage inconnu), choisi par l'alignement : Bryce Thornhill, Peter Scofield"
+  ],
+  "unmatched_detections": [
+    51.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Jack Hallett",
+      "attempt": 1.0
+    }
+  ]
+}

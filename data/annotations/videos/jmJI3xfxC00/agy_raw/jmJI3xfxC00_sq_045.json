@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_045",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ff8570bf-5cc1-4a82-9dbe-adf84e3b4e4b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la déracke et se place debout, puis commence à descendre entre 18,5 s et 19,0 s. Il atteint le point le plus bas du squat vers 20,5 s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18.5}\n",
+    "duration_seconds": 19.907586,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la déracke et se place debout, puis commence à descendre entre 18,5 s et 19,0 s. Il atteint le point le plus bas du squat vers 20,5 s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18637,
+      "output_tokens": 3604,
+      "thinking_tokens": 3192,
+      "cache_read_tokens": 13155,
+      "total_tokens": 22241
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la déracke et se place debout, puis commence à descendre entre 18,5 s et 19,0 s. Il atteint le point le plus bas du squat vers 20,5 s et remonte complètement seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18.5
+  }
+}

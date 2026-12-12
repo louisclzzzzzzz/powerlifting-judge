@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_025",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e6eb0476-9919-4c38-b1a0-402c12a8f2c7",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, recule et se stabilise debout jusqu'à 18,5 s, puis descend en squat jusqu'au point le plus bas à 20,0 s. Elle remonte ensuite complètement seule et verrouille les genoux en position debout à 22,5 s avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":18.5}\n",
+    "duration_seconds": 17.550617,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, recule et se stabilise debout jusqu'à 18,5 s, puis descend en squat jusqu'au point le plus bas à 20,0 s. Elle remonte ensuite complètement seule et verrouille les genoux en position debout à 22,5 s avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 18.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18728,
+      "output_tokens": 3041,
+      "thinking_tokens": 2640,
+      "cache_read_tokens": 13170,
+      "total_tokens": 21769
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, recule et se stabilise debout jusqu'à 18,5 s, puis descend en squat jusqu'au point le plus bas à 20,0 s. Elle remonte ensuite complètement seule et verrouille les genoux en position debout à 22,5 s avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 18.5
+  }
+}

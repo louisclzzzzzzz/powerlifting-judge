@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_029",
+  "model": "gemini-4-neon-medium",
+  "seconds": 53.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0530fb17-9487-42fd-a826-dcd275c201fa",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la sort des supports vers 14 s puis recule pour ajuster ses appuis. Il commence sa descente à 20,5 s, atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":22,\"t_move_end\":23,\"t_move_start\":20.5}\n",
+    "duration_seconds": 51.43191,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la sort des supports vers 14 s puis recule pour ajuster ses appuis. Il commence sa descente à 20,5 s, atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 22,
+      "t_move_end": 23,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7766,
+      "output_tokens": 4701,
+      "thinking_tokens": 4304,
+      "cache_read_tokens": 22840,
+      "total_tokens": 12467
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la sort des supports vers 14 s puis recule pour ajuster ses appuis. Il commence sa descente à 20,5 s, atteint le point le plus bas à 22,0 s et remonte seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 22,
+    "t_move_end": 23,
+    "t_move_start": 20.5
+  }
+}

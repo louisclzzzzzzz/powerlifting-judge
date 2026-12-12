@@ -1,0 +1,204 @@
+$ src.opl_results --meet epf/2506 --sex M --weight-class 93 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/opl_squats_M93.csv
+26 athlètes, 78 essais → data/annotations/videos/KVWuV0CyXiM/opl_squats_M93.csv
+résultats : {'good': 65, 'no_lift': 12, 'missing': 1}
+source : opl-data raw @ 1af1d7a341092e5cc9b5bc8b0775978a37a125dd
+incohérences : aucune
+$ src.opl_results --meet epf/2506 --sex M --weight-class 105 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/opl_squats_M105.csv
+19 athlètes, 57 essais → data/annotations/videos/KVWuV0CyXiM/opl_squats_M105.csv
+résultats : {'good': 47, 'no_lift': 10}
+source : opl-data raw @ 1af1d7a341092e5cc9b5bc8b0775978a37a125dd
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/KVWuV0CyXiM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/malaga2025/overlay_roi.yaml scan --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_all.csv
+[avertissement] ROI non validée (validated: false)
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+21681 frames lues, 139 apparitions → /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/KVWuV0CyXiM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv
+#  1 0:05:14.63  bandeau non trouvé
+#  2 0:06:17.17  bandeau non trouvé
+#  3 0:07:04.63  bandeau non trouvé
+#  4 0:08:07.23  bandeau non trouvé
+#  5 0:09:16.33  bandeau non trouvé
+#  6 0:10:13.83  bandeau non trouvé
+#  7 0:11:16.37  bandeau non trouvé
+#  8 0:12:09.63  bandeau non trouvé
+#  9 0:13:15.53  bandeau non trouvé
+# 10 0:14:08.63  bandeau non trouvé
+# 11 0:15:12.73  bandeau non trouvé
+# 12 0:16:11.47  bandeau non trouvé
+# 13 0:17:17.53  bandeau non trouvé
+# 14 0:18:29.23  bandeau non trouvé
+# 15 0:19:27.80  bandeau non trouvé
+# 16 0:20:31.37  bandeau non trouvé
+# 17 0:21:35.40  bandeau non trouvé
+# 18 0:22:43.73  bandeau non trouvé
+# 19 0:23:27.70  bandeau non trouvé
+# 20 0:24:37.33  bandeau non trouvé
+# 21 0:25:42.43  bandeau non trouvé
+# 22 0:26:42.07  bandeau non trouvé
+# 23 0:27:37.40  bandeau non trouvé
+# 24 0:28:51.00  bandeau non trouvé
+# 25 0:29:58.70  bandeau non trouvé
+# 26 0:30:54.00  bandeau non trouvé
+# 27 0:31:43.43  bandeau non trouvé
+# 28 0:32:24.83  bandeau non trouvé
+# 29 0:33:23.90  bandeau non trouvé
+# 30 0:35:30.00  bandeau non trouvé
+# 31 0:36:21.90  bandeau non trouvé
+# 32 0:37:18.93  bandeau non trouvé
+# 33 0:38:04.57  bandeau non trouvé
+# 34 0:38:51.03  bandeau non trouvé
+# 35 0:39:44.70  bandeau non trouvé
+# 36 0:40:49.07  bandeau non trouvé
+# 37 0:41:38.10  bandeau non trouvé
+# 38 0:42:51.40  bandeau non trouvé
+# 39 0:43:49.90  bandeau non trouvé
+# 40 0:44:35.53  bandeau non trouvé
+# 41 0:45:29.30  bandeau non trouvé
+# 42 0:46:24.90  bandeau non trouvé
+# 43 0:47:30.60  bandeau non trouvé
+# 44 0:48:32.63  bandeau non trouvé
+# 45 0:49:45.13  bandeau non trouvé
+# 46 0:50:43.67  bandeau non trouvé
+# 47 0:51:35.87  bandeau non trouvé
+→ data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv  (0/47 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/aligned.csv --video-url https://www.youtube.com/watch?v=KVWuV0CyXiM
+Aucune athlète identifiée : impossible de construire la séquence attendue.
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/KVWuV0CyXiM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv
+#  1 0:05:14.63  ESP | ria Montano Camacho | essai 1 @ 265.0 | curr:265.0 empt:- empt:-
+#  2 0:06:17.17  NED | Richard . van Bezooijen | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+#  3 0:07:04.63  NOR | Trygve Sletten | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+#  4 0:08:07.23  GBR | William Pickering | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+#  5 0:09:16.33  NED | Si Maris | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  6 0:10:13.83  GBR | Christian Ayandokun | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+#  7 0:11:16.37  FRA | Richmond Baiden | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+#  8 0:12:09.63  CZE | Jakub Sedlacek | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+#  9 0:13:15.53  ESP | Mario Montano Camacho | essai 2 @ 280.0 | good:265.0 curr:280.0 empt:-
+# 10 0:14:08.63  NOR | T e Sletten | essai 2 @ 285.0 | good:275.0 curr:285.0 empt:-
+# 11 0:15:12.73  NED | Richard . van Bezooijen | essai 2 @ 287.5 | good:275.0 curr:287.5 empt:-
+# 12 0:16:11.47  CZE | Jakub Sedlacek | essai 2 @ 290.0 | no_l:290.0 curr:290.0 empt:-
+# 13 0:17:17.53  NED | Si Maris | essai 2 @ 292.5 | good:280.0 curr:292.5 empt:-
+# 14 0:18:29.23  GBR | William Pickering | essai 2 @ 292.5 | good:275.0 curr:292.5 empt:-
+# 15 0:19:27.80  GBR | Christian Ayandokun | essai 2 @ 297.5 | good:295.0 curr:297.5 empt:-
+# 16 0:20:31.37  FRA | Richmond Baiden | essai 2 @ 302.5 | good:290.0 curr:302.5 empt:-
+# 17 0:21:35.40  ESP | Mario Montano Camacho | essai 3 @ 292.5 | good:265.0 good:280.0 curr:292.5
+# 18 0:22:43.73  NED | Richard . van Bezooien | essai 3 @ 295.0 | good:275.0 good:287.5 curr:295.0
+# 19 0:23:27.70  NOR | Tryeve Sletten | essai 3 @ 295.0 | good:275.0 good:285.0 curr:295.0
+# 20 0:24:37.33  NED | Sil Maris | essai 3 @ 302.5 | good:280.0 good:292.5 curr:302.5
+# 21 0:25:42.43  GBR | William Pickering | essai 3 @ 302.5 | good:273.0 good:292.5 curr:302.5
+# 22 0:26:42.07  GBR | Christian Ayandokun | essai 3 @ 305.0 | good:285.0 good:297.5 curr:305.0
+# 23 0:27:37.40  CZE | Jakub Sedlacek | essai 3 @ 307.5 | no_l:290.0 good:270.0 curr:307.5
+# 24 0:28:51.00  FRA | Richmond Baiden | essai 3 @ 310.0 | good:290.0 good:302.5 curr:310.0
+# 25 0:29:58.70  SUI | Viadimir | Mbassi | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+# 26 0:30:54.00  FRA | Corentin Clement | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 27 0:31:43.43  DEN | Regin . Stergakis | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 28 0:32:24.83  NOR | Toni Johannesen Amengual | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 29 0:33:23.90  GBR | Ben Pape | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 30 0:35:30.00  GER | Timo Jakobi | essai 1 @ 307.5 | curr:307.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 31 0:36:21.90  SWE | Emil Norling | essai 1 @ 315.0 | curr:315.0 empt:- empt:-
+# 32 0:37:18.93  SUI | Vladimir | Mbassi | essai 2 @ 290.0 | good:275.0 curr:290.0 empt:-
+# 33 0:38:04.57  NOR | Toni Johannesen Amengual | essai 2 @ 305.0 | no_l:295.0 curr:305.0 empt:-
+# 34 0:38:51.03  DEN | Regin . Stergakis | essai 2 @ 307.5 | no_l:295.0 curr:307.5 empt:-
+# 35 0:39:44.70  FRA | Clement _ ; | essai 2 @ 315.0 | good:290.0 curr:315.0 empt:-
+# 36 0:40:49.07  GBR | Pape | essai 2 @ 320.0 | good:300.0 curr:320.0 empt:-
+# 37 0:41:38.10  ESP | Pere, -PerezBarros |. | essai 2 @ 320.0 | good:300.0 curr:320.0 empt:-
+# 38 0:42:51.40  GER | Jakobi | essai 2 @ 322.5 | good:307.5 curr:322.5 empt:-
+# 39 0:43:49.90  SWE | Norling 7 | essai 2 @ 330.0 | good:315.0 curr:330.0 empt:-
+# 40 0:44:35.53  NOR | on| Johannesen Amengual | essai 3 @ 305.0 | no_l:295.0 no_l:305.0 curr:305.0
+# 41 0:45:29.30  SUI | Vladimir Mbassi | essai 3 @ 305.0 | good:275.0 good:290.0 curr:305.0
+# 42 0:46:24.90  DEN | Stergakis | essai 3 @ 320.0 | no_l:295.0 good:307.5 curr:320.0
+# 43 0:47:30.60  GBR | Pape | essai 3 @ 327.5 | good:300.0 good:320.0 curr:327.5
+# 44 0:48:32.63  FRA | orentin Clement | essai 3 @ 330.0 | good:290.0 good:315.0 curr:330.0
+# 45 0:49:45.13  GER | Jakobi | essai 3 @ 337.5 | good:307.5 good:322.5 curr:337.5
+# 46 0:50:43.67  SWE | Norling | essai 3 @ 337.5 | good:315.0 good:330.0 curr:337.5
+# 47 0:51:35.87  ESP | Antonio Perez Barros | essai 3 @ 340.0 | good:300.0 good:320.0 curr:340.0
+→ data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv  (47/47 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/opl_squats.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/aligned.csv --video-url https://www.youtube.com/watch?v=KVWuV0CyXiM
+vagues : [8, 8] athlètes → 48 essais OPL attendus ; 47 verdicts détectés
+  vague 1 : Mario Montaño Camacho, Richard van Bezooijen, Trygve Sletten, William Pickering #1, Sil Maris, Christian Ayandokun, Richmond Baiden, Jakub Sedláček
+  vague 2 : Vladimir Mbassi, Corentin Clément, Regin SGA Stergakis, Toni Johannessen Amengual, Ben Pape, Timo Jakobi, Antonio Pérez Barros, Emil Norling
+alignés : 47 ; confiance < 0.8 : 1
+accord détection ↔ OPL : 47/47 = 100.0%
+cases du bandeau ↔ OPL : 32/32
+  note : vague 1, round 1 : égalité à 275 kg entre Richard van Bezooijen, Trygve Sletten, William Pickering #1 → ordre observé
+  note : vague 1, round 1 : égalité à 290 kg entre Richmond Baiden, Jakub Sedláček → ordre observé
+  note : vague 1, round 2 : égalité à 292.5 kg entre Sil Maris, William Pickering #1 → ordre observé
+  note : vague 1, round 3 : égalité à 295 kg entre Richard van Bezooijen, Trygve Sletten → ordre observé
+  note : vague 1, round 3 : égalité à 302.5 kg entre Sil Maris, William Pickering #1 → ordre observé
+  note : vague 2, round 1 : égalité à 295 kg entre Regin SGA Stergakis, Toni Johannessen Amengual → ordre observé
+  note : vague 2, round 2 : égalité à 320 kg entre Ben Pape, Antonio Pérez Barros → ordre observé
+  note : vague 2, round 3 : égalité à 305 kg entre Toni Johannessen Amengual, Vladimir Mbassi → ordre observé
+  note : vague 2, round 3 : égalité à 337.5 kg entre Timo Jakobi, Emil Norling → ordre observé
+  note : vague 2, round 1 : égalité à 300 kg entre Ben Pape, Antonio Pérez Barros → ordre NON observé (tirage inconnu), choisi par l'alignement : Ben Pape, Antonio Pérez Barros
+trous : [] [{'athlete': 'Antonio Pérez Barros', 'attempt': 1}]
+→ data/annotations/videos/KVWuV0CyXiM/aligned.csv, data/annotations/videos/KVWuV0CyXiM/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/KVWuV0CyXiM.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/malaga2025/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/clips.csv
+KVWuV0CyXiM_sq_001  0:04:49.63 → 0:05:13.63  (24.0 s, pre)
+KVWuV0CyXiM_sq_002  0:05:52.18 → 0:06:16.18  (24.0 s, pre)
+KVWuV0CyXiM_sq_003  0:06:39.63 → 0:07:03.63  (24.0 s, pre)
+KVWuV0CyXiM_sq_004  0:07:42.23 → 0:08:06.23  (24.0 s, pre)
+KVWuV0CyXiM_sq_005  0:08:51.33 → 0:09:15.33  (24.0 s, pre)
+KVWuV0CyXiM_sq_006  0:09:48.83 → 0:10:12.83  (24.0 s, pre)
+KVWuV0CyXiM_sq_007  0:10:51.38 → 0:11:15.38  (24.0 s, pre)
+KVWuV0CyXiM_sq_008  0:11:44.63 → 0:12:08.63  (24.0 s, pre)
+KVWuV0CyXiM_sq_009  0:12:50.53 → 0:13:14.53  (24.0 s, pre)
+KVWuV0CyXiM_sq_010  0:13:43.63 → 0:14:07.63  (24.0 s, pre)
+KVWuV0CyXiM_sq_011  0:14:47.73 → 0:15:11.73  (24.0 s, pre)
+KVWuV0CyXiM_sq_012  0:15:46.48 → 0:16:10.48  (24.0 s, pre)
+KVWuV0CyXiM_sq_013  0:16:52.53 → 0:17:16.53  (24.0 s, pre)
+KVWuV0CyXiM_sq_014  0:18:04.23 → 0:18:28.23  (24.0 s, pre)
+KVWuV0CyXiM_sq_015  0:19:02.80 → 0:19:26.80  (24.0 s, pre)
+KVWuV0CyXiM_sq_016  0:20:06.38 → 0:20:30.38  (24.0 s, pre)
+KVWuV0CyXiM_sq_017  0:21:10.40 → 0:21:34.40  (24.0 s, pre)
+KVWuV0CyXiM_sq_018  0:22:18.73 → 0:22:42.73  (24.0 s, pre)
+KVWuV0CyXiM_sq_019  0:23:02.70 → 0:23:26.70  (24.0 s, pre)
+KVWuV0CyXiM_sq_020  0:24:12.33 → 0:24:36.33  (24.0 s, pre)
+KVWuV0CyXiM_sq_021  0:25:17.43 → 0:25:41.43  (24.0 s, pre)
+KVWuV0CyXiM_sq_022  0:26:17.08 → 0:26:41.08  (24.0 s, pre)
+KVWuV0CyXiM_sq_023  0:27:12.40 → 0:27:36.40  (24.0 s, pre)
+KVWuV0CyXiM_sq_024  0:28:26.00 → 0:28:50.00  (24.0 s, pre)
+KVWuV0CyXiM_sq_025  0:29:33.70 → 0:29:57.70  (24.0 s, pre)
+KVWuV0CyXiM_sq_026  0:30:29.00 → 0:30:53.00  (24.0 s, pre)
+KVWuV0CyXiM_sq_027  0:31:18.43 → 0:31:42.43  (24.0 s, pre)
+KVWuV0CyXiM_sq_028  0:31:59.83 → 0:32:23.83  (24.0 s, pre)
+KVWuV0CyXiM_sq_029  0:32:58.90 → 0:33:22.90  (24.0 s, pre)
+KVWuV0CyXiM_sq_030  0:35:05.00 → 0:35:29.00  (24.0 s, pre)
+KVWuV0CyXiM_sq_031  0:35:56.90 → 0:36:20.90  (24.0 s, pre)
+KVWuV0CyXiM_sq_032  0:36:53.93 → 0:37:17.93  (24.0 s, pre)
+KVWuV0CyXiM_sq_033  0:37:39.58 → 0:38:03.58  (24.0 s, pre)
+KVWuV0CyXiM_sq_034  0:38:26.03 → 0:38:50.03  (24.0 s, pre)
+KVWuV0CyXiM_sq_035  0:39:19.70 → 0:39:43.70  (24.0 s, pre)
+KVWuV0CyXiM_sq_036  0:40:24.08 → 0:40:48.08  (24.0 s, pre)
+KVWuV0CyXiM_sq_037  0:41:13.10 → 0:41:37.10  (24.0 s, pre)
+KVWuV0CyXiM_sq_038  0:42:26.40 → 0:42:50.40  (24.0 s, pre)
+KVWuV0CyXiM_sq_039  0:43:24.90 → 0:43:48.90  (24.0 s, pre)
+KVWuV0CyXiM_sq_040  0:44:10.53 → 0:44:34.53  (24.0 s, pre)
+KVWuV0CyXiM_sq_041  0:45:04.30 → 0:45:28.30  (24.0 s, pre)
+KVWuV0CyXiM_sq_042  0:45:59.90 → 0:46:23.90  (24.0 s, pre)
+KVWuV0CyXiM_sq_043  0:47:05.60 → 0:47:29.60  (24.0 s, pre)
+KVWuV0CyXiM_sq_044  0:48:07.63 → 0:48:31.63  (24.0 s, pre)
+KVWuV0CyXiM_sq_045  0:49:20.13 → 0:49:44.13  (24.0 s, pre)
+KVWuV0CyXiM_sq_046  0:50:18.68 → 0:50:42.68  (24.0 s, pre)
+KVWuV0CyXiM_sq_047  0:51:10.88 → 0:51:34.88  (24.0 s, pre)
+→ data/annotations/videos/KVWuV0CyXiM/clips.csv (47 clips, 18.8 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/KVWuV0CyXiM/squats.csv
+47 clips → data/annotations/videos/KVWuV0CyXiM/squats.csv
+result : {'good': 40, 'no_lift': 7}  (refusés : 7/47 = 15%)
+reason : {'none': 40, 'profondeur_insuffisante': 6, 'autre_faute_ou_essai_non_termine': 1}
+confidence min : 0.800

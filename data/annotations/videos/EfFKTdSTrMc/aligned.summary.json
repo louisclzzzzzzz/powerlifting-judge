@@ -1,0 +1,82 @@
+{
+  "n_detected": 66,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 51,
+  "n_low_confidence": 22,
+  "verdict_agreement": {
+    "agree": 51,
+    "total": 51,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 46,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 33,
+    "total": 33
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Jelena Ivančić",
+      "Anna Kronborg Haar",
+      "Bianca Sullivan",
+      "Katja Jørgensen",
+      "Erholove Izobodo-John",
+      "Ziana Azariah"
+    ],
+    [
+      "Mónika Lovas",
+      "Þorbjörg Matthíasdóttir",
+      "Victoria Cavalier-Hirth",
+      "Stefanie Gierlinger",
+      "Matilda Hjälle",
+      "Amélie Mierger",
+      "Sonita Muluh"
+    ],
+    [
+      "Martin Simonsen",
+      "Steve Ringoot",
+      "Thorsteinn Ottarsson",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Alison O'Reilly",
+    "Claudia Zamora Ferrus",
+    "Giada Palma",
+    "Patrík Korčok",
+    "Rubén Rico Martín"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 172.5 kg entre Bianca Sullivan, Katja Jørgensen → ordre observé",
+    "vague 1, round 2 : égalité à 180 kg entre Bianca Sullivan, Katja Jørgensen → ordre observé",
+    "vague 1, round 3 : égalité à 182.5 kg entre Anna Kronborg Haar, Katja Jørgensen → ordre observé",
+    "vague 2, round 1 : égalité à 235 kg entre Amélie Mierger, Sonita Muluh → ordre NON observé (tirage inconnu), choisi par l'alignement : Sonita Muluh, Amélie Mierger"
+  ],
+  "unmatched_detections": [
+    2,
+    4,
+    7,
+    11,
+    13,
+    16,
+    20,
+    23,
+    25,
+    49,
+    53,
+    55,
+    59,
+    61,
+    65
+  ],
+  "unmatched_opl": []
+}

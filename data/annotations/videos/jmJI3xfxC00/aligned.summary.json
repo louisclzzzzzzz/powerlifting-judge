@@ -1,0 +1,86 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 51,
+  "n_low_confidence": 22,
+  "verdict_agreement": {
+    "agree": 50,
+    "total": 51,
+    "rate": 0.9804,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 40,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 34,
+    "total": 34
+  },
+  "disagreements": [
+    {
+      "det_id": 22,
+      "t_verdict_hms": "0:25:01.17",
+      "athlete": "Jorge Tejeda",
+      "attempt": 3.0,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jorge Tejeda",
+      "Junichi Yokogi",
+      "David Spencer",
+      "Kevin Steiger",
+      "Rajeev Rajagopal",
+      "Albin Markwardt",
+      "Jesus Fragoso",
+      "Karim Houas",
+      "Diego Sevilla Marín"
+    ],
+    [
+      "Edson Kamogawa",
+      "Jóhann Tómas Sigurðsson",
+      "Edward Ruland",
+      "Sean Minto",
+      "Brad McKim",
+      "Fabrice Houbre",
+      "Junichi Inui",
+      "Alessandro Cuoghi"
+    ]
+  ],
+  "not_in_video": [
+    "Dharminder Sharma #1",
+    "Mario Hernandez",
+    "Thomas Konstanty"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 180 kg entre Junichi Yokogi, David Spencer, Kevin Steiger → ordre observé",
+    "vague 1, round 2 : égalité à 190 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé",
+    "vague 1, round 2 : égalité à 192.5 kg entre Rajeev Rajagopal, Kevin Steiger → ordre observé",
+    "vague 1, round 3 : égalité à 190 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé",
+    "vague 1, round 3 : égalité à 200 kg entre Rajeev Rajagopal, Kevin Steiger → ordre observé",
+    "vague 1, round 3 : égalité à 215 kg entre David Spencer, Jesus Fragoso → ordre observé",
+    "vague 2, round 3 : égalité à 200 kg entre Jóhann Tómas Sigurðsson, Edson Kamogawa → ordre NON observé (tirage inconnu), choisi par l'alignement : Edson Kamogawa, Jóhann Tómas Sigurðsson"
+  ],
+  "unmatched_detections": [
+    7,
+    17,
+    26,
+    33,
+    36,
+    43,
+    46,
+    53,
+    56
+  ],
+  "unmatched_opl": []
+}

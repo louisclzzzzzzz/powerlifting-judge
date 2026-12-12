@@ -1,0 +1,71 @@
+{
+  "clip_id": "vwoCgTdPq04_sq_017",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "03814a75-f624-43af-ba2b-9e3cc7487541",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète passe sous la barre (t=2.0s à 3.0s), la déracker et se place debout en position de départ. Elle commence sa descente après t=17.0s (autour de 17.2s), atteint le point le plus bas vers t=20.0s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à t=23.0s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":17.2}\n",
+    "duration_seconds": 18.494685,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète passe sous la barre (t=2.0s à 3.0s), la déracker et se place debout en position de départ. Elle commence sa descente après t=17.0s (autour de 17.2s), atteint le point le plus bas vers t=20.0s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à t=23.0s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 17.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18632,
+      "output_tokens": 3310,
+      "thinking_tokens": 2883,
+      "cache_read_tokens": 13165,
+      "total_tokens": 21942
+    }
+  },
+  "answer": {
+    "description": "L'athlète passe sous la barre (t=2.0s à 3.0s), la déracker et se place debout en position de départ. Elle commence sa descente après t=17.0s (autour de 17.2s), atteint le point le plus bas vers t=20.0s, puis remonte seule jusqu'à revenir debout, genoux verrouillés, à t=23.0s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 17.2
+  }
+}

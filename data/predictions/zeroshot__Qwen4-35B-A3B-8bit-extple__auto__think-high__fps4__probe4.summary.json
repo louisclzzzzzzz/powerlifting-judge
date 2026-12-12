@@ -1,0 +1,83 @@
+{
+  "run": "zeroshot__Qwen4-35B-A3B-8bit-extple__auto__think-high__fps4__probe4",
+  "model": "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/models/Qwen4-35B-A3B-8bit-extple",
+  "config": {
+    "model": "/Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/models/Qwen4-35B-A3B-8bit-extple",
+    "subset": "validated",
+    "only": [
+      "CNDv4MzYW7c_sq_019",
+      "CNDv4MzYW7c_sq_050",
+      "CNDv4MzYW7c_sq_018",
+      "CNDv4MzYW7c_sq_002"
+    ],
+    "segment": "auto",
+    "pad": [
+      0.5,
+      1.0
+    ],
+    "fps": 4.0,
+    "height": 480,
+    "max_pixels": 230400,
+    "thinking": "high",
+    "max_tokens": 4000,
+    "tag": "probe4",
+    "prepare_model": false
+  },
+  "metrics": {
+    "all": {
+      "n": 4,
+      "invalid": 0,
+      "accuracy_official": 0.5,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.333
+      },
+      "balanced_accuracy_official": 0.666,
+      "confusion_official": {
+        "good": {
+          "good": 1,
+          "no_lift": 2
+        },
+        "no_lift": {
+          "good": 0,
+          "no_lift": 1
+        }
+      },
+      "accuracy_vs_lights_majority": 0.5,
+      "fault_accuracy_on_no_lift": {
+        "n": 3,
+        "acc": 0.333
+      }
+    },
+    "validated": {
+      "n": 4,
+      "invalid": 0,
+      "accuracy_official": 0.5,
+      "recall_official": {
+        "good": 1.0,
+        "no_lift": 0.333
+      },
+      "balanced_accuracy_official": 0.666,
+      "confusion_official": {
+        "good": {
+          "good": 1,
+          "no_lift": 2
+        },
+        "no_lift": {
+          "good": 0,
+          "no_lift": 1
+        }
+      },
+      "accuracy_vs_lights_majority": 0.5,
+      "fault_accuracy_on_no_lift": {
+        "n": 3,
+        "acc": 0.333
+      }
+    }
+  },
+  "mean_seconds_per_clip": 61.5,
+  "prompt": {
+    "system": "Tu es arbitre international de force athlétique (IPF). Tu juges un essai de squat (flexion de jambes) filmé en compétition. La vidéo est sans son et s'arrête juste avant l'allumage des lampes : tu ne connais pas la décision.\n\nRègles (art. 4.1, résumé). L'essai est REFUSÉ si au moins une de ces fautes se produit :\n- Carton ROUGE (profondeur_insuffisante) : au point bas, le haut des cuisses au pli de la hanche ne passe pas sous le sommet des genoux.\n- Carton BLEU (verrouillage_ou_remontee) : pas droit, genoux non verrouillés au début ou à la fin ; double rebond ou plusieurs tentatives de remontée en bas ; barre qui redescend pendant la montée.\n- Carton JAUNE (autre_faute_ou_essai_non_termine) : pas en avant, en arrière ou latéral (décoller talons ou orteils est permis) ; signaux du chef de plateau non respectés ; contact des suiveurs avec la barre ou l'athlète pour aider ; coudes ou bras en appui sur les cuisses ; barre lâchée ; essai non terminé (l'athlète ne remonte pas, les suiveurs reprennent la barre).\nSinon l'essai est VALIDE. Le doute profite à l'athlète seulement si aucune faute n'est visible.\nLa caméra change parfois d'angle ; juge sur les images où la hanche et le genou sont visibles.",
+    "user": "Juge cet essai. Réponds UNIQUEMENT par un objet JSON, sans texte autour :\n{\"decision\": \"good\" ou \"no_lift\",\n \"faute\": \"none\" | \"profondeur_insuffisante\" | \"verrouillage_ou_remontee\" | \"autre_faute_ou_essai_non_termine\",\n \"profondeur_atteinte\": \"oui\" | \"non\" | \"incertain\",\n \"essai_termine\": \"oui\" | \"non\",\n \"explication\": \"2 à 4 phrases en français, factuelles, sur ce qui est visible\",\n \"confiance\": nombre entre 0 et 1}\nSi decision = good, faute = none."
+  }
+}

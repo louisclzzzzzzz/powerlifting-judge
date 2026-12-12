@@ -1,0 +1,71 @@
+{
+  "clip_id": "1wQjFCpjhyQ_sq_045",
+  "model": "gemini-4-neon-medium",
+  "seconds": 46.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "0930cca9-edfb-41e9-93ff-a762b21e71de",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 10,5 s, recule et se stabilise debout jusqu'à 19,5 s. Elle entame la descente à 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte seule sans assistance des suiveurs pour revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.5}\n",
+    "duration_seconds": 44.32217,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 10,5 s, recule et se stabilise debout jusqu'à 19,5 s. Elle entame la descente à 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte seule sans assistance des suiveurs pour revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7733,
+      "output_tokens": 4780,
+      "thinking_tokens": 4363,
+      "cache_read_tokens": 22846,
+      "total_tokens": 12513
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 10,5 s, recule et se stabilise debout jusqu'à 19,5 s. Elle entame la descente à 19,5 s, atteint le point le plus bas à 21,0 s, puis remonte seule sans assistance des suiveurs pour revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_002",
+  "model": "gemini-4-neon-medium",
+  "seconds": 32.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d2f465e7-7076-4010-a186-4beafb6b32b0",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Mark Stell, 250 kg) sort la barre du rack vers 13,0 s, recule pour se placer et reste immobile debout jusqu'à 20,0 s. Il entame ensuite la descente, atteint le point le plus bas à 21,5 s, puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21.5,\"t_move_end\":23,\"t_move_start\":20.2}\n",
+    "duration_seconds": 30.300828,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Mark Stell, 250 kg) sort la barre du rack vers 13,0 s, recule pour se placer et reste immobile debout jusqu'à 20,0 s. Il entame ensuite la descente, atteint le point le plus bas à 21,5 s, puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21.5,
+      "t_move_end": 23,
+      "t_move_start": 20.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7484,
+      "output_tokens": 3540,
+      "thinking_tokens": 3114,
+      "cache_read_tokens": 22869,
+      "total_tokens": 11024
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Mark Stell, 250 kg) sort la barre du rack vers 13,0 s, recule pour se placer et reste immobile debout jusqu'à 20,0 s. Il entame ensuite la descente, atteint le point le plus bas à 21,5 s, puis remonte seul jusqu'à revenir debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21.5,
+    "t_move_end": 23,
+    "t_move_start": 20.2
+  }
+}

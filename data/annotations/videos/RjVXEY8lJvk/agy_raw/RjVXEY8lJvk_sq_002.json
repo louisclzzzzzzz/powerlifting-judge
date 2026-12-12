@@ -1,0 +1,71 @@
+{
+  "clip_id": "RjVXEY8lJvk_sq_002",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "d427bc0c-a7b5-419a-8ea3-050ab2fe4d20",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke et recule pour se stabiliser, puis amorce sa descente à 20,0 s jusqu'au point bas à 21,0 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":20}\n",
+    "duration_seconds": 15.820915,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke et recule pour se stabiliser, puis amorce sa descente à 20,0 s jusqu'au point bas à 21,0 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18586,
+      "output_tokens": 2804,
+      "thinking_tokens": 2399,
+      "cache_read_tokens": 13164,
+      "total_tokens": 21390
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke et recule pour se stabiliser, puis amorce sa descente à 20,0 s jusqu'au point bas à 21,0 s. Elle remonte complètement seule jusqu'à la position debout, genoux verrouillés, à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 20
+  }
+}

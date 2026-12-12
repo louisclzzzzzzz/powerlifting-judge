@@ -1,0 +1,71 @@
+{
+  "clip_id": "wxxHK8ndIvc_sq_004",
+  "model": "gemini-4-neon-medium",
+  "seconds": 45.9,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "87b7842d-4c8c-4f17-a4de-fccc6bf2f393",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète (Martynas Norkus) sort la barre du rack vers 12 s, recule pour se stabiliser, puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 19,0 s. Il remonte ensuite complètement seul, sans intervention des suiveurs, et revient debout genoux verrouillés à 21,0 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":21,\"t_move_start\":17}\n",
+    "duration_seconds": 43.994843,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète (Martynas Norkus) sort la barre du rack vers 12 s, recule pour se stabiliser, puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 19,0 s. Il remonte ensuite complètement seul, sans intervention des suiveurs, et revient debout genoux verrouillés à 21,0 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 21,
+      "t_move_start": 17
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7494,
+      "output_tokens": 4373,
+      "thinking_tokens": 3962,
+      "cache_read_tokens": 22852,
+      "total_tokens": 11867
+    }
+  },
+  "answer": {
+    "description": "L'athlète (Martynas Norkus) sort la barre du rack vers 12 s, recule pour se stabiliser, puis entame sa descente en squat à 17,0 s jusqu'au point le plus bas à 19,0 s. Il remonte ensuite complètement seul, sans intervention des suiveurs, et revient debout genoux verrouillés à 21,0 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 21,
+    "t_move_start": 17
+  }
+}

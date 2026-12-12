@@ -1,0 +1,121 @@
+{
+  "n_detected": 72,
+  "n_opl_attempts_group": 69,
+  "n_aligned": 69,
+  "n_low_confidence": 15,
+  "verdict_agreement": {
+    "agree": 66,
+    "total": 69,
+    "rate": 0.9565,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 60,
+        "opl_no_lift": 3
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [
+    {
+      "det_id": 38,
+      "t_verdict_hms": "0:42:15.60",
+      "athlete": "Anastasia Njergeš Orčik",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "0:47:49.33",
+      "athlete": "Zhiyin Huang",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 67,
+      "t_verdict_hms": "1:10:30.23",
+      "athlete": "Zhiyin Huang",
+      "attempt": 3.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Nutnicha Sangsathien",
+      "Olga Christoforou",
+      "Anouk Wandeler",
+      "Kanan Kasai",
+      "Zoé Coinne",
+      "Mariana Coelho da Silva",
+      "Kateřina Balášová",
+      "Lauren Keenan",
+      "Kristýna Bedleková",
+      "Anna Henzi",
+      "Amelia Crook",
+      "Michelle Lee"
+    ],
+    [
+      "Drífa Ríkarðsdóttir",
+      "Anastasia Njergeš Orčik",
+      "Mathilde Østergaard",
+      "Fuka Kondo",
+      "Katja Babič",
+      "Amélie Picher-Plante",
+      "Zhiyin Huang",
+      "Joya Khairallah",
+      "Jacqueline Ulrich",
+      "Mariam Alhaddad",
+      "Elena Zuccaro"
+    ]
+  ],
+  "not_in_video": [
+    "Bobbie Butters",
+    "Dana Ye-Lee",
+    "Evita Otigbah",
+    "Jade Jacob",
+    "Joy Nnamani",
+    "Michelle Guirado",
+    "Miriam Amri",
+    "Natalie Richards #1",
+    "Sara Naldi",
+    "Sovannphaktra Pal"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 132.5 kg entre Kanan Kasai, Zoé Coinne, Mariana Coelho da Silva → ordre observé",
+    "vague 1, round 2 : égalité à 140 kg entre Zoé Coinne, Mariana Coelho da Silva → ordre observé",
+    "vague 1, round 3 : égalité à 135 kg entre Anouk Wandeler, Michelle Lee → ordre observé",
+    "vague 1, round 3 : égalité à 140 kg entre Kanan Kasai, Olga Christoforou → ordre observé",
+    "vague 1, round 3 : égalité à 142.5 kg entre Kristýna Bedleková, Anna Henzi, Amelia Crook, Zoé Coinne → ordre observé",
+    "vague 1, round 3 : égalité à 147.5 kg entre Kateřina Balášová, Mariana Coelho da Silva → ordre observé",
+    "vague 2, round 1 : égalité à 150 kg entre Amélie Picher-Plante, Zhiyin Huang → ordre observé",
+    "vague 2, round 1 : égalité à 152.5 kg entre Joya Khairallah, Jacqueline Ulrich → ordre observé",
+    "vague 2, round 2 : égalité à 150 kg entre Fuka Kondo, Zhiyin Huang → ordre observé",
+    "vague 1, round 1 : égalité à 130 kg entre Anouk Wandeler, Amelia Crook, Anna Henzi, Kristýna Bedleková → ordre NON observé (tirage inconnu), choisi par l'alignement : Amelia Crook, Anouk Wandeler, Anna Henzi, Kristýna Bedleková",
+    "vague 1, round 2 : égalité à 130 kg entre Olga Christoforou, Michelle Lee → ordre NON observé (tirage inconnu), choisi par l'alignement : Olga Christoforou, Michelle Lee",
+    "vague 1, round 2 : égalité à 137.5 kg entre Kristýna Bedleková, Anna Henzi, Amelia Crook, Kanan Kasai → ordre NON observé (tirage inconnu), choisi par l'alignement : Kristýna Bedleková, Kanan Kasai, Anna Henzi, Amelia Crook",
+    "vague 2, round 2 : égalité à 157.5 kg entre Joya Khairallah, Jacqueline Ulrich → ordre NON observé (tirage inconnu), choisi par l'alignement : Joya Khairallah, Jacqueline Ulrich",
+    "vague 2, round 3 : égalité à 157.5 kg entre Katja Babič, Zhiyin Huang → ordre NON observé (tirage inconnu), choisi par l'alignement : Katja Babič, Zhiyin Huang",
+    "vague 2, round 3 : égalité à 162.5 kg entre Amélie Picher-Plante, Joya Khairallah, Jacqueline Ulrich → ordre NON observé (tirage inconnu), choisi par l'alignement : Amélie Picher-Plante, Joya Khairallah, Jacqueline Ulrich"
+  ],
+  "unmatched_detections": [
+    41,
+    53,
+    64
+  ],
+  "unmatched_opl": []
+}

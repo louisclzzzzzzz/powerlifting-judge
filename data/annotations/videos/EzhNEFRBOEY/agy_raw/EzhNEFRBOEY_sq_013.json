@@ -1,0 +1,71 @@
+{
+  "clip_id": "EzhNEFRBOEY_sq_013",
+  "model": "gemini-4-neon-medium",
+  "seconds": 54.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "32f36d62-cd90-4dcc-a455-ae7afe0f0c20",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 9,5 s, se met en place puis commence à descendre vers 18,2 s jusqu'au point le plus bas à 20,0 s. Après un début de remontée qui bloque vers 21,0–21,5 s, elle redescend à 22,0 s et les suiveurs reprennent la barre pour la remonter et la reposer sur le rack.\",\"essai_termine\":false,\"t_bottom\":20,\"t_move_end\":22,\"t_move_start\":18.2}\n",
+    "duration_seconds": 52.813487,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 9,5 s, se met en place puis commence à descendre vers 18,2 s jusqu'au point le plus bas à 20,0 s. Après un début de remontée qui bloque vers 21,0–21,5 s, elle redescend à 22,0 s et les suiveurs reprennent la barre pour la remonter et la reposer sur le rack.",
+      "essai_termine": false,
+      "t_bottom": 20,
+      "t_move_end": 22,
+      "t_move_start": 18.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7826,
+      "output_tokens": 5439,
+      "thinking_tokens": 5015,
+      "cache_read_tokens": 22834,
+      "total_tokens": 13265
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 9,5 s, se met en place puis commence à descendre vers 18,2 s jusqu'au point le plus bas à 20,0 s. Après un début de remontée qui bloque vers 21,0–21,5 s, elle redescend à 22,0 s et les suiveurs reprennent la barre pour la remonter et la reposer sur le rack.",
+    "essai_termine": false,
+    "t_bottom": 20,
+    "t_move_end": 22,
+    "t_move_start": 18.2
+  }
+}

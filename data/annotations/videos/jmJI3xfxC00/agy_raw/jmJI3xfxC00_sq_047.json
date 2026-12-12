@@ -1,0 +1,71 @@
+{
+  "clip_id": "jmJI3xfxC00_sq_047",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "f2cbae1a-ebc3-4cfb-9a9c-7ca065ab4167",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète s'installe sous la barre, la sort du rack puis recule pour se placer. Il commence à descendre vers 19,8 s, atteint le point le plus bas de son squat à 21,0 s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.8}\n",
+    "duration_seconds": 17.190903,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète s'installe sous la barre, la sort du rack puis recule pour se placer. Il commence à descendre vers 19,8 s, atteint le point le plus bas de son squat à 21,0 s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.8
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18305,
+      "output_tokens": 2776,
+      "thinking_tokens": 2376,
+      "cache_read_tokens": 13149,
+      "total_tokens": 21081
+    }
+  },
+  "answer": {
+    "description": "L'athlète s'installe sous la barre, la sort du rack puis recule pour se placer. Il commence à descendre vers 19,8 s, atteint le point le plus bas de son squat à 21,0 s, puis remonte complètement seul jusqu'à la position debout genoux verrouillés à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.8
+  }
+}

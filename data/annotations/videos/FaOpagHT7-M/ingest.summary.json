@@ -1,0 +1,60 @@
+{
+  "video_id": "FaOpagHT7-M",
+  "broadcast": "chemnitz2025",
+  "meet": "ipf/2503",
+  "category": "M 59 Open",
+  "section": {
+    "n_all": 102,
+    "n_squat": 32,
+    "squat_first_t": 244.467,
+    "squat_last_t": 2627.367,
+    "next_section_t": 3885.567
+  },
+  "aligned_agreement": {
+    "agree": 28,
+    "total": 29,
+    "rate": 0.9655,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 21,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [
+    4.0,
+    5.0,
+    17.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 21.0,
+      "t_verdict_hms": "0:27:20.57",
+      "athlete": "Kyosuke Yoshioka",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-(R?)-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 29,
+  "results": {
+    "good": 21,
+    "no_lift": 8
+  },
+  "lights": {
+    "WWW": 18,
+    "RRR": 3,
+    "RWR": 2,
+    "WRW": 2,
+    "WWR": 2,
+    "WRR": 1,
+    "RRW": 1
+  }
+}

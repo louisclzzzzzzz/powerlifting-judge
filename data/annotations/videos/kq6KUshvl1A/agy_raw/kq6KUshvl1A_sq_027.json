@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_027",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 35.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "20dc982c-0e5c-4e5d-b0c7-424cf2b1c848",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se positionne et commence sa descente après 19,0 s jusqu'au point le plus bas à 21,0 s. Il amorce la remontée mais bloque au point de collage vers 22,0–22,5 s avant que les suiveurs ne reprennent la barre à partir de 23,0 s.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 32.976775,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se positionne et commence sa descente après 19,0 s jusqu'au point le plus bas à 21,0 s. Il amorce la remontée mais bloque au point de collage vers 22,0–22,5 s avant que les suiveurs ne reprennent la barre à partir de 23,0 s.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31819,
+      "output_tokens": 2732,
+      "thinking_tokens": 2317,
+      "cache_read_tokens": 0,
+      "total_tokens": 34551
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se positionne et commence sa descente après 19,0 s jusqu'au point le plus bas à 21,0 s. Il amorce la remontée mais bloque au point de collage vers 22,0–22,5 s avant que les suiveurs ne reprennent la barre à partir de 23,0 s.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

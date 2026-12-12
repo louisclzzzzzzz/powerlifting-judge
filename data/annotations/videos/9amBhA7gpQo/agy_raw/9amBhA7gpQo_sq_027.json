@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_027",
+  "model": "gemini-4-neon-medium",
+  "seconds": 44.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "6c5cb4b7-596d-4085-830f-7ce527d9cf7b",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 11,5 s, recule pour ajuster sa position, puis commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte ensuite complètement seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":19}\n",
+    "duration_seconds": 42.205141,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 11,5 s, recule pour ajuster sa position, puis commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte ensuite complètement seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7588,
+      "output_tokens": 3608,
+      "thinking_tokens": 3198,
+      "cache_read_tokens": 22863,
+      "total_tokens": 11196
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 11,5 s, recule pour ajuster sa position, puis commence sa descente à 19,0 s jusqu'au point le plus bas à 20,5 s. Il remonte ensuite complètement seul jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 19
+  }
+}

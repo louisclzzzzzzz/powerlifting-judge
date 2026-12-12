@@ -1,0 +1,71 @@
+{
+  "clip_id": "RjVXEY8lJvk_sq_003",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "7958258d-f5eb-4cc8-9cbd-265cf1bd5069",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 10 s, recule pour se placer et reste immobile debout jusqu'à 18,5 s. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 18.443701,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 10 s, recule pour se placer et reste immobile debout jusqu'à 18,5 s. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18501,
+      "output_tokens": 3310,
+      "thinking_tokens": 2903,
+      "cache_read_tokens": 13156,
+      "total_tokens": 21811
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 10 s, recule pour se placer et reste immobile debout jusqu'à 18,5 s. Elle entame sa descente vers 19,0 s, atteint le point le plus bas à 20,0 s, puis remonte complètement seule jusqu'à verrouiller les genoux à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

@@ -1,0 +1,22 @@
+cv,features,C,accuracy,balanced_accuracy,auc,recall_no_lift,recall_good
+none,rule_depth,,0.677,0.701,0.701,0.75,0.652
+none,rule_not_finished,,0.806,0.625,0.625,0.25,1.0
+none,rule_downward,,0.774,0.583,0.583,0.188,0.978
+none,rule_no_lift,,0.71,0.764,0.764,0.875,0.652
+athlete,pose_logreg,0.01,0.742,0.663,0.732,0.5,0.826
+athlete,pose_logreg,0.1,0.758,0.715,0.72,0.625,0.804
+athlete,pose_logreg,1.0,0.694,0.651,0.709,0.562,0.739
+athlete,vjepa2_vitl_mean,0.01,0.629,0.607,0.627,0.562,0.652
+athlete,vjepa2_vitl_mean,0.1,0.71,0.662,0.69,0.562,0.761
+athlete,vjepa2_vitl_mean,1.0,0.71,0.662,0.745,0.562,0.761
+athlete,"mean(pose, vjepa2_vitl)",0.1,0.726,0.652,0.757,0.5,0.804
+athlete,stack(pose + logit vjepa2_vitl),0.01,0.742,0.683,0.735,0.562,0.804
+athlete,stack(pose + logit vjepa2_vitl),0.1,0.726,0.673,0.721,0.562,0.783
+athlete,stack(pose + logit vjepa2_vitl),1.0,0.694,0.63,0.705,0.5,0.761
+athlete,vjepa2_vitl-diving48_mean,0.01,0.629,0.607,0.639,0.562,0.652
+athlete,vjepa2_vitl-diving48_mean,0.1,0.677,0.62,0.675,0.5,0.739
+athlete,vjepa2_vitl-diving48_mean,1.0,0.742,0.683,0.698,0.562,0.804
+athlete,"mean(pose, vjepa2_vitl-diving48)",0.1,0.694,0.651,0.731,0.562,0.739
+athlete,stack(pose + logit vjepa2_vitl-diving48),0.01,0.742,0.663,0.735,0.5,0.826
+athlete,stack(pose + logit vjepa2_vitl-diving48),0.1,0.774,0.726,0.713,0.625,0.826
+athlete,stack(pose + logit vjepa2_vitl-diving48),1.0,0.71,0.662,0.69,0.562,0.761

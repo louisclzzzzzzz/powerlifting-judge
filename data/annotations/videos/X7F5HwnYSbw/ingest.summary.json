@@ -1,0 +1,57 @@
+{
+  "video_id": "X7F5HwnYSbw",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 93,105,120,120+ Masters 3",
+  "section": {
+    "n_all": 186,
+    "n_squat": 60,
+    "squat_first_t": 25.867,
+    "squat_last_t": 4039.0,
+    "next_section_t": 4704.533
+  },
+  "aligned_agreement": {
+    "agree": 59,
+    "total": 60,
+    "rate": 0.9833,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 43,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 16
+      }
+    }
+  },
+  "n_low_confidence": 11,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 15.0,
+      "t_verdict_hms": "0:14:09.30",
+      "athlete": "Kalju Abner",
+      "attempt": 2,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "n_clips": 60,
+  "results": {
+    "good": 44,
+    "no_lift": 16
+  },
+  "lights": {
+    "WWW": 37,
+    "RRR": 9,
+    "WRR": 5,
+    "WRW": 3,
+    "RRW": 2,
+    "WWR": 2,
+    "RWW": 1,
+    "RWR": 1
+  }
+}

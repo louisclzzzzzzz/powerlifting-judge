@@ -1,0 +1,196 @@
+$ src.opl_results --meet ipf/2503 --sex M --weight-class 105 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/opl_squats_105.csv
+34 athlètes, 102 essais → data/annotations/videos/wQkrGcbSMko/opl_squats_105.csv
+résultats : {'good': 71, 'no_lift': 28, 'missing': 3}
+source : opl-data raw @ d667ea8daa20b655ef5583a043cf78d1c911d65b
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wQkrGcbSMko.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+  … 3:49:59.50
+  … 3:59:59.50
+29998 frames lues, 214 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wQkrGcbSMko.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/banners_ocr.csv
+#  1 0:15:28.90  bandeau non trouvé
+#  2 0:17:14.47  RSA | Buke | essai 1 @ 240.0 | curr:240.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  3 0:18:15.53  CRO | Milikic _ | essai 1 @ 245.0 | curr:245.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  4 0:18:52.43  CYP | inanic inanis | essai 1 @ 250.0 | curr:250.0 empt:- empt:-
+#  5 0:19:58.93  RSA | Jaco Jacobsz | essai 1 @ 260.0 | curr:260.0 empt:- empt:-
+#  6 0:20:53.67  MEX | rturo Axel Arredondo Carrasco | essai 1 @ 265.0 | curr:265.0 empt:- empt:-
+#  7 0:21:59.30  KOR | Veo’ ee | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  8 0:22:52.70  MLT | eco acco | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  9 0:24:43.73  CHI | ernardo Joaquin ibanez Pawathon | essai 1 @ 280.0 | curr:280.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 10 0:25:39.33  HUN | Erik | essai 1 @ 285.0 | curr:285.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 11 0:27:44.73  SGP | fan | essai 2 @ 257.5 | good:240.0 curr:257.5 empt:-  [5 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 12 0:28:52.40  bandeau non trouvé
+# 13 0:29:37.23  CYP | inanie inanis | essai 2 @ 270.0 | good:250.0 curr:270.0 empt:-
+# 14 0:30:51.07  KOR | Veo ee | essai 2 @ 275.0 | good:270.0 curr:275.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:31:55.83  bandeau non trouvé
+# 16 0:32:52.93  MEX | rturo Axel Arredondo Carrasco | essai 2 @ 277.5 | good:265.0 curr:277.5 empt:-
+# 17 0:33:52.80  MLT | Caco acco | essai 2 @ 290.0 | good:270.0 curr:290.0 empt:-
+# 18 0:34:48.63  SGP | Winston Ang | essai 2 @ 295.0 | good:280.0 curr:295.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 19 0:35:45.80  CHI | ernardo Joaquin ibanez Pawathon | essai 2 @ 300.0 | no_l:280.0 curr:300.0 empt:-
+# 20 0:36:33.20  bandeau non trouvé
+# 21 0:37:49.47  RSA | Duke | essai 3 @ 262.5 | good:240.0 good:255.0 curr:262.5
+# 22 0:39:06.67  CRO | Milkic | essai 3 @ 265.0 | good:245.0 good:260.0 curr:265.0
+# 23 0:39:57.73  SGP | fan | essai 3 @ 270.0 | good:240.0 good:257.5 curr:270.0
+# 24 0:40:45.63  CYP | inanié iInanis | essai 3 @ 275.0 | good:250.0 no_l:270.0 curr:275.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 25 0:41:55.10  KOR | Veo" ee | essai 3 @ 280.0 | good:270.0 good:275.0 curr:280.0
+# 26 0:43:05.13  bandeau non trouvé
+# 27 0:43:57.63  MEX | rturo Axel Arredondo Carrasco | essai 3 @ 285.0 | good:265.0 good:277.5 curr:285.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 28 0:44:59.53  MLT | CaecO acco | essai 3 @ 297.5 | good:270.0 good:290.0 curr:297.5
+# 29 0:45:49.60  bandeau non trouvé
+# 30 0:46:40.60  HUN | Erik | essai 3 @ 300.0 | good:285.0 no_l:300.0 curr:300.0
+# 31 0:47:53.10  CHI | ernardo Joaquin ibanez Pawathon _ | essai 3 @ 315.0 | no_l:280.0 good:300.0 curr:315.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 32 0:49:00.50  bandeau non trouvé
+# 33 0:49:54.63  QAT | Abdallah Mohamed | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+# 34 0:50:52.67  IRL | Jonathan Akagha | essai 1 @ 272.5 | curr:272.5 empt:- empt:-
+# 35 0:51:49.87  POL | Adrian . Swierczynski | essai 1 @ 280.0 | curr:280.0 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 36 0:52:52.03  AUS | Hung Phan | essai 1 @ 282.5 | curr:282.5 empt:- empt:-
+# 37 0:53:46.00  SLO | Uros Pihler | essai 1 @ 285.0 | curr:285.0 empt:- empt:-
+# 38 0:54:38.40  BEL | Jonathan Celis | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 39 0:55:30.07  NED | Jacob Slump | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 40 0:56:22.73  ITA | Matteo Marzolla | essai 1 @ 295.0 | curr:295.0 empt:- empt:-
+# 41 0:57:20.03  CZE | Tomas . Schranil | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 42 0:58:22.23  JPN | Ayuto . Motoki | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 43 0:59:29.47  TUN | Fares | Sboui | essai 1 @ 310.0 | curr:310.0 empt:- empt:-
+# 44 1:00:40.63  GER | Timo Jakobi | essai 1 @ 322.5 | curr:322.5 empt:- empt:-
+# 45 1:01:37.03  CZE | Vit Okrouhly | essai 2 @ 275.0 | good:260.0 curr:275.0 empt:-
+# 46 1:02:24.23  QAT | Abdallah Mohamed | essai 2 @ 285.0 | good:270.0 curr:285.0 empt:-
+# 47 1:03:31.23  IRL | Jonathan Akagha | essai 2 @ 287.5 | good:272.5 curr:287.5 empt:-
+# 48 1:04:28.43  NED | Jacob Slump | essai 2 @ 295.0 | good:290.0 curr:295.0 empt:-
+# 49 1:05:14.40  ITA | Matteo Marzolla | essai 2 @ 295.0 | no_l:295.0 curr:295.0 empt:-
+# 50 1:06:14.47  AUS | Hung Phan | essai 2 @ 297.5 | good:282.5 curr:297.5 empt:-  [3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 51 1:07:07.23  SLO | Uros Pihler | essai 2 @ 297.5 | good:285.0 curr:297.5 empt:-
+# 52 1:07:53.00  CZE | Tomas . Schranil | essai 2 @ 300.0 | no_l:300.0 curr:300.0 empt:-
+# 53 1:08:43.80  POL | Adrian . Swierczynski | essai 2 @ 300.0 | good:280.0 curr:300.0 empt:-
+# 54 1:09:36.33  BEL | Jonathan Celis | essai 2 @ 310.0 | good:290.0 curr:310.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 55 1:10:55.53  JPN | Ayuto . Motoki | essai 2 @ 320.0 | good:300.0 curr:320.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 56 1:11:47.67  TUN | Fares | Sboui | essai 2 @ 322.5 | good:310.0 curr:322.5 empt:-
+# 57 1:13:00.37  GER | Timo Jakobi | essai 2 @ 332.5 | good:322.5 curr:332.5 empt:-
+# 58 1:14:02.57  CZE | Vit Okrouhly | essai 3 @ 285.0 | good:260.0 good:275.0 curr:285.0
+# 59 1:15:15.23  IRL | Jonathan Akagha | essai 3 @ 292.5 | good:272.5 good:287.5 curr:292.5
+# 60 1:16:08.07  QAT | Abdallah Mohamed | essai 3 @ 292.5 | good:270.0 good:285.0 curr:292.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 61 1:17:14.83  AUS | Hung Phan | essai 3 @ 302.5 | good:282.5 good:297.5 curr:302.5
+# 62 1:18:11.57  SLO | Uros Pihler | essai 3 @ 305.0 | good:285.0 good:297.5 curr:305.0
+# 63 1:20:11.63  POL | Adrian . Swierczynski | essai 3 @ 300.0 | good:280.0 no_l:300.0 curr:300.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 64 1:21:10.17  ITA | Matteo Marzolla | essai 3 @ 310.0 | no_l:295.0 good:295.0 curr:310.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 65 1:22:04.23  CZE | Tomas . Schranil | essai 3 @ 312.5 | no_l:300.0 good:300.0 curr:312.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 66 1:22:57.07  BEL | Jonathan Celis | essai 3 @ 322.5 | good:290.0 good:310.0 curr:322.5
+# 67 1:24:20.00  JPN | Motoki | essai 3 @ 330.0 | good:300.0 good:320.0 curr:330.0
+# 68 1:25:24.63  TUN | oui | essai 3 @ 330.0 | good:310.0 good:322.5 curr:330.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 69 1:26:39.67  GER | Jakobi | essai 3 @ 340.0 | good:322.5 good:332.5 curr:340.0
+→ data/annotations/videos/wQkrGcbSMko/banners_ocr.csv  (62/69 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/aligned.csv --video-url https://www.youtube.com/watch?v=wQkrGcbSMko
+vagues : [9, 12] athlètes → 63 essais OPL attendus ; 69 verdicts détectés
+  vague 1 : Daniel Duke #1, Marin Milikić, Alexandros Kinanis, Jaco Jacobsz, Arturo Axel Arredondo Carrasco, Benjamin Sacco, Bernardo Ibañez Pawahton, Ding Kai Tan, Winston Ang
+  vague 2 : Abdallah Mohamed, Jonathan Akagha, Adrian Świerczyński, Hung Phan, Uroš Pihler, Jonathan Celis, Matteo Marzolla, Tomáš Schránil, Ayuto Motoki, Fares Sboui, Timo Jakobi, Vít Okrouhlý
+alignés : 62 ; confiance < 0.8 : 18
+accord détection ↔ OPL : 61/62 = 98.4%
+cases du bandeau ↔ OPL : 39/40
+  désaccord #64 1:21:10.17 Matteo Marzolla essai 3 : WWR/--R → OPL no_lift, bandeau ∅
+  note : vague 2, round 1 : égalité à 300 kg entre Tomáš Schránil, Ayuto Motoki → ordre observé
+  note : vague 2, round 2 : égalité à 297.5 kg entre Hung Phan, Uroš Pihler → ordre observé
+  note : vague 2, round 2 : égalité à 300 kg entre Tomáš Schránil, Adrian Świerczyński → ordre observé
+  note : vague 2, round 3 : égalité à 292.5 kg entre Jonathan Akagha, Abdallah Mohamed → ordre observé
+  note : vague 1, round 1 : égalité à 240 kg entre Daniel Duke #1, Ding Kai Tan → ordre NON observé (tirage inconnu), choisi par l'alignement : Ding Kai Tan, Daniel Duke #1
+  note : vague 1, round 1 : égalité à 280 kg entre Bernardo Ibañez Pawahton, Winston Ang → ordre NON observé (tirage inconnu), choisi par l'alignement : Winston Ang, Bernardo Ibañez Pawahton
+  note : vague 1, round 3 : égalité à 285 kg entre Arturo Axel Arredondo Carrasco, Jaco Jacobsz → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaco Jacobsz, Arturo Axel Arredondo Carrasco
+  note : vague 2, round 3 : égalité à 330 kg entre Ayuto Motoki, Fares Sboui → ordre NON observé (tirage inconnu), choisi par l'alignement : Ayuto Motoki, Fares Sboui
+trous : [15.0, 20.0, 25.0, 29.0, 39.0, 48.0, 63.0] [{'athlete': 'Adrian Świerczyński', 'attempt': 3.0}]
+→ data/annotations/videos/wQkrGcbSMko/aligned.csv, data/annotations/videos/wQkrGcbSMko/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/wQkrGcbSMko.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/clips.csv
+wQkrGcbSMko_sq_001  0:15:03.90 → 0:15:27.90  (24.0 s, pre)
+wQkrGcbSMko_sq_002  0:16:49.50 → 0:17:13.50  (24.0 s, pre)
+wQkrGcbSMko_sq_003  0:17:50.53 → 0:18:14.53  (24.0 s, pre)
+wQkrGcbSMko_sq_004  0:18:28.63 → 0:18:51.43  (22.8 s, apres_volet_replay)  [début repoussé de 1.2 s (apres volet replay)]
+wQkrGcbSMko_sq_005  0:19:33.93 → 0:19:57.93  (24.0 s, pre)
+wQkrGcbSMko_sq_006  0:20:28.70 → 0:20:52.70  (24.0 s, pre)
+wQkrGcbSMko_sq_007  0:21:34.30 → 0:21:58.30  (24.0 s, pre)
+wQkrGcbSMko_sq_008  0:22:27.70 → 0:22:51.70  (24.0 s, pre)
+wQkrGcbSMko_sq_009  0:24:18.73 → 0:24:42.73  (24.0 s, pre)
+wQkrGcbSMko_sq_010  0:25:14.33 → 0:25:38.33  (24.0 s, pre)
+wQkrGcbSMko_sq_011  0:27:19.73 → 0:27:43.73  (24.0 s, pre)
+wQkrGcbSMko_sq_012  0:28:27.40 → 0:28:51.40  (24.0 s, pre)
+wQkrGcbSMko_sq_013  0:29:12.23 → 0:29:36.23  (24.0 s, pre)
+wQkrGcbSMko_sq_014  0:30:26.10 → 0:30:50.10  (24.0 s, pre)
+wQkrGcbSMko_sq_015  0:31:30.83 → 0:31:54.83  (24.0 s, pre)
+wQkrGcbSMko_sq_016  0:32:27.93 → 0:32:51.93  (24.0 s, pre)
+wQkrGcbSMko_sq_017  0:33:27.80 → 0:33:51.80  (24.0 s, pre)
+wQkrGcbSMko_sq_018  0:34:23.63 → 0:34:47.63  (24.0 s, pre)
+wQkrGcbSMko_sq_019  0:35:20.80 → 0:35:44.80  (24.0 s, pre)
+wQkrGcbSMko_sq_020  0:36:08.20 → 0:36:32.20  (24.0 s, pre)
+wQkrGcbSMko_sq_021  0:37:24.50 → 0:37:48.50  (24.0 s, pre)
+wQkrGcbSMko_sq_022  0:38:41.70 → 0:39:05.70  (24.0 s, pre)
+wQkrGcbSMko_sq_023  0:39:32.73 → 0:39:56.73  (24.0 s, pre)
+wQkrGcbSMko_sq_024  0:40:20.63 → 0:40:44.63  (24.0 s, pre)
+wQkrGcbSMko_sq_025  0:41:30.10 → 0:41:54.10  (24.0 s, pre)
+wQkrGcbSMko_sq_026  0:42:40.13 → 0:43:04.13  (24.0 s, pre)
+wQkrGcbSMko_sq_027  0:43:32.63 → 0:43:56.63  (24.0 s, pre)
+wQkrGcbSMko_sq_028  0:44:34.53 → 0:44:58.53  (24.0 s, pre)
+wQkrGcbSMko_sq_029  0:45:24.60 → 0:45:48.60  (24.0 s, pre)
+wQkrGcbSMko_sq_030  0:46:15.60 → 0:46:39.60  (24.0 s, pre)
+wQkrGcbSMko_sq_031  0:47:28.10 → 0:47:52.10  (24.0 s, pre)
+wQkrGcbSMko_sq_032  0:48:35.50 → 0:48:59.50  (24.0 s, pre)
+wQkrGcbSMko_sq_033  0:49:29.63 → 0:49:53.63  (24.0 s, pre)
+wQkrGcbSMko_sq_034  0:50:27.70 → 0:50:51.70  (24.0 s, pre)
+wQkrGcbSMko_sq_035  0:51:24.90 → 0:51:48.90  (24.0 s, pre)
+wQkrGcbSMko_sq_036  0:52:27.03 → 0:52:51.03  (24.0 s, pre)
+wQkrGcbSMko_sq_037  0:53:21.00 → 0:53:45.00  (24.0 s, pre)
+wQkrGcbSMko_sq_038  0:54:13.40 → 0:54:37.40  (24.0 s, pre)
+wQkrGcbSMko_sq_039  0:55:05.10 → 0:55:29.10  (24.0 s, pre)
+wQkrGcbSMko_sq_040  0:55:57.73 → 0:56:21.73  (24.0 s, pre)
+wQkrGcbSMko_sq_041  0:56:55.03 → 0:57:19.03  (24.0 s, pre)
+wQkrGcbSMko_sq_042  0:57:57.23 → 0:58:21.23  (24.0 s, pre)
+wQkrGcbSMko_sq_043  0:59:04.50 → 0:59:28.50  (24.0 s, pre)
+wQkrGcbSMko_sq_044  1:00:15.63 → 1:00:39.63  (24.0 s, pre)
+wQkrGcbSMko_sq_045  1:01:12.03 → 1:01:36.03  (24.0 s, pre)
+wQkrGcbSMko_sq_046  1:01:59.23 → 1:02:23.23  (24.0 s, pre)
+wQkrGcbSMko_sq_047  1:03:06.23 → 1:03:30.23  (24.0 s, pre)
+wQkrGcbSMko_sq_048  1:04:03.43 → 1:04:27.43  (24.0 s, pre)
+wQkrGcbSMko_sq_049  1:04:49.40 → 1:05:13.40  (24.0 s, pre)
+wQkrGcbSMko_sq_050  1:05:49.50 → 1:06:13.50  (24.0 s, pre)
+wQkrGcbSMko_sq_051  1:06:42.23 → 1:07:06.23  (24.0 s, pre)
+wQkrGcbSMko_sq_052  1:07:28.00 → 1:07:52.00  (24.0 s, pre)
+wQkrGcbSMko_sq_053  1:08:18.80 → 1:08:42.80  (24.0 s, pre)
+wQkrGcbSMko_sq_054  1:09:11.33 → 1:09:35.33  (24.0 s, pre)
+wQkrGcbSMko_sq_055  1:10:30.53 → 1:10:54.53  (24.0 s, pre)
+wQkrGcbSMko_sq_056  1:11:22.70 → 1:11:46.70  (24.0 s, pre)
+wQkrGcbSMko_sq_057  1:12:35.40 → 1:12:59.40  (24.0 s, pre)
+wQkrGcbSMko_sq_058  1:13:37.60 → 1:14:01.60  (24.0 s, pre)
+wQkrGcbSMko_sq_059  1:14:50.23 → 1:15:14.23  (24.0 s, pre)
+wQkrGcbSMko_sq_060  1:15:43.10 → 1:16:07.10  (24.0 s, pre)
+wQkrGcbSMko_sq_061  1:16:49.83 → 1:17:13.83  (24.0 s, pre)
+wQkrGcbSMko_sq_062  1:17:46.60 → 1:18:10.60  (24.0 s, pre)
+wQkrGcbSMko_sq_063  1:19:46.63 → 1:20:10.63  (24.0 s, pre)
+wQkrGcbSMko_sq_064  1:20:45.20 → 1:21:09.20  (24.0 s, pre)
+wQkrGcbSMko_sq_065  1:21:39.23 → 1:22:03.23  (24.0 s, pre)
+wQkrGcbSMko_sq_066  1:22:32.10 → 1:22:56.10  (24.0 s, pre)
+wQkrGcbSMko_sq_067  1:23:55.00 → 1:24:19.00  (24.0 s, pre)
+wQkrGcbSMko_sq_068  1:24:59.63 → 1:25:23.63  (24.0 s, pre)
+wQkrGcbSMko_sq_069  1:26:14.70 → 1:26:38.70  (24.0 s, pre)
+→ data/annotations/videos/wQkrGcbSMko/clips.csv (69 clips, 27.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/wQkrGcbSMko/squats.csv
+62 clips → data/annotations/videos/wQkrGcbSMko/squats.csv
+result : {'good': 46, 'no_lift': 15, 'unknown': 1}  (refusés : 15/62 = 24%)
+reason : {'none': 46, 'autre_faute_ou_essai_non_termine': 8, 'profondeur_insuffisante': 3, 'unknown': 2, 'profondeur_insuffisante|verrouillage_ou_remontee': 1, 'verrouillage_ou_remontee|profondeur_insuffisante': 1, 'verrouillage_ou_remontee': 1}
+confidence min : 0.114

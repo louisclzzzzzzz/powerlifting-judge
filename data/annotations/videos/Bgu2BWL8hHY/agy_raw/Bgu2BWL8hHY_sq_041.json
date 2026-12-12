@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_041",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 24.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "50da5950-b3fa-4a8d-b338-75de384caa5d",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après une longue préparation devant puis sous la barre dans le rack, l'athlète sort la barre et commence sa descente vers 18,0 s, atteint le point le plus bas vers 20,5 s, puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":20.5,\"t_move_end\":23,\"t_move_start\":18}\n",
+    "duration_seconds": 22.888559,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après une longue préparation devant puis sous la barre dans le rack, l'athlète sort la barre et commence sa descente vers 18,0 s, atteint le point le plus bas vers 20,5 s, puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 20.5,
+      "t_move_end": 23,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18589,
+      "output_tokens": 4207,
+      "thinking_tokens": 3816,
+      "cache_read_tokens": 13156,
+      "total_tokens": 22796
+    }
+  },
+  "answer": {
+    "description": "Après une longue préparation devant puis sous la barre dans le rack, l'athlète sort la barre et commence sa descente vers 18,0 s, atteint le point le plus bas vers 20,5 s, puis remonte seule jusqu'à la position debout, genoux verrouillés, à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 20.5,
+    "t_move_end": 23,
+    "t_move_start": 18
+  }
+}

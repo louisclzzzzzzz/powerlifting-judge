@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_013",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.4,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "7d431238-965a-46cc-b244-7352a7102628",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 14 s, se place face à la caméra et commence sa descente entre 20,5 s et 21,0 s pour atteindre le point le plus bas à 22,0 s. Il entame la remontée seul mais la vidéo s'interrompt à 23,5 s avant qu'il ne revienne complètement debout, genoux verrouillés.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":null,\"t_move_start\":20.5}\n",
+    "duration_seconds": 19.859491,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 14 s, se place face à la caméra et commence sa descente entre 20,5 s et 21,0 s pour atteindre le point le plus bas à 22,0 s. Il entame la remontée seul mais la vidéo s'interrompt à 23,5 s avant qu'il ne revienne complètement debout, genoux verrouillés.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": null,
+      "t_move_start": 20.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18626,
+      "output_tokens": 3727,
+      "thinking_tokens": 3316,
+      "cache_read_tokens": 13168,
+      "total_tokens": 22353
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 14 s, se place face à la caméra et commence sa descente entre 20,5 s et 21,0 s pour atteindre le point le plus bas à 22,0 s. Il entame la remontée seul mais la vidéo s'interrompt à 23,5 s avant qu'il ne revienne complètement debout, genoux verrouillés.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": null,
+    "t_move_start": 20.5
+  }
+}

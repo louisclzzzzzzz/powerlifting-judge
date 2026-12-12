@@ -165,3 +165,121 @@ faux sur les refus.
    uniquement via l'API du serveur de revue.
 8. **Versionner la source :** figer l'identifiant, le format yt-dlp et un hash de chaque
    vidéo, et vérifier au téléchargement que les timecodes tombent toujours juste.
+
+## 7. Baseline « squelette » (pose 2D + géométrie)
+
+But : savoir si le verdict se lit dans la géométrie du corps, sans les pixels, et comparer à la
+sonde V-JEPA 2 sur **exactement les mêmes clips et les mêmes plis**. Données : `squats_v1.csv`,
+307 clips (256 `good`, 51 `no_lift`), segment « movement » identique à V-JEPA.
+
+**Chaîne** (venv `.venv-mlx`, + `rtmlib onnxruntime matplotlib`) :
+
+| Étape | Script | Sortie |
+|---|---|---|
+| Pose 2D de toutes les personnes, 30 i/s (8 premiers clips) puis 15 i/s | `src/pose_extract.py` | `data/features/pose/<clip>.npz` |
+| Choix de l'athlète, caméra, variables, règles | `src/pose_features.py features` | `data/features/pose_features.csv` |
+| Évaluation (mêmes plis que V-JEPA) | `src/pose_features.py evaluate` | `data/predictions/pose_baseline.*` |
+| Planches et vidéos d'exemples | `src/pose_features.py render --clips … --video` | `data/frames/pose/` |
+
+YOLOX-m + RTMPose-m (17 points COCO) sur CPU : ~45 s par clip et par processus, ~1 h 30 pour
+307 clips avec 4 processus. CoreML a été écarté (points décalés de plus de 200 px).
+
+### 7.1 Résultats
+
+| Méthode | CV athlète : préc. équil. / AUC | CV retransmission : préc. équil. / AUC |
+|---|---|---|
+| Règle « la hanche redescend pendant la remontée » (seuil fixé a priori) | 0,66 / — | 0,66 / — |
+| Squelette + régression logistique (C = 0,1) | 0,67 / 0,71 | 0,69 / **0,75** |
+| V-JEPA 2 ViT-L + sonde (C = 0,1) | **0,74 / 0,79** | 0,67 / 0,71 |
+| Moyenne des deux probabilités | 0,74 / **0,81** | 0,69 / **0,78** |
+
+- **Les essais ratés se lisent dans la vitesse.** La règle « vitesse de la hanche < −0,5 tibia/s
+  pendant la remontée » (aucun apprentissage) attrape 63 % des refus « essai non terminé »
+  (cartons jaunes) et ne refuse à tort que **0 %** des essais valides à Chemnitz (14 % à
+  Druskininkai, voir 7.3). Sur ces essais, la hanche remonte souvent jusqu'en haut quand même :
+  ce sont les suiveurs qui relèvent l'athlète. La « remontée incomplète » ne les voit donc pas.
+- **La profondeur ne se lit pas de face ni en oblique.** Le maximum de (y hanche − y genou)
+  au point bas ne sépare les clips avec au moins un carton rouge qu'avec une AUC de 0,61 ; le
+  raccourcissement apparent de la cuisse, 0,54. Le seuil « centre de hanche sous le centre du
+  genou » refuse 88 % des essais valides : la caméra est plus haute que les hanches. Il faut une
+  vue de profil (Reno, World Masters) pour tester vraiment la profondeur.
+- **Le squelette généralise mieux d'une retransmission à l'autre que V-JEPA** (AUC 0,75 contre
+  0,71 en leave-one-broadcast-out), et les deux sont complémentaires (0,81 et 0,78 en moyenne).
+  Variables les plus utiles seules : angle du genou en fin d'essai (AUC 0,69), vitesse minimale à
+  la remontée (0,67), durée de la remontée (0,65).
+
+> **Note de version.** Ce tableau date du 8/12 à 11:40, avec les prédictions V-JEPA d'origine
+> (307 clips). Depuis, `squats_v1.csv` a été régénéré avec toutes les vidéos ingérées (973 clips)
+> et les sondes V-JEPA relancées dessus. La comparaison commune est donc à refaire sur ce
+> nouvel ensemble. La liste des 307 clips d'origine est gardée dans
+> `data/features/pose_v1_307_clips.txt`. Le choix de l'athlète a aussi changé ensuite (indice
+> « épaules basses », 7.4). Sur les mêmes 307 clips, la sonde squelette passe à 0,67 / 0,73 en
+> CV athlète et 0,66 / 0,72 en CV retransmission, et la règle de redescente à 0,68 : des écarts
+> dans le bruit.
+
+### 7.2 Pièges rencontrés
+
+- **Les suiveurs s'accroupissent avec l'athlète** et sont souvent plus grands : « la personne la
+  plus grande » ne marche pas. Score par image (mains sur la barre à hauteur d'épaules, position
+  centrale entre les suiveurs latéraux, devant les suiveurs arrière), puis Viterbi sur la
+  continuité du tronc. L'IoU des boîtes ne suffit pas : celles de l'athlète et du suiveur
+  arrière se recouvrent presque entièrement.
+- **Le modèle de pose mélange l'athlète et le suiveur arrière** pendant quelques images au point
+  bas, quand ils sont dans la même boîte. Un filtre de Hampel sur les trajectoires limite les
+  fausses vitesses, sans les supprimer.
+- **Échelle.** Une normalisation image par image par le tibia crée de fausses redescentes : de
+  face, le tibia se raccourcit au point bas, et la détection du genou ou de la cheville saute.
+  On utilise une seule longueur par plan (80e centile).
+- **Caméra.** Le recalage ORB de l'arrière-plan montre que les caméras de mouvement sont fixes
+  sur les deux retransmissions. Il sert surtout à repérer les coupes et les volets de fin de clip
+  (plusieurs images sans arrière-plan commun), que l'histogramme rate. Il faut masquer les logos
+  incrustés et les bandeaux, fixes à l'écran. Deux fausses pistes à éviter en relisant les
+  planches : le « zoom » au point bas n'est que le recadrage autour de la boîte de l'athlète, et
+  à Druskininkai le fond est un écran LED animé.
+- **Moments clés automatiques faux** sur quelques clips (ex. `1wQjFCpjhyQ_sq_034` : le segment
+  tombe sur la sortie du rack). La pose permet de les repérer (pas de descente dans la fenêtre).
+
+### 7.3 Limites
+
+- Deux correctifs ont été décidés en regardant des clips évalués : la fin de remontée au
+  verrouillage des genoux (`1wQjFCpjhyQ_sq_062`) et le masque du haut de l'image. Ce sont des
+  corrections de définition, pas des réglages de seuil, mais le risque de sur-ajustement existe.
+- Les faux refus restants à Druskininkai (15 essais valides) viennent surtout de la confusion
+  athlète / suiveur arrière au point bas (ex. `JEVTczyf45w_sq_013`).
+- 10 refus `unknown` (décisions inversées par le jury) : la géométrie ne peut pas les expliquer.
+
+### 7.4 Vue de profil (Reno, World Masters 2026)
+
+Données : `9ukzMorOT9g` (F 57 et 63 kg Masters 1), 62 essais avec moments clés automatiques,
+21 athlètes, 46 `good` / 16 `no_lift`. Table : `python -m src.merge_dataset --videos 9ukzMorOT9g
+--no-v0 --out squats_reno_side.csv`. Pas de cartons dans cette retransmission, mais le badge écrit
+le motif, minoritaires compris : 21 essais citent « NOT DEEP ENOUGH » (9 refus, 12 essais valides
+avec un arbitre minoritaire). La caméra est en trois-quarts arrière fixe (vérifié par recalage),
+pas en profil strict.
+
+**Choix de l'athlète.** Les indices de face échouent ici : le suiveur latéral tient le bout de la
+barre à hauteur d'épaules (« prise de barre » trompée), et le suiveur arrière reste debout au point
+bas. Ajout d'un indice général, valable pour toutes les vues : l'athlète porte la barre, les
+suiveurs gardent les épaules au-dessus, donc **ses épaules sont les plus basses** du groupe central.
+Clips où le genou de la personne choisie ne descend jamais sous 130° (mauvaise personne probable) :
+50 % → 0 % à Reno, 8 % → 4 % sur `squats_v1`.
+
+**La profondeur se lit de profil :**
+
+| Badge | n | (y hanche − y genou) / tibia, médiane | angle de cuisse au point bas, médiane |
+|---|---|---|---|
+| GOOD LIFT | 32 | +0,05 | +8° |
+| GOOD LIFT / NOT DEEP ENOUGH (1 arbitre) | 12 | −0,01 | 0° |
+| NO LIFT / NOT DEEP ENOUGH (≥ 2 arbitres) | 8 | −0,10 | −12° |
+
+- La mesure suit le nombre d'arbitres qui ont vu un défaut de profondeur (Spearman −0,45 sur ces trois groupes).
+- Refus majoritaires pour profondeur contre essais valides sans réserve : AUC 0,88 pour la hauteur
+  relative, 0,90 pour l'angle de cuisse, 0,92 pour l'angle minimal du genou (contre 0,61 de face).
+- Les 8 refus majoritaires ont tous la hanche au-dessus du genou (max −0,03). La règle naïve
+  « centre de hanche sous le centre du genou » les attrape tous, mais refuse aussi 28 % des essais
+  valides sans réserve. Exemple : `9ukzMorOT9g_sq_057`, valide à l'unanimité, mesuré à −0,17, soit
+  autant que le refus `_061` (−0,15). En 2D, l'erreur de mesure (centres articulaires contre pli de
+  la hanche et sommet du genou, trois-quarts plutôt que profil) est du même ordre que l'écart décisif.
+- Essais non terminés (5 cartons jaunes) : la règle « non terminé » en attrape 4, sans aucun faux
+  refus. Toutes règles réunies : précision équilibrée 0,76 ; régression logistique (CV athlète,
+  21 groupes) : 0,72 / AUC 0,72. Échantillon petit : intervalles larges.

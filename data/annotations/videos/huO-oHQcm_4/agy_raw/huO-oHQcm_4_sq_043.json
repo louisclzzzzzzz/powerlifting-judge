@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_043",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.7,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "bfbf4467-1115-49e9-ae62-d3180cf2baa7",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, recule et se stabilise jusqu'à t=18.5s. Il entame la descente vers t=19.0s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à t=22.5s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":19}\n",
+    "duration_seconds": 17.369609,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, recule et se stabilise jusqu'à t=18.5s. Il entame la descente vers t=19.0s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à t=22.5s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 19
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18371,
+      "output_tokens": 2262,
+      "thinking_tokens": 1855,
+      "cache_read_tokens": 13156,
+      "total_tokens": 20633
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, recule et se stabilise jusqu'à t=18.5s. Il entame la descente vers t=19.0s, atteint le point le plus bas à t=21.0s, puis remonte complètement seul jusqu'à revenir debout genoux verrouillés à t=22.5s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 19
+  }
+}

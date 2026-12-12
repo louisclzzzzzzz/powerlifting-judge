@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ukzMorOT9g_sq_061",
+  "model": "gemini-4-neon-medium",
+  "seconds": 34.5,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "b70ce24b-517f-4976-a1b2-4e306faf0716",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 10 s, recule et se stabilise debout avant d'entamer la descente à 18,0 s jusqu'au point bas à 20,0 s. Elle remonte ensuite progressivement, avec une phase ascendante lente, pour revenir complètement debout genoux verrouillés à 23,0 s sans intervention des suiveurs.\",\"essai_termine\":true,\"t_bottom\":20,\"t_move_end\":23,\"t_move_start\":18}\n",
+    "duration_seconds": 32.323559,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 10 s, recule et se stabilise debout avant d'entamer la descente à 18,0 s jusqu'au point bas à 20,0 s. Elle remonte ensuite progressivement, avec une phase ascendante lente, pour revenir complètement debout genoux verrouillés à 23,0 s sans intervention des suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 20,
+      "t_move_end": 23,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7585,
+      "output_tokens": 3662,
+      "thinking_tokens": 3255,
+      "cache_read_tokens": 22851,
+      "total_tokens": 11247
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 10 s, recule et se stabilise debout avant d'entamer la descente à 18,0 s jusqu'au point bas à 20,0 s. Elle remonte ensuite progressivement, avec une phase ascendante lente, pour revenir complètement debout genoux verrouillés à 23,0 s sans intervention des suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 20,
+    "t_move_end": 23,
+    "t_move_start": 18
+  }
+}

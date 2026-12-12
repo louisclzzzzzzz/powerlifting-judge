@@ -1,0 +1,71 @@
+{
+  "clip_id": "ob8CMXwB5IA_sq_053",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 19.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "562e5b1c-7ff7-4e65-9c53-7576edcf9f6e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 12,0 s, se place et commence sa descente après 19,0 s pour atteindre le point le plus bas vers 20,5 s. Elle entame la remontée mais reste bloquée genoux fléchis à la fin de l'extrait (23,5 s), sans parvenir à revenir debout jambes verrouillées.\",\"essai_termine\":false,\"t_bottom\":20.5,\"t_move_end\":23.5,\"t_move_start\":19.2}\n",
+    "duration_seconds": 17.510688000000002,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 12,0 s, se place et commence sa descente après 19,0 s pour atteindre le point le plus bas vers 20,5 s. Elle entame la remontée mais reste bloquée genoux fléchis à la fin de l'extrait (23,5 s), sans parvenir à revenir debout jambes verrouillées.",
+      "essai_termine": false,
+      "t_bottom": 20.5,
+      "t_move_end": 23.5,
+      "t_move_start": 19.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18672,
+      "output_tokens": 3063,
+      "thinking_tokens": 2644,
+      "cache_read_tokens": 13168,
+      "total_tokens": 21735
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 12,0 s, se place et commence sa descente après 19,0 s pour atteindre le point le plus bas vers 20,5 s. Elle entame la remontée mais reste bloquée genoux fléchis à la fin de l'extrait (23,5 s), sans parvenir à revenir debout jambes verrouillées.",
+    "essai_termine": false,
+    "t_bottom": 20.5,
+    "t_move_end": 23.5,
+    "t_move_start": 19.2
+  }
+}

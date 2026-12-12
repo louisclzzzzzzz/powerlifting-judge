@@ -1,0 +1,48 @@
+{
+  "video_id": "mA3bN8JZaGE",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "F 84 Open",
+  "section": {
+    "n_all": 124,
+    "n_squat": 42,
+    "squat_first_t": 263.5,
+    "squat_last_t": 2656.767,
+    "next_section_t": 3987.4
+  },
+  "aligned_agreement": {
+    "agree": 39,
+    "total": 39,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 34,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "n_low_confidence": 6,
+  "unmatched_detections": [
+    5,
+    18,
+    32
+  ],
+  "disagreements": [],
+  "n_clips": 39,
+  "results": {
+    "good": 34,
+    "no_lift": 5
+  },
+  "lights": {
+    "WWW": 28,
+    "RRR": 4,
+    "WRW": 3,
+    "WWR": 2,
+    "RRW": 1,
+    "RWW": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "-0uLQyV32dg_sq_038",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 22.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "62c7c72c-605f-4821-a538-f3d325d77953",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 9,0 s, recule et se stabilise debout jusqu'à 17,5 s, puis entame sa descente jusqu'au point le plus bas à 19,0 s. Elle remonte ensuite seule avec une phase de lutte et verrouille les genoux debout à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":19,\"t_move_end\":22.5,\"t_move_start\":17.5}\n",
+    "duration_seconds": 20.099014,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 9,0 s, recule et se stabilise debout jusqu'à 17,5 s, puis entame sa descente jusqu'au point le plus bas à 19,0 s. Elle remonte ensuite seule avec une phase de lutte et verrouille les genoux debout à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 19,
+      "t_move_end": 22.5,
+      "t_move_start": 17.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18714,
+      "output_tokens": 3394,
+      "thinking_tokens": 2989,
+      "cache_read_tokens": 13174,
+      "total_tokens": 22108
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 9,0 s, recule et se stabilise debout jusqu'à 17,5 s, puis entame sa descente jusqu'au point le plus bas à 19,0 s. Elle remonte ensuite seule avec une phase de lutte et verrouille les genoux debout à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 19,
+    "t_move_end": 22.5,
+    "t_move_start": 17.5
+  }
+}

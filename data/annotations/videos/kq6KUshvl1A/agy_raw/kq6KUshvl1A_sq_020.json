@@ -1,0 +1,71 @@
+{
+  "clip_id": "kq6KUshvl1A_sq_020",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 25.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "ab207a99-695d-4779-aaf6-891156a88a5f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Après avoir déracké la barre et s'être stabilisé, l'athlète commence sa descente vers 20,2 s (debout à 20,0 s, déjà en flexion à 20,5 s) et atteint le point le plus bas de son squat à 22,0 s. Il remonte ensuite seul sans intervention des suiveurs et se trouve presque redressé à la fin de l'extrait (23,5 s), sans avoir encore complètement verrouillé les genoux.\",\"essai_termine\":false,\"t_bottom\":22,\"t_move_end\":23.5,\"t_move_start\":20.2}\n",
+    "duration_seconds": 22.920327,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Après avoir déracké la barre et s'être stabilisé, l'athlète commence sa descente vers 20,2 s (debout à 20,0 s, déjà en flexion à 20,5 s) et atteint le point le plus bas de son squat à 22,0 s. Il remonte ensuite seul sans intervention des suiveurs et se trouve presque redressé à la fin de l'extrait (23,5 s), sans avoir encore complètement verrouillé les genoux.",
+      "essai_termine": false,
+      "t_bottom": 22,
+      "t_move_end": 23.5,
+      "t_move_start": 20.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 31494,
+      "output_tokens": 3442,
+      "thinking_tokens": 2998,
+      "cache_read_tokens": 0,
+      "total_tokens": 34936
+    }
+  },
+  "answer": {
+    "description": "Après avoir déracké la barre et s'être stabilisé, l'athlète commence sa descente vers 20,2 s (debout à 20,0 s, déjà en flexion à 20,5 s) et atteint le point le plus bas de son squat à 22,0 s. Il remonte ensuite seul sans intervention des suiveurs et se trouve presque redressé à la fin de l'extrait (23,5 s), sans avoir encore complètement verrouillé les genoux.",
+    "essai_termine": false,
+    "t_bottom": 22,
+    "t_move_end": 23.5,
+    "t_move_start": 20.2
+  }
+}

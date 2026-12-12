@@ -1,0 +1,23 @@
+cv,modele,accuracy,balanced_accuracy,auc,recall_no_lift,recall_good,auc_chemnitz2025,auc_druskininkai2026,auc_reno2026
+athlete,moyenne squelette + vitl,0.789,0.731,0.805,0.623,0.838,0.873,0.774,0.778
+athlete,fusion imbriquée squelette + vitl,0.755,0.727,0.808,0.677,0.778,0.872,0.774,0.789
+athlete,moyenne squelette + vitl-crop,0.786,0.727,0.797,0.618,0.835,0.856,0.802,0.762
+athlete,fusion imbriquée squelette + vitl-crop,0.749,0.721,0.798,0.669,0.772,0.856,0.789,0.772
+athlete,fusion imbriquée squelette + vitl + vitl-crop,0.759,0.741,0.816,0.707,0.774,0.882,0.785,0.792
+athlete,fusion imbriquée vitl + vitl-crop (sans squelette),0.753,0.735,0.808,0.702,0.768,0.877,0.782,0.77
+athlete,V-JEPA vitl,0.784,0.729,0.798,0.628,0.829,0.869,0.765,0.765
+athlete,V-JEPA vitl-crop,0.777,0.727,0.792,0.636,0.818,0.859,0.781,0.749
+athlete,squelette,0.673,0.639,0.684,0.578,0.701,0.698,0.715,0.689
+athlete,fusion biaisée squelette + vitl,0.759,0.724,0.807,0.662,0.787,0.872,0.771,0.787
+athlete,fusion biaisée squelette + vitl-crop,0.751,0.719,0.798,0.662,0.777,0.858,0.786,0.771
+broadcast,moyenne squelette + vitl,0.602,0.623,0.706,0.662,0.585,0.781,0.724,0.671
+broadcast,fusion imbriquée squelette + vitl,0.587,0.632,0.703,0.715,0.549,0.789,0.705,0.663
+broadcast,moyenne squelette + vitl-crop,0.701,0.694,0.754,0.679,0.708,0.815,0.77,0.716
+broadcast,fusion imbriquée squelette + vitl-crop,0.668,0.689,0.752,0.728,0.651,0.789,0.763,0.719
+broadcast,fusion imbriquée squelette + vitl + vitl-crop,0.623,0.663,0.735,0.735,0.59,0.815,0.74,0.693
+broadcast,fusion imbriquée vitl + vitl-crop (sans squelette),0.616,0.656,0.722,0.73,0.583,0.826,0.732,0.676
+broadcast,V-JEPA vitl,0.587,0.607,0.673,0.644,0.57,0.8,0.675,0.636
+broadcast,V-JEPA vitl-crop,0.685,0.675,0.734,0.656,0.693,0.805,0.75,0.703
+broadcast,squelette,0.664,0.615,0.663,0.527,0.703,0.698,0.699,0.699
+broadcast,fusion biaisée squelette + vitl,0.662,0.659,0.709,0.651,0.666,0.746,0.72,0.681
+broadcast,fusion biaisée squelette + vitl-crop,0.676,0.681,0.736,0.692,0.671,0.771,0.751,0.719

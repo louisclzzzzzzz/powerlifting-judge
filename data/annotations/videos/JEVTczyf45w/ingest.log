@@ -1,0 +1,180 @@
+$ src.opl_results --meet ipf/2603 --sex F --weight-class 63 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/opl_squats_63.csv
+29 athlètes, 87 essais → data/annotations/videos/JEVTczyf45w/opl_squats_63.csv
+résultats : {'good': 68, 'no_lift': 18, 'missing': 1}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/JEVTczyf45w.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+[h264 @ 0x7dc409c00] mmco: unref short failure
+[h264 @ 0x7dc409c00] mmco: unref short failure
+[h264 @ 0x7dc40ad80] mmco: unref short failure
+[h264 @ 0x7dc40ad80] mmco: unref short failure
+[h264 @ 0x7dc409c00] mmco: unref short failure
+[h264 @ 0x7dc409c00] mmco: unref short failure
+[h264 @ 0x7dc409c00] mmco: unref short failure
+[h264 @ 0x7dc409c00] mmco: unref short failure
+22470 frames lues, 182 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/JEVTczyf45w.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/banners_ocr.csv
+#  1 0:04:24.27  WV |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  2 0:05:05.47   |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  3 0:05:57.43  P | —- - | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  4 0:06:51.57  F |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  5 0:07:35.77   | ean . ‘ 7 -_ | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  6 0:08:42.57  AV | | a, oo - | a 4 | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  7 0:09:33.77  QBP | = -_ , | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  8 0:10:26.93  DB | am. — a " a ry aa ry | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  9 0:11:16.47  VOBV | - UI’? | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 10 0:13:09.63  QDW | P, | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 4 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 11 0:14:04.83  Q | —- - @@ | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 12 0:15:00.33  F | ie ~ fe | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 13 0:15:49.23   | _. a -” ‘ , | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 14 0:16:28.77   | - - /@ | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 15 0:17:35.47   |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 16 0:18:25.43  CHN | Yiqian ZHOU | essai 2 @ 135.0 | good:130.0 curr:135.0 empt:-
+# 17 0:19:05.57   |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 18 0:19:58.47   | a= . é a ~ 7 , , | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 19 0:21:01.23  P | - - | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 20 0:21:43.10  BP | a] —. a ‘ e i | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 21 0:22:41.53  VPHIW | = - [fy i ' a | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 22 0:23:24.83  LTU | GERUTE | essai 3 @ 127.5 | good:115.0 good:122.5 curr:127.5
+# 23 0:24:19.33  SGP | Yi ONG | essai 3 @ 130.0 | good:115.0 good:125.0 curr:130.0
+# 24 0:25:09.47  V | -— - {jm | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 25 0:25:57.50  THA | DUNNING | essai 3 @ 132.5 | good:125.0 no_l:132.5 curr:132.5
+# 26 0:27:00.33  CYP | CHATZIGIANNI | essai 3 @ 140.0 | good:127.5 good:135.0 curr:140.0
+# 27 0:27:54.13  A |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 28 0:28:34.87  D | _. - Y 7 = | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 29 0:29:36.90  D | —-= - } gg | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 30 0:30:31.87  DEN | bubs | essai 3 @ 145.0 | good:135.0 good:142.5 curr:145.0
+# 31 0:31:30.20   | — ’ - : . -_ \ « ~ ‘ | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 32 0:32:28.37  FSAS |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 33 0:33:51.17  ZZ | —— y s -— A 7 : 4 di | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 4 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 34 0:34:46.70  BS |  | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 35 0:35:25.50  CZE | JANSOVA | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+# 36 0:36:13.50  MEX | TORRES | essai 1 @ 152.5 | curr:152.5 empt:- empt:-
+# 37 0:37:13.27  IRL | STEVENS | essai 1 @ 157.5 | curr:157.5 empt:- empt:-
+# 38 0:38:11.87  NZL | VISAN | essai 1 @ 160.0 | curr:160.0 empt:- empt:-
+# 39 0:39:27.60  RPBW | — ‘ : 4 | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 40 0:40:11.53  BEL | CALIME | essai 1 @ 167.5 | curr:167.5 empt:- empt:-
+# 41 0:41:27.93   | ——__ 1 - _ 7 ©! | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 42 0:42:24.93  SUI | WOLF | essai 1 @ 177.5 | curr:177.5 empt:- empt:-
+# 43 0:43:21.17  SGP | TIONG | essai 2 @ 85.0 | good:75.0 curr:85.0 empt:-
+# 44 0:44:20.00  POL | KALINOWSKA | essai 2 @ 150.0 | good:145.0 curr:150.0 empt:-
+# 45 0:45:10.83  MEX | TORRES | essai 2 @ 152.5 | no_l:152.5 curr:152.5 empt:-
+# 46 0:45:57.83  CZE | JANSOVA | essai 2 @ 155.0 | good:145.0 curr:155.0 empt:-
+# 47 0:47:12.83   | —- - {ma | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 3 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 48 0:48:05.53  IRL | STEVENS | essai 2 @ 165.0 | good:157.5 curr:165.0 empt:-
+# 49 0:49:11.30  LTU | ZURINSKAITE | essai 2 @ 165.0 | no_l:165.0 curr:165.0 empt:-
+# 50 0:50:04.97  BEL | CALIME | essai 2 @ 177.5 | good:167.5 curr:177.5 empt:-
+# 51 0:51:04.20  GEO | RVANTCHIANI | essai 2 @ 180.0 | good:175.0 curr:180.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 52 0:51:58.13  SUI | WOLF | essai 2 @ 182.5 | good:177.5 curr:182.5 empt:-
+# 53 0:53:41.23  POL | KALINOWSKA | essai 3 @ 155.0 | good:145.0 good:150.0 curr:155.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 54 0:54:24.40  CZE | Dominika JANSOVA | essai 3 @ 155.0 | good:145.0 no_l:155.0 curr:155.0
+# 55 0:55:19.40  S | \ —_ _' ,, | essai None @ None | no_l:- ?:- empt:-  [état de la case 1 instable (17%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 56 0:56:30.60  IRL | STEVENS | essai 3 @ 167.5 | good:157.5 good:165.0 curr:167.5
+# 57 0:57:34.03  NZL | Ana-Maria VISAN | essai 3 @ 170.0 | good:160.0 good:165.0 curr:170.0
+# 58 0:58:27.33  BEL | Sahyuri LALIME | essai 3 @ 177.5 | good:167.5 no_l:177.5 curr:177.5
+# 59 0:59:16.63  SUI | WOLF | essai 3 @ 182.5 | good:177.5 no_l:182.5 curr:182.5  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 60 1:00:11.03  FQFB | - - g | essai None @ None | ?:- ?:- empt:-  [état de la case 1 instable (0%) ; état de la case 2 instable (0%) ; essai en cours indéterminé (0 case(s) blanche(s)) ; 2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+→ data/annotations/videos/JEVTczyf45w/banners_ocr.csv  (60/60 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/aligned.csv --video-url https://www.youtube.com/watch?v=JEVTczyf45w
+vagues : [5, 9] athlètes → 41 essais OPL attendus ; 60 verdicts détectés
+  vague 1 : Yiqian Zhou, Lina Gerutė, Yi Syuen Ong, Mary Dunning, Andria Chatzigianni
+  vague 2 : Dominika Jansová, Judith Edith Torres, Jody Stevens, Ana-Maria Visan, Sahyuri Lalime, Jana Wolf, Ewelina Kalinowska, Deimantė Žurinskaitė, Sopiko Kvantchiani
+alignés : 41 ; confiance < 0.8 : 36
+accord détection ↔ OPL : 38/41 = 92.7%
+cases du bandeau ↔ OPL : 25/25
+  désaccord #15 0:17:35.47 Mary Dunning essai 2 : WWW/--- → OPL no_lift, bandeau no_lift
+  désaccord #30 0:30:31.87 Yiqian Zhou essai 3 : RRR/YYY → OPL good, bandeau ∅
+  désaccord #36 0:36:13.50 Judith Edith Torres essai 1 : RWW/R-- → OPL no_lift, bandeau no_lift
+  note : vague 2, round 3 : égalité à 155 kg entre Ewelina Kalinowska, Dominika Jansová → ordre observé
+  note : vague 1, round 1 : égalité à 115 kg entre Lina Gerutė, Yi Syuen Ong → ordre NON observé (tirage inconnu), choisi par l'alignement : Lina Gerutė, Yi Syuen Ong
+  note : vague 1, round 2 : égalité à 135 kg entre Yiqian Zhou, Andria Chatzigianni → ordre NON observé (tirage inconnu), choisi par l'alignement : Yiqian Zhou, Andria Chatzigianni
+  note : vague 2, round 1 : égalité à 145 kg entre Dominika Jansová, Ewelina Kalinowska → ordre NON observé (tirage inconnu), choisi par l'alignement : Ewelina Kalinowska, Dominika Jansová
+  note : vague 2, round 2 : égalité à 165 kg entre Jody Stevens, Deimantė Žurinskaitė, Ana-Maria Visan → ordre NON observé (tirage inconnu), choisi par l'alignement : Ana-Maria Visan, Jody Stevens, Deimantė Žurinskaitė
+  note : vague 2, round 3 : égalité à 182.5 kg entre Jana Wolf, Sopiko Kvantchiani → ordre NON observé (tirage inconnu), choisi par l'alignement : Jana Wolf, Sopiko Kvantchiani
+trous : [3, 5, 6, 7, 10, 11, 14, 17, 18, 19, 21, 24, 27, 28, 29, 31, 32, 33, 43] []
+→ data/annotations/videos/JEVTczyf45w/aligned.csv, data/annotations/videos/JEVTczyf45w/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/JEVTczyf45w.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/clips.csv
+JEVTczyf45w_sq_001  0:03:59.28 → 0:04:23.28  (24.0 s, pre)
+JEVTczyf45w_sq_002  0:04:40.48 → 0:05:04.48  (24.0 s, pre)
+JEVTczyf45w_sq_003  0:05:32.43 → 0:05:56.43  (24.0 s, pre)
+JEVTczyf45w_sq_004  0:06:26.58 → 0:06:50.58  (24.0 s, pre)
+JEVTczyf45w_sq_005  0:07:10.78 → 0:07:34.78  (24.0 s, pre)
+JEVTczyf45w_sq_006  0:08:17.58 → 0:08:41.58  (24.0 s, pre)
+JEVTczyf45w_sq_007  0:09:08.78 → 0:09:32.78  (24.0 s, pre)
+JEVTczyf45w_sq_008  0:10:01.93 → 0:10:25.93  (24.0 s, pre)
+JEVTczyf45w_sq_009  0:10:51.48 → 0:11:15.48  (24.0 s, pre)
+JEVTczyf45w_sq_010  0:12:44.63 → 0:13:08.63  (24.0 s, pre)
+JEVTczyf45w_sq_011  0:13:39.83 → 0:14:03.83  (24.0 s, pre)
+JEVTczyf45w_sq_012  0:14:35.33 → 0:14:59.33  (24.0 s, pre)
+JEVTczyf45w_sq_013  0:15:24.23 → 0:15:48.23  (24.0 s, pre)
+JEVTczyf45w_sq_014  0:16:06.18 → 0:16:27.78  (21.6 s, apres_volet_replay)  [début repoussé de 2.4 s (apres volet replay)]
+JEVTczyf45w_sq_015  0:17:10.48 → 0:17:34.48  (24.0 s, pre)
+JEVTczyf45w_sq_016  0:18:00.43 → 0:18:24.43  (24.0 s, pre)
+JEVTczyf45w_sq_017  0:18:42.98 → 0:19:04.58  (21.6 s, apres_volet_replay)  [début repoussé de 2.4 s (apres volet replay)]
+JEVTczyf45w_sq_018  0:19:33.48 → 0:19:57.48  (24.0 s, pre)
+JEVTczyf45w_sq_019  0:20:36.23 → 0:21:00.23  (24.0 s, pre)
+JEVTczyf45w_sq_020  0:21:20.30 → 0:21:42.10  (21.8 s, apres_volet_replay)  [début repoussé de 2.2 s (apres volet replay)]
+JEVTczyf45w_sq_021  0:22:16.53 → 0:22:40.53  (24.0 s, pre)
+JEVTczyf45w_sq_022  0:22:59.83 → 0:23:23.83  (24.0 s, pre)
+JEVTczyf45w_sq_023  0:23:54.33 → 0:24:18.33  (24.0 s, pre)
+JEVTczyf45w_sq_024  0:24:44.48 → 0:25:08.48  (24.0 s, pre)
+JEVTczyf45w_sq_025  0:25:32.50 → 0:25:56.50  (24.0 s, pre)
+JEVTczyf45w_sq_026  0:26:35.33 → 0:26:59.33  (24.0 s, pre)
+JEVTczyf45w_sq_027  0:27:29.13 → 0:27:53.13  (24.0 s, pre)
+JEVTczyf45w_sq_028  0:28:09.88 → 0:28:33.88  (24.0 s, pre)
+JEVTczyf45w_sq_029  0:29:11.90 → 0:29:35.90  (24.0 s, pre)
+JEVTczyf45w_sq_030  0:30:06.88 → 0:30:30.88  (24.0 s, pre)
+JEVTczyf45w_sq_031  0:31:05.20 → 0:31:29.20  (24.0 s, pre)
+JEVTczyf45w_sq_032  0:32:03.38 → 0:32:27.38  (24.0 s, pre)
+JEVTczyf45w_sq_033  0:33:26.18 → 0:33:50.18  (24.0 s, pre)
+JEVTczyf45w_sq_034  0:34:21.70 → 0:34:45.70  (24.0 s, pre)
+JEVTczyf45w_sq_035  0:35:04.90 → 0:35:24.50  (19.6 s, apres_volet_replay)  [début repoussé de 4.4 s (apres volet replay)]
+JEVTczyf45w_sq_036  0:35:48.50 → 0:36:12.50  (24.0 s, pre)
+JEVTczyf45w_sq_037  0:36:48.28 → 0:37:12.28  (24.0 s, pre)
+JEVTczyf45w_sq_038  0:37:46.88 → 0:38:10.88  (24.0 s, pre)
+JEVTczyf45w_sq_039  0:39:02.60 → 0:39:26.60  (24.0 s, pre)
+JEVTczyf45w_sq_040  0:39:46.53 → 0:40:10.53  (24.0 s, pre)
+JEVTczyf45w_sq_041  0:41:02.93 → 0:41:26.93  (24.0 s, pre)
+JEVTczyf45w_sq_042  0:41:59.93 → 0:42:23.93  (24.0 s, pre)
+JEVTczyf45w_sq_043  0:42:56.18 → 0:43:20.18  (24.0 s, pre)
+JEVTczyf45w_sq_044  0:43:55.00 → 0:44:19.00  (24.0 s, pre)
+JEVTczyf45w_sq_045  0:44:45.83 → 0:45:09.83  (24.0 s, pre)
+JEVTczyf45w_sq_046  0:45:32.83 → 0:45:56.83  (24.0 s, pre)
+JEVTczyf45w_sq_047  0:46:47.83 → 0:47:11.83  (24.0 s, pre)
+JEVTczyf45w_sq_048  0:47:40.53 → 0:48:04.53  (24.0 s, pre)
+JEVTczyf45w_sq_049  0:48:46.30 → 0:49:10.30  (24.0 s, pre)
+JEVTczyf45w_sq_050  0:49:39.98 → 0:50:03.98  (24.0 s, pre)
+JEVTczyf45w_sq_051  0:50:39.20 → 0:51:03.20  (24.0 s, pre)
+JEVTczyf45w_sq_052  0:51:33.13 → 0:51:57.13  (24.0 s, pre)
+JEVTczyf45w_sq_053  0:53:16.23 → 0:53:40.23  (24.0 s, pre)
+JEVTczyf45w_sq_054  0:54:01.20 → 0:54:23.40  (22.2 s, apres_volet_replay)  [début repoussé de 1.8 s (apres volet replay)]
+JEVTczyf45w_sq_055  0:54:54.40 → 0:55:18.40  (24.0 s, pre)
+JEVTczyf45w_sq_056  0:56:05.60 → 0:56:29.60  (24.0 s, pre)
+JEVTczyf45w_sq_057  0:57:09.03 → 0:57:33.03  (24.0 s, pre)
+JEVTczyf45w_sq_058  0:58:02.33 → 0:58:26.33  (24.0 s, pre)
+JEVTczyf45w_sq_059  0:58:51.63 → 0:59:15.63  (24.0 s, pre)
+JEVTczyf45w_sq_060  0:59:46.03 → 1:00:10.03  (24.0 s, pre)
+→ data/annotations/videos/JEVTczyf45w/clips.csv (60 clips, 23.8 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/JEVTczyf45w/squats.csv
+41 clips → data/annotations/videos/JEVTczyf45w/squats.csv
+result : {'good': 29, 'no_lift': 12}  (refusés : 12/41 = 29%)
+reason : {'none': 29, 'autre_faute_ou_essai_non_termine': 5, 'profondeur_insuffisante': 4, 'unknown': 2, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.000

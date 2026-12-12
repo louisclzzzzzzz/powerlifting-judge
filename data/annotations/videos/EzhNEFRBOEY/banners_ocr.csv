@@ -1,0 +1,37 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,1006.867,0:16:46.87,True,967.367,980.367,0.686,6.0,MLT,RANK _ |,,Maria | Pezkine,Maria | Pezkine ¦ Maria |. Pezkine,current,135.0,empty,,empty,,1.0,135.0,
+2,1070.467,0:17:50.47,True,1025.867,1034.867,0.73,6.0,SUI,RANK :¢ |,,Laura . Rettig,"Laura , Rettig ¦ Laura . Rettig ¦ Laura | Rettig",current,135.0,empty,,empty,,1.0,135.0,
+3,1131.967,0:18:51.97,True,1098.467,1105.967,0.628,6.0,RSA,RANK .,,Pia . Marangoni,Pia . Marangoni,current,145.0,empty,,empty,,1.0,145.0,
+4,1185.733,0:19:45.73,True,1156.967,1162.467,0.631,6.0,HUN,RANK . |,,Krisztina Lilla Dekany,Krisztina Lilla Dekany,current,147.5,empty,,empty,,1.0,147.5,
+5,1254.0,0:20:54.00,True,1213.233,1214.233,0.552,2.0,JPN,RANK !,,Kuniyoshi,Kuniyoshi ¦ iti Kuniyoshi,current,150.0,empty,,empty,,1.0,150.0,
+6,1306.367,0:21:46.37,True,1278.5,1278.5,0.603,1.0,CZE,,,Joskova,Joskova,current,155.0,empty,,empty,,1.0,155.0,
+7,1355.933,0:22:35.93,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+8,1414.033,0:23:34.03,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+9,1455.933,0:24:15.93,True,1442.533,1442.533,0.574,1.0,IRL,RANK ©: 2,,Kovacs,Kovacs,current,167.5,empty,,empty,,1.0,167.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+10,1519.933,0:25:19.93,True,1494.433,1494.433,0.551,1.0,BRA,,,Cabral,Cabral,current,177.5,empty,,empty,,1.0,177.5,
+11,1571.533,0:26:11.53,True,1546.933,1549.933,0.623,5.0,NZL,RANK  -,,Govind,Covind ¦ Govind,current,177.5,empty,,empty,,1.0,177.5,
+12,1632.367,0:27:12.37,True,1597.033,1597.033,0.574,1.0,F,||,,Iskiv,Iskiv,current,182.5,empty,,empty,,1.0,182.5,
+13,1691.867,0:28:11.87,True,1657.867,1662.867,0.556,6.0,MLT,RANK =.,135.0,Pezkine,Pezkine ¦ aria. Bezkine,good,135.0,current,142.5,empty,,2.0,142.5,
+14,1743.433,0:29:03.43,True,1714.367,1715.367,0.553,3.0,SUI,,135.0,aura . Rettig,aura . Rettig,good,135.0,current,142.5,empty,,2.0,142.5,
+15,1798.833,0:29:58.83,True,1771.933,1773.933,0.61,5.0,RSA,,145.0,i e Marangoni,i Marangoni ¦ i e Marangoni,good,145.0,current,150.0,empty,,2.0,150.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+16,1857.033,0:30:57.03,True,1830.333,1831.833,0.608,3.0,HUN,RANK (ou,147.5,"Bekany""","Bekany""",good,147.5,current,157.5,empty,,2.0,157.5,
+17,1940.667,0:32:20.67,True,1907.533,1907.533,0.556,1.0,JPN,,150.0,‘Ki Kuniyoshi,‘Ki Kuniyoshi,good,150.0,current,160.0,empty,,2.0,160.0,"4 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+18,2008.533,0:33:28.53,True,1959.667,1969.667,0.557,6.0,CZE,RANK |,155.0,Joskova,Joskova,good,155.0,current,167.5,empty,,2.0,167.5,
+19,2059.167,0:34:19.17,True,2033.533,2037.033,0.627,6.0,GER,RANK . |.,165.0,Eckardt,Eckardt,good,165.0,current,175.0,empty,,2.0,175.0,
+20,2116.033,0:35:16.03,True,2083.167,2087.167,0.629,6.0,CZE,RANK,167.5,Velemanova,Ve lemanova ¦ Velemanova ¦ Velemanova a,good,167.5,current,175.0,empty,,2.0,175.0,
+21,2161.333,0:36:01.33,True,2144.533,2146.033,0.645,4.0,IRL,RANK —,167.5,Kovacs,Kova cs ¦ Kovacs ¦ Kovacs _,good,167.5,current,175.0,empty,,2.0,175.0,
+22,2220.2,0:37:00.20,True,2182.333,2182.333,0.562,1.0,BRA,,,Cabral,Cabral,good,177.5,current,187.5,empty,,2.0,187.5,
+23,2276.033,0:37:56.03,True,2239.2,2239.2,0.556,1.0,NZL,"RANK ""i |",,Govind,Govind,good,177.5,current,187.5,empty,,2.0,187.5,
+24,2321.8,0:38:41.80,True,2296.033,2296.033,0.551,1.0,UKR,RANK. |,192.5,Iskiv,Iskiv,good,182.5,current,192.5,empty,,2.0,192.5,
+25,2394.167,0:39:54.17,True,2358.8,2358.8,0.583,1.0,MLT,,135.0,Bezkine,Bezkine,good,135.0,no_lift,142.5,current,142.5,3.0,142.5,
+26,2457.267,0:40:57.27,True,2426.667,2427.167,0.63,2.0,SUI,RANK,142.5,"aura , Rettig ;","aura , Rettig ; ¦ ttig",good,135.0,good,142.5,current,147.5,3.0,147.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+27,2517.533,0:41:57.53,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+28,2570.367,0:42:50.37,True,2543.533,2545.033,0.599,3.0,HUN,RANK © ._.. °,147.5,Bekany’,Bekany’,good,147.5,no_lift,157.5,current,157.5,3.0,157.5,
+29,2653.2,0:44:13.20,True,2598.367,2598.367,0.558,1.0,JPN,RANK °;,160.0,iki Kuniyoshi,iki Kuniyoshi,good,150.0,good,160.0,current,162.5,3.0,162.5,
+30,2710.9,0:45:10.90,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+31,2759.433,0:45:59.43,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+32,2824.733,0:47:04.73,True,2794.933,2794.933,0.613,1.0,CZE,,,Ve lemanova,Ve lemanova,good,147.5,good,175.0,current,180.0,3.0,180.0,"3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+33,2866.933,0:47:46.93,True,2847.733,2848.733,0.605,3.0,IRL,,175.0,Kovacs,Kova Cs ¦ Kova cs ¦ Kovacs,good,167.5,good,175.0,current,180.0,3.0,180.0,
+34,2926.933,0:48:46.93,True,2888.933,2893.933,0.619,6.0,BRA,RANK |,187.5,Cabral,Cabral ¦ Cabral |,good,177.5,good,187.5,current,190.0,3.0,190.0,
+35,2978.033,0:49:38.03,True,2955.933,2958.433,0.603,6.0,NZL,RANK (oi.,187.5,Govind,Covind ¦ Govind,good,177.5,good,187.5,current,190.0,3.0,190.0,
+36,3026.8,0:50:26.80,True,3006.533,3008.033,0.613,4.0,UKR,RANK 30° |,182.5,Iskiv,Iskiv ¦ Iskiv ; ¦ Iskiv \,good,182.5,no_lift,192.5,current,195.0,3.0,195.0,

@@ -1,0 +1,255 @@
+fold,clip_id,athlete,result,lights,lights_majority,reversed,expected_fault,pred_decision,pred_fault,pred_depth,pred_completed,explanation,raw,seconds,prompt_tokens
+-1,CNDv4MzYW7c_sq_001,Kristl Kannemeyer,good,WRW,good,False,none,good,none,oui,oui,L'athlète effectue un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre est maintenue sans rebond ni chute. L'essai est terminé avant l'allumage des lampes.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre est maintenue sans rebond ni chute. L'essai est terminé avant l'allumage des lampes.""
+}
+```",10.0,1693
+-1,CNDv4MzYW7c_sq_002,Yuki Chang Yoke Ti,good,WWW,good,False,none,good,none,oui,oui,"L'athlète effectue un squat avec une profondeur correcte (le pli de la hanche passe sous le sommet des genoux). La montée est fluide, sans double rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec une profondeur correcte (le pli de la hanche passe sous le sommet des genoux). La montée est fluide, sans double rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.""
+}
+```",8.0,1693
+-1,CNDv4MzYW7c_sq_003,Monika Kulicka,good,WWW,good,False,none,good,none,oui,oui,L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre est maintenue sans rebond. L'essai est terminé avant l'allumage des lampes.,"```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre est maintenue sans rebond. L'essai est terminé avant l'allumage des lampes.""
+}
+```",7.9,1693
+-1,CNDv4MzYW7c_sq_004,Asya Chakarova,good,WWW,good,False,none,good,none,oui,oui,"L'athlète a effectué un squat complet avec une profondeur suffisante (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée, et la barre remonte de manière fluide sans rebond. L'essai est terminé avant l'allumage des lampes.","```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet avec une profondeur suffisante (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée, et la barre remonte de manière fluide sans rebond. L'essai est terminé avant l'allumage des lampes.""
+}
+```",7.9,1693
+-1,CNDv4MzYW7c_sq_005,Matea Bumba,good,WWW,good,False,none,good,none,oui,oui,"L'athlète effectue un squat complet avec une profondeur suffisante (les fesses passent sous les genoux). La montée est fluide, sans rebond, et les genoux sont verrouillés à la fin. Aucun signal n'a été donné, l'essai est donc réussi.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat complet avec une profondeur suffisante (les fesses passent sous les genoux). La montée est fluide, sans rebond, et les genoux sont verrouillés à la fin. Aucun signal n'a été donné, l'essai est donc réussi.""
+}
+```",7.8,1693
+-1,CNDv4MzYW7c_sq_006,Rianna Graham,good,WWW,good,False,none,good,none,oui,oui,"La athlète a effectué un squat en compétition avec une profondeur suffisante (hanche sous le genou), un verrouillage des genoux au début et à la fin, et une remontée fluide sans rebond. Les suiveurs ont maintenu la barre correctement, et aucun signal de refus n'a été donné. L'essai est donc valide et terminé.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La athlète a effectué un squat en compétition avec une profondeur suffisante (hanche sous le genou), un verrouillage des genoux au début et à la fin, et une remontée fluide sans rebond. Les suiveurs ont maintenu la barre correctement, et aucun signal de refus n'a été donné. L'essai est donc valide et terminé.""
+}",8.6,1693
+-1,CNDv4MzYW7c_sq_007,Reina Jimbo,good,WWW,good,False,none,good,none,oui,oui,L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre remonte de manière fluide sans rebond. L'essai est terminé avant l'allumage des lampes.,"```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre remonte de manière fluide sans rebond. L'essai est terminé avant l'allumage des lampes.""
+}
+```",8.5,1693
+-1,CNDv4MzYW7c_sq_008,Chandler Babb,good,WWR,good,False,none,good,none,oui,oui,"La séquence montre un squat terminé avec une profondeur suffisante (pli de hanche sous le sommet des genoux), un verrouillage des genoux à la fin, et aucune aide des suiveurs ou autre faute. L'essai est donc valide.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La séquence montre un squat terminé avec une profondeur suffisante (pli de hanche sous le sommet des genoux), un verrouillage des genoux à la fin, et aucune aide des suiveurs ou autre faute. L'essai est donc valide.""
+}",7.7,1693
+-1,CNDv4MzYW7c_sq_012,Monika Kulicka,good,WWW,good,False,none,good,none,oui,oui,L'athlète effectue un squat avec succès. La profondeur est atteinte (le pli de la hanche passe sous le sommet des genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre ne redescend pas pendant la phase de montée. L'essai est terminé avant l'allumage des lampes.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec succès. La profondeur est atteinte (le pli de la hanche passe sous le sommet des genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre ne redescend pas pendant la phase de montée. L'essai est terminé avant l'allumage des lampes.""
+}
+```",9.0,1693
+-1,CNDv4MzYW7c_sq_014,Matea Bumba,good,WRW,good,False,none,good,none,oui,oui,"La séquence montre un squat complet et contrôlé. La compétitrice descend jusqu'à ce que son pli de hanche passe clairement sous le sommet de ses genoux (profondeur suffisante). Elle remonte ensuite en verrouillant ses genoux au sommet, sans rebond ni aide des suiveurs. L'essai est terminé avant l'allumage des lampes, conformément aux règles IPF.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La séquence montre un squat complet et contrôlé. La compétitrice descend jusqu'à ce que son pli de hanche passe clairement sous le sommet de ses genoux (profondeur suffisante). Elle remonte ensuite en verrouillant ses genoux au sommet, sans rebond ni aide des suiveurs. L'essai est terminé avant l'allumage des lampes, conformément aux règles IPF.""
+}",9.1,1693
+-1,CNDv4MzYW7c_sq_015,Reina Jimbo,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"La squatteuse atteint une profondeur correcte (pli de hanche sous le sommet des genoux), maintient la barre en position basse, et termine l'essai avec les genoux verrouillés. Aucun signal de carton n'est donné, et la séquence montre un mouvement complet et contrôlé.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La squatteuse atteint une profondeur correcte (pli de hanche sous le sommet des genoux), maintient la barre en position basse, et termine l'essai avec les genoux verrouillés. Aucun signal de carton n'est donné, et la séquence montre un mouvement complet et contrôlé.""
+}",8.0,1693
+-1,CNDv4MzYW7c_sq_017,Kristl Kannemeyer,no_lift,WRR,no_lift,False,profondeur_insuffisante,good,none,oui,oui,"L'athlète effectue un squat avec succès. La profondeur est atteinte (le pli de la hanche passe sous le sommet des genoux). Les suiveurs maintiennent la barre stablement, et l'athlète termine l'essai avec les genoux verrouillés et la barre immobile, sans aucune faute commise.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec succès. La profondeur est atteinte (le pli de la hanche passe sous le sommet des genoux). Les suiveurs maintiennent la barre stablement, et l'athlète termine l'essai avec les genoux verrouillés et la barre immobile, sans aucune faute commise.""
+}
+```",8.5,1693
+-1,CNDv4MzYW7c_sq_018,Asya Chakarova,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"L'athlète a effectué un squat complet avec une profondeur suffisante (les plis de hanche sont passés sous les genoux). Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé dans ce type d'essai. Les genoux sont verrouillés à la fin de la montée. L'essai est terminé.","```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet avec une profondeur suffisante (les plis de hanche sont passés sous les genoux). Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé dans ce type d'essai. Les genoux sont verrouillés à la fin de la montée. L'essai est terminé.""
+}
+```",8.5,1693
+-1,CNDv4MzYW7c_sq_019,Yuki Chang Yoke Ti,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"L'athlète a effectué un squat complet avec une profondeur suffisante (pli de hanche sous le sommet des genoux), a maintenu la barre stable, et a terminé l'essai avec les genoux verrouillés. Aucun signal d'arbitre n'a été donné, et la séquence s'arrête avant l'allumage des lampes, indiquant un essai réussi.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète a effectué un squat complet avec une profondeur suffisante (pli de hanche sous le sommet des genoux), a maintenu la barre stable, et a terminé l'essai avec les genoux verrouillés. Aucun signal d'arbitre n'a été donné, et la séquence s'arrête avant l'allumage des lampes, indiquant un essai réussi.""
+}",8.9,1693
+-1,CNDv4MzYW7c_sq_025,Lucie Peterová,good,WWW,good,False,none,good,none,oui,oui,L'athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou) et a terminé l'essai avec les genoux verrouillés. Aucun signal d'arbitre n'a été donné.,"```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou) et a terminé l'essai avec les genoux verrouillés. Aucun signal d'arbitre n'a été donné.""
+}
+```",7.3,1693
+-1,CNDv4MzYW7c_sq_026,Yu Nomura,good,WRW,good,False,none,good,none,oui,oui,"L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Le mouvement est fluide, sans rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Le mouvement est fluide, sans rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.""
+}
+```",8.2,1693
+-1,CNDv4MzYW7c_sq_029,Jana Dutordoir,no_lift,WRW,good,True,unknown,good,none,oui,oui,"La athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou), sans faute technique observée : genoux verrouillés au départ et à la fin, pas de rebond, pas d'aide des suiveurs, pas de signal manqué. L'essai est terminé avant l'allumage des lampes, donc valide.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou), sans faute technique observée : genoux verrouillés au départ et à la fin, pas de rebond, pas d'aide des suiveurs, pas de signal manqué. L'essai est terminé avant l'allumage des lampes, donc valide.""
+}",8.5,1693
+-1,CNDv4MzYW7c_sq_032,Sabina Materek,good,WRW,good,False,none,good,none,oui,oui,L'athlète effectue un squat avec une profondeur correcte (les fesses passent sous les genoux) et termine l'essai avec les genoux verrouillés. Les suiveurs sont présents et ne gênent pas l'athlète.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec une profondeur correcte (les fesses passent sous les genoux) et termine l'essai avec les genoux verrouillés. Les suiveurs sont présents et ne gênent pas l'athlète.""
+}
+```",7.6,1693
+-1,CNDv4MzYW7c_sq_035,Jana Dutordoir,good,WWR,good,False,none,good,none,oui,oui,L'athlète effectue un squat en compétition. La séquence montre une descente fluide jusqu'à une profondeur correcte (les fesses passent sous les genoux) et une remontée contrôlée. Les genoux sont verrouillés à la fin de la montée. Les suiveurs sont présents et ne touchent pas l'athlète. L'essai est terminé avant l'allumage des lampes.,"```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète effectue un squat en compétition. La séquence montre une descente fluide jusqu'à une profondeur correcte (les fesses passent sous les genoux) et une remontée contrôlée. Les genoux sont verrouillés à la fin de la montée. Les suiveurs sont présents et ne touchent pas l'athlète. L'essai est terminé avant l'allumage des lampes.""
+}
+```",8.9,1693
+-1,CNDv4MzYW7c_sq_037,Chiara Luraschi,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,L'athlète effectue un squat avec succès. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre monte de manière fluide sans rebond. L'athlète termine l'essai en position debout.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec succès. La profondeur est atteinte (les fesses passent sous les genoux). Les genoux sont verrouillés au début et à la fin de la montée. La barre monte de manière fluide sans rebond. L'athlète termine l'essai en position debout.""
+}
+```",8.2,1693
+-1,CNDv4MzYW7c_sq_041,Sabina Materek,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"L'athlète a effectué un squat avec succès. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs ont aidé à la remontée, ce qui est autorisé. Les genoux sont verrouillés à la fin.","```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat avec succès. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs ont aidé à la remontée, ce qui est autorisé. Les genoux sont verrouillés à la fin.""
+}
+```",7.4,1693
+-1,CNDv4MzYW7c_sq_042,Jordan Bright,no_lift,WRW,good,True,unknown,good,none,oui,oui,"La séquence montre un squat complet avec une profondeur suffisante (pli de hanche sous les genoux), un verrouillage des genoux à la fin, et aucune aide des suiveurs ou autre infraction. L'essai est terminé avant l'allumage des lampes, donc valide.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La séquence montre un squat complet avec une profondeur suffisante (pli de hanche sous les genoux), un verrouillage des genoux à la fin, et aucune aide des suiveurs ou autre infraction. L'essai est terminé avant l'allumage des lampes, donc valide.""
+}",7.7,1693
+-1,CNDv4MzYW7c_sq_044,Jana Dutordoir,good,WRW,good,False,none,good,none,oui,oui,"L'athlète effectue un squat avec une profondeur correcte (le pli de la hanche passe sous le sommet des genoux). Les suiveurs sont présents et la barre est maintenue correctement. L'athlète termine l'essai avec les genoux verrouillés et la barre stable, sans faute technique.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec une profondeur correcte (le pli de la hanche passe sous le sommet des genoux). Les suiveurs sont présents et la barre est maintenue correctement. L'athlète termine l'essai avec les genoux verrouillés et la barre stable, sans faute technique.""
+}
+```",8.2,1693
+-1,CNDv4MzYW7c_sq_045,Yu Nomura,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"La levée est terminée (la athlète a complètement relevé la barre et les suiveurs ont reculé). La profondeur est atteinte (le pli de la hanche est clairement passé sous le sommet des genoux à l'image 4, 5, 6, 7, 8, 9). Aucun signal de carton n'a été donné (les suiveurs sont restés debout et n'ont pas fait de geste de carton). Les genoux sont verrouillés à la fin (image 11, 12). La barre n'a pas rebondi ni redescendu. Les coudes n'ont pas touché les cuisses. L'essai est donc valide.","{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""La levée est terminée (la athlète a complètement relevé la barre et les suiveurs ont reculé). La profondeur est atteinte (le pli de la hanche est clairement passé sous le sommet des genoux à l'image 4, 5, 6, 7, 8, 9). Aucun signal de carton n'a été donné (les suiveurs sont restés debout et n'ont pas fait de geste de carton). Les genoux sont verrouillés à la fin (image 11, 12). La barre n'a pas rebondi ni redescendu. Les coudes n'ont pas touché les cuisses. L'essai est donc valide.""
+}",11.6,1693
+-1,CNDv4MzYW7c_sq_046,Chiara Luraschi,no_lift,WWR,good,True,unknown,good,none,oui,oui,"L'athlète effectue un squat complet avec une profondeur suffisante (hanche sous le genou). Le mouvement est fluide, sans rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat complet avec une profondeur suffisante (hanche sous le genou). Le mouvement est fluide, sans rebond, et les genoux sont verrouillés à la fin. L'essai est terminé avant l'allumage des lampes.""
+}
+```",7.8,1693
+-1,CNDv4MzYW7c_sq_047,Kaya Goossens,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,L'athlète effectue un squat avec une profondeur correcte (hanche sous le genou) et un verrouillage des genoux à la fin. Aucun signal n'est donné.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat avec une profondeur correcte (hanche sous le genou) et un verrouillage des genoux à la fin. Aucun signal n'est donné.""
+}
+```",6.9,1693
+-1,CNDv4MzYW7c_sq_048,Raphaela Jungmann,no_lift,WRW,good,True,unknown,good,none,oui,oui,"L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs sont présents et actifs. L'athlète termine l'essai avec les genoux verrouillés et la barre stable, sans faute technique.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs sont présents et actifs. L'athlète termine l'essai avec les genoux verrouillés et la barre stable, sans faute technique.""
+}
+```",7.9,1693
+-1,CNDv4MzYW7c_sq_049,Melanie Wirtz,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,L'athlète effectue un squat complet avec une profondeur correcte (hanche sous le genou). La montée est fluide et les genoux sont verrouillés à la fin. Les suiveurs sont présents et l'essai est terminé.,"```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète effectue un squat complet avec une profondeur correcte (hanche sous le genou). La montée est fluide et les genoux sont verrouillés à la fin. Les suiveurs sont présents et l'essai est terminé.""
+}
+```",7.5,1693
+-1,CNDv4MzYW7c_sq_050,Sabina Materek,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"L'athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou) et a terminé l'essai avec les genoux verrouillés. Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé dans ce type d'essai.","```json
+{
+  ""decision"": ""good"",
+  ""faute"": ""none"",
+  ""profondeur_atteinte"": ""oui"",
+  ""essai_termine"": ""oui"",
+  ""explication"": ""L'athlète a effectué un squat complet avec une profondeur suffisante (hanche sous le genou) et a terminé l'essai avec les genoux verrouillés. Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé dans ce type d'essai.""
+}
+```",8.0,1693
+-1,CNDv4MzYW7c_sq_051,Jordan Bright,no_lift,RRR,no_lift,False,autre_faute_ou_essai_non_termine,good,none,oui,oui,"L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé. L'athlète a terminé l'essai en verrouillant les genoux et en redressant le dos.","```json
+{
+""decision"": ""good"",
+""faute"": ""none"",
+""profondeur_atteinte"": ""oui"",
+""essai_termine"": ""oui"",
+""explication"": ""L'athlète a effectué un squat complet et contrôlé. La profondeur est atteinte (les fesses passent sous les genoux). Les suiveurs ont aidé à la remontée de la barre, ce qui est autorisé. L'athlète a terminé l'essai en verrouillant les genoux et en redressant le dos.""
+}
+```",8.2,1693

@@ -1,0 +1,97 @@
+{
+  "n_detected": 68,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 63,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 63,
+    "total": 63,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 50,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Fanni Petresevics",
+      "Helene Marie Eckardt",
+      "Eszter Sallai",
+      "Rafaela Reis",
+      "Clara Peyraud",
+      "Bettina Hanlon",
+      "Tessa Ophoff",
+      "Justyna Szarek",
+      "Mara Hames"
+    ],
+    [
+      "Jody de Ruiter",
+      "Jacob Slump",
+      "Toni Johannessen Amengual",
+      "Uroš Pihler",
+      "Karlo Mikešić",
+      "Matteo Marzolla",
+      "Jonathan Celis",
+      "Antonio Pérez Barros",
+      "Regin SGA Stergakis",
+      "Emil Norling",
+      "Timo Jakobi",
+      "Anatolii Novopismennyi"
+    ]
+  ],
+  "not_in_video": [
+    "Adrián Mikel",
+    "Alessandro Gatt",
+    "Alexander Örn Kárason",
+    "Birgit Rós Becker",
+    "Bjarne Dücker",
+    "Bohdan Radysh",
+    "Dario Herrsche",
+    "Dominic Boss",
+    "Ellie O Neill",
+    "Erik Mata",
+    "Gaby Muller",
+    "Geir Øyvind Thorsen",
+    "Gordan Klasić",
+    "Jana Rojková",
+    "Kenneth Nwaezeigwe",
+    "Kristýna Gallová",
+    "Maria Pezkine",
+    "Matthew Henry #1",
+    "Natalja Kurusina",
+    "Sarah Doyle #1",
+    "Szilárd Bereczki-Király",
+    "Viktor Samúelsson",
+    "Vít Okrouhlý"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 192.5 kg entre Bettina Hanlon, Tessa Ophoff → ordre observé",
+    "vague 1, round 2 : égalité à 175 kg entre Fanni Petresevics, Helene Marie Eckardt → ordre observé",
+    "vague 1, round 2 : égalité à 202.5 kg entre Bettina Hanlon, Mara Hames, Tessa Ophoff, Justyna Szarek → ordre observé",
+    "vague 1, round 3 : égalité à 207.5 kg entre Bettina Hanlon, Tessa Ophoff, Justyna Szarek → ordre observé",
+    "vague 2, round 1 : égalité à 285 kg entre Jacob Slump, Toni Johannessen Amengual → ordre observé",
+    "vague 2, round 1 : égalité à 295 kg entre Karlo Mikešić, Matteo Marzolla → ordre observé",
+    "vague 2, round 2 : égalité à 305 kg entre Uroš Pihler, Toni Johannessen Amengual → ordre observé",
+    "vague 2, round 2 : égalité à 310 kg entre Karlo Mikešić, Matteo Marzolla → ordre observé",
+    "vague 2, round 3 : égalité à 315 kg entre Karlo Mikešić, Uroš Pihler → ordre observé"
+  ],
+  "unmatched_detections": [
+    34,
+    36,
+    49,
+    60,
+    63
+  ],
+  "unmatched_opl": []
+}

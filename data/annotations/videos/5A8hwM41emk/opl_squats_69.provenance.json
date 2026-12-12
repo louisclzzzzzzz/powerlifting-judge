@@ -1,0 +1,33 @@
+{
+  "source": "opl-data raw",
+  "ref": "f95363e0039a79de380702a8fee5001901c01872",
+  "files": {
+    "entries.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/f95363e0039a79de380702a8fee5001901c01872/meet-data/ipf/2603/entries.csv",
+      "sha256": "70ac8ec4986f376652559faa3d6314dfd9167bc7d27872c609a14f7bf8b0b024"
+    },
+    "meet.csv": {
+      "url": "https://gitlab.com/openpowerlifting/opl-data/-/raw/f95363e0039a79de380702a8fee5001901c01872/meet-data/ipf/2603/meet.csv",
+      "sha256": "b41f8b99b64f9b16f5f1ea4119e7c9b7a07542cf4688ff6344b730c5185f7fef"
+    }
+  },
+  "meet": {
+    "Federation": "IPF",
+    "Date": "2026-06-13",
+    "MeetCountry": "Lithuania",
+    "MeetState": "",
+    "MeetTown": "Druskininkai",
+    "MeetName": "World Classic Powerlifting Championships"
+  },
+  "retrieved_utc": "2026-12-08T01:22:05+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "69",
+    "division": "Open",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 25,
+  "n_attempts": 75,
+  "consistency_issues": []
+}

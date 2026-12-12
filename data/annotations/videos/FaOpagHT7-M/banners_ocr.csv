@@ -1,0 +1,33 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,244.467,0:04:04.47,True,222.967,230.467,0.766,6.0,CHN,RANK = > |,,leone eong,Noone eong ¦ leone eong,current,120.0,empty,,empty,,1.0,120.0,
+2,314.067,0:05:14.07,True,273.467,285.967,0.837,6.0,THA,RANK . |,,eonumne enumong,Conic enumong ¦ Contin enumong ¦ Contre enumong ¦ Conunne enumong ¦ Corum enumong ¦ eonumne enumong,current,160.0,empty,,empty,,1.0,160.0,
+3,433.167,0:07:13.17,True,397.567,399.567,0.705,5.0,SGP,RANK,,[ee,Lee ¦ [ee ¦ lee,current,172.5,empty,,empty,,1.0,172.5,
+4,504.267,0:08:24.27,True,449.667,465.667,0.733,6.0,TPE,RANK « :,,,,current,185.0,empty,,empty,,1.0,185.0,
+5,509.267,0:08:29.27,False,,,,,,,,,,,,,,,,,,bandeau non trouvé entre les deux verdicts
+6,572.467,0:09:32.47,True,529.267,534.267,0.848,6.0,CAN,RANK,,Dickson,Bickson ¦ Bickson Z ¦ Dickson,current,185.0,empty,,empty,,1.0,185.0,
+7,637.067,0:10:37.07,True,602.467,607.967,0.678,6.0,TPE,RANK : |,,Muang uang,Mang uang ¦ Moang uang ¦ Muang uang,current,192.5,empty,,empty,,1.0,192.5,
+8,712.367,0:11:52.37,True,664.567,672.567,0.729,6.0,JPN,RANK |;,,Yoshio ka,Yoshio ka ¦ Yoshioka,current,195.0,empty,,empty,,1.0,195.0,
+9,779.267,0:12:59.27,True,736.867,740.367,0.716,6.0,FRA,RANK .> .,,Siong,Siong,current,200.0,empty,,empty,,1.0,200.0,
+10,832.767,0:13:52.77,True,804.767,819.767,0.82,6.0,ESP,RANK .,,ree ; ampano Diaz,lyan ; Campano Diaz ¦ lyan ; Campano Diaz a ¦ ree ; Campano Diaz ¦ ree ; Campano Diaz | ¦ ree ; ampano Diaz,current,200.0,empty,,empty,,1.0,200.0,
+11,898.0,0:14:58.00,True,861.267,875.767,0.819,6.0,VIR,RANK,,Nyarko,N var ko ¦ Nyar ko ¦ Nyarko,current,205.0,empty,,empty,,1.0,205.0,
+12,961.167,0:16:01.17,True,932.5,934.5,0.761,5.0,FRA,RANK — : ',,"arc, arcia","Care arcia ¦ Care, arCla ¦ arc, arCia ¦ arc, arcia ¦ enroing am arcia —",current,210.0,empty,,empty,,1.0,210.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+13,1034.367,0:17:14.37,True,997.667,1013.167,0.825,6.0,CHN,RANK . |,120.0,Manteng leong,Manteng leong ¦ None eong ¦ loons eong,good,120.0,current,130.0,empty,,2.0,130.0,
+14,1177.8,0:19:37.80,True,1121.367,1140.867,0.889,6.0,NZL,RANK °°,162.5,Pouie,Eouie ¦ Louie | ¦ Pouie,good,162.5,current,167.5,empty,,2.0,167.5,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+15,1242.667,0:20:42.67,True,1211.8,1214.3,0.753,6.0,CAN,RANK ..:,,Bickson,Bickson ¦ Bitkson,no_lift,185.0,current,185.0,empty,,2.0,185.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+16,1299.0,0:21:39.00,True,1264.167,1275.167,0.832,6.0,SGP,RANK |,172.5,lee,[ee ¦ lee ¦ tee”,good,172.5,current,185.0,empty,,2.0,185.0,
+17,1363.8,0:22:43.80,True,1319.0,1352.5,0.892,6.0,TPE,RANK —,185.0,,,good,185.0,current,192.5,empty,,2.0,192.5,
+18,1430.4,0:23:50.40,True,1384.8,1397.8,0.849,6.0,TPE,RANK 9 5 >,192.5,Muang uang,Miang uang ¦ Muang uang,good,192.5,current,197.5,empty,,2.0,197.5,
+19,1518.667,0:25:18.67,True,1453.9,1462.4,0.894,6.0,FRA,RANK © io 2,200.0,Siong,Siong,good,200.0,current,210.0,empty,,2.0,210.0,
+20,1565.667,0:26:05.67,True,1531.167,1548.667,0.889,6.0,ESP,,200.0,ree . ampano Diaz,lyan Campano Diaz ¦ ree . ampano Diaz ¦ ree . ampano Diaz | ¦ ree ; ampano Diaz,good,200.0,current,210.0,empty,,2.0,210.0,
+21,1640.567,0:27:20.57,True,1587.167,1600.167,0.799,6.0,JPN,RANK = io,195.0,Yoshio ka,Yoshio ka ¦ Yoshioka,good,195.0,current,210.0,empty,,2.0,210.0,
+22,1703.4,0:28:23.40,True,1661.567,1676.067,0.824,6.0,VIR,RANK oo |,205.0,Nyar ko,Nyar ko ¦ Nyarko ¦ Nyarko . ¦ Nyarko | _ ee,good,205.0,current,212.5,empty,,2.0,212.5,
+23,1775.767,0:29:35.77,True,1723.9,1747.9,0.909,6.0,FRA,RANK’...,210.0,Antoine Garcia,Antoine Garcia,good,210.0,current,225.0,empty,,2.0,225.0,
+24,1837.2,0:30:37.20,True,1811.767,1817.767,0.932,6.0,CHN,RANK {| |,130.0,Manteng leong,Manteng leong,good,120.0,good,130.0,current,135.0,3.0,135.0,
+25,2068.967,0:34:28.97,True,2017.2,2031.2,0.92,6.0,CAN,RANK © 0s);,185.0,Gian Dickson,Gian Dickson,no_lift,185.0,good,185.0,current,192.5,3.0,192.5,"3 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+26,2128.567,0:35:28.57,True,2090.467,2102.467,0.935,6.0,SGP,RANK | o> |,185.0,Chee Wan Lee,Chee Wan Lee,good,172.5,good,185.0,current,192.5,3.0,192.5,
+27,2270.567,0:37:50.57,True,2230.067,2248.567,0.914,6.0,TPE,RANK :. . ),,Wei-Chen Huang,Wei-Chen Huang,good,192.5,good,197.5,current,200.0,3.0,200.0,"2 apparitions du bandeau dans la fenêtre, la dernière est gardée"
+28,2351.567,0:39:11.57,True,2293.567,2313.067,0.868,6.0,FRA,RANK ©,200.0,Bryann Siong,Bryann Siong,good,200.0,no_lift,210.0,current,210.0,3.0,210.0,
+29,2406.0,0:40:06.00,True,2373.567,2391.067,0.907,6.0,ESP,RANK —.:,210.0,Ivan . Campano Diaz,Ivan . Campano Diaz ¦ lvan . Campano Diaz,good,200.0,good,210.0,current,215.0,3.0,215.0,
+30,2473.867,0:41:13.87,True,2425.0,2445.5,0.919,6.0,JPN,RANK ©...’,195.0,Kyosuke Yoshioka,Kyosuke Yoshioka ¦ Vochi oshioka ¦ Yoshi oshioka,good,195.0,no_lift,210.0,current,215.0,3.0,215.0,
+31,2545.067,0:42:25.07,True,2495.367,2519.867,0.915,6.0,VIR,RANK |. . |’,212.5,Kwaku Nyarko,Kwaku Nyarko,good,205.0,good,212.5,current,217.5,3.0,217.5,
+32,2627.367,0:43:47.37,True,2567.567,2583.067,0.945,6.0,FRA,RANK |,225.0,Antoine Garcia,Antoine Garcia,good,210.0,good,225.0,current,230.0,3.0,230.0,

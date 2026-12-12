@@ -1,0 +1,71 @@
+{
+  "clip_id": "b0JSYyOdnQ0_sq_021",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 20.2,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "2db14d2a-0dfb-434d-8a81-7c66c53bf80f",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, se place et reste immobile debout jusqu'à t=20.0s avant d'entamer sa descente, atteignant le point le plus bas vers t=21.5s. Il tente de remonter mais échoue et les suiveurs reprennent la barre vers t=23.0s-23.5s.\",\"essai_termine\":false,\"t_bottom\":21.5,\"t_move_end\":23.5,\"t_move_start\":20}\n",
+    "duration_seconds": 17.833553,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, se place et reste immobile debout jusqu'à t=20.0s avant d'entamer sa descente, atteignant le point le plus bas vers t=21.5s. Il tente de remonter mais échoue et les suiveurs reprennent la barre vers t=23.0s-23.5s.",
+      "essai_termine": false,
+      "t_bottom": 21.5,
+      "t_move_end": 23.5,
+      "t_move_start": 20
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18593,
+      "output_tokens": 2992,
+      "thinking_tokens": 2580,
+      "cache_read_tokens": 13162,
+      "total_tokens": 21585
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, se place et reste immobile debout jusqu'à t=20.0s avant d'entamer sa descente, atteignant le point le plus bas vers t=21.5s. Il tente de remonter mais échoue et les suiveurs reprennent la barre vers t=23.0s-23.5s.",
+    "essai_termine": false,
+    "t_bottom": 21.5,
+    "t_move_end": 23.5,
+    "t_move_start": 20
+  }
+}

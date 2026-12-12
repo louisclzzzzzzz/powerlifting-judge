@@ -1,0 +1,71 @@
+{
+  "clip_id": "9amBhA7gpQo_sq_043",
+  "model": "gemini-4-neon-medium",
+  "seconds": 58.8,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "4cf7beb8-2fcf-40f6-8cb8-aafce42f8a96",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre, ajuste ses appuis puis amorce sa descente vers 13,2 s jusqu'au point le plus bas à 16,0 s. Après une remontée très lente et disputée entre 16,5 s et 20,5 s, il parvient à remonter complètement seul jusqu'au verrouillage des genoux vers 21,8 s avant de reposer la barre sur les chandelles.\",\"essai_termine\":true,\"t_bottom\":16,\"t_move_end\":21.8,\"t_move_start\":13.2}\n",
+    "duration_seconds": 56.682873,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre, ajuste ses appuis puis amorce sa descente vers 13,2 s jusqu'au point le plus bas à 16,0 s. Après une remontée très lente et disputée entre 16,5 s et 20,5 s, il parvient à remonter complètement seul jusqu'au verrouillage des genoux vers 21,8 s avant de reposer la barre sur les chandelles.",
+      "essai_termine": true,
+      "t_bottom": 16,
+      "t_move_end": 21.8,
+      "t_move_start": 13.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7298,
+      "output_tokens": 6136,
+      "thinking_tokens": 5703,
+      "cache_read_tokens": 22831,
+      "total_tokens": 13434
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre, ajuste ses appuis puis amorce sa descente vers 13,2 s jusqu'au point le plus bas à 16,0 s. Après une remontée très lente et disputée entre 16,5 s et 20,5 s, il parvient à remonter complètement seul jusqu'au verrouillage des genoux vers 21,8 s avant de reposer la barre sur les chandelles.",
+    "essai_termine": true,
+    "t_bottom": 16,
+    "t_move_end": 21.8,
+    "t_move_start": 13.2
+  }
+}

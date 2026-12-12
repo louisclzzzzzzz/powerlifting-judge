@@ -1,0 +1,71 @@
+{
+  "clip_id": "X7F5HwnYSbw_sq_017",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.0,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "35c503f0-a0d8-4068-a7ba-18c6dc099965",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack et se met en position (plan de côté puis de face à partir de 11,0 s). Après s'être stabilisé debout, il entame sa descente vers 19,2 s, atteint le point le plus bas à 21,0 s, puis remonte seul jusqu'au verrouillage complet debout à 22,5 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":22.5,\"t_move_start\":19.2}\n",
+    "duration_seconds": 14.185232,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack et se met en position (plan de côté puis de face à partir de 11,0 s). Après s'être stabilisé debout, il entame sa descente vers 19,2 s, atteint le point le plus bas à 21,0 s, puis remonte seul jusqu'au verrouillage complet debout à 22,5 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 22.5,
+      "t_move_start": 19.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18395,
+      "output_tokens": 2524,
+      "thinking_tokens": 2111,
+      "cache_read_tokens": 13168,
+      "total_tokens": 20919
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack et se met en position (plan de côté puis de face à partir de 11,0 s). Après s'être stabilisé debout, il entame sa descente vers 19,2 s, atteint le point le plus bas à 21,0 s, puis remonte seul jusqu'au verrouillage complet debout à 22,5 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 22.5,
+    "t_move_start": 19.2
+  }
+}

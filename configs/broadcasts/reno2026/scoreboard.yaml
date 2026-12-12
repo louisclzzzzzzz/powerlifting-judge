@@ -1,0 +1,13 @@
+# Tableau des scores (colonne gauche) de la retransmission IPF World Masters 2026 (Reno).
+# Coordonnées relatives au recadrage column_xywh (image 1280x720). Lu par src/read_scoreboard.py.
+column_xywh: [0, 90, 240, 630]
+row_white_x: [32, 215]        # zone testée pour trouver la ligne blanche de l'athlète appelée
+name_x: [72, 222]             # prénom + nom (le drapeau est à gauche, la charge coupée à droite)
+boxes_x: [[27, 90], [91, 155], [156, 220]]   # cases des essais 1-2-3 sous la ligne blanche
+box_h: 33
+frames_per_banner: 8
+thresholds:
+  row_white_frac: 0.35
+  row_h: [22, 40]
+  empty_max_v: 45
+  red_text_frac: 0.06          # essai refusé : part de pixels rouges vifs (chiffres) dans la case

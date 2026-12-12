@@ -1,0 +1,71 @@
+{
+  "clip_id": "wQkrGcbSMko_sq_040",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 17.3,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "aa7576c7-375e-452a-9265-e3cc1c17b9ee",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 4,5 s, recule et ajuste sa position jusqu'à environ 19,0 s, puis effectue son squat en descendant jusqu'au point le plus bas à 21,0 s avant de remonter complètement seul et de verrouiller les genoux à 23,0 s.\",\"essai_termine\":true,\"t_bottom\":21,\"t_move_end\":23,\"t_move_start\":19.2}\n",
+    "duration_seconds": 15.597506,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 4,5 s, recule et ajuste sa position jusqu'à environ 19,0 s, puis effectue son squat en descendant jusqu'au point le plus bas à 21,0 s avant de remonter complètement seul et de verrouiller les genoux à 23,0 s.",
+      "essai_termine": true,
+      "t_bottom": 21,
+      "t_move_end": 23,
+      "t_move_start": 19.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18393,
+      "output_tokens": 2503,
+      "thinking_tokens": 2101,
+      "cache_read_tokens": 13167,
+      "total_tokens": 20896
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 4,5 s, recule et ajuste sa position jusqu'à environ 19,0 s, puis effectue son squat en descendant jusqu'au point le plus bas à 21,0 s avant de remonter complètement seul et de verrouiller les genoux à 23,0 s.",
+    "essai_termine": true,
+    "t_bottom": 21,
+    "t_move_end": 23,
+    "t_move_start": 19.2
+  }
+}

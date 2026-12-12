@@ -1,0 +1,90 @@
+{
+  "video_id": "fXIAIFS6FHE",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "F 76 Open",
+  "section": {
+    "n_all": 207,
+    "n_squat": 69,
+    "squat_first_t": 263.467,
+    "squat_last_t": 3855.4,
+    "next_section_t": 4545.0
+  },
+  "aligned_agreement": {
+    "agree": 62,
+    "total": 66,
+    "rate": 0.9394,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 56,
+        "opl_no_lift": 4
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 6,
+  "unmatched_detections": [
+    2,
+    13,
+    24
+  ],
+  "disagreements": [
+    {
+      "det_id": 19,
+      "t_verdict_hms": "0:18:54.73",
+      "athlete": "Khatia Khurtsilava",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 34,
+      "t_verdict_hms": "0:31:09.53",
+      "athlete": "Kezia Hunte",
+      "attempt": 1.0,
+      "lights": "RWW",
+      "cards": "R--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 47,
+      "t_verdict_hms": "0:42:49.33",
+      "athlete": "Kezia Hunte",
+      "attempt": 2.0,
+      "lights": "WWR",
+      "cards": "--R",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 53,
+      "t_verdict_hms": "0:48:08.70",
+      "athlete": "Justyna Szarek",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 66,
+  "results": {
+    "good": 56,
+    "no_lift": 10
+  },
+  "lights": {
+    "WWW": 53,
+    "RRR": 4,
+    "WRW": 3,
+    "RWW": 3,
+    "RWR": 1,
+    "WWR": 1,
+    "RRW": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_053",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 21.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "85c07296-ca12-4ece-9ec8-b4e62518974c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack, se place et reste debout immobile jusqu'à t=18,0 s avant d'entamer la descente, atteignant le point le plus bas à t=19,5 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à t=22,5 s, puis avance pour reposer la barre dans le rack avec les suiveurs.\",\"essai_termine\":true,\"t_bottom\":19.5,\"t_move_end\":22.5,\"t_move_start\":18}\n",
+    "duration_seconds": 19.213727,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack, se place et reste debout immobile jusqu'à t=18,0 s avant d'entamer la descente, atteignant le point le plus bas à t=19,5 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à t=22,5 s, puis avance pour reposer la barre dans le rack avec les suiveurs.",
+      "essai_termine": true,
+      "t_bottom": 19.5,
+      "t_move_end": 22.5,
+      "t_move_start": 18
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18572,
+      "output_tokens": 3222,
+      "thinking_tokens": 2806,
+      "cache_read_tokens": 13162,
+      "total_tokens": 21794
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack, se place et reste debout immobile jusqu'à t=18,0 s avant d'entamer la descente, atteignant le point le plus bas à t=19,5 s. Il remonte ensuite complètement seul jusqu'à verrouiller les genoux à t=22,5 s, puis avance pour reposer la barre dans le rack avec les suiveurs.",
+    "essai_termine": true,
+    "t_bottom": 19.5,
+    "t_move_end": 22.5,
+    "t_move_start": 18
+  }
+}

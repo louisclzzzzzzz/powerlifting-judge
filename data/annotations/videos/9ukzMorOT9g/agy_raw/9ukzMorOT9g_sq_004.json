@@ -1,0 +1,71 @@
+{
+  "clip_id": "9ukzMorOT9g_sq_004",
+  "model": "gemini-4-neon-medium",
+  "seconds": 84.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "639de8e5-ead3-4335-a7fa-852879b06388",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète déracke la barre vers 13,0 s, se stabilise debout puis amorce sa descente juste après 16,5 s pour atteindre le point le plus bas à 18,0 s et entamer la remontée seule à 18,5 s. À 19,0 s, la vidéo saute brusquement sur une image figée jusqu'à 23,5 s où la barre est déjà reposée sur le rack avec les suiveurs autour, si bien que la fin de la remontée n'est pas visible.\",\"essai_termine\":false,\"t_bottom\":18,\"t_move_end\":19,\"t_move_start\":16.5}\n",
+    "duration_seconds": 82.314081,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète déracke la barre vers 13,0 s, se stabilise debout puis amorce sa descente juste après 16,5 s pour atteindre le point le plus bas à 18,0 s et entamer la remontée seule à 18,5 s. À 19,0 s, la vidéo saute brusquement sur une image figée jusqu'à 23,5 s où la barre est déjà reposée sur le rack avec les suiveurs autour, si bien que la fin de la remontée n'est pas visible.",
+      "essai_termine": false,
+      "t_bottom": 18,
+      "t_move_end": 19,
+      "t_move_start": 16.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18143,
+      "output_tokens": 10345,
+      "thinking_tokens": 9898,
+      "cache_read_tokens": 12452,
+      "total_tokens": 28488
+    }
+  },
+  "answer": {
+    "description": "L'athlète déracke la barre vers 13,0 s, se stabilise debout puis amorce sa descente juste après 16,5 s pour atteindre le point le plus bas à 18,0 s et entamer la remontée seule à 18,5 s. À 19,0 s, la vidéo saute brusquement sur une image figée jusqu'à 23,5 s où la barre est déjà reposée sur le rack avec les suiveurs autour, si bien que la fin de la remontée n'est pas visible.",
+    "essai_termine": false,
+    "t_bottom": 18,
+    "t_move_end": 19,
+    "t_move_start": 16.5
+  }
+}

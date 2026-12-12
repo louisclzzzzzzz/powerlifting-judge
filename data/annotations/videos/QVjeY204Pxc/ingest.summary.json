@@ -1,0 +1,55 @@
+{
+  "video_id": "QVjeY204Pxc",
+  "broadcast": "druskininkai2026",
+  "meet": "ipf/2603",
+  "category": "F 57 Open",
+  "section": {
+    "n_all": 115,
+    "n_squat": 39,
+    "squat_first_t": 241.033,
+    "squat_last_t": 2261.8,
+    "next_section_t": 3519.267
+  },
+  "aligned_agreement": {
+    "agree": 38,
+    "total": 39,
+    "rate": 0.9744,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 35,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 17,
+      "t_verdict_hms": "0:17:51.87",
+      "athlete": "Elise Rummens",
+      "attempt": 2,
+      "lights": "WRW",
+      "cards": "-R-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 39,
+  "results": {
+    "good": 35,
+    "no_lift": 4
+  },
+  "lights": {
+    "WWW": 26,
+    "WWR": 5,
+    "RWW": 4,
+    "RRR": 2,
+    "WRR": 1,
+    "WRW": 1
+  }
+}

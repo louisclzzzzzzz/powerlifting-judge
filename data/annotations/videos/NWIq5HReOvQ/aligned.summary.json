@@ -1,0 +1,98 @@
+{
+  "n_detected": 39,
+  "n_opl_attempts_group": 38,
+  "n_aligned": 38,
+  "n_low_confidence": 13,
+  "verdict_agreement": {
+    "agree": 35,
+    "total": 38,
+    "rate": 0.9211,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 30,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 25,
+    "total": 25
+  },
+  "disagreements": [
+    {
+      "det_id": 1,
+      "t_verdict_hms": "0:13:25.67",
+      "athlete": "Chien-Tang Liao",
+      "attempt": 1.0,
+      "lights": "RWR",
+      "cards": "R-B",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 14,
+      "t_verdict_hms": "0:26:04.37",
+      "athlete": "Chien-Tang Liao",
+      "attempt": 2.0,
+      "lights": "WRW",
+      "cards": "-Y-",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 26,
+      "t_verdict_hms": "0:38:11.77",
+      "athlete": "Tatsuya Kawashima",
+      "attempt": 2.0,
+      "lights": "RRR",
+      "cards": "RRR",
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "flights": [
+    [
+      "Chien-Tang Liao",
+      "Sami Siltala",
+      "Dawid Blacha",
+      "Ioannis Savva",
+      "Luka Babić",
+      "Shawn Farrugia",
+      "Adel Al Lanqawi",
+      "Shiva Karout",
+      "Diego Barquin",
+      "John Strachan",
+      "Zeyue Wu",
+      "Alain Jost",
+      "Tatsuya Kawashima"
+    ]
+  ],
+  "not_in_video": [
+    "Austin Perkins #1",
+    "Christos Konstantinou",
+    "Chun-Chia Fan",
+    "Clinton Lee #1",
+    "Joshua Wright #1",
+    "Kavwa Sichone",
+    "Keyan Babaei-Somaghi",
+    "Leonardo Sucitra",
+    "Olanrewaju Adeoye",
+    "P Vinoth"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 185 kg entre Dawid Blacha, Ioannis Savva → ordre observé",
+    "vague 1, round 2 : égalité à 180 kg entre Chien-Tang Liao, Zeyue Wu → ordre observé",
+    "vague 1, round 3 : égalité à 205 kg entre Dawid Blacha, Luka Babić → ordre observé",
+    "vague 1, round 1 : égalité à 170 kg entre Chien-Tang Liao, Zeyue Wu → ordre NON observé (tirage inconnu), choisi par l'alignement : Chien-Tang Liao, Zeyue Wu",
+    "vague 1, round 1 : égalité à 225 kg entre John Strachan, Diego Barquin → ordre NON observé (tirage inconnu), choisi par l'alignement : Diego Barquin, John Strachan",
+    "vague 1, round 3 : égalité à 250 kg entre Tatsuya Kawashima, Diego Barquin → ordre NON observé (tirage inconnu), choisi par l'alignement : Tatsuya Kawashima, Diego Barquin"
+  ],
+  "unmatched_detections": [
+    39
+  ],
+  "unmatched_opl": []
+}

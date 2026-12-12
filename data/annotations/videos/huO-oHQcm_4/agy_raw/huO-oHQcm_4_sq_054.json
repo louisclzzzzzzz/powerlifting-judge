@@ -1,0 +1,71 @@
+{
+  "clip_id": "huO-oHQcm_4_sq_054",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 27.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "669d088b-1522-40bc-b6e3-5319ca58a34c",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète se place sous la barre, la déracke vers 10,0 s, puis entame sa descente peu après 15,0 s pour atteindre le point le plus bas entre 16,5 s et 17,0 s. Après une longue remontée lente au point de blocage entre 17,5 s et 20,5 s, il termine seul le mouvement debout, genoux verrouillés à 22,0 s, avant de reposer la barre.\",\"essai_termine\":true,\"t_bottom\":16.8,\"t_move_end\":22,\"t_move_start\":15.2}\n",
+    "duration_seconds": 25.66996,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète se place sous la barre, la déracke vers 10,0 s, puis entame sa descente peu après 15,0 s pour atteindre le point le plus bas entre 16,5 s et 17,0 s. Après une longue remontée lente au point de blocage entre 17,5 s et 20,5 s, il termine seul le mouvement debout, genoux verrouillés à 22,0 s, avant de reposer la barre.",
+      "essai_termine": true,
+      "t_bottom": 16.8,
+      "t_move_end": 22,
+      "t_move_start": 15.2
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18372,
+      "output_tokens": 4421,
+      "thinking_tokens": 3977,
+      "cache_read_tokens": 13174,
+      "total_tokens": 22793
+    }
+  },
+  "answer": {
+    "description": "L'athlète se place sous la barre, la déracke vers 10,0 s, puis entame sa descente peu après 15,0 s pour atteindre le point le plus bas entre 16,5 s et 17,0 s. Après une longue remontée lente au point de blocage entre 17,5 s et 20,5 s, il termine seul le mouvement debout, genoux verrouillés à 22,0 s, avant de reposer la barre.",
+    "essai_termine": true,
+    "t_bottom": 16.8,
+    "t_move_end": 22,
+    "t_move_start": 15.2
+  }
+}

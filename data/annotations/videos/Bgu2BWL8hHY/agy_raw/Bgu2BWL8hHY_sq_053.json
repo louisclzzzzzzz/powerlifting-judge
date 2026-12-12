@@ -1,0 +1,71 @@
+{
+  "clip_id": "Bgu2BWL8hHY_sq_053",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 16.6,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "83338bb7-94fc-41f0-9de7-95cf5bd7483e",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"Sur l'ensemble des vignettes de t=0.0s à t=23.5s, l'athlète reste immobile en position debout avec la barre sur le dos, entourée des suiveurs. Aucune descente ni aucun mouvement de squat ne se produit dans cette séquence.\",\"essai_termine\":false,\"t_bottom\":null,\"t_move_end\":null,\"t_move_start\":null}\n",
+    "duration_seconds": 14.630312,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "Sur l'ensemble des vignettes de t=0.0s à t=23.5s, l'athlète reste immobile en position debout avec la barre sur le dos, entourée des suiveurs. Aucune descente ni aucun mouvement de squat ne se produit dans cette séquence.",
+      "essai_termine": false,
+      "t_bottom": null,
+      "t_move_end": null,
+      "t_move_start": null
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 18358,
+      "output_tokens": 2635,
+      "thinking_tokens": 2251,
+      "cache_read_tokens": 13162,
+      "total_tokens": 20993
+    }
+  },
+  "answer": {
+    "description": "Sur l'ensemble des vignettes de t=0.0s à t=23.5s, l'athlète reste immobile en position debout avec la barre sur le dos, entourée des suiveurs. Aucune descente ni aucun mouvement de squat ne se produit dans cette séquence.",
+    "essai_termine": false,
+    "t_bottom": null,
+    "t_move_end": null,
+    "t_move_start": null
+  }
+}

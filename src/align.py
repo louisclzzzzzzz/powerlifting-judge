@@ -63,7 +63,10 @@ IOC = {
     "Wales": "GBR",
 }
 # Le CIO code les Îles Vierges américaines ISV ; la retransmission affiche VIR.
-IOC_ALIASES = {"ISV": {"ISV", "VIR"}, "GBR": {"GBR", "SCO", "ENG", "WAL", "NIR"}}
+IOC_ALIASES = {"ISV": {"ISV", "VIR"}, "GBR": {"GBR", "SCO", "ENG", "WAL", "NIR"},
+               # Bandeau EPF 2023-2024 (Tartu, Velika Gorica) : codes non olympiques vus à l'image
+               # le 9 déc. 2026 (FINL Saario, ESTO Rast, ICEL Matthiasdottir, AUS = Autriche pour Würflinger).
+               "FIN": {"FIN", "FINL"}, "EST": {"EST", "ESTO"}, "ISL": {"ISL", "ICEL"}, "AUT": {"AUT", "AUS"}}
 
 W_NAME, W_COUNTRY, W_ATTEMPT, W_LOAD = 0.4, 0.2, 0.2, 0.2
 STRONG_ID = 0.8        # nom ≥ 0.8 ET pays concordant → identité sûre (pour le groupe et les vagues)
@@ -80,23 +83,30 @@ def _norm(s: str) -> str:
 def name_sim(variants: list[str], full_name: str) -> float:
     """Similarité OCR ↔ nom OPL (0-1), robuste aux lettres perdues en début de mot."""
     target_full = _norm(full_name)
-    last = _norm(full_name.split()[-1])
+    # Noms de famille candidats : le dernier mot, et aussi chaque mot d'au moins 4 lettres hors
+    # prénom (noms composés : « Maiara Suellen Cabral da Silva » s'affiche « Cabral »).
+    # Les mots vides après normalisation (« #1 », suffixe OPL des homonymes) sont ignorés :
+    # une chaîne vide ressemblerait à 100 % à n'importe quel OCR.
+    words = [w for w in (_norm(x) for x in full_name.split()) if w]
+    lasts = {words[-1]} | {w for w in words[1:] if len(w) >= 4} if words else set()
     best = 0.0
     for v in variants:
         vn = _norm(v)
         if not vn:
             continue
         best = max(best, difflib.SequenceMatcher(None, vn, target_full).ratio())
-        L = len(last)
-        for w in (L - 1, L, L + 1):           # fenêtre glissante sur le nom de famille
-            for i in range(0, max(len(vn) - w, 0) + 1):
-                best = max(best, difflib.SequenceMatcher(None, vn[i:i + w], last).ratio())
+        for last in lasts:
+            L = len(last)
+            for w in (L - 1, L, L + 1):           # fenêtre glissante sur le nom de famille
+                for i in range(0, max(len(vn) - w, 0) + 1):
+                    best = max(best, difflib.SequenceMatcher(None, vn[i:i + w], last).ratio())
     return best
 
 
 def country_match(ocr_code: str, opl_country: str) -> float | None:
     code = IOC.get(opl_country)
-    if not ocr_code or code is None:
+    # « nan » : pays absent relu depuis un CSV (tableau des scores de Reno : drapeau seul).
+    if not ocr_code or ocr_code == "nan" or code is None:
         return None
     return 1.0 if ocr_code in IOC_ALIASES.get(code, {code}) else 0.0
 
@@ -126,10 +136,20 @@ def identify(banners: dict, athletes: pd.DataFrame) -> dict[int, str]:
             continue
         variants = [x for x in str(b.get("name_variants") or "").split(" ¦ ") if x]
         scored = sorted(((name_sim(variants, r.athlete), country_match(str(b.get("country") or ""), r.country), r.athlete)
-                         for r in athletes.itertuples()), reverse=True)
+                         for r in athletes.itertuples()),
+                        key=lambda x: (x[0], -1.0 if x[1] is None else x[1]), reverse=True)
         (s1, c1, a1), (s2, _, _) = scored[0], scored[1]
         if s1 >= STRONG_ID and c1 != 0.0 and s1 - s2 >= 0.1:
             out[det] = a1
+        elif s1 >= STRONG_ID and variants:
+            # Même nom de famille dans la table OPL (Clara et Nicolas Peyraud, Malaga 2025, session
+            # mixte) : le nom complet lu sur le bandeau, prénom compris, départage. Sans prénom lu
+            # (« Peyraud » seul), l'écart reste faible et rien n'est décidé.
+            near = [(s, c, a) for s, c, a in scored if s1 - s < 0.1 and c != 0.0]
+            full = sorted(((max(difflib.SequenceMatcher(None, _norm(v), _norm(a)).ratio() for v in variants), a)
+                           for _, _, a in near), reverse=True)
+            if len(full) >= 2 and full[0][0] >= 0.8 and full[0][0] - full[1][0] >= 0.15:
+                out[det] = full[0][1]
     return out
 
 
@@ -223,12 +243,24 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--banners", type=Path, default=ANN / "banners_ocr.csv")
     p.add_argument("--out", type=Path, default=ANN / "aligned.csv")
     p.add_argument("--video-url", default="https://www.youtube.com/watch?v=CNDv4MzYW7c")
+    p.add_argument("--aliases", type=Path, help="YAML {nom affiché: nom OPL} pour les athlètes inscrites "
+                   "sous un autre nom dans OPL (changement de nom) ; chaque alias doit être justifié")
     args = p.parse_args(argv)
 
     det = pd.read_csv(args.verdicts)
     opl = pd.read_csv(args.opl)
     ban = pd.read_csv(args.banners) if args.banners.exists() else pd.DataFrame(columns=["det_id"])
     banners = {int(r["det_id"]): r for r in ban.to_dict("records")}
+    if args.aliases is not None and args.aliases.exists():
+        import yaml
+        aliases = {_norm(k): v for k, v in (yaml.safe_load(args.aliases.read_text()) or {}).get("aliases", {}).items()}
+        for b in banners.values():
+            target = aliases.get(_norm(b.get("name") or ""))
+            if target:
+                # Le nom OPL remplace la lecture : l'OCR reste dans les notes.
+                b["notes"] = "; ".join(filter(None, [str(b.get("notes") or "") if not pd.isna(b.get("notes")) else "",
+                                                     f"alias : « {b['name']} » = {target} (OPL)"]))
+                b["name"], b["name_variants"] = target, target
     athletes = opl.drop_duplicates("athlete")[["athlete", "country"]]
 
     # 1-2. identités sûres → groupe et vagues
@@ -308,6 +340,9 @@ def main(argv: list[str] | None = None) -> int:
                     notes.append(f"{label} non lu")
             if ev["name"] < 0.6:
                 notes.append(f"nom OCR peu ressemblant ({ev['name']:.2f})")
+            bn = banners.get(int(d.det_id), {}).get("notes")
+            if isinstance(bn, str) and "alias :" in bn:
+                notes.append(bn[bn.index("alias :"):])
         second = next((sc for sc, c in cand if not (c["athlete"] == a["athlete"] and c["attempt"] == a["attempt"])), 0.0)
         ambiguous = conf < 0.8 or (ev["score"] is not None and ev["score"] - second < 0.15)
         if ambiguous:

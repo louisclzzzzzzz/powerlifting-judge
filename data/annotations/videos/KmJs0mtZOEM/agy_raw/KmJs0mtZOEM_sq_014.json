@@ -1,0 +1,71 @@
+{
+  "clip_id": "KmJs0mtZOEM_sq_014",
+  "model": "gemini-4-hydrogen-medium",
+  "seconds": 14.6,
+  "n_sheets": 1,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "8b6a1bfe-efad-4e04-a446-14d956f960e7",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète reste debout avec la barre sur le dos de 0,0 s à 1,5 s, puis amorce la descente du squat entre 1,5 s et 2,0 s. La séquence s'arrête à 2,0 s alors que l'athlète est encore en train de descendre, avant d'avoir atteint le point bas ou d'être remonté.\",\"essai_termine\":false,\"t_bottom\":null,\"t_move_end\":null,\"t_move_start\":1.5}\n",
+    "duration_seconds": 12.79127,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète reste debout avec la barre sur le dos de 0,0 s à 1,5 s, puis amorce la descente du squat entre 1,5 s et 2,0 s. La séquence s'arrête à 2,0 s alors que l'athlète est encore en train de descendre, avant d'avoir atteint le point bas ou d'être remonté.",
+      "essai_termine": false,
+      "t_bottom": null,
+      "t_move_end": null,
+      "t_move_start": 1.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 16388,
+      "output_tokens": 2440,
+      "thinking_tokens": 2235,
+      "cache_read_tokens": 11755,
+      "total_tokens": 18828
+    }
+  },
+  "answer": {
+    "description": "L'athlète reste debout avec la barre sur le dos de 0,0 s à 1,5 s, puis amorce la descente du squat entre 1,5 s et 2,0 s. La séquence s'arrête à 2,0 s alors que l'athlète est encore en train de descendre, avant d'avoir atteint le point bas ou d'être remonté.",
+    "essai_termine": false,
+    "t_bottom": null,
+    "t_move_end": null,
+    "t_move_start": 1.5
+  }
+}

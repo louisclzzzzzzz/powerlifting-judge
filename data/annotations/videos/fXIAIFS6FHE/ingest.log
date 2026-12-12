@@ -1,0 +1,225 @@
+$ src.opl_results --meet ipf/2603 --sex F --weight-class 76 --division Open --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/opl_squats_76.csv
+23 athlètes, 69 essais → data/annotations/videos/fXIAIFS6FHE/opl_squats_76.csv
+résultats : {'good': 59, 'no_lift': 10}
+source : opl-data raw @ f95363e0039a79de380702a8fee5001901c01872
+incohérences : aucune
+$ src.detect_verdicts --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/fXIAIFS6FHE.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml scan --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_all.csv
+  … 0:09:59.50
+  … 0:19:59.50
+  … 0:29:59.50
+  … 0:39:59.50
+  … 0:49:59.50
+  … 0:59:59.50
+  … 1:09:59.50
+  … 1:19:59.50
+  … 1:29:59.50
+  … 1:39:59.50
+  … 1:49:59.50
+  … 1:59:59.50
+  … 2:09:59.50
+  … 2:19:59.50
+  … 2:29:59.50
+  … 2:39:59.50
+  … 2:49:59.50
+  … 2:59:59.50
+  … 3:09:59.50
+  … 3:19:59.50
+  … 3:29:59.50
+  … 3:39:59.50
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+[h264 @ 0x79119dc00] mmco: unref short failure
+26580 frames lues, 207 apparitions → /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_all.csv
+$ src.read_banners --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/fXIAIFS6FHE.mp4 --config /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/lower_third.yaml --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/banners_ocr.csv
+#  1 0:04:23.47  RSA | MARANGONI | essai 1 @ 145.0 | curr:145.0 empt:- empt:-
+#  2 0:05:24.27  SGP | xlE | essai 1 @ 155.0 | curr:155.0 empt:- empt:-
+#  3 0:06:12.33  THA | WELLS | essai 1 @ 162.5 | curr:162.5 empt:- empt:-
+#  4 0:06:56.10  CZE | SCHVANDTNEROVA | essai 1 @ 165.0 | curr:165.0 empt:- empt:-
+#  5 0:07:42.77  RSA | WALDECK | essai 1 @ 165.0 | curr:165.0 empt:- empt:-
+#  6 0:08:19.97  BEL | MULLER | essai 1 @ 165.0 | curr:165.0 empt:- empt:-
+#  7 0:09:07.57  BEL | MARTENS | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+#  8 0:09:51.37  GEO | KAORTSILAVA | essai 1 @ 175.0 | curr:175.0 empt:- empt:-
+#  9 0:10:32.80  POR | REIS | essai 1 @ 175.0 | curr:175.0 empt:- empt:-
+# 10 0:11:22.03  NZL | SWART | essai 1 @ 177.5 | curr:177.5 empt:- empt:-
+# 11 0:12:15.23  MEX | VARILLAS | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 12 0:13:09.83  RSA | MARANGONI | essai 2 @ 152.5 | good:145.0 curr:152.5 empt:-
+# 13 0:14:18.47  SGP | XIE | essai 2 @ 165.0 | good:155.0 curr:165.0 empt:-
+# 14 0:15:10.90  THA | WELLS | essai 2 @ 172.5 | good:162.5 curr:172.5 empt:-
+# 15 0:15:44.73  BEL | MULLER | essai 2 @ 172.5 | good:165.0 curr:172.5 empt:-
+# 16 0:16:36.10  CZE | SCLIVANDTNEROVA | essai 2 @ 175.0 | good:165.0 curr:175.0 empt:-
+# 17 0:17:24.83  RSA | WALDECK | essai 2 @ 175.0 | good:165.0 curr:175.0 empt:-
+# 18 0:18:18.53  BEL | MARTENS | essai 2 @ 180.0 | good:170.0 curr:180.0 empt:-
+# 19 0:18:54.73  GEO | KAORTSILAVA | essai 2 @ 182.5 | good:175.0 curr:182.5 empt:-
+# 20 0:19:31.40  POR | REIS | essai 2 @ 182.5 | good:175.0 curr:182.5 empt:-
+# 21 0:20:18.50  NZL | SWART | essai 2 @ 185.0 | good:177.5 curr:185.0 empt:-
+# 22 0:21:18.40  MEX | VARILLAS | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-
+# 23 0:22:09.63  RSA | MARANGONI | essai 3 @ 155.0 | good:145.0 good:152.5 curr:155.0
+# 24 0:23:19.30  SGP | XIE | essai 3 @ 170.0 | good:155.0 good:165.0 curr:170.0
+# 25 0:24:15.10  THA | WELLS | essai 3 @ 177.5 | good:142.5 good:172.5 curr:177.5
+# 26 0:24:47.87  BEL | MULLER | essai 3 @ 177.5 | good:165.0 good:172.5 curr:177.5
+# 27 0:25:40.67  RSA | WALDECK | essai 3 @ 180.0 | good:165.0 good:175.0 curr:180.0
+# 28 0:26:32.73  CZE | SCHVANDTNEROVA | essai 3 @ 182.5 | good:165.0 good:175.0 curr:182.5
+# 29 0:27:05.53  GEO | KAORTSILAVA | essai 3 @ 182.5 | good:175.0 no_l:182.5 curr:182.5
+# 30 0:27:57.33  BEL | MARTENS | essai 3 @ 187.5 | good:170.0 good:180.0 curr:187.5
+# 31 0:28:39.73  NZL | SWART | essai 3 @ 190.0 | good:177.5 good:185.0 curr:190.0
+# 32 0:29:15.80  POR | REIS | essai 3 @ 190.0 | good:175.0 good:182.5 curr:190.0
+# 33 0:30:15.63  MEX | Modesta VARILLAS | essai 3 @ 212.5 | good:195.0 good:205.0 curr:212.5
+# 34 0:31:09.53  TTO | HUNTE | essai 1 @ 177.5 | curr:177.5 empt:- empt:-
+# 35 0:31:57.27  GEO | TCHRIKISHVILI | essai 1 @ 180.0 | curr:180.0 empt:- empt:-
+# 36 0:32:54.37  FRA | PEYRAUD | essai 1 @ 187.5 | curr:187.5 empt:- empt:-
+# 37 0:33:52.67  FIN | GRONLUND | essai 1 @ 187.5 | curr:187.5 empt:- empt:-
+# 38 0:34:40.73  NZL | GOVIND | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+# 39 0:35:22.53  CAN | Chisom EZEH | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+# 40 0:36:19.37  POL | MAZUR | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 41 0:37:12.13  GBR | Bettina HANLON | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 42 0:37:56.53  NED | OPHOFF | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 43 0:39:08.70  POL | Justyna SZAREK | essai 1 @ 197.5 | curr:197.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 44 0:40:06.73  GER | Mara HAMES | essai 1 @ 202.5 | curr:202.5 empt:- empt:-
+# 45 0:41:11.67  USA | WORFORD | essai 1 @ 217.5 | curr:217.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 46 0:42:01.33  GEO | TCHRIKISHVILI | essai 2 @ 185.0 | good:180.0 curr:185.0 empt:-
+# 47 0:42:49.33  TTO | HUNTE | essai 2 @ 185.0 | no_l:177.5 curr:185.0 empt:-
+# 48 0:43:46.50  FRA | PEYRAUD | essai 2 @ 195.0 | good:187.5 curr:195.0 empt:-
+# 49 0:44:32.27  NZL | GOVIND | essai 2 @ 200.0 | good:190.0 curr:200.0 empt:-
+# 50 0:45:31.90  FIN | GRONLUND | essai 2 @ 200.0 | good:187.5 curr:200.0 empt:-
+# 51 0:46:16.77  CAN | Chisom EZEH | essai 2 @ 200.0 | good:190.0 curr:200.0 empt:-
+# 52 0:47:05.30  NED | OPHOFF | essai 2 @ 202.5 | good:195.0 curr:202.5 empt:-
+# 53 0:48:08.70  POL | jJustyna SZAREK | essai 2 @ 205.0 | good:197.5 curr:205.0 empt:-
+# 54 0:49:07.13  GBR | Bettina HANLON | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 55 0:50:05.20  POL | MAZUR | essai 2 @ 210.0 | good:195.0 curr:210.0 empt:-
+# 56 0:51:06.57  GER | Mara HAMES | essai 2 @ 215.0 | good:202.5 curr:215.0 empt:-
+# 57 0:52:13.73  USA | WORFORD | essai 2 @ 230.0 | good:217.5 curr:230.0 empt:-
+# 58 0:53:09.87  TTO | HUNTE | essai 3 @ 185.0 | no_l:177.5 no_l:185.0 curr:185.0
+# 59 0:54:05.13  GEO | TCHRIKISHVILI | essai 3 @ 190.0 | good:180.0 good:185.0 curr:190.0
+# 60 0:55:05.27  FRA | PEYRAUD | essai 3 @ 197.5 | good:187.5 good:195.0 curr:197.5
+# 61 0:55:52.27  NZL | COVIND | essai 3 @ 200.0 | good:190.0 no_l:200.0 curr:200.0
+# 62 0:56:52.00  POL | Justyna SZAREK | essai 3 @ 205.0 | good:197.5 no_l:205.0 curr:205.0
+# 63 0:57:52.77  FIN | GRONLUND | essai 3 @ 205.0 | good:187.5 good:200.0 curr:205.0
+# 64 0:58:44.37  CAN | EZEh | essai 3 @ 207.5 | good:190.0 good:200.0 curr:207.5
+# 65 0:59:40.00  NED | OBHOFF | essai 3 @ 207.5 | good:195.0 good:202.5 curr:207.5
+# 66 1:00:42.57  GBR | HANLON | essai 3 @ 212.5 | good:195.0 good:205.0 curr:212.5
+# 67 1:01:50.80  POL | MAZUR | essai 3 @ 217.5 | good:195.0 good:210.0 curr:217.5
+# 68 1:02:54.73  GER | HAMES | essai 3 @ 222.5 | good:202.5 good:215.0 curr:222.5
+# 69 1:04:15.40  USA | WORFORD | essai 3 @ 238.0 | good:217.5 good:230.0 curr:238.0
+→ data/annotations/videos/fXIAIFS6FHE/banners_ocr.csv  (69/69 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_detected.csv --opl /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/opl_squats.csv --banners /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/banners_ocr.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/aligned.csv --video-url https://www.youtube.com/watch?v=fXIAIFS6FHE
+vagues : [10, 12] athlètes → 66 essais OPL attendus ; 69 verdicts détectés
+  vague 1 : Pia Marangoni, Selina Wells, Denisa Schvandtnerová, Danielle Waldeck, Gaby Muller, Mariska Martens, Khatia Khurtsilava, Rafaela Reis, Chanel Swart, Modesta Varillas Maceda
+  vague 2 : Kezia Hunte, Nino Tchrikishvili, Clara Peyraud, Ellen Grönlund, Hema Govind, Chisom Ezeh, Zuzanna Mazur, Bettina Hanlon, Tessa Ophoff, Justyna Szarek, Mara Hames, Cranon Worford
+alignés : 66 ; confiance < 0.8 : 6
+accord détection ↔ OPL : 62/66 = 93.9%
+cases du bandeau ↔ OPL : 44/44
+  désaccord #19 0:18:54.73 Khatia Khurtsilava essai 2 : WRW/-R- → OPL no_lift, bandeau no_lift
+  désaccord #34 0:31:09.53 Kezia Hunte essai 1 : RWW/R-- → OPL no_lift, bandeau no_lift
+  désaccord #47 0:42:49.33 Kezia Hunte essai 2 : WWR/--R → OPL no_lift, bandeau no_lift
+  désaccord #53 0:48:08.70 Justyna Szarek essai 2 : WRW/-R- → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 165 kg entre Denisa Schvandtnerová, Danielle Waldeck, Gaby Muller → ordre observé
+  note : vague 1, round 2 : égalité à 172.5 kg entre Selina Wells, Gaby Muller → ordre observé
+  note : vague 1, round 2 : égalité à 175 kg entre Denisa Schvandtnerová, Danielle Waldeck → ordre observé
+  note : vague 1, round 3 : égalité à 177.5 kg entre Selina Wells, Gaby Muller → ordre observé
+  note : vague 1, round 3 : égalité à 190 kg entre Chanel Swart, Rafaela Reis → ordre observé
+  note : vague 2, round 1 : égalité à 187.5 kg entre Clara Peyraud, Ellen Grönlund → ordre observé
+  note : vague 2, round 1 : égalité à 190 kg entre Hema Govind, Chisom Ezeh → ordre observé
+  note : vague 2, round 1 : égalité à 195 kg entre Zuzanna Mazur, Bettina Hanlon, Tessa Ophoff → ordre observé
+  note : vague 2, round 2 : égalité à 185 kg entre Nino Tchrikishvili, Kezia Hunte → ordre observé
+  note : vague 2, round 2 : égalité à 200 kg entre Hema Govind, Ellen Grönlund, Chisom Ezeh → ordre observé
+  note : vague 2, round 2 : égalité à 205 kg entre Justyna Szarek, Bettina Hanlon → ordre observé
+  note : vague 2, round 3 : égalité à 205 kg entre Justyna Szarek, Ellen Grönlund → ordre observé
+  note : vague 2, round 3 : égalité à 207.5 kg entre Chisom Ezeh, Tessa Ophoff → ordre observé
+  note : vague 1, round 1 : égalité à 175 kg entre Rafaela Reis, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Khatia Khurtsilava, Rafaela Reis
+  note : vague 1, round 2 : égalité à 182.5 kg entre Rafaela Reis, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Khatia Khurtsilava, Rafaela Reis
+  note : vague 1, round 3 : égalité à 182.5 kg entre Denisa Schvandtnerová, Khatia Khurtsilava → ordre NON observé (tirage inconnu), choisi par l'alignement : Denisa Schvandtnerová, Khatia Khurtsilava
+trous : [2, 13, 24] []
+→ data/annotations/videos/fXIAIFS6FHE/aligned.csv, data/annotations/videos/fXIAIFS6FHE/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/raw/fXIAIFS6FHE.mp4 --overlay /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/configs/broadcasts/druskininkai2026/overlay_roi.yaml --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/clips.csv
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+[h264 @ 0x8cefedf80] mmco: unref short failure
+fXIAIFS6FHE_sq_001  0:03:58.48 → 0:04:22.48  (24.0 s, pre)
+fXIAIFS6FHE_sq_002  0:04:59.28 → 0:05:23.28  (24.0 s, pre)
+fXIAIFS6FHE_sq_003  0:05:47.33 → 0:06:11.33  (24.0 s, pre)
+fXIAIFS6FHE_sq_004  0:06:31.10 → 0:06:55.10  (24.0 s, pre)
+fXIAIFS6FHE_sq_005  0:07:17.78 → 0:07:41.78  (24.0 s, pre)
+fXIAIFS6FHE_sq_006  0:08:00.58 → 0:08:18.98  (18.4 s, apres_volet_replay)  [début repoussé de 5.6 s (apres volet replay)]
+fXIAIFS6FHE_sq_007  0:08:42.58 → 0:09:06.58  (24.0 s, pre)
+fXIAIFS6FHE_sq_008  0:09:26.38 → 0:09:50.38  (24.0 s, pre)
+fXIAIFS6FHE_sq_009  0:10:09.40 → 0:10:31.80  (22.4 s, apres_volet_replay)  [début repoussé de 1.6 s (apres volet replay)]
+fXIAIFS6FHE_sq_010  0:10:57.03 → 0:11:21.03  (24.0 s, pre)
+fXIAIFS6FHE_sq_011  0:11:50.23 → 0:12:14.23  (24.0 s, pre)
+fXIAIFS6FHE_sq_012  0:12:44.83 → 0:13:08.83  (24.0 s, pre)
+fXIAIFS6FHE_sq_013  0:13:53.48 → 0:14:17.48  (24.0 s, pre)
+fXIAIFS6FHE_sq_014  0:14:45.90 → 0:15:09.90  (24.0 s, pre)
+fXIAIFS6FHE_sq_015  0:15:29.93 → 0:15:43.73  (13.8 s, apres_volet_replay)  [début repoussé de 10.2 s (apres volet replay)]
+fXIAIFS6FHE_sq_016  0:16:11.10 → 0:16:35.10  (24.0 s, pre)
+fXIAIFS6FHE_sq_017  0:16:59.83 → 0:17:23.83  (24.0 s, pre)
+fXIAIFS6FHE_sq_018  0:17:53.53 → 0:18:17.53  (24.0 s, pre)
+fXIAIFS6FHE_sq_019  0:18:37.13 → 0:18:53.73  (16.6 s, apres_volet_replay)  [début repoussé de 7.4 s (apres volet replay)]
+fXIAIFS6FHE_sq_020  0:19:14.40 → 0:19:30.40  (16.0 s, apres_volet_replay)  [début repoussé de 8.0 s (apres volet replay)]
+fXIAIFS6FHE_sq_021  0:19:53.50 → 0:20:17.50  (24.0 s, pre)
+fXIAIFS6FHE_sq_022  0:20:53.40 → 0:21:17.40  (24.0 s, pre)
+fXIAIFS6FHE_sq_023  0:21:44.63 → 0:22:08.63  (24.0 s, pre)
+fXIAIFS6FHE_sq_024  0:22:54.30 → 0:23:18.30  (24.0 s, pre)
+fXIAIFS6FHE_sq_025  0:23:50.10 → 0:24:14.10  (24.0 s, pre)
+fXIAIFS6FHE_sq_026  0:24:32.88 → 0:24:46.88  (14.0 s, apres_volet_replay)  [début repoussé de 10.0 s (apres volet replay)]
+fXIAIFS6FHE_sq_027  0:25:15.68 → 0:25:39.68  (24.0 s, pre)
+fXIAIFS6FHE_sq_028  0:26:07.73 → 0:26:31.73  (24.0 s, pre)
+fXIAIFS6FHE_sq_029  0:26:52.73 → 0:27:04.53  (11.8 s, apres_volet_replay)  [début repoussé de 12.2 s (apres volet replay)]
+fXIAIFS6FHE_sq_030  0:27:32.33 → 0:27:56.33  (24.0 s, pre)
+fXIAIFS6FHE_sq_031  0:28:15.53 → 0:28:38.73  (23.2 s, apres_volet_replay)  [début repoussé de 0.8 s (apres volet replay)]
+fXIAIFS6FHE_sq_032  0:29:00.40 → 0:29:14.80  (14.4 s, apres_volet_replay)  [début repoussé de 9.6 s (apres volet replay)]
+fXIAIFS6FHE_sq_033  0:29:50.63 → 0:30:14.63  (24.0 s, pre)
+fXIAIFS6FHE_sq_034  0:30:44.53 → 0:31:08.53  (24.0 s, pre)
+fXIAIFS6FHE_sq_035  0:31:32.28 → 0:31:56.28  (24.0 s, pre)
+fXIAIFS6FHE_sq_036  0:32:29.38 → 0:32:53.38  (24.0 s, pre)
+fXIAIFS6FHE_sq_037  0:33:27.68 → 0:33:51.68  (24.0 s, pre)
+fXIAIFS6FHE_sq_038  0:34:15.73 → 0:34:39.73  (24.0 s, pre)
+fXIAIFS6FHE_sq_039  0:34:59.13 → 0:35:21.53  (22.4 s, apres_volet_replay)  [début repoussé de 1.6 s (apres volet replay)]
+fXIAIFS6FHE_sq_040  0:35:54.38 → 0:36:18.38  (24.0 s, pre)
+fXIAIFS6FHE_sq_041  0:36:47.13 → 0:37:11.13  (24.0 s, pre)
+fXIAIFS6FHE_sq_042  0:37:31.53 → 0:37:55.53  (24.0 s, pre)
+fXIAIFS6FHE_sq_043  0:38:43.70 → 0:39:07.70  (24.0 s, pre)
+fXIAIFS6FHE_sq_044  0:39:41.73 → 0:40:05.73  (24.0 s, pre)
+fXIAIFS6FHE_sq_045  0:40:46.68 → 0:41:10.68  (24.0 s, pre)
+fXIAIFS6FHE_sq_046  0:41:36.33 → 0:42:00.33  (24.0 s, pre)
+fXIAIFS6FHE_sq_047  0:42:24.33 → 0:42:48.33  (24.0 s, pre)
+fXIAIFS6FHE_sq_048  0:43:21.50 → 0:43:45.50  (24.0 s, pre)
+fXIAIFS6FHE_sq_049  0:44:07.28 → 0:44:31.28  (24.0 s, pre)
+fXIAIFS6FHE_sq_050  0:45:06.90 → 0:45:30.90  (24.0 s, pre)
+fXIAIFS6FHE_sq_051  0:45:51.78 → 0:46:15.78  (24.0 s, pre)
+fXIAIFS6FHE_sq_052  0:46:40.30 → 0:47:04.30  (24.0 s, pre)
+fXIAIFS6FHE_sq_053  0:47:43.70 → 0:48:07.70  (24.0 s, pre)
+fXIAIFS6FHE_sq_054  0:48:42.13 → 0:49:06.13  (24.0 s, pre)
+fXIAIFS6FHE_sq_055  0:49:40.20 → 0:50:04.20  (24.0 s, pre)
+fXIAIFS6FHE_sq_056  0:50:41.58 → 0:51:05.58  (24.0 s, pre)
+fXIAIFS6FHE_sq_057  0:51:48.73 → 0:52:12.73  (24.0 s, pre)
+fXIAIFS6FHE_sq_058  0:52:44.88 → 0:53:08.88  (24.0 s, pre)
+fXIAIFS6FHE_sq_059  0:53:40.13 → 0:54:04.13  (24.0 s, pre)
+fXIAIFS6FHE_sq_060  0:54:40.28 → 0:55:04.28  (24.0 s, pre)
+fXIAIFS6FHE_sq_061  0:55:27.28 → 0:55:51.28  (24.0 s, pre)
+fXIAIFS6FHE_sq_062  0:56:27.00 → 0:56:51.00  (24.0 s, pre)
+fXIAIFS6FHE_sq_063  0:57:27.78 → 0:57:51.78  (24.0 s, pre)
+fXIAIFS6FHE_sq_064  0:58:19.38 → 0:58:43.38  (24.0 s, pre)
+fXIAIFS6FHE_sq_065  0:59:15.00 → 0:59:39.00  (24.0 s, pre)
+fXIAIFS6FHE_sq_066  1:00:17.58 → 1:00:41.58  (24.0 s, pre)
+fXIAIFS6FHE_sq_067  1:01:25.80 → 1:01:49.80  (24.0 s, pre)
+fXIAIFS6FHE_sq_068  1:02:29.73 → 1:02:53.73  (24.0 s, pre)
+fXIAIFS6FHE_sq_069  1:03:50.40 → 1:04:14.40  (24.0 s, pre)
+→ data/annotations/videos/fXIAIFS6FHE/clips.csv (69 clips, 26.5 min)
+$ src.build_dataset --clips /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/clips_aligned.csv --aligned /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/aligned.csv --verdicts /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/verdicts_detected.csv --out /Users/louiscluzel/Desktop/divers/vlm-power/pl-judge/data/annotations/videos/fXIAIFS6FHE/squats.csv
+66 clips → data/annotations/videos/fXIAIFS6FHE/squats.csv
+result : {'good': 56, 'no_lift': 10}  (refusés : 10/66 = 15%)
+reason : {'none': 56, 'unknown': 4, 'autre_faute_ou_essai_non_termine': 3, 'profondeur_insuffisante': 2, 'autre_faute_ou_essai_non_termine|profondeur_insuffisante': 1}
+confidence min : 0.727

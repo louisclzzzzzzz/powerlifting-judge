@@ -1,0 +1,71 @@
+{
+  "clip_id": "1wQjFCpjhyQ_sq_061",
+  "model": "gemini-4-neon-medium",
+  "seconds": 62.1,
+  "n_sheets": 4,
+  "stderr": "",
+  "agy": {
+    "conversation_id": "e344e7cb-ae45-42fc-8b5e-f72bd65b7122",
+    "status": "SUCCESS",
+    "response": "{\"description\":\"L'athlète sort la barre du rack vers 8,5 s, se met en place puis entame la descente du squat vers 19,5 s pour atteindre le point le plus bas à 21,0 s. Elle amorce la remontée mais ralentit et reste bloquée à mi-hauteur jusqu'à la fin de la vidéo à 23,5 s, sans être revenue debout genoux verrouillés.\",\"essai_termine\":false,\"t_bottom\":21,\"t_move_end\":23.5,\"t_move_start\":19.5}\n",
+    "duration_seconds": 60.42503,
+    "num_turns": 1,
+    "structured_output": {
+      "description": "L'athlète sort la barre du rack vers 8,5 s, se met en place puis entame la descente du squat vers 19,5 s pour atteindre le point le plus bas à 21,0 s. Elle amorce la remontée mais ralentit et reste bloquée à mi-hauteur jusqu'à la fin de la vidéo à 23,5 s, sans être revenue debout genoux verrouillés.",
+      "essai_termine": false,
+      "t_bottom": 21,
+      "t_move_end": 23.5,
+      "t_move_start": 19.5
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "t_move_start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_bottom": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "t_move_end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "essai_termine": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t_move_start",
+        "t_bottom",
+        "t_move_end",
+        "essai_termine",
+        "description"
+      ]
+    },
+    "usage": {
+      "input_tokens": 7582,
+      "output_tokens": 6445,
+      "thinking_tokens": 6018,
+      "cache_read_tokens": 22860,
+      "total_tokens": 14027
+    }
+  },
+  "answer": {
+    "description": "L'athlète sort la barre du rack vers 8,5 s, se met en place puis entame la descente du squat vers 19,5 s pour atteindre le point le plus bas à 21,0 s. Elle amorce la remontée mais ralentit et reste bloquée à mi-hauteur jusqu'à la fin de la vidéo à 23,5 s, sans être revenue debout genoux verrouillés.",
+    "essai_termine": false,
+    "t_bottom": 21,
+    "t_move_end": 23.5,
+    "t_move_start": 19.5
+  }
+}
