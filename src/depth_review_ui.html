@@ -14,7 +14,10 @@
   .prog { color:var(--dim); margin-left:auto; }
   main { display:grid; grid-template-columns: 1fr 360px; gap:14px; padding:14px; }
   .vids { display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; }
-  .vwrap { position:relative; display:inline-block; }
+  .vwrap { position:relative; display:inline-block; overflow:hidden; border-radius:6px; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none; }
+  .vwrap.drag { cursor:grabbing; }
+  #stage { position:relative; transform-origin:0 0; will-change:transform; }
+  #zoomtag { position:absolute; right:8px; bottom:8px; background:rgba(0,0,0,.65); color:#fff; padding:2px 7px; border-radius:4px; font-size:12px; display:none; pointer-events:none; }
   video { display:block; background:#000; border-radius:6px; }
   #main { max-width:100%; width:860px; }
   #crop { width:256px; height:256px; }
@@ -56,7 +59,7 @@
 <main>
   <section>
     <div class="vids">
-      <div class="vwrap"><video id="main" preload="auto" muted playsinline></video><canvas id="over"></canvas><div id="banner"></div></div>
+      <div class="vwrap" id="vp"><div id="stage"><video id="main" preload="auto" muted playsinline></video><canvas id="over"></canvas></div><div id="banner"></div><div id="zoomtag"></div></div>
       <div id="cropbox"><div style="color:var(--dim);font-size:12px;margin-bottom:4px">Recadrage s3 (± 1 s autour du point bas)</div>
         <video id="crop" preload="auto" muted loop playsinline></video></div>
     </div>
@@ -66,11 +69,13 @@
       <button data-jump="-0.5">− 0,5 s</button><button data-jump="0.5">+ 0,5 s</button>
       <button id="bBot">→ point bas annoté</button>
       <select id="rate"><option>0.25</option><option>0.5</option><option selected>1</option></select>
+      <button id="bZin">🔍 +</button><button id="bZout">🔍 −</button><button id="bZ0">taille réelle</button>
       <span class="t" id="time"></span>
     </div>
     <div class="help">
       <kbd>espace</kbd> lecture · <kbd>←</kbd><kbd>→</kbd> image par image · <kbd>A</kbd> point bas annoté ·
       <kbd>B</kbd> marquer le point bas ici · <kbd>H</kbd> puis clic : pli de la hanche · <kbd>G</kbd> puis clic : haut du genou ·
+      <kbd>molette</kbd> ou pincement : zoom sur la vidéo · glisser : déplacer · <kbd>+</kbd><kbd>−</kbd> zoom · <kbd>0</kbd> taille réelle ·
       <kbd>1</kbd>–<kbd>4</kbd> avis profondeur · <kbd>Entrée</kbd> enregistrer et suivant · <kbd>N</kbd> suivant sans enregistrer
     </div>
   </section>
@@ -95,6 +100,8 @@ const LABELS = {
 const TITLES = {avis_profondeur:"Votre avis sur la profondeur", cause:"Cause de l'erreur", recadrage:"Recadrage"};
 let D, queue = "profil", items = [], cur = 0, rev = {}, mode = null, pts = {};
 const V = document.getElementById("main"), C = document.getElementById("crop"), O = document.getElementById("over");
+const VP = document.getElementById("vp"), ST = document.getElementById("stage");
+let Z = {z: 1, x: 0, y: 0}, drag = null, dragged = false;
 
 async function load() {
   D = await (await fetch("/api/data")).json();
@@ -137,7 +144,7 @@ function show() {
   V.src = `/media/clip/${r.clip_id}.mp4`; C.src = `/media/crop/${r.clip_id}.mp4`;
   V.onloadedmetadata = () => { V.currentTime = r.t_bas_annote_clip > 0 ? Math.max(r.t_bas_annote_clip - 2, 0) : 0; fit(); };
   C.oncanplay = () => C.play();
-  pts = {};
+  pts = {}; zoomReset();
   if (old.hanche_x) pts.H = [+old.hanche_x, +old.hanche_y];
   if (old.genou_x) pts.G = [+old.genou_x, +old.genou_y];
   const f = D.queue_fields[queue];
@@ -161,7 +168,41 @@ function show() {
   document.getElementById("cropbox").style.display = queue === "profil" ? "none" : "";
   setMode(null); draw();
 }
-function fit() { O.width = V.clientWidth; O.height = V.clientHeight; draw(); }
+function fit() { O.style.width = V.clientWidth + "px"; O.style.height = V.clientHeight + "px"; Z.x = clampX(Z.x); Z.y = clampY(Z.y); applyZoom(); }
+// --- Zoom dans la vidéo (indépendant du zoom de la page) ---
+const ZMAX = 8;
+function clampX(x) { return Math.min(0, Math.max(VP.clientWidth * (1 - Z.z), x)); }
+function clampY(y) { return Math.min(0, Math.max(VP.clientHeight * (1 - Z.z), y)); }
+function applyZoom() {
+  ST.style.transform = `translate(${Z.x}px, ${Z.y}px) scale(${Z.z})`;
+  const r = Math.min(Z.z, 4) * (window.devicePixelRatio || 1);   // canevas net même zoomé
+  O.width = Math.round(V.clientWidth * r); O.height = Math.round(V.clientHeight * r);
+  const t = document.getElementById("zoomtag"); t.style.display = Z.z > 1.001 ? "block" : "none"; t.textContent = `zoom ×${Z.z.toFixed(1).replace(".", ",")}`;
+  draw();
+}
+function zoomAt(f, cx, cy) {            // cx, cy : point fixe, en px dans la fenêtre vidéo
+  const nz = Math.min(ZMAX, Math.max(1, Z.z * f)); if (nz === Z.z) return;
+  Z.x = cx - (cx - Z.x) * nz / Z.z; Z.y = cy - (cy - Z.y) * nz / Z.z; Z.z = nz;
+  Z.x = clampX(Z.x); Z.y = clampY(Z.y); applyZoom();
+}
+function zoomReset() { Z = {z: 1, x: 0, y: 0}; applyZoom(); }
+VP.addEventListener("wheel", e => {    // molette et pincement du pavé tactile (ctrlKey) : zoom vidéo, pas la page
+  e.preventDefault(); const b = VP.getBoundingClientRect();
+  const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+  zoomAt(Math.exp(-d * (e.ctrlKey ? 0.01 : 0.002)), e.clientX - b.left, e.clientY - b.top);
+}, {passive: false});
+VP.addEventListener("mousedown", e => { if (e.button !== 0) return; drag = {x: e.clientX, y: e.clientY, ox: Z.x, oy: Z.y}; dragged = false; });
+window.addEventListener("mousemove", e => {
+  if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!dragged && Math.hypot(dx, dy) < 4) return;
+  dragged = true; VP.classList.add("drag");
+  Z.x = clampX(drag.ox + dx); Z.y = clampY(drag.oy + dy); ST.style.transform = `translate(${Z.x}px, ${Z.y}px) scale(${Z.z})`;
+});
+window.addEventListener("mouseup", () => { drag = null; VP.classList.remove("drag"); });
+function zoomKey(f) { zoomAt(f, VP.clientWidth / 2, VP.clientHeight / 2); }
+document.getElementById("bZin").onclick = () => zoomKey(1.5);
+document.getElementById("bZout").onclick = () => zoomKey(1 / 1.5);
+document.getElementById("bZ0").onclick = zoomReset;
 function setMode(m) {
   if (m && !document.getElementById("ptinfo")) { msg(`Pas de points dans la file « ${queue} » : passez à « profil » ou « erreurs ».`, true); return; }
   mode = m; O.style.pointerEvents = m ? "auto" : "none"; O.style.cursor = m ? "crosshair" : "";
@@ -175,7 +216,7 @@ function ptText() {
   return s.join("<br>");
 }
 O.addEventListener("click", e => {
-  if (!mode) return; const b = O.getBoundingClientRect();
+  if (!mode || dragged) { dragged = false; return; } const b = O.getBoundingClientRect();
   pts[mode] = [(e.clientX - b.left) / b.width, (e.clientY - b.top) / b.height];
   if (!document.getElementById("tbas")?.value) markBottom();
   setMode(null); draw();
@@ -184,9 +225,10 @@ function draw() {
   const g = O.getContext("2d"); g.clearRect(0, 0, O.width, O.height);
   for (const [k, c] of [["H", "#ff5a5a"], ["G", "#4f9dff"]]) if (pts[k]) {
     const x = pts[k][0] * O.width, y = pts[k][1] * O.height;
-    g.strokeStyle = c; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 7, 0, 7); g.stroke();
-    g.beginPath(); g.moveTo(0, y); g.lineTo(O.width, y); g.setLineDash([4, 4]); g.stroke(); g.setLineDash([]);
-    g.fillStyle = c; g.font = "bold 13px sans-serif"; g.fillText(k === "H" ? "hanche" : "genou", x + 10, y - 8);
+    const u = O.width / (O.clientWidth || O.width) / Z.z;    // 1 px écran en px du canevas
+    g.strokeStyle = c; g.lineWidth = 2 * u; g.beginPath(); g.arc(x, y, 7 * u, 0, 7); g.stroke();
+    g.beginPath(); g.moveTo(0, y); g.lineTo(O.width, y); g.setLineDash([4 * u, 4 * u]); g.stroke(); g.setLineDash([]);
+    g.fillStyle = c; g.font = `bold ${13 * u}px sans-serif`; g.fillText(k === "H" ? "hanche" : "genou", x + 10 * u, y - 8 * u);
   }
   const i = document.getElementById("ptinfo"); if (i && !mode) i.innerHTML = ptText();
 }
@@ -220,6 +262,7 @@ V.ontimeupdate = () => { const r = items[cur]; document.getElementById("time").t
 window.onresize = fit;
 document.addEventListener("keydown", e => {
   if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" && e.target.type === "text") { if (e.key === "Escape") e.target.blur(); return; }
+  if (e.metaKey || e.ctrlKey) return;            // laisser ⌘+ / ⌘− au navigateur
   const k = e.key.toLowerCase();
   if (k === " ") { e.preventDefault(); V.paused ? V.play() : V.pause(); }
   else if (k === "arrowleft") { e.preventDefault(); V.pause(); V.currentTime -= 1 / FPS; }
@@ -229,6 +272,9 @@ document.addEventListener("keydown", e => {
   else if (k === "h") { V.pause(); setMode("H"); }
   else if (k === "g") { V.pause(); setMode("G"); }
   else if (k === "escape") setMode(null);
+  else if (k === "+" || k === "=") zoomKey(1.5);
+  else if (k === "-" || k === "_") zoomKey(1 / 1.5);
+  else if (k === "0") zoomReset();
   else if ("1234".includes(k) && k) { const o = document.querySelectorAll("input[name=avis_profondeur]")[+k - 1]; if (o) o.checked = true; }
   else if (k === "enter") { e.preventDefault(); save(); }
   else if (k === "n") { cur = Math.min(cur + 1, items.length - 1); refresh(false); show(); }
