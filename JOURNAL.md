@@ -1001,3 +1001,14 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
 - **15:08** File `scripts/stab_s3.sh` lancée (`nohup caffeinate -i`, PID 89607) : crop (4 processus) →
   planche → extraction V-JEPA (~46 min) → sonde attentive → éval ; arrêt de sécurité à 21 h 50.
   Journal `logs/stab_s3.log`, fin `logs/stab_s3.done`. Ne touche pas aux dossiers s3 de la nuit.
+- **16:12** File `stab_s3.sh` terminée (crop 4 min, extraction 52 min, sonde 8 min, éval). 37 essais sans
+  recadrage stabilisé (« pas d'athlète suivie » dans la fenêtre : l'ancien recadrage les remplissait
+  par extrapolation). Comparaison sur les **1 808 essais communs** (170 refus profondeur), sonde
+  attentive, `logs/stab_s3*.log` :
+  - CV athlète : s3 0,751 → stab 0,745 (écart −0,006, IC 95 % [−0,044 ; +0,031]) ;
+  - CV retransmission : s3 0,682 → stab 0,705 (écart +0,024, IC 95 % [−0,017 ; +0,065]) ;
+  - juge de profondeur 3 voies : 0,785 → 0,783 (athlète), 0,749 → 0,751 (retransmission) ;
+  - essais à sauts (176) : 0,572 → 0,677 (athlète), 0,456 → 0,487 (retransmission).
+  **Conclusion : la saccade ne limite pas le modèle.** Gain non significatif ; sur les essais à sauts,
+  le problème est surtout que la pose suit la mauvaise personne, ce que la stabilisation ne corrige
+  pas. Le juge officiel reste sur s3 ; la nuit 1.7 reste sur s3.

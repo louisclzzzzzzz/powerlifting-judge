@@ -117,7 +117,10 @@ n'ajouter V-JEPA que s'il apporte quelque chose de profil.**
   - images dupliquées (vidéos 60 i/s dont 1/3 d'images répétées : Druskininkai, Malaga, Malte) :
     pas d'effet visible (AUC 0,76 sur ces essais) ;
   - micro-tremblement (cadre qui suit la pose à 15 i/s, en escalier) : ~0,4 % du côté, pas d'effet net.
-  → piste : **recadrage stabilisé** (cadre fixe par plan, sans saut vers les aides), étape 1.9.
+  → **recadrage stabilisé** testé le 12 déc. (`--stable`, `*_s3stab`) : pas de gain significatif
+  (sonde, CV retransmission 0,682 → 0,705, IC 95 % de l'écart [−0,017 ; +0,065] ; juge 3 voies
+  inchangé). La saccade n'est pas le facteur limitant ; le vrai défaut est la pose qui suit un aide
+  ou un arbitre (choix de l'athlète dans `pose_features.athlete_track`). Juge officiel inchangé (s3).
 - [ ] 2.4 Trouver des vidéos de profil jugées par des arbitres (compétitions locales, clubs) ou
   en filmer : il faut les lumières de chaque essai. L'outil servira à les saisir.
 
