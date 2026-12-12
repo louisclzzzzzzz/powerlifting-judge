@@ -968,7 +968,7 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
 - **13:00** Outil de révision : la touche H ne faisait rien dans la file `erreurs` (points prévus seulement pour
   `profil`, sans message). Corrigé : points hanche/genou et point bas aussi dans `erreurs`, message clair dans
   `recadrages`, bandeau jaune sur la vidéo pendant le placement, Échap pour annuler. Serveur relancé.
-- 14:35 — **Outil de révision : zoom dans la vidéo** (`src/depth_review_ui.html`), à la demande. Molette ou
+- **14:35** Outil de révision : zoom dans la vidéo (`src/depth_review_ui.html`), à la demande. Molette ou
   pincement du pavé tactile = zoom ×1 à ×8 autour du curseur, sans zoomer la page ; glisser = déplacer ;
   `+` / `−` / `0` et boutons « 🔍 + », « 🔍 − », « taille réelle ». Le zoom revient à ×1 à chaque clip.
   Les points hanche/genou restent en coordonnées normalisées de l'image entière : vérifié (clic à
