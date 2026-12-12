@@ -60,7 +60,10 @@ FEATS = ROOT / "data" / "features" / "pose_features.csv"   # squats_v1.csv
 
 
 def feats_path(dataset: str) -> Path:
-    return FEATS if dataset == "squats_v1.csv" else FEATS.with_name(f"pose_features__{Path(dataset).stem}.csv")
+    g = "__g" if os.environ.get("PL_GROUP_FILTER") == "1" else ""   # choix d'athlète corrigé (12 déc.)
+    if dataset == "squats_v1.csv" and not g:
+        return FEATS
+    return FEATS.with_name(f"pose_features__{Path(dataset).stem}{g}.csv")
 
 
 def run_name(dataset: str) -> str:
@@ -106,6 +109,10 @@ def iou(a: np.ndarray, b: np.ndarray) -> np.ndarray:
     return inter / (ar(a)[:, None] + ar(b)[None, :] - inter + 1e-6)
 
 
+GROUP_FILTER = os.environ.get("PL_GROUP_FILTER") == "1"
+IMG_W = [1280.0]   # largeur de l'image, fixée par athlete_track (z["size"])
+
+
 def athlete_scores(bb: np.ndarray, kp: np.ndarray, cf: np.ndarray) -> np.ndarray:
     """Score « athlète » de chaque personne d'une image. bb [P,5], kp [P,17,2], cf [P,17]."""
     valid = ~np.isnan(bb[:, 0])
@@ -114,9 +121,22 @@ def athlete_scores(bb: np.ndarray, kp: np.ndarray, cf: np.ndarray) -> np.ndarray
         return s
     v = np.where(valid)[0]
     b = bb[v]
-    x_mid = (np.nanmin(b[:, 0]) + np.nanmax(b[:, 2])) / 2
-    group_w = max(np.nanmax(b[:, 2]) - np.nanmin(b[:, 0]), 1.0)
-    bottom_med = np.median(b[:, 3])
+    g = b
+    if GROUP_FILTER:
+        # le « groupe » (athlète + suiveurs) sert de repère pour « central » : on en écarte les
+        # silhouettes coupées par le bord gauche ou droit (personne en bord d'image à Reno, officiel
+        # assis au premier plan à Commonwealth) et les petites (public, arbitres au loin), qui
+        # décalaient le centre vers un suiveur (révision du 12 déc.)
+        W = IMG_W[0]
+        hgt = b[:, 3] - b[:, 1]
+        edge = (b[:, 0] <= 0.01 * W) | (b[:, 2] >= 0.99 * W)     # coupée par le bord gauche ou droit
+        inside = ~edge if (~edge).any() else np.ones(len(b), bool)
+        keep = inside & (hgt >= 0.6 * np.nanmax(hgt[inside]))
+        if keep.sum() >= 1:
+            g = b[keep]
+    x_mid = (np.nanmin(g[:, 0]) + np.nanmax(g[:, 2])) / 2
+    group_w = max(np.nanmax(g[:, 2]) - np.nanmin(g[:, 0]), 1.0)
+    bottom_med = np.median(g[:, 3])
     sho_all = []
     for p in v:
         if min(cf[p, LSH], cf[p, RSH]) > KP_THR:
@@ -180,6 +200,7 @@ def athlete_track(z, cuts: np.ndarray | None = None) -> tuple[np.ndarray, np.nda
     """Indice de la personne athlète à chaque image (−1 si personne) et coupes de caméra."""
     bb, kp, cf = z["bbox"], z["kpts"], z["conf"]
     T, P = bb.shape[:2]
+    IMG_W[0] = float(z["size"][0])
     if cuts is None:
         cuts = cuts_of(z["hist"])
     unary = np.stack([athlete_scores(bb[t], kp[t], cf[t]) for t in range(T)])  # T P

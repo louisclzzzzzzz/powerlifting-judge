@@ -6,7 +6,7 @@
 cd "$(dirname "$0")/.." || exit 1
 LOG=logs/nuit_profondeur_17.log
 PY="nice -n 10 .venv-mlx/bin/python"
-START=$(date -j -f "%Y-%m-%d %H:%M" "2026-12-12 22:00" +%s)
+START=$(date -j -f "%Y-%m-%d %H:%M" "2026-12-12 16:25" +%s)   # avancé de 22 h à 16 h 25 à la demande (12 déc.)
 DEADLINE=$(date -j -f "%Y-%m-%d %H:%M" "2026-12-13 07:00" +%s)
 note() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*" | tee -a "$LOG"; }
 

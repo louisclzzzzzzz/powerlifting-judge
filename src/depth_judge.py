@@ -39,6 +39,7 @@ Sorties (ignorées par git) :
 from __future__ import annotations
 
 import argparse
+import os
 import warnings
 import json
 import subprocess
@@ -63,10 +64,13 @@ NFRAMES = 64
 
 
 STABLE = False     # --stable : recadrage stabilisé, dossiers suffixés « stab »
+# PL_GROUP_FILTER=1 : choix de l'athlète corrigé (pose_features.GROUP_FILTER, 12 déc.) ; recadrages,
+# variables squelette et évaluation suffixés « g », sans toucher aux fichiers de référence
+GROUP = os.environ.get("PL_GROUP_FILTER") == "1"
 
 
 def tag(scale: float) -> str:
-    return f"s{scale:g}" + ("stab" if STABLE else "")
+    return f"s{scale:g}" + ("stab" if STABLE else "") + ("g" if GROUP else "")
 
 
 def crop_dirs(scale: float) -> tuple[Path, Path]:
@@ -163,6 +167,8 @@ def fusion_score(*scores: np.ndarray, mask: np.ndarray) -> np.ndarray:
 
 def evaluate(dataset: str) -> None:
     stem = Path(dataset).stem
+    out_stem = stem + ("__g" if GROUP else "")
+    fusion_variant = FUSION_VARIANT + ("g" if GROUP else "")
     df = load(dataset)
     rows, oof = [], pd.DataFrame({"clip_id": df.clip_id, "athlete": df.athlete, "broadcast": df.broadcast,
                                   "result": df.result, "reason": df.reason, "n_depth": df.n_depth,
@@ -178,7 +184,7 @@ def evaluate(dataset: str) -> None:
 
     # bases sans apprentissage (identiques pour les deux CV)
     add("n_essai", "-", df.attempt.values)
-    pf_path = FEAT / f"pose_features__{stem}.csv"
+    pf_path = FEAT / f"pose_features__{out_stem}.csv"
     if pf_path.exists():
         pf = df[["clip_id"]].merge(pd.read_csv(pf_path)[["clip_id", "depth_max", "thigh_angle_max"]],
                                    on="clip_id", how="left")
@@ -227,7 +233,7 @@ def evaluate(dataset: str) -> None:
     # pli (le squelette n'apprend rien), donc pas de fuite. Le squelette compte surtout de profil.
     official = None
     for cv in ("athlete", "broadcast"):
-        cols = [f"juge_actuel_p_nolift__{cv}", f"attn_{FUSION_VARIANT}_ndepth__{cv}", "squelette_angle_cuisse__-"]
+        cols = [f"juge_actuel_p_nolift__{cv}", f"attn_{fusion_variant}_ndepth__{cv}", "squelette_angle_cuisse__-"]
         if all(c in oof for c in cols):
             add("juge_profondeur_2", cv, fusion_score(*(oof[c].values for c in cols[:2]), mask=df.in_pop.values))
             s = fusion_score(*(oof[c].values for c in cols), mask=df.in_pop.values)
@@ -238,19 +244,19 @@ def evaluate(dataset: str) -> None:
         out = oof[["clip_id", "athlete", "broadcast", "result", "reason", "n_depth", "y_depth", "in_pop"]].copy()
         for cv, s in official.items():
             out[f"score__{cv}"] = np.round(s, 4)
-        out.to_csv(PRED / f"depth_judge__{stem}.csv", index=False)
+        out.to_csv(PRED / f"depth_judge__{out_stem}.csv", index=False)
 
     res = pd.DataFrame(rows)
     PRED.mkdir(parents=True, exist_ok=True)
-    res.to_csv(PRED / f"depth_eval__{stem}.csv", index=False)
-    oof.to_csv(PRED / f"depth_eval__{stem}.oof.csv", index=False)
+    res.to_csv(PRED / f"depth_eval__{out_stem}.csv", index=False)
+    oof.to_csv(PRED / f"depth_eval__{out_stem}.oof.csv", index=False)
     pop = df[df.in_pop]
     summary = {"dataset": dataset, "date": time.strftime("%Y-%m-%d %H:%M"),
                "population": {"n": int(len(pop)), "refus_profondeur": int(pop.y_depth.sum()),
                               "n_depth": pop.n_depth.value_counts().sort_index().to_dict(),
                               "par_retransmission": pop.groupby("broadcast").y_depth.agg(["size", "sum"]).to_dict("index")},
                "resultats": res.to_dict("records")}
-    (PRED / f"depth_eval__{stem}.summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1, default=str))
+    (PRED / f"depth_eval__{out_stem}.summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1, default=str))
     with pd.option_context("display.width", 250, "display.max_columns", 30):
         print(f"{stem} : population {len(pop)} essais, {int(pop.y_depth.sum())} refus pour profondeur")
         print(res[["modele", "cv", "n", "M1_auc", "M1_pe", "M2_auc", "M3_spearman"]

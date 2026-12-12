@@ -1012,3 +1012,20 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   **Conclusion : la saccade ne limite pas le modèle.** Gain non significatif ; sur les essais à sauts,
   le problème est surtout que la pose suit la mauvaise personne, ce que la stabilisation ne corrige
   pas. Le juge officiel reste sur s3 ; la nuit 1.7 reste sur s3.
+- **16:58** File de nuit `nuit_profondeur_17.sh` **avancée à maintenant** à la demande : ancien processus
+  arrêté (36510, 36512), START mis à 16 h 25, relancée (PID 32174). `cache` OK à 17:05, puis `attn_centre`.
+- **17:05** **Choix de l'athlète** (`pose_features.athlete_scores`) contrôlé contre la révision à la main
+  (`scripts/athlete_check.py`) : sur les 57 clics « profil », la personne choisie au point bas est la bonne
+  dans 49 cas. Cause des 8 erreurs (Reno profil) : une silhouette coupée au bord gauche de l'image
+  entrait dans le « groupe » qui sert de repère au critère « central », qui glissait vers l'aide arrière
+  (lui aussi accroupi). Correctif `PL_GROUP_FILTER=1` : le repère ignore les silhouettes coupées par le
+  bord gauche ou droit et les petites (< 0,6 × la plus grande). Résultat : clics **56/57** ; cas « cadre
+  l'aide » de la révision : 3 corrigés sur 15 ; cas jugés bons : 3 changés sur 188. Sur 2 109 essais, le
+  choix au point bas change pour 171 : Commonwealth 44 %, Reno 16 %, ailleurs ≤ 9 %. Contrôle à l'œil
+  (`scripts/athlete_sheet.py`, `logs/athlete_compare_sheet.jpg`) : presque toujours mieux, en particulier
+  à Commonwealth où l'ancien choix était l'aide latéral. 1re version écartée : filtre de hauteur seul
+  (gardait l'officiel assis au premier plan à Commonwealth).
+- **17:06** File `scripts/athlete_g.sh` lancée (`nohup caffeinate -i`) : variables squelette → recadrage
+  s3g → extraction V-JEPA → sonde attentive → évaluation, tout suffixé `g`
+  (`pose_features__squats_v7__g.csv`, `depth_crop_s3g`, `vitl-depth-s3g`, `depth_eval__squats_v7__g.*`).
+  En parallèle de la file de nuit (64 Go de mémoire, 81 % libres). Journal `logs/athlete_g.log`.
