@@ -3,7 +3,7 @@
 Prototype sur une vidéo : Mondial IPF Classic 2025 (Chemnitz), femmes −69 kg, groupe B
 ([CNDv4MzYW7c](https://www.youtube.com/watch?v=CNDv4MzYW7c)), résultats OpenPowerlifting
 `ipf/2503`. Le dépôt ne contient que les annotations (URL + timecodes + labels). Le détail
-des commandes est dans le [README](README.md).
+des commandes est dans le [PIPELINE](PIPELINE.md).
 
 ## 1. En bref
 
@@ -288,7 +288,7 @@ Clips où le genou de la personne choisie ne descend jamais sous 130° (mauvaise
 
 Même chaîne que le squat, appliquée aux deux autres mouvements des **23 vidéos** encore sur le
 disque (7 retransmissions : Reno 2026 ×17, Malte 2026, Malte juniors 2024, Commonwealth 2026,
-Malaga 2025 ×2, Croatie 2024, Tartu 2023). Commandes : [README](README.md), section « Développé
+Malaga 2025 ×2, Croatie 2024, Tartu 2023). Commandes : [PIPELINE](PIPELINE.md), section « Développé
 couché et soulevé de terre ». Journal détaillé : [JOURNAL.md](JOURNAL.md), 13 déc.
 
 ### 8.1 Données
@@ -383,3 +383,26 @@ Ce que le squelette ajoute au contexte (écart d'AUC apparié, IC 95 %) :
 - **Correspondance carton → motif** non relue par un humain (`a_verifier: true`).
 - **Une retransmission domine** (Reno, masters) : les chiffres par retransmission
   (`lift_eval__<lift>.summary.json`, `par_retransmission`) portent sur 25 à 108 essais ailleurs.
+
+### 8.5 V-JEPA apprend-il le décor ? Deux parades testées (13 déc., matin)
+
+Sur une retransmission inconnue, la sonde V-JEPA tombe à 0,62-0,63. Deux parades usuelles ont été
+testées (`src/lift_vjepa.py`), sonde inchangée (moyenne temporelle, C = 0,1).
+
+- **Normalisation par retransmission** (z-score des embeddings par retransmission, sans label),
+  sur tous les essais, CV retransmission : bench 0,630 → 0,628 (écart −0,00 [−0,02 ; +0,02]) ;
+  deadlift 0,620 → **0,684** (+0,06 [+0,03 ; +0,10]). Au deadlift, les scores étaient très décalés
+  d'une retransmission à l'autre (score moyen 0,73 à Reno, 0,03 au Commonwealth) ; la normalisation
+  corrige ce décalage. Au bench, le décalage est faible : le problème est le classement à
+  l'intérieur de Reno quand Reno est laissée dehors (AUC 0,62 ; 70 % des essais retirés de
+  l'entraînement).
+- **Recadrage sur l'athlète**, pilote apparié (mêmes clips, mêmes plis) sur 289 essais de bench et
+  288 de deadlift (≤ 20 refus et ≤ 30 valides par retransmission). Boîtes tirées du suivi du
+  squelette, carré fixe par plan. CV retransmission : bench +0,02 [−0,06 ; +0,09], deadlift
+  +0,01 [−0,04 ; +0,06]. CV athlète : −0,04 et −0,05 (le décor aide quand la caméra est connue).
+
+Conclusion : au squat, le recadrage faisait gagner environ 0,08 sur une caméra inconnue. Ici, le
+pilote ne montre pas un tel saut : il exclut un gain de cet ordre au deadlift (borne haute +0,06) et
+le rend peu probable au bench. Le calcul complet n'a pas été lancé. La normalisation est à garder
+pour le deadlift. Ce qui manque surtout, ce sont d'autres caméras que Reno et des moments clés plus
+sûrs (19 % de fenêtres fixes), que le recadrage ne corrige pas.

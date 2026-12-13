@@ -19,6 +19,7 @@ data/clips/*
 *.jpeg
 *.png
 !docs/**/*.png
+# Exception décidée le 13 déc. 2026 : courts GIF d'illustration du README (docs/media/*.gif)
 
 # Python / env
 .venv/

@@ -16,7 +16,9 @@ moments clés tirés du squelette (`src/lift_features.py`). Jeux : `bench_v1.csv
 | [PLAN_PROFONDEUR.md](PLAN_PROFONDEUR.md) | **Feuille de route en cours** (depuis le 9 déc.) : juge de profondeur, métrique de référence, étapes à cocher |
 | [JOURNAL.md](JOURNAL.md) | **Journal de bord** daté : ce qui a été fait, lancé, décidé, et ce qui est en cours |
 | [DONNEES.md](DONNEES.md) | Photographie des données et des résultats (sources, annotations, disque, chiffres clés) |
-| [README.md](README.md) | Pipeline de construction du jeu de données, commandes étape par étape |
+| [README.md](README.md) | Présentation publique du projet (GitHub `louisclzzzzzzz/powerlifting-judge`), GIF dans `docs/media/` |
+| [PIPELINE.md](PIPELINE.md) | Pipeline de construction du jeu de données, commandes étape par étape |
+| [docs/rapport/rapport.pdf](docs/rapport/rapport.pdf) | Rapport exécutif de 6 pages (LaTeX), même méthode sur les trois mouvements |
 | [REPORT.md](REPORT.md) | Rapport : v0 (une vidéo), cas d'échec, baseline squelette (§7) |
 | `graphify-out/GRAPH_REPORT.md` | Carte du code (modules centraux, communautés) |
 

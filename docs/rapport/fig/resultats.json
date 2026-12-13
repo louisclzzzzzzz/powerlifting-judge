@@ -1,0 +1,44 @@
+{
+ "squat|athlete": {
+  "essai": 0.67,
+  "contexte": 0.677,
+  "squelette": 0.768,
+  "vjepa": 0.806,
+  "fusion": 0.829
+ },
+ "bench|athlete": {
+  "essai": 0.785,
+  "contexte": 0.798,
+  "squelette": 0.851,
+  "vjepa": 0.808,
+  "fusion": 0.874
+ },
+ "deadlift|athlete": {
+  "essai": 0.785,
+  "contexte": 0.781,
+  "squelette": 0.832,
+  "vjepa": 0.777,
+  "fusion": 0.845
+ },
+ "squat|broadcast": {
+  "essai": 0.67,
+  "contexte": 0.678,
+  "squelette": 0.731,
+  "vjepa": 0.722,
+  "fusion": 0.778
+ },
+ "bench|broadcast": {
+  "essai": 0.785,
+  "contexte": 0.799,
+  "squelette": 0.802,
+  "vjepa": 0.634,
+  "fusion": 0.778
+ },
+ "deadlift|broadcast": {
+  "essai": 0.785,
+  "contexte": 0.775,
+  "squelette": 0.837,
+  "vjepa": 0.623,
+  "fusion": 0.783
+ }
+}

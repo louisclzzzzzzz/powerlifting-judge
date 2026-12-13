@@ -1,0 +1,241 @@
+queue,clip_id,avis_profondeur,cause,recadrage,t_bas_clip,hanche_x,hanche_y,genou_x,genou_y,note,revu_le
+erreurs,KVWuV0CyXiM_sq_027,invisible,angle_camera,,20.500,0.3953,0.5764,0.4384,0.6343,,2026-12-12 12:57:42
+erreurs,X7F5HwnYSbw_sq_005,invisible,pose_ou_recadrage,,21.000,0.4884,0.6818,0.4174,0.6901,"cadre le spoteur
+",2026-12-12 12:58:56
+erreurs,FCTZ73jEeHM_sq_006,,angle_camera,,20.333,,,,,,2026-12-12 13:00:06
+erreurs,X7F5HwnYSbw_sq_026,au_dessus,vraie_erreur_modele,,20.267,0.4744,0.7562,0.4279,0.7624,,2026-12-12 13:02:08
+erreurs,c3miZsS-l68_sq_044,sous_le_genou,pose_ou_recadrage,,19.200,,,,,cadre spoteur gauche,2026-12-12 13:02:51
+erreurs,8HyLg6L1Nyo_sq_017,,autre,,,,,,,essai non terminé,2026-12-12 13:03:35
+erreurs,X7F5HwnYSbw_sq_010,au_dessus,vraie_erreur_modele,,20.700,0.4930,0.7397,0.4686,0.7562,,2026-12-12 13:04:43
+erreurs,Bgu2BWL8hHY_sq_031,au_dessus,vraie_erreur_modele,,21.167,0.6035,0.6777,0.5733,0.7025,point bas totalement loupé ,2026-12-12 13:07:17
+erreurs,kHoc8AY4bgo_sq_045,limite,label_douteux,,20.000,0.4953,0.5909,0.5244,0.5930,,2026-12-12 13:08:29
+erreurs,Bq-Xi243f04_sq_043,au_dessus,vraie_erreur_modele,,21.400,0.4988,0.6901,0.4430,0.7066,,2026-12-12 13:25:56
+erreurs,IzxiCh9mlXI_sq_048,limite,angle_camera,,20.200,,,,,,2026-12-12 13:26:24
+erreurs,Bgu2BWL8hHY_sq_052,limite,angle_camera,,20.833,,,,,,2026-12-12 13:35:37
+erreurs,c3miZsS-l68_sq_016,invisible,pose_ou_recadrage,,18.733,,,,,cadre spoteur ,2026-12-12 13:36:07
+erreurs,X7F5HwnYSbw_sq_055,au_dessus,vraie_erreur_modele,,17.933,0.4698,0.6983,0.4419,0.7273,,2026-12-12 13:36:29
+erreurs,KVWuV0CyXiM_sq_028,limite,angle_camera,,20.033,,,,,,2026-12-12 13:36:55
+erreurs,huO-oHQcm_4_sq_045,limite,vraie_erreur_modele,,20.867,0.4872,0.7169,0.4628,0.7293,,2026-12-12 13:37:22
+erreurs,Bgu2BWL8hHY_sq_049,limite,pose_ou_recadrage,,21.400,0.5291,0.6736,0.5570,0.6756,"cadre spoteur à droite
+",2026-12-12 13:38:13
+erreurs,kq6KUshvl1A_sq_076,limite,angle_camera,,20.600,,,,,,2026-12-12 13:38:30
+erreurs,jmJI3xfxC00_sq_012,limite,angle_camera,,20.400,,,,,,2026-12-12 13:39:22
+erreurs,mA3bN8JZaGE_sq_030,limite,occlusion,,,,,,,,2026-12-12 13:39:50
+erreurs,JEVTczyf45w_sq_013,au_dessus,vraie_erreur_modele,,18.033,0.4488,0.6756,0.5070,0.7025,,2026-12-12 13:51:24
+erreurs,FaOpagHT7-M_sq_007,limite,angle_camera,,20.600,,,,,,2026-12-12 13:51:50
+erreurs,Bq-Xi243f04_sq_022,limite,pose_ou_recadrage,,19.900,,,,,cadre le spoteur,2026-12-12 13:52:20
+erreurs,JEVTczyf45w_sq_044,invisible,occlusion,,20.167,,,,,,2026-12-12 13:52:41
+erreurs,B-10Aml7LEQ_sq_008,au_dessus,occlusion,,20.400,0.4651,0.5971,0.5209,0.6529,,2026-12-12 13:53:15
+erreurs,B-10Aml7LEQ_sq_020,invisible,occlusion,,19.367,,,,,,2026-12-12 13:53:42
+erreurs,Bgu2BWL8hHY_sq_009,sous_le_genou,pose_ou_recadrage,,20.333,0.5477,0.7066,0.4965,0.6880,cadre le spoteur,2026-12-12 13:54:06
+erreurs,wxxHK8ndIvc_sq_045,limite,occlusion,,20.833,,,,,,2026-12-12 13:54:38
+erreurs,7_90qt_-zOE_sq_046,au_dessus,vraie_erreur_modele,,19.467,0.5116,0.6384,0.4419,0.6715,le cadrage saute du spoteur vers l'athlète au début,2026-12-12 13:55:25
+erreurs,7_90qt_-zOE_sq_038,invisible,occlusion,,19.600,,,,,,2026-12-12 13:56:04
+recadrages,7_90qt_-zOE_sq_066,,,mauvaise_personne,,,,,,,2026-12-12 14:15:13
+recadrages,EfFKTdSTrMc_sq_047,,,bon,,,,,,,2026-12-12 14:15:25
+recadrages,vdFOExXQMVQ_sq_053,,,bon,,,,,,,2026-12-12 14:15:43
+recadrages,vdFOExXQMVQ_sq_044,,,bon,,,,,,,2026-12-12 14:15:45
+recadrages,EfFKTdSTrMc_sq_041,,,bon,,,,,,,2026-12-12 14:15:50
+recadrages,EfFKTdSTrMc_sq_028,,,genou_hors_cadre,,,,,,genou gauche hors cadre,2026-12-12 14:16:02
+recadrages,KmJs0mtZOEM_sq_032,,,bon,,,,,,,2026-12-12 14:16:06
+recadrages,kB-pq-8VMqM_sq_047,,,bon,,,,,,,2026-12-12 14:16:08
+recadrages,FaOpagHT7-M_sq_014,,,bon,,,,,,,2026-12-12 14:16:11
+recadrages,wQkrGcbSMko_sq_023,,,bon,,,,,,,2026-12-12 14:16:13
+recadrages,E5yr-3fF8KM_sq_027,,,bon,,,,,,,2026-12-12 14:16:16
+recadrages,FaOpagHT7-M_sq_029,,,bon,,,,,,,2026-12-12 14:16:17
+recadrages,FaOpagHT7-M_sq_032,,,bon,,,,,,,2026-12-12 14:16:19
+recadrages,FaOpagHT7-M_sq_022,,,bon,,,,,,,2026-12-12 14:16:21
+recadrages,FaOpagHT7-M_sq_031,,,bon,,,,,,,2026-12-12 14:16:22
+recadrages,FaOpagHT7-M_sq_019,,,bon,,,,,,,2026-12-12 14:16:24
+recadrages,kq6KUshvl1A_sq_007,,,bon,,,,,,,2026-12-12 14:16:28
+recadrages,kq6KUshvl1A_sq_041,,,hanche_hors_cadre,,,,,,"plan trop étroit centré sur les genoux, hanches non visibles sur la fin",2026-12-12 14:17:02
+recadrages,wQkrGcbSMko_sq_009,,,bon,,,,,,,2026-12-12 14:17:05
+recadrages,NWIq5HReOvQ_sq_020,,,hanche_hors_cadre,,,,,,plan trop réduit,2026-12-12 14:17:22
+recadrages,FaOpagHT7-M_sq_023,,,bon,,,,,,,2026-12-12 14:17:24
+recadrages,wQkrGcbSMko_sq_056,,,genou_hors_cadre,,,,,,rien n'est cadré plan bcp trop étroit,2026-12-12 14:17:45
+recadrages,wQkrGcbSMko_sq_057,,,bon,,,,,,,2026-12-12 14:17:49
+recadrages,NWIq5HReOvQ_sq_038,,,bon,,,,,,,2026-12-12 14:17:51
+recadrages,FaOpagHT7-M_sq_020,,,bon,,,,,,,2026-12-12 14:17:53
+recadrages,KmJs0mtZOEM_sq_042,,,bon,,,,,,,2026-12-12 14:17:56
+recadrages,FaOpagHT7-M_sq_010,,,bon,,,,,,,2026-12-12 14:17:58
+recadrages,FaOpagHT7-M_sq_012,,,bon,,,,,,,2026-12-12 14:17:59
+recadrages,FaOpagHT7-M_sq_013,,,bon,,,,,,,2026-12-12 14:18:01
+recadrages,wQkrGcbSMko_sq_062,,,bon,,,,,,,2026-12-12 14:18:05
+recadrages,kq6KUshvl1A_sq_090,,,bon,,,,,,,2026-12-12 14:18:08
+recadrages,KmJs0mtZOEM_sq_046,,,bon,,,,,,,2026-12-12 14:18:10
+recadrages,kq6KUshvl1A_sq_017,,,bon,,,,,,,2026-12-12 14:18:13
+recadrages,FaOpagHT7-M_sq_018,,,bon,,,,,,,2026-12-12 14:18:16
+recadrages,kB-pq-8VMqM_sq_036,,,bon,,,,,,,2026-12-12 14:18:19
+recadrages,7_90qt_-zOE_sq_056,,,bon,,,,,,,2026-12-12 14:18:22
+recadrages,7_90qt_-zOE_sq_064,,,bon,,,,,,,2026-12-12 14:18:33
+recadrages,kq6KUshvl1A_sq_006,,,bon,,,,,,,2026-12-12 14:18:35
+recadrages,7_90qt_-zOE_sq_013,,,hanche_hors_cadre,,,,,,"sur la remonté hanches hors cadre
+",2026-12-12 14:18:50
+recadrages,IzxiCh9mlXI_sq_035,,,bon,,,,,,,2026-12-12 14:18:55
+recadrages,NWIq5HReOvQ_sq_033,,,bon,,,,,,,2026-12-12 14:19:02
+recadrages,7_90qt_-zOE_sq_052,,,bon,,,,,,,2026-12-12 14:19:05
+recadrages,NWIq5HReOvQ_sq_023,,,bon,,,,,,,2026-12-12 14:19:07
+recadrages,NWIq5HReOvQ_sq_025,,,bon,,,,,,,2026-12-12 14:19:09
+recadrages,NWIq5HReOvQ_sq_024,,,bon,,,,,,,2026-12-12 14:19:12
+recadrages,kB-pq-8VMqM_sq_001,,,autre,,,,,,plan ultra étroit sur le ventre on ne voit rien ,2026-12-12 14:19:35
+recadrages,KmJs0mtZOEM_sq_041,,,bon,,,,,,,2026-12-12 14:19:38
+recadrages,NWIq5HReOvQ_sq_031,,,bon,,,,,,,2026-12-12 14:19:39
+recadrages,kq6KUshvl1A_sq_015,,,bon,,,,,,,2026-12-12 14:19:41
+recadrages,kq6KUshvl1A_sq_070,,,bon,,,,,,,2026-12-12 14:19:44
+recadrages,NWIq5HReOvQ_sq_009,,,bon,,,,,,,2026-12-12 14:19:46
+recadrages,EfFKTdSTrMc_sq_030,,,mauvaise_personne,,,,,,spoteur de derriere,2026-12-12 14:20:03
+recadrages,kq6KUshvl1A_sq_026,,,bon,,,,,,,2026-12-12 14:20:05
+recadrages,KVWuV0CyXiM_sq_040,,,bon,,,,,,,2026-12-12 14:20:07
+recadrages,kq6KUshvl1A_sq_073,,,bon,,,,,,,2026-12-12 14:20:10
+recadrages,kq6KUshvl1A_sq_018,,,bon,,,,,,,2026-12-12 14:20:13
+recadrages,FCTZ73jEeHM_sq_014,,,bon,,,,,,,2026-12-12 14:20:17
+recadrages,kq6KUshvl1A_sq_080,,,bon,,,,,,,2026-12-12 14:20:19
+recadrages,-0uLQyV32dg_sq_029,,,bon,,,,,,,2026-12-12 14:20:22
+recadrages,NWIq5HReOvQ_sq_032,,,bon,,,,,,,2026-12-12 14:20:24
+recadrages,FCTZ73jEeHM_sq_029,,,bon,,,,,,,2026-12-12 14:20:27
+recadrages,kq6KUshvl1A_sq_100,,,bon,,,,,,,2026-12-12 14:20:30
+recadrages,kq6KUshvl1A_sq_098,,,bon,,,,,,,2026-12-12 14:20:32
+recadrages,-0uLQyV32dg_sq_028,,,bon,,,,,,,2026-12-12 14:20:35
+recadrages,kB-pq-8VMqM_sq_058,,,bon,,,,,,,2026-12-12 14:20:37
+recadrages,FCTZ73jEeHM_sq_004,,,mauvaise_personne,,,,,,on voit tout mais cadre le spoteur de derriere,2026-12-12 14:21:06
+recadrages,FCTZ73jEeHM_sq_005,,,bon,,,,,,,2026-12-12 14:21:09
+recadrages,kq6KUshvl1A_sq_033,,,bon,,,,,,,2026-12-12 14:21:11
+recadrages,kq6KUshvl1A_sq_048,,,bon,,,,,,,2026-12-12 14:21:12
+recadrages,kq6KUshvl1A_sq_087,,,bon,,,,,,,2026-12-12 14:21:13
+recadrages,kq6KUshvl1A_sq_078,,,bon,,,,,,,2026-12-12 14:21:15
+recadrages,mYEfLA5VBYE_sq_020,,,bon,,,,,,,2026-12-12 14:21:17
+recadrages,KmJs0mtZOEM_sq_006,,,bon,,,,,,,2026-12-12 14:21:19
+recadrages,vdFOExXQMVQ_sq_052,,,bon,,,,,,,2026-12-12 14:21:22
+recadrages,X7F5HwnYSbw_sq_054,,,bon,,,,,,,2026-12-12 14:21:30
+recadrages,X7F5HwnYSbw_sq_041,,,bon,,,,,,,2026-12-12 14:21:32
+recadrages,wQkrGcbSMko_sq_012,,,bon,,,,,,,2026-12-12 14:21:35
+recadrages,mYEfLA5VBYE_sq_023,,,bon,,,,,,,2026-12-12 14:21:36
+recadrages,KVWuV0CyXiM_sq_046,,,bon,,,,,,,2026-12-12 14:21:40
+recadrages,KmJs0mtZOEM_sq_023,,,bon,,,,,,,2026-12-12 14:21:41
+recadrages,FCTZ73jEeHM_sq_013,,,bon,,,,,,,2026-12-12 14:21:44
+recadrages,vdFOExXQMVQ_sq_050,,,hanche_hors_cadre,,,,,,trop serré,2026-12-12 14:21:56
+recadrages,FCTZ73jEeHM_sq_021,,,bon,,,,,,,2026-12-12 14:22:01
+recadrages,X7F5HwnYSbw_sq_050,,,bon,,,,,,,2026-12-12 14:22:04
+recadrages,X7F5HwnYSbw_sq_055,,,bon,,,,,,,2026-12-12 14:22:05
+recadrages,FCTZ73jEeHM_sq_024,,,bon,,,,,,,2026-12-12 14:22:07
+recadrages,mYEfLA5VBYE_sq_009,,,bon,,,,,,,2026-12-12 14:22:09
+recadrages,kq6KUshvl1A_sq_012,,,bon,,,,,,,2026-12-12 14:22:11
+recadrages,1wQjFCpjhyQ_sq_043,,,bon,,,,,,,2026-12-12 14:22:13
+recadrages,EfFKTdSTrMc_sq_043,,,bon,,,,,,,2026-12-12 14:22:16
+recadrages,wQkrGcbSMko_sq_013,,,bon,,,,,,,2026-12-12 14:22:18
+recadrages,wQkrGcbSMko_sq_033,,,bon,,,,,,,2026-12-12 14:22:20
+recadrages,kB-pq-8VMqM_sq_038,,,bon,,,,,,,2026-12-12 14:22:23
+recadrages,kq6KUshvl1A_sq_069,,,bon,,,,,,,2026-12-12 14:22:24
+recadrages,X7F5HwnYSbw_sq_059,,,bon,,,,,,,2026-12-12 14:22:25
+recadrages,jmJI3xfxC00_sq_019,,,mauvaise_personne,,,,,,saute sur le spoteur droit pendant,2026-12-12 14:22:36
+recadrages,FCTZ73jEeHM_sq_011,,,mauvaise_personne,,,,,,"derriere
+",2026-12-12 14:22:46
+recadrages,1wQjFCpjhyQ_sq_072,,,bon,,,,,,,2026-12-12 14:22:50
+recadrages,-0uLQyV32dg_sq_034,,,bon,,,,,,,2026-12-12 14:22:51
+recadrages,QVjeY204Pxc_sq_028,,,bon,,,,,,,2026-12-12 14:22:52
+recadrages,kq6KUshvl1A_sq_088,,,bon,,,,,,,2026-12-12 14:22:54
+recadrages,RjVXEY8lJvk_sq_011,,,bon,,,,,,,2026-12-12 14:22:55
+recadrages,jmJI3xfxC00_sq_034,,,bon,,,,,,,2026-12-12 14:22:56
+recadrages,B-10Aml7LEQ_sq_050,,,bon,,,,,,,2026-12-12 14:22:58
+recadrages,X7F5HwnYSbw_sq_011,,,bon,,,,,,,2026-12-12 14:22:59
+recadrages,jmJI3xfxC00_sq_055,,,bon,,,,,,,2026-12-12 14:23:00
+recadrages,KmJs0mtZOEM_sq_049,,,bon,,,,,,,2026-12-12 14:23:02
+recadrages,X7F5HwnYSbw_sq_028,,,bon,,,,,,,2026-12-12 14:23:03
+recadrages,Bq-Xi243f04_sq_066,,,bon,,,,,,,2026-12-12 14:23:05
+recadrages,Bq-Xi243f04_sq_010,,,bon,,,,,,,2026-12-12 14:23:06
+recadrages,X7F5HwnYSbw_sq_039,,,bon,,,,,,,2026-12-12 14:23:08
+recadrages,jmJI3xfxC00_sq_044,,,bon,,,,,,,2026-12-12 14:23:09
+recadrages,JEVTczyf45w_sq_051,,,bon,,,,,,,2026-12-12 14:23:10
+recadrages,X7F5HwnYSbw_sq_060,,,bon,,,,,,,2026-12-12 14:23:12
+recadrages,Bq-Xi243f04_sq_007,,,bon,,,,,,,2026-12-12 14:23:15
+recadrages,EfFKTdSTrMc_sq_032,,,genou_hors_cadre,,,,,,"trop centré sur le haut du corps
+",2026-12-12 14:23:31
+recadrages,FaOpagHT7-M_sq_016,,,bon,,,,,,,2026-12-12 14:23:33
+recadrages,X7F5HwnYSbw_sq_020,,,bon,,,,,,,2026-12-12 14:23:34
+recadrages,mA3bN8JZaGE_sq_014,,,bon,,,,,,,2026-12-12 14:23:35
+recadrages,X7F5HwnYSbw_sq_053,,,bon,,,,,,,2026-12-12 14:23:37
+recadrages,jmJI3xfxC00_sq_035,,,bon,,,,,,,2026-12-12 14:23:38
+recadrages,FCTZ73jEeHM_sq_008,,,bon,,,,,,,2026-12-12 14:23:40
+recadrages,X7F5HwnYSbw_sq_030,,,bon,,,,,,,2026-12-12 14:23:44
+recadrages,NWIq5HReOvQ_sq_007,,,bon,,,,,,,2026-12-12 14:23:46
+recadrages,fXIAIFS6FHE_sq_037,,,bon,,,,,,,2026-12-12 14:23:47
+recadrages,X7F5HwnYSbw_sq_023,,,bon,,,,,,,2026-12-12 14:23:48
+recadrages,X7F5HwnYSbw_sq_056,,,bon,,,,,,,2026-12-12 14:23:49
+recadrages,X7F5HwnYSbw_sq_058,,,bon,,,,,,,2026-12-12 14:23:50
+recadrages,FCTZ73jEeHM_sq_028,,,bon,,,,,,,2026-12-12 14:23:52
+recadrages,X7F5HwnYSbw_sq_032,,,bon,,,,,,,2026-12-12 14:23:53
+recadrages,X7F5HwnYSbw_sq_044,,,bon,,,,,,,2026-12-12 14:23:55
+recadrages,FCTZ73jEeHM_sq_006,,,bon,,,,,,,2026-12-12 14:23:57
+recadrages,B-10Aml7LEQ_sq_011,,,bon,,,,,,,2026-12-12 14:23:58
+recadrages,X7F5HwnYSbw_sq_009,,,bon,,,,,,,2026-12-12 14:24:00
+recadrages,jmJI3xfxC00_sq_013,,,bon,,,,,,,2026-12-12 14:24:01
+recadrages,X7F5HwnYSbw_sq_048,,,bon,,,,,,,2026-12-12 14:24:03
+recadrages,kq6KUshvl1A_sq_099,,,bon,,,,,,,2026-12-12 14:24:04
+recadrages,kq6KUshvl1A_sq_051,,,bon,,,,,,,2026-12-12 14:24:05
+recadrages,X7F5HwnYSbw_sq_046,,,bon,,,,,,,2026-12-12 14:24:07
+recadrages,kq6KUshvl1A_sq_094,,,bon,,,,,,,2026-12-12 14:24:08
+recadrages,X7F5HwnYSbw_sq_019,,,bon,,,,,,,2026-12-12 14:24:10
+recadrages,kq6KUshvl1A_sq_024,,,bon,,,,,,,2026-12-12 14:24:13
+recadrages,FCTZ73jEeHM_sq_026,,,bon,,,,,,,2026-12-12 14:24:14
+recadrages,KmJs0mtZOEM_sq_045,,,bon,,,,,,,2026-12-12 14:24:15
+recadrages,FaOpagHT7-M_sq_007,,,bon,,,,,,,2026-12-12 14:24:17
+recadrages,1wQjFCpjhyQ_sq_042,,,bon,,,,,,,2026-12-12 14:24:18
+recadrages,jmJI3xfxC00_sq_023,,,bon,,,,,,,2026-12-12 14:24:20
+recadrages,jmJI3xfxC00_sq_008,,,bon,,,,,,,2026-12-12 14:24:22
+recadrages,KmJs0mtZOEM_sq_004,,,bon,,,,,,,2026-12-12 14:24:24
+recadrages,jmJI3xfxC00_sq_028,,,bon,,,,,,,2026-12-12 14:24:25
+recadrages,jmJI3xfxC00_sq_047,,,mauvaise_personne,,,,,,saute sur spoteur droit,2026-12-12 14:24:35
+recadrages,jmJI3xfxC00_sq_025,,,bon,,,,,,,2026-12-12 14:24:39
+recadrages,jmJI3xfxC00_sq_045,,,bon,,,,,,,2026-12-12 14:24:40
+recadrages,fXIAIFS6FHE_sq_065,,,bon,,,,,,,2026-12-12 14:24:42
+recadrages,1wQjFCpjhyQ_sq_056,,,bon,,,,,,,2026-12-12 14:24:46
+recadrages,X7F5HwnYSbw_sq_016,,,bon,,,,,,,2026-12-12 14:24:49
+recadrages,X7F5HwnYSbw_sq_017,,,bon,,,,,,,2026-12-12 14:24:51
+recadrages,Bq-Xi243f04_sq_015,,,mauvaise_personne,,,,,,spoteur gauche,2026-12-12 14:24:59
+recadrages,jmJI3xfxC00_sq_016,,,bon,,,,,,,2026-12-12 14:25:02
+recadrages,X7F5HwnYSbw_sq_036,,,bon,,,,,,,2026-12-12 14:25:04
+recadrages,X7F5HwnYSbw_sq_051,,,bon,,,,,,,2026-12-12 14:25:05
+recadrages,KVWuV0CyXiM_sq_028,,,bon,,,,,,,2026-12-12 14:25:07
+recadrages,huO-oHQcm_4_sq_009,,,bon,,,,,,,2026-12-12 14:25:08
+recadrages,X7F5HwnYSbw_sq_049,,,bon,,,,,,,2026-12-12 14:25:09
+recadrages,jmJI3xfxC00_sq_048,,,bon,,,,,,,2026-12-12 14:25:10
+recadrages,X7F5HwnYSbw_sq_037,,,bon,,,,,,,2026-12-12 14:25:12
+recadrages,jmJI3xfxC00_sq_039,,,bon,,,,,,,2026-12-12 14:25:15
+recadrages,X7F5HwnYSbw_sq_035,,,bon,,,,,,,2026-12-12 14:25:17
+recadrages,jmJI3xfxC00_sq_004,,,bon,,,,,,,2026-12-12 14:25:20
+recadrages,jmJI3xfxC00_sq_018,,,bon,,,,,,,2026-12-12 14:25:22
+recadrages,jmJI3xfxC00_sq_032,,,bon,,,,,,,2026-12-12 14:25:24
+recadrages,FCTZ73jEeHM_sq_034,,,bon,,,,,,,2026-12-12 14:25:27
+recadrages,jmJI3xfxC00_sq_015,,,bon,,,,,,,2026-12-12 14:25:30
+recadrages,QVjeY204Pxc_sq_029,,,bon,,,,,,,2026-12-12 14:25:33
+recadrages,jmJI3xfxC00_sq_009,,,bon,,,,,,,2026-12-12 14:25:37
+recadrages,jmJI3xfxC00_sq_020,,,bon,,,,,,,2026-12-12 14:25:39
+recadrages,jmJI3xfxC00_sq_040,,,mauvaise_personne,,,,,,saute sur spoteur gauche,2026-12-12 14:25:53
+recadrages,5A8hwM41emk_sq_016,,,bon,,,,,,,2026-12-12 14:25:55
+recadrages,X7F5HwnYSbw_sq_057,,,bon,,,,,,,2026-12-12 14:25:56
+recadrages,jmJI3xfxC00_sq_010,,,bon,,,,,,,2026-12-12 14:25:59
+recadrages,FCTZ73jEeHM_sq_020,,,bon,,,,,,,2026-12-12 14:26:02
+recadrages,X7F5HwnYSbw_sq_042,,,bon,,,,,,,2026-12-12 14:26:04
+recadrages,jmJI3xfxC00_sq_027,,,bon,,,,,,,2026-12-12 14:26:05
+recadrages,X7F5HwnYSbw_sq_012,,,bon,,,,,,,2026-12-12 14:26:07
+recadrages,X7F5HwnYSbw_sq_006,,,bon,,,,,,,2026-12-12 14:26:09
+recadrages,FaOpagHT7-M_sq_008,,,bon,,,,,,,2026-12-12 14:26:12
+recadrages,EfFKTdSTrMc_sq_021,,,bon,,,,,,,2026-12-12 14:26:14
+recadrages,X7F5HwnYSbw_sq_001,,,bon,,,,,,,2026-12-12 14:26:15
+profil,9ukzMorOT9g_sq_001,sous_le_genou,,,21.333,0.4686,0.7165,0.4278,0.6955,,2026-12-12 14:31:37
+profil,9ukzMorOT9g_sq_002,invisible,,,19.667,,,,,,2026-12-12 14:31:51
+profil,9ukzMorOT9g_sq_003,au_dessus,,,19.900,0.4813,0.7073,0.4351,0.6995,,2026-12-12 14:32:17
+profil,9ukzMorOT9g_sq_005,sous_le_genou,,,20.700,0.4696,0.7300,0.4258,0.7120,,2026-12-12 14:32:43
+profil,9ukzMorOT9g_sq_006,invisible,,,20.867,,,,,,2026-12-12 14:33:05
+profil,9ukzMorOT9g_sq_007,limite,,,21.667,0.5023,0.6971,0.4551,0.6964,,2026-12-12 14:33:40
+profil,9ukzMorOT9g_sq_008,limite,,,21.167,0.4908,0.7046,0.4466,0.7051,,2026-12-12 14:34:21
+profil,9ukzMorOT9g_sq_009,sous_le_genou,,,20.867,0.4900,0.7283,0.4433,0.7046,,2026-12-12 14:34:35
+profil,9ukzMorOT9g_sq_010,sous_le_genou,,,21.133,0.5008,0.7200,0.4554,0.7102,,2026-12-12 14:34:52
+profil,9ukzMorOT9g_sq_011,sous_le_genou,,,21.200,0.4722,0.7074,0.4318,0.6906,,2026-12-12 14:35:11
+profil,9ukzMorOT9g_sq_012,invisible,,,19.900,,,,,,2026-12-12 14:35:40
+profil,9ukzMorOT9g_sq_013,sous_le_genou,,,21.700,0.4731,0.7156,0.4282,0.7060,,2026-12-12 14:36:06
+profil,9ukzMorOT9g_sq_014,limite,,,20.933,0.4800,0.7194,0.4290,0.7225,,2026-12-12 14:36:32
+profil,9ukzMorOT9g_sq_015,sous_le_genou,,,21.033,0.4817,0.7166,0.4325,0.7049,,2026-12-12 14:36:47
+profil,9ukzMorOT9g_sq_016,sous_le_genou,,,20.033,0.4681,0.7236,0.4284,0.7113,,2026-12-12 14:37:07
+profil,9ukzMorOT9g_sq_017,limite,,,20.867,0.4998,0.7055,0.4518,0.6990,,2026-12-12 14:37:26
+profil,9ukzMorOT9g_sq_018,limite,,,20.667,0.4946,0.7070,0.4416,0.7024,,2026-12-12 14:37:43

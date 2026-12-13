@@ -1,0 +1,417 @@
+% Rapport exécutif PL-Judge — compiler depuis docs/rapport/ : latexmk -pdf rapport.tex
+% Figures : .venv-mlx/bin/python docs/rapport/make_figures_rapport.py (depuis pl-judge/)
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{libertinus}
+\usepackage[scaled=0.92]{FiraSans}
+\usepackage[margin=2.1cm,top=2cm,bottom=2.2cm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont={bf,sf},labelsep=period]{caption}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric}
+\usepackage[hidelinks]{hyperref}
+
+% ---------------------------------------------------------------- couleurs
+\definecolor{bleu}{HTML}{2B5D8C}
+\definecolor{rouge}{HTML}{D1495B}
+\definecolor{orange}{HTML}{F0A202}
+\definecolor{violet}{HTML}{7B4E9E}
+\definecolor{vjepa}{HTML}{E15759}
+\definecolor{gris}{HTML}{6B6B6B}
+\definecolor{fond}{HTML}{F3F6FA}
+
+% ---------------------------------------------------------------- mise en page
+\titleformat{\section}{\sffamily\large\bfseries\color{bleu}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\sffamily\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.2ex plus .3ex}{0.6ex}
+\titlespacing*{\subsection}{0pt}{1ex plus .2ex}{0.4ex}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.2em}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{gris}PL-Judge — rapport exécutif}
+\fancyfoot[R]{\footnotesize\sffamily\color{gris}\thepage}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+
+% ---------------------------------------------------------------- styles TikZ
+\tikzset{
+  fl/.style={-{Stealth[length=2.6mm,width=2mm]}, line width=1.1pt, color=#1},
+  fl/.default=bleu,
+  etiq/.style={font=\sffamily\scriptsize, align=center, text=#1, inner sep=1.5pt},
+  etiq/.default=bleu,
+  boite/.style={draw=#1, fill=#1!8, rounded corners=3pt, font=\sffamily\footnotesize, align=center,
+                inner sep=4pt, line width=0.8pt},
+  boite/.default=bleu,
+  cadre/.style={draw=#1, line width=1.3pt},
+  cadre/.default=orange,
+  lettre/.style={font=\sffamily\bfseries\small, fill=white, inner sep=1.5pt, anchor=north west},
+}
+% image dans un nœud, avec repère normalisé (0,0) en bas à gauche et (1,1) en haut à droite
+\newcommand{\imgnode}[4]{% nom, position, largeur, fichier
+  \node[inner sep=0, anchor=north west] (#1) at #2 {\includegraphics[width=#3]{#4}};}
+\newcommand{\repere}[1]{\begin{scope}[shift={(#1.south west)}, x={($(#1.south east)-(#1.south west)$)}, y={($(#1.north west)-(#1.south west)$)}]}
+
+\newtcolorbox{encadre}[1][]{enhanced, colback=fond, colframe=bleu, boxrule=0.6pt, arc=2pt,
+  left=6pt, right=6pt, top=4pt, bottom=4pt, fonttitle=\sffamily\bfseries\small, coltitle=white,
+  colbacktitle=bleu, #1}
+
+\newcommand{\chiffre}[2]{\begin{tabular}[t]{@{}c@{}}{\sffamily\bfseries\Large\color{bleu}#1}\\[-1pt]{\sffamily\scriptsize\color{gris}\begin{tabular}{@{}c@{}}#2\end{tabular}}\end{tabular}}
+
+\begin{document}
+
+% ================================================================ titre
+\begin{center}
+  {\sffamily\scriptsize\color{gris} RAPPORT EXÉCUTIF \quad·\quad 13 DÉCEMBRE 2026}\\[6pt]
+  {\sffamily\bfseries\LARGE Juger un essai de force athlétique\\[2pt] à partir de la vidéo de retransmission}\\[6pt]
+  {\large Une même chaîne de vision pour le squat, le développé couché et le soulevé de terre}\\[8pt]
+  {\sffamily Louis Cluzel}
+\end{center}
+\vspace{2pt}
+
+\begin{encadre}[title={En bref}]
+\textbf{Question.} Une machine peut-elle dire, à partir d'une vidéo de compétition, si un essai sera
+\emph{validé} ou \emph{refusé} par les arbitres, et pourquoi ?
+\textbf{Démarche.} (1) Construire un jeu de données dont la vérité vient \emph{uniquement des arbitres}
+(lumières lues dans l'image, résultats officiels). (2) Appliquer \emph{la même chaîne} aux trois
+mouvements : squelette 2D de l'athlète, géométrie du geste, représentation vidéo apprise (V-JEPA~2),
+puis fusion. (3) Évaluer sur des athlètes et des compétitions jamais vues.
+
+\smallskip
+\centering
+\begin{tabular}{*{5}{>{\centering\arraybackslash}p{0.17\linewidth}}}
+\chiffre{43}{vidéos YouTube\\[-2pt]155 h} &
+\chiffre{4\,436}{essais jugés\\[-2pt]par les arbitres} &
+\chiffre{9}{compétitions\\[-2pt]internationales} &
+\chiffre{0,83–0,87}{AUC\\[-2pt]athlète inconnue} &
+\chiffre{0,78}{AUC\\[-2pt]compétition inconnue}
+\end{tabular}
+
+\raggedright
+\textbf{Message principal.} La chaîne fonctionne de la même façon sur les trois mouvements
+(AUC 0,78 sur une compétition jamais vue, pour chacun). \textbf{La géométrie du squelette se
+transfère d'une compétition à l'autre ; l'apparence apprise, non} : elle retient le décor. Un arbitre
+seul reste nettement meilleur (précision équilibrée 0,88 à 0,95 contre 0,73 à 0,78).
+\end{encadre}
+
+% ================================================================ 1
+\section{Le problème}
+
+En force athlétique (règlement IPF), chaque essai est jugé par \textbf{trois arbitres} : lumière
+blanche (valide) ou rouge (refus), avec un carton qui donne le motif (profondeur insuffisante au squat,
+barre non verrouillée, pause non respectée au couché, etc.). Deux lumières rouges suffisent à refuser.
+
+Juger automatiquement est difficile pour trois raisons :
+\begin{itemize}
+  \item \textbf{Les vidéos ne sont pas faites pour juger} : caméras de face ou en oblique, gros plans,
+        changements de plan ; les pareurs (« suiveurs ») masquent souvent la hanche et le genou.
+  \item \textbf{Les refus sont rares} : 17 à 21~\% des essais. On rapporte donc l'AUC et la précision
+        équilibrée, jamais la précision brute (78~\% en disant toujours « valide »).
+  \item \textbf{Une athlète fait plusieurs essais} : la validation croisée se fait par athlète ou par
+        compétition, jamais par clip, pour éviter qu'un modèle reconnaisse la personne.
+\end{itemize}
+
+% ================================================================ 2
+\section{Les données : la vérité vient des arbitres}
+
+Aucun label n'est deviné ni annoté par nous. La décision de chaque essai est lue \textbf{dans l'image}
+(panneau de lumières) et recoupée avec la base publique \textbf{OpenPowerlifting} (résultat officiel).
+La figure~\ref{fig:labels} montre la chaîne de lecture. En cas de doute, l'essai est marqué
+« inconnu » et sort de l'évaluation.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+ & \textbf{Squat} & \textbf{Développé couché} & \textbf{Soulevé de terre} \\
+\midrule
+Essais (dont refus) & 2\,107 (440) & 1\,169 (210) & 1\,160 (192) \\
+Athlètes & 675 & 383 & 381 \\
+Compétitions & 9 & 7 & 7 \\
+Part de refus & 21~\% & 18~\% & 17~\% \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Jeu de données.} Championnats du monde IPF (Chemnitz 2025, Druskininkai 2026,
+Reno 2026 Masters, Malte juniors 2024), championnats d'Europe et Commonwealth (2023-2026). Seules
+les annotations sont conservées (URL, instants, labels), comme pour les jeux de données vidéo publics.}
+\label{tab:data}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \imgnode{im}{(0,0)}{0.56\textwidth}{fig/verdict_frame.jpg}
+  \repere{im}
+    \draw[cadre=rouge] (0.017,0.806) rectangle (0.170,0.969);
+    \draw[cadre=orange] (0.017,0.618) rectangle (0.219,0.722);
+  \end{scope}
+  % zooms à droite
+  \imgnode{badge}{($(im.north east)+(0.9,0)$)}{0.15\textwidth}{fig/verdict_badge.jpg}
+  \imgnode{tab}{($(badge.south west)+(0,-1.05)$)}{0.2\textwidth}{fig/verdict_tableau.jpg}
+  \draw[fl=rouge] ($(im.north west)!0.17!(im.north east)+(0,-0.25)$) .. controls +(2.5,0.6) and +(-1.0,0) .. (badge.west);
+  \draw[fl=orange] ($(im.north west)!0.22!(im.north east)+(0,-1.6)$) .. controls +(3.5,-0.4) and +(-1.2,0) .. (tab.west);
+  \node[etiq=rouge, anchor=west, text width=3.4cm, align=left] at ($(badge.east)+(0.1,0)$)
+    {\textbf{Lumières et motif}\\ lecture des couleurs\\ (3 disques + barre)\\ → 3 rouges, carton jaune};
+  \node[etiq=orange, anchor=north west, text width=3.6cm, align=left] at ($(tab.south west)+(0,-0.05)$)
+    {\textbf{Tableau des scores}\\ OCR (Tesseract) : nom,\\ n° d'essai, charge};
+  % sortie
+  \node[boite=bleu, anchor=north, text width=0.86\textwidth] (opl) at ($(im.south west)+(0.5\textwidth,-0.35)$)
+    {Alignement avec \textbf{OpenPowerlifting} (même athlète, même essai, même charge) \quad→\quad
+     \textbf{label} : \texttt{refus}, motif = \emph{autre faute ou essai non terminé}};
+  \draw[fl=gris] (im.south) -- (im.south |- opl.north);
+\end{tikzpicture}
+\caption{\textbf{Lecture de la vérité terrain.} Image de retransmission deux secondes après le
+jugement (Mondial Masters 2026). Le panneau des arbitres (rouge) et la ligne de l'athlète dans le
+tableau (orange) sont lus automatiquement, puis appariés aux résultats officiels. Accord entre
+lumières lues et résultat officiel : 96~\% au squat, 99~\% au couché et au soulevé de terre ; les
+désaccords (décisions inversées par le jury, lectures douteuses) sont écartés de l'apprentissage.}
+\label{fig:labels}
+\end{figure}
+
+
+
+% ================================================================ 3
+\section{La méthode : une chaîne commune aux trois mouvements}
+
+Le fil rouge est simple : \textbf{trouver l'athlète, suivre son squelette, en tirer le moment et la
+géométrie du geste, puis décider}. La figure~\ref{fig:chaine} déroule la chaîne sur un squat ; la
+figure~\ref{fig:trois} montre qu'elle s'applique telle quelle au couché et au soulevé de terre.
+
+\paragraph{Trois choix de conception.}
+\begin{itemize}
+  \item \textbf{Modèles pré-entraînés, utilisés sans réentraînement.} Détection (YOLOX), pose
+        (RTMPose) et représentation vidéo (V-JEPA~2) sont figés. Seules des têtes légères
+        (arbres boostés, régression logistique) apprennent à partir de nos 4\,436 essais.
+  \item \textbf{Des variables qui suivent le règlement.} Squat : profondeur et remontée. Couché :
+        pause sur la poitrine, verrouillage des coudes, décollement des fesses. Soulevé de terre :
+        verrouillage des genoux au sommet, genou qui se replie (appui sur les cuisses), redescente.
+        Une décision peut ainsi être \emph{expliquée} par une mesure.
+  \item \textbf{Le contexte comme base à battre.} Le numéro d'essai prédit déjà une partie des
+        refus (les 3\textsuperscript{es} essais, plus lourds, ratent plus). Tout gain du modèle
+        est mesuré \emph{au-delà} de ce contexte.
+\end{itemize}
+
+\paragraph{Protocole d'évaluation.} Deux validations croisées : \textbf{athlète inconnue} (10 plis
+groupés par athlète) et \textbf{compétition inconnue} (une compétition laissée de côté à chaque
+tour : autres caméras, autre habillage graphique). Mesures : AUC (probabilité de classer un refus
+au-dessus d'un essai valide ; 0,5 = hasard) et précision équilibrée. Intervalles de confiance à
+95~\% par rééchantillonnage des athlètes.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \def\W{0.305\textwidth}
+  % ligne 1 : traitement d'image, de gauche à droite
+  \imgnode{a}{(0,0)}{\W}{fig/sq_a_brute.jpg}
+  \imgnode{b}{($(a.north east)+(0.75,0)$)}{\W}{fig/sq_b_detection.jpg}
+  \imgnode{c}{($(b.north east)+(0.75,0)$)}{\W}{fig/sq_c_athlete.jpg}
+  \node[lettre] at (a.north west) {a};
+  \node[lettre] at (b.north west) {b};
+  \node[lettre] at (c.north west) {c};
+  \draw[fl] (a.east) -- (b.west);
+  \draw[fl] (b.east) -- (c.west);
+  \node[etiq, anchor=north] (la) at (a.south) {\textbf{Image brute} (720p, 60 i/s)};
+  \node[etiq, anchor=north, text width=\W] (lb) at (b.south)
+    {\textbf{YOLOX} : toutes les personnes (boîtes)\\ \textbf{RTMPose} : 17 points du corps};
+  \node[etiq=orange!80!black, anchor=north, text width=\W] (lc) at (c.south)
+    {\textbf{Choix de l'athlète} (Viterbi) : qui porte\\ la barre, de façon continue dans le temps};
+  % ligne 2 : de droite à gauche (courbe sous c, segment à gauche)
+  \imgnode{d}{($(c.south east)+(-0.37\textwidth,-1.15)$)}{0.37\textwidth}{fig/sq_d_courbe.pdf}
+  \node[lettre] at (d.north west) {d};
+  \draw[fl] (lc.south) -- (lc.south |- d.north);
+  \node[etiq, anchor=north, text width=6.2cm] (ld) at (d.south)
+    {\textbf{Séries temporelles} (caméra compensée) : moments clés\\ et mesures ; ici la hanche passe sous le genou → profondeur valide};
+  \imgnode{e}{($(a.south west |- d.west)+(0,0.78)$)}{0.555\textwidth}{fig/sq_e_segment.jpg}
+  \node[lettre] at (e.north west) {e};
+  \draw[fl] (d.west) -- (e.east);
+  \node[etiq, anchor=south] at ($(d.west)!0.5!(e.east)+(0,0.05)$) {découpe};
+  \node[etiq, anchor=north, text width=0.555\textwidth] (le) at (e.south)
+    {\textbf{Segment du mouvement}, recadré sur l'athlète (6 des 16 images d'entrée)};
+  % ligne 3 : trois sources d'information
+  \node[boite=vjepa, text width=4.4cm, anchor=north] (vj) at ($(e.south)+(0,-1.55)$)
+    {\textbf{Apparence}\\ \textbf{V-JEPA 2} ViT-L (Meta), gelé\\ → vecteur de 1\,024 nombres\\ → sonde logistique};
+  \node[boite=bleu, text width=5.2cm, anchor=north] (geo) at ($(ld.south)+(0,-0.45)$)
+    {\textbf{Géométrie}\\ $\approx$\,25 variables : profondeur, angles,\\ vitesses, arrêts, pieds, suiveurs\\ → arbres de décision boostés};
+  \node[boite=gris, text width=3.0cm] (ctx) at ($(vj.east)!0.5!(geo.west)$)
+    {\textbf{Contexte}\\ n° d'essai, charge,\\ saut, échec précédent};
+  \draw[fl=vjepa] (le.south) -- (vj.north);
+  \draw[fl] (ld.south) -- (geo.north);
+  \node[boite=violet, text width=8cm, anchor=north] (fus) at ($(ctx.south |- geo.south)+(0,-0.45)$)
+    {\textbf{Fusion} (moyenne des rangs)\quad→\quad \textbf{probabilité de refus}};
+  \draw[fl=violet] (vj.south) |- (fus.west);
+  \draw[fl=violet] (ctx.south) -- (fus.north);
+  \draw[fl=violet] (geo.south) |- (fus.east);
+\end{tikzpicture}
+\caption{\textbf{La chaîne de traitement, illustrée sur un squat} (Mondial Masters 2026, essai
+validé). (a)~Image de la retransmission. (b)~Détection de toutes les personnes et de leurs
+articulations : l'athlète est entourée de deux pareurs, d'un arbitre et d'un chargeur.
+(c)~L'athlète est choisie par programmation dynamique (Viterbi) : score « porte la barre » à chaque
+image, plus un coût de continuité d'une image à l'autre. (d)~Les points du squelette deviennent des
+courbes, d'où les moments clés et les mesures du règlement. (e)~Le segment du mouvement, recadré,
+entre dans un modèle vidéo pré-entraîné et figé. Deux branches (géométrie + contexte, apparence)
+sont combinées à la fin.}
+\label{fig:chaine}
+\end{figure}
+
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \def\Wi{0.33\textwidth}
+  \def\Wc{0.36\textwidth}
+  \foreach \n/\lab/\img/\crb/\txt [count=\k] in {
+      sq/Squat/sq_c_athlete/sq_d_courbe/{profondeur (hanche\\ sous le genou), remontée,\\ arrêts, barre qui redescend},
+      bp/Développé couché/bp_athlete/bp_courbe/{pause sur la poitrine,\\ coudes verrouillés en fin,\\ fesses, tête, asymétrie},
+      dl/Soulevé de terre/dl_athlete/dl_courbe/{genoux et hanches au\\ sommet, genou qui se\\ replie, arrêts, redescente}} {
+    \imgnode{i\n}{(0,{-(\k-1)*3.55})}{\Wi}{fig/\img.jpg}
+    \imgnode{c\n}{($(i\n.north east)+(0.8,0.05)$)}{\Wc}{fig/\crb.pdf}
+    \draw[fl] (i\n.east) -- ($(c\n.west)+(0,-0.05)$);
+    \node[etiq, anchor=south] at ($(i\n.east)!0.5!(c\n.west)+(0,0.05)$) {suivi};
+    \node[font=\sffamily\bfseries\small, anchor=south west, inner sep=1pt] at (i\n.north west) {\lab};
+    \node[boite=bleu, text width=3.3cm, anchor=west, font=\sffamily\scriptsize] at ($(c\n.east)+(0.35,0)$) {\textbf{Variables}\\ \txt};
+  }
+\end{tikzpicture}
+\caption{\textbf{La même chaîne sur les trois mouvements}, même athlète, même compétition. À gauche :
+l'athlète choisie (orange) parmi les autres personnes (gris). Au milieu : le signal suivi
+(hanche au squat, barre au couché et au soulevé de terre) et les moments clés trouvés
+automatiquement. Seules changent la règle « qui est l'athlète » (debout sous la barre, allongée,
+bras tendus au centre) et la liste des variables, calquée sur le règlement.}
+\label{fig:trois}
+\end{figure}
+
+% ================================================================ 4
+\section{Résultats}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig/resultats.pdf}
+\caption{\textbf{AUC par mouvement et par modèle}, tous motifs de refus confondus. Gauche : athlètes
+jamais vues (compétitions connues). Droite : compétition entière jamais vue. Mêmes plis et mêmes
+essais pour tous les modèles d'un même mouvement.}
+\label{fig:res}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Squat}} & \multicolumn{2}{c}{\textbf{Développé couché}} & \multicolumn{2}{c}{\textbf{Soulevé de terre}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+AUC & athlète & compét. & athlète & compét. & athlète & compét. \\
+\midrule
+Contexte seul (n° d'essai, charge) & 0,68 & 0,68 & 0,80 & 0,80 & 0,78 & 0,78 \\
+Squelette + contexte & 0,77 & 0,73 & 0,85 & \textbf{0,80} & 0,83 & \textbf{0,84} \\
+V-JEPA 2 + sonde & 0,81 & 0,72 & 0,81 & 0,63 & 0,78 & 0,62 \\
+\textbf{Fusion (juge complet)} & \textbf{0,83} & \textbf{0,78} & \textbf{0,87} & 0,78 & \textbf{0,85} & 0,78 \\
+\midrule
+Meilleure précision équilibrée & \multicolumn{2}{c}{0,73} & \multicolumn{2}{c}{0,77} & \multicolumn{2}{c}{0,78} \\
+\emph{Un arbitre seul (référence humaine)} & \multicolumn{2}{c}{\emph{0,88}} & \multicolumn{2}{c}{\emph{0,95}} & \multicolumn{2}{c}{\emph{0,95}} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Résultats chiffrés.} Largeur typique des intervalles de confiance : $\pm$0,03.
+« Un arbitre seul » = précision équilibrée d'un des trois arbitres face à la décision finale.}
+\label{tab:res}
+\end{table}
+
+\paragraph{Ce qu'il faut retenir.}
+\begin{enumerate}[leftmargin=1.4em]
+  \item \textbf{Une méthode, trois mouvements, un même niveau.} Le juge complet atteint une AUC de
+        0,83 à 0,87 sur des athlètes inconnues, et \textbf{0,78 pour chacun des trois mouvements} sur
+        une compétition jamais vue. La chaîne est générique : seuls la règle de choix de
+        l'athlète et les variables du règlement changent.
+  \item \textbf{La géométrie se transfère, l'apparence non.} V-JEPA~2 est bon quand la compétition
+        est connue (0,78 à 0,81) mais chute sur une compétition inconnue (0,62 à 0,72) : il apprend
+        le décor et la réalisation plus que le geste. Le squelette, lui, garde son niveau ; au
+        soulevé de terre, il ajoute +0,06 d'AUC au contexte même sur une compétition inconnue
+        (IC~95~\% [+0,04 ; +0,09]). En pratique : fusion quand la compétition est connue,
+        squelette + contexte sinon.
+  \item \textbf{Les variables parlent le langage des arbitres.} Au soulevé de terre, l'angle du
+        genou au sommet signale les refus pour verrouillage (cartons rouges) et le genou qui se
+        replie signale l'appui sur les cuisses (cartons bleus). Au couché, l'angle du coude en fin
+        de poussée est la meilleure variable seule (AUC 0,76). Au squat filmé de profil, la
+        profondeur mesurée sépare les refus pour profondeur des essais valides avec une AUC de
+        0,88 à 0,92 (contre 0,61 de face).
+  \item \textbf{L'humain reste loin devant.} Un arbitre seul atteint 0,88 à 0,95 de précision
+        équilibrée, contre 0,73 à 0,78 pour le modèle. Les fautes fines (pause au couché, profondeur
+        limite au squat) se jouent à quelques centimètres et dixièmes de seconde, sous la précision
+        d'un squelette 2D vu de face à 10–30 images par seconde.
+\end{enumerate}
+
+% ================================================================ 5
+\section{Pistes testées et écartées}
+
+Le choix de la chaîne ci-dessus résulte de comparaisons systématiques, sur les mêmes essais et
+les mêmes plis.
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm}X>{\raggedright\arraybackslash}p{3.0cm}}
+\toprule
+\textbf{Piste} & \textbf{Résultat} & \textbf{Décision} \\
+\midrule
+Grand modèle vision-langage en juge direct (Qwen 35B, Claude Sonnet), sans exemple &
+Au niveau du hasard (AUC 0,56 ; 1 refus retrouvé sur 15) : valide presque tout. &
+Écarté comme juge ; gardé pour \emph{localiser} les moments clés. \\
+Même modèle affiné sur nos données (LoRA, Qwen 9B) & AUC 0,48–0,50 : aucun signal appris. & Écarté. \\
+Réentraîner les derniers blocs de V-JEPA~2 & Aucun gain sur compétition inconnue (écart 0,000, IC [$-$0,015 ; +0,014]). & Écarté : modèle laissé figé. \\
+Zoom serré hanche-genou pour la profondeur au squat & Sur les refus pour profondeur : AUC 0,70 → 0,78 (athlète inconnue) et 0,69 → 0,745 (compétition inconnue). & Gardé comme module spécialisé. \\
+Ajouter des retransmissions « de face » & Plateau après une dizaine de sessions ; n'aide pas la profondeur. & Priorité aux vues de profil. \\
+Stabiliser le recadrage, corriger le choix de l'athlète & Recadrage : non significatif. Choix de l'athlète : +0,02 d'AUC, significatif. & Choix corrigé retenu. \\
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Pistes écartées ou secondaires.} Toutes ont été évaluées avec le même protocole
+(validation croisée par athlète et par compétition).}
+\label{tab:ecartees}
+\end{table}
+
+% ================================================================ 6
+\section{Limites et suite}
+
+\textbf{Limites.} (i)~Une compétition domine (Reno 2026 : deux tiers des essais au couché et au
+soulevé de terre). (ii)~Les moments clés sont automatiques et non vérifiés essai par essai
+(cycle trouvé dans 81–82~\% des clips au couché et au soulevé de terre ; au squat, moments
+pré-localisés par un modèle vision-langage, contrôlés sur 30 clips). (iii)~Le carton « jaune »
+regroupe des fautes différentes (pause, pieds, signal), ce qui empêche un juge par motif.
+(iv)~La correspondance carton → motif au couché et au soulevé de terre reste à relire.
+
+\textbf{Suite envisagée.} La retransmission impose son angle de vue ; or la profondeur se lit de
+profil. La prochaine étape est un \textbf{jeu de test filmé de profil, jugé par de vrais arbitres}
+(compétitions de club), pour mesurer le juge dans son usage réel (un téléphone posé sur le côté).
+Ce travail ouvre des questions de recherche directement exploitables en thèse :
+\begin{itemize}
+  \item \textbf{Généralisation entre domaines} : pourquoi les représentations vidéo apprises
+        retiennent-elles le décor plutôt que le geste, et comment les forcer vers la géométrie ?
+  \item \textbf{Apprendre de juges qui ne sont pas d'accord} : trois avis par essai, 9 à 23~\% de
+        décisions non unanimes ; une cible graduée (0 à 3 arbitres) plutôt que binaire.
+  \item \textbf{Mesure fine du geste} : pose 3D monoculaire et précision au centimètre près sur
+        les critères du règlement (profondeur, verrouillage, pause).
+  \item \textbf{Décision explicable} : relier chaque refus prédit à une mesure et à un article du
+        règlement.
+\end{itemize}
+
+\vspace{4pt}
+\begin{encadre}[title={Reproductibilité}]
+\small Code Python (32 modules), configurations par retransmission et annotations versionnés ;
+vidéos et images non versionnées (seules les URL et instants le sont). Résultats officiels lus
+au commit épinglé d'OpenPowerlifting. Calculs sur un seul ordinateur portable (Apple Silicon) :
+pose en CoreML, V-JEPA~2 ViT-L en PyTorch sur le GPU, environ 1,5~s par clip. Chiffres de ce rapport :
+\texttt{data/predictions/lift\_eval\_\_\{squat,bench,deadlift\}.*}.
+\end{encadre}
+
+\end{document}

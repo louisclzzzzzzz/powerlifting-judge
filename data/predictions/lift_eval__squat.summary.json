@@ -1,0 +1,374 @@
+{
+ "lift": "squat",
+ "dataset": "squats_v7.csv",
+ "n": 2107,
+ "n_refus": 440,
+ "athletes": 675,
+ "retransmissions": {
+  "reno2026": 830,
+  "druskininkai2026": 462,
+  "chemnitz2025": 450,
+  "malaga2025": 110,
+  "commonwealth2026": 70,
+  "malta2026": 60,
+  "maltajr2024": 52,
+  "croatia2024": 45,
+  "tartu2023": 28
+ },
+ "plafond_arbitres": {
+  "arbitre_seul_ba": 0.881,
+  "majorite_ba": 0.943,
+  "non_unanimes": 0.226
+ },
+ "variables_squelette": [
+  "n_cuts",
+  "track_frac",
+  "conf_legs",
+  "depth_max",
+  "depth_max_any",
+  "thigh_angle_max",
+  "thigh_ratio_min",
+  "knee_angle_min",
+  "descent",
+  "recovery",
+  "knee_ext_end",
+  "ascent_time",
+  "reached_top",
+  "locked",
+  "v_up_max",
+  "v_down_max",
+  "v_min_ascent",
+  "n_stalls",
+  "others_near_end",
+  "rule_depth",
+  "rule_not_finished_recovery",
+  "rule_not_finished_knee",
+  "rule_downward",
+  "rule_not_finished",
+  "rule_no_lift"
+ ],
+ "resultats": {
+  "base_attempt|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.67,
+   "ic95": [
+    0.646,
+    0.696
+   ]
+  },
+  "base_attempt|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.62,
+   "ic95": [
+    0.586,
+    0.664
+   ]
+  },
+  "p_vjepa_vitl_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.806,
+   "ic95": [
+    0.78,
+    0.832
+   ],
+   "ba": 0.733
+  },
+  "p_vjepa_vitl_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.697,
+   "ic95": [
+    0.652,
+    0.743
+   ],
+   "ba": 0.637
+  },
+  "p_vjepa_vitl_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.722,
+   "ic95": [
+    0.693,
+    0.75
+   ],
+   "ba": 0.66
+  },
+  "p_vjepa_vitl_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.636,
+   "ic95": [
+    0.59,
+    0.683
+   ],
+   "ba": 0.591
+  },
+  "p_vjepa_vitl-crop_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.8,
+   "ic95": [
+    0.77,
+    0.827
+   ],
+   "ba": 0.728
+  },
+  "p_vjepa_vitl-crop_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.69,
+   "ic95": [
+    0.644,
+    0.736
+   ],
+   "ba": 0.618
+  },
+  "p_vjepa_vitl-crop_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.757,
+   "ic95": [
+    0.727,
+    0.783
+   ],
+   "ba": 0.681
+  },
+  "p_vjepa_vitl-crop_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.674,
+   "ic95": [
+    0.625,
+    0.717
+   ],
+   "ba": 0.621
+  },
+  "p_contexte_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.677,
+   "ic95": [
+    0.649,
+    0.704
+   ],
+   "ba": 0.645
+  },
+  "p_contexte_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.618,
+   "ic95": [
+    0.575,
+    0.67
+   ],
+   "ba": 0.6
+  },
+  "p_contexte_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.678,
+   "ic95": [
+    0.651,
+    0.704
+   ],
+   "ba": 0.647
+  },
+  "p_contexte_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.624,
+   "ic95": [
+    0.583,
+    0.671
+   ],
+   "ba": 0.602
+  },
+  "p_squelette_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.747,
+   "ic95": [
+    0.722,
+    0.775
+   ],
+   "ba": 0.66
+  },
+  "p_squelette_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.666,
+   "ic95": [
+    0.627,
+    0.706
+   ],
+   "ba": 0.578
+  },
+  "p_squelette_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.705,
+   "ic95": [
+    0.679,
+    0.736
+   ],
+   "ba": 0.646
+  },
+  "p_squelette_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.626,
+   "ic95": [
+    0.579,
+    0.67
+   ],
+   "ba": 0.567
+  },
+  "p_squelette+contexte_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.768,
+   "ic95": [
+    0.743,
+    0.795
+   ],
+   "ba": 0.692
+  },
+  "p_squelette+contexte_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.692,
+   "ic95": [
+    0.65,
+    0.734
+   ],
+   "ba": 0.618
+  },
+  "p_squelette+contexte_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.731,
+   "ic95": [
+    0.706,
+    0.761
+   ],
+   "ba": 0.656
+  },
+  "p_squelette+contexte_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.658,
+   "ic95": [
+    0.613,
+    0.703
+   ],
+   "ba": 0.589
+  },
+  "p_fusion_vitl_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.829,
+   "ic95": [
+    0.804,
+    0.855
+   ]
+  },
+  "p_fusion_vitl_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.74,
+   "ic95": [
+    0.695,
+    0.782
+   ]
+  },
+  "p_fusion_vitl_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.778,
+   "ic95": [
+    0.753,
+    0.803
+   ]
+  },
+  "p_fusion_vitl_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.699,
+   "ic95": [
+    0.66,
+    0.737
+   ]
+  },
+  "p_fusion_vitl-crop_athlete|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.823,
+   "ic95": [
+    0.797,
+    0.848
+   ]
+  },
+  "p_fusion_vitl-crop_athlete|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.739,
+   "ic95": [
+    0.697,
+    0.779
+   ]
+  },
+  "p_fusion_vitl-crop_broadcast|tous": {
+   "n": 2107,
+   "n_refus": 440,
+   "auc": 0.8,
+   "ic95": [
+    0.775,
+    0.824
+   ]
+  },
+  "p_fusion_vitl-crop_broadcast|profondeur": {
+   "n": 1841,
+   "n_refus": 174,
+   "auc": 0.728,
+   "ic95": [
+    0.688,
+    0.763
+   ]
+  }
+ },
+ "gains": {
+  "p_squelette+contexte_athlete - contexte": [
+   0.091,
+   0.065,
+   0.117
+  ],
+  "p_fusion_vitl_athlete - contexte": [
+   0.151,
+   0.127,
+   0.177
+  ],
+  "p_fusion_vitl-crop_athlete - contexte": [
+   0.146,
+   0.12,
+   0.172
+  ],
+  "p_squelette+contexte_broadcast - contexte": [
+   0.053,
+   0.027,
+   0.082
+  ],
+  "p_fusion_vitl_broadcast - contexte": [
+   0.1,
+   0.072,
+   0.128
+  ],
+  "p_fusion_vitl-crop_broadcast - contexte": [
+   0.122,
+   0.095,
+   0.147
+  ]
+ }
+}

@@ -4,7 +4,7 @@ Photographie au **8 décembre 2026** de tout ce que contient le projet : sources
 données dérivées (clips, poses, embeddings) et résultats des modèles. Les chiffres viennent des
 fichiers du dépôt (`data/annotations/squats_v1.csv`, `data/predictions/*.summary.json`,
 `data/raw/*.meta.json`) ; les figures sont régénérées par `python docs/make_figures.py`
-(venv `.venv-mlx`). Pour la méthode et les cas d'échec, voir [README.md](README.md) et
+(venv `.venv-mlx`). Pour la méthode et les cas d'échec, voir [PIPELINE.md](PIPELINE.md) et
 [REPORT.md](REPORT.md).
 
 ## 1. L'essentiel en un coup d'œil

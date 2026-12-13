@@ -1,0 +1,5 @@
+cv,variante,auc,ic_bas,ic_haut,gain_vs_plein,gain_bas,gain_haut
+athlete,plein,0.822,0.788,0.861,,,
+athlete,plein+norm,0.816,0.778,0.853,-0.007,-0.023,0.01
+broadcast,plein,0.63,0.588,0.674,,,
+broadcast,plein+norm,0.628,0.585,0.676,-0.002,-0.02,0.017

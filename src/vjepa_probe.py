@@ -52,6 +52,9 @@ PAD_AFTER = 1.0             # --pad-after : marge après la fin du mouvement (s)
                             # toujours découpées avec 1,0 s ; une marge plus courte tronque la fin
                             # à la lecture (test de fuite : lumières, réactions après la remontée).
 DEFAULT_PAD = (0.5, 1.0)
+INPUTS_DESC = {"-crop": "data/clips/vlm_inputs_crop (256², athlète)",
+               "-noovl": "data/clips/vlm_inputs_noovl (480p, incrustations masquées en noir)",
+               "-mask": "data/clips/vlm_inputs_mask (256², athlète, fond gris par SAM 2, 64 images)"}
 
 
 def suffix() -> str:
@@ -116,11 +119,11 @@ def extract(alias: str, force: bool) -> None:
         if dst.exists() and not force:
             continue
         vid = cut_input(r.clip_id, "movement", r.seg_start_s, r.seg_end_s, 480)
-        if VARIANT == "-crop":
-            from src.vjepa_crop import crop_path
-            vid = crop_path(vid)
+        if VARIANT:
+            # -crop : src.vjepa_crop ; -noovl, -mask : src.lift_vjepa (même nom de fichier)
+            vid = vid.parent.parent / f"vlm_inputs{VARIANT.replace('-', '_')}" / vid.name
             if not vid.exists():
-                print(f"  recadrage manquant : {r.clip_id}", flush=True)
+                print(f"  entrée {VARIANT} manquante : {r.clip_id}", flush=True)
                 continue
         keep = (r.seg_end_eff_s - r.seg_start_s) / max(r.seg_end_s - r.seg_start_s, 1e-3)
         frames = read_frames(vid, nframes, keep)
@@ -139,7 +142,7 @@ def extract(alias: str, force: bool) -> None:
               f"→ tokens {h.shape}  {time.time() - t:.1f} s", flush=True)
     (out_dir / "meta.json").write_text(json.dumps(
         {"repo": repo, "nframes": nframes, "segment": f"movement, pad 0.5 s / {PAD_AFTER:g} s",
-         "input": "data/clips/vlm_inputs_crop (256², athlète)" if VARIANT else "data/clips/vlm_inputs (480p)", "dtype": "float16"}, indent=2))
+         "input": INPUTS_DESC.get(VARIANT, "data/clips/vlm_inputs (480p)"), "dtype": "float16"}, indent=2))
 
 
 # --------------------------------------------------------------------------- sonde
@@ -229,7 +232,8 @@ def probe(alias: str, Cs: list[float], cv: str = "athlete") -> None:
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--dataset", default="squats_v0.csv", help="fichier dans data/annotations")
-    p.add_argument("--variant", choices=["", "crop"], default="", help="crop : entrée recadrée sur l'athlète")
+    p.add_argument("--variant", choices=["", "crop", "noovl", "mask"], default="",
+                   help="crop : recadrée sur l'athlète ; noovl : incrustations masquées ; mask : fond masqué (src.lift_vjepa)")
     p.add_argument("--pad-after", type=float, default=1.0, help="marge après la fin du mouvement (≤ 1,0 s)")
     sub = p.add_subparsers(dest="cmd", required=True)
     e = sub.add_parser("extract")

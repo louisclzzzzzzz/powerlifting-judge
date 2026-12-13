@@ -76,6 +76,21 @@ M1 = AUC refus profondeur contre essais valides. IC95 par bootstrap sur les athl
 - Échelle : s3 ≈ s2.2 > s1.6. Le recadrage très serré perd du contexte.
 - Recadrages : 90 % des images avec une pose fiable, point bas pose cohérent dans 95 % des essais ; 188 clips sur 2 107 sous 50 %.
 
+### Résultats de la nuit 1.7 (12 déc., bilan du 13 déc.)
+
+M1 par retransmission (compétition inconnue), 1 841 essais, 174 refus. IC95 bootstrap sur les athlètes (2 000 tirages).
+
+| Modèle | M1 retransmission |
+|---|---|
+| Sonde s3 actuelle (`_ndepth`) | 0,681 |
+| 2 blocs réentraînés, 16 images (`-f16-ft2_ndepth`) | 0,654 |
+| Témoin gelé, 16 images (`-f16-ft2-gel_ndepth`) | 0,655 |
+| Sonde centrée (`-centre_ndepth`) | 0,613 |
+
+- Affinage − gelé : −0,000 [−0,015 ; +0,014]. Affinage − sonde s3 : −0,027 [−0,072 ; +0,020].
+- Centrée − sonde s3 : −0,068 [−0,109 ; −0,026], significatif : le décor moyen aide.
+- CV athlète de l'affinage interrompue (pli 7/10). **Conclusion : le réentraînement n'aide pas.**
+
 ## Étape 2 : vidéo de profil (le vrai usage)
 
 Un juge utile filmera de profil, au téléphone. Il faut un jeu de test de profil avec une vérité connue.

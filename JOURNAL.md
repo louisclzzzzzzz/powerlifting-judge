@@ -1192,3 +1192,108 @@ pas de nouveau téléchargement (23 vidéos encore dans `data/raw/`), moments cl
 - **05:38** Documents : `REPORT.md` § 8 (données, méthodes, résultats, limites), figure
   `docs/img/lift_auc.png` (`lift_features.py figure`), `DONNEES.md` § 5.5, statut du `README.md`,
   `CLAUDE.md` (périmètre trois mouvements, nouveaux modules).
+
+## 2026-12-13 — bilan de la nuit 1.7
+
+Bilan écrit par la tâche planifiée `pl-judge-bilan-nuit-17`. File `scripts/nuit_profondeur_17.sh`,
+journal `logs/nuit_profondeur_17.log`. Démarrage avancé à la demande au 12 déc., 16 h 58.
+
+| Tâche | Début → fin (12 déc.) | Statut |
+|---|---|---|
+| cache (entrée des 2 derniers blocs) | 16:58 → 17:06 | OK |
+| attn_centre | 17:06 → 17:21 | OK |
+| eval_centre | 17:21 → 17:21 | OK |
+| ft2_broadcast | 17:21 → 20:12 | OK (2 h 51) |
+| eval_ft2 | 20:12 → 20:13 | OK |
+| gel_broadcast | 20:13 → 20:48 | OK (35 min) |
+| eval_gel | 20:48 → 20:48 | OK |
+| ft2_athlete | 20:48 → 22:18 | **STOP** : arrêt manuel (demande de l'utilisateur), pli 7/10, époque 4/6. Pas de prédictions. |
+
+Évaluation lue dans `data/predictions/depth_eval__squats_v7.csv` (20:48, produite par `eval_gel`,
+dernière tâche OK) : pas de relance. Population : 1 841 essais, 174 refus profondeur. M1 = AUC.
+
+| Modèle | M1 athlète | M1 retransmission |
+|---|---|---|
+| Juge actuel (`juge_actuel_p_nolift`) | 0,702 | 0,691 |
+| Sonde attentive s3 (`attn_vitl-depth-s3_ndepth`) | 0,744 | 0,681 |
+| Juge de profondeur (`juge_profondeur`) | 0,781 | **0,745** |
+| s3 centrée | 0,705 | 0,597 |
+| s3 centrée + `n_depth` | 0,716 | 0,613 |
+| 16 images, blocs gelés (`-f16-ft2-gel`) | — | 0,630 |
+| 16 images, blocs gelés + `n_depth` | — | 0,655 |
+| 16 images, 2 blocs réentraînés (`-f16-ft2`) | — | 0,643 |
+| 16 images, 2 blocs réentraînés + `n_depth` | — | 0,654 |
+
+Écarts d'AUC (CV retransmission sauf mention), IC 95 % par bootstrap sur les athlètes (2 000 tirages,
+`scripts/bilan_nuit17_bootstrap.py`, graine 0) :
+
+- ft2 − gel (`_ndepth`) : **−0,000** [−0,015 ; +0,014] ; sans `n_depth` : +0,013 [−0,008 ; +0,033].
+- ft2 − sonde s3 (`_ndepth`) : **−0,027** [−0,072 ; +0,020] ; sans `n_depth` : −0,031 [−0,074 ; +0,017].
+- gel − sonde s3 (`_ndepth`) : −0,027 [−0,073 ; +0,023].
+- centrée − sonde s3 (`_ndepth`) : −0,068 [−0,109 ; −0,026] (retransmission) ; −0,028 [−0,074 ; +0,015] (athlète).
+
+**Conclusion.** Réentraîner les 2 derniers blocs de V-JEPA n'aide pas sur une compétition inconnue :
+à entrée égale (16 images, même tête), l'écart avec le témoin gelé est nul (−0,000 [−0,015 ; +0,014]).
+Les deux variantes à 16 images restent sous la sonde s3 actuelle (−0,03, non significatif), et
+retirer le décor moyen (`-centre`) dégrade nettement (−0,07, significatif). Piste 1.7 close ; le juge
+de profondeur officiel (0,745 par retransmission) reste inchangé.
+
+## 2026-12-13 — rapport exécutif pour la candidature en thèse
+
+- **09:50** Rapport LaTeX de 6 pages, fil rouge = la même chaîne sur les trois mouvements (squelette 2D +
+  contexte + V-JEPA 2, fusion par rangs). Source `docs/rapport/rapport.tex`, PDF `docs/rapport/rapport.pdf`,
+  figures `docs/rapport/make_figures_rapport.py` → `docs/rapport/fig/` (images de `IzxiCh9mlXI` : même
+  athlète au squat, au couché et au soulevé de terre ; badge de refus de `_sq_005`). Les `.jpg` sont ignorés
+  par git (règle « aucune frame versionnée »).
+- Squat réévalué avec **le protocole du bench et du deadlift** (`scripts/rapport_squat_meme_protocole.py`,
+  fonctions de `src.lift_features`) sur `squats_v7.csv` (2 107 essais, 440 refus) : contexte 0,68 ;
+  squelette + contexte (arbres) 0,77 (CV athlète) / 0,73 (CV retransmission) ; V-JEPA vitl 0,81 / 0,72 ;
+  fusion 0,83 / 0,78 (avec vitl-crop : 0,82 / 0,80). Arbitre seul : précision équilibrée 0,88.
+  Sortie nouvelle, rien d'écrasé : `data/predictions/lift_eval__squat.summary.json`.
+- Message du rapport : fusion 0,83 / 0,87 / 0,85 sur athlète inconnue et 0,78 pour les trois mouvements
+  sur compétition inconnue ; la géométrie se transfère, V-JEPA non (0,62 à 0,72 sur compétition inconnue).
+
+## 2026-12-13 — bench / deadlift : V-JEPA et le décor (matin)
+
+Question de l'utilisateur : le modèle apprend le décor, peut-on le corriger en amont ? Deux parades
+testées, avec un pilote avant tout calcul complet. Nouveau module `src/lift_vjepa.py`
+(`pilot`, `crop`, `sheet`, `compare`).
+
+- **09:40 Normalisation par retransmission** (z-score des embeddings `vitl` existants, sans label),
+  tous les essais, CV retransmission : bench 0,630 → 0,628 (−0,00 [−0,02 ; +0,02]) ; deadlift
+  0,620 → 0,684 (+0,06 [+0,03 ; +0,10]). Centrage seul : 0,649 / 0,678. Diagnostic : au deadlift,
+  scores très décalés par retransmission (moyenne 0,73 Reno, 0,03 Commonwealth) ; au bench, le
+  problème est Reno laissée dehors (AUC intra-Reno 0,62). Sorties
+  `data/predictions/lift_vjepa_compare__<lift>__all.{csv,json,oof.csv}`.
+- **09:42 Pilote recadrage** : `data/annotations/lift_vjepa_pilot.csv` (289 bench, 288 deadlift ; ≤ 20
+  refus + ≤ 30 valides par retransmission, graine 0). Recadrage depuis le suivi du squelette (pas de
+  nouvelle détection), ~2 s par clip, 0 erreur ; 5 clips sans athlète suivie (carré central).
+  Vidéos `data/clips/vlm_inputs_crop/`, boîtes `data/features/crop/`. Planches
+  `data/frames/lift_sheets/crop_{bench,deadlift}.jpg` : bon cadrage en plan large ; en gros plan, le
+  carré déborde (presque tout le cadre). Logs `logs/lift_crop_pilot_<lift>.log`.
+- **09:44 Extraction V-JEPA recadrée du pilote** (`vjepa_probe --variant crop`, 577 clips, ~10 min),
+  features dans `data/features/vjepa2/vitl-crop/` (même dossier que le squat, identifiants distincts).
+  Logs `logs/lift_vjepa_crop_pilot_<lift>.log`.
+- **09:51 Comparaison appariée sur le pilote** (`lift_vjepa_compare__<lift>__pilot.*`), écart d'AUC
+  avec le plein cadre, IC bootstrap sur les athlètes :
+
+  | | bench athlète | bench retransmission | deadlift athlète | deadlift retransmission |
+  |---|---|---|---|---|
+  | Plein cadre (AUC) | 0,744 | 0,645 | 0,748 | 0,669 |
+  | + normalisation | −0,13 [−0,20 ; −0,05] | +0,01 [−0,04 ; +0,06] | −0,03 [−0,07 ; +0,01] | +0,02 [−0,04 ; +0,08] |
+  | Recadré | −0,04 [−0,10 ; +0,02] | +0,02 [−0,06 ; +0,09] | −0,05 [−0,11 ; −0,00] | +0,01 [−0,04 ; +0,06] |
+  | Recadré + normalisation | −0,16 | +0,01 | −0,07 | +0,00 |
+
+  (Normalisation en CV athlète sur le pilote : z-score sur ~50 clips par retransmission, bruité ;
+  sur tous les essais, l'effet est −0,01.)
+- **Décision** : pas de calcul complet du recadrage. Le pilote ne montre pas le saut vu au squat
+  (~+0,08) ; borne haute +0,06 au deadlift, +0,09 au bench. On garde la normalisation pour le
+  deadlift. REPORT.md § 8.5.
+- **10:10** README public (GitHub `louisclzzzzzzz/powerlifting-judge`, dépôt vide jusque-là) : reprend le
+  rapport exécutif, avec 4 GIF (`docs/media/*.gif`, `docs/make_readme_media.py` : squat, couché, soulevé
+  de terre de la même athlète, et un refus pour profondeur de profil) et 3 figures PNG du rapport.
+  Exception à la règle « aucun média versionné », demandée par l'utilisateur (courts extraits basse
+  définition, crédits dans le README). Ancien README → `PIPELINE.md` (liens mis à jour). Figures du
+  rapport et GIF régénérés avec le choix d'athlète corrigé (`PL_GROUP_FILTER=1`) : l'ancien choix
+  suivait un pareur au début du squat `IzxiCh9mlXI_sq_040`. Commit de l'état complet du dépôt, y compris
+  le travail V-JEPA en cours d'une autre session (`src/lift_vjepa.py`, compilé sans erreur), puis push.

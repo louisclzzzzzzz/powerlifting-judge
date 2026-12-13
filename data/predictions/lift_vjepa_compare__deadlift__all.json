@@ -1,0 +1,64 @@
+{
+  "lift": "deadlift",
+  "subset": "all",
+  "n": 1160,
+  "n_refus": 192,
+  "C": 0.1,
+  "sonde": "LR standardisée, classes équilibrées, moyenne temporelle des tokens",
+  "cv": "athlete = GroupKFold 10 ; broadcast = une retransmission laissée dehors",
+  "norm": "z-score par retransmission, sans label",
+  "resultats": [
+    {
+      "cv": "athlete",
+      "variante": "plein",
+      "auc": 0.785,
+      "ic_bas": 0.745,
+      "ic_haut": 0.823
+    },
+    {
+      "cv": "athlete",
+      "variante": "plein+norm",
+      "auc": 0.777,
+      "ic_bas": 0.738,
+      "ic_haut": 0.817,
+      "gain_vs_plein": -0.008,
+      "gain_bas": -0.025,
+      "gain_haut": 0.008
+    },
+    {
+      "cv": "broadcast",
+      "variante": "plein",
+      "auc": 0.62,
+      "ic_bas": 0.573,
+      "ic_haut": 0.664,
+      "par_retransmission": {
+        "commonwealth2026": 0.589,
+        "croatia2024": 0.791,
+        "malaga2025": 0.679,
+        "malta2026": 0.868,
+        "maltajr2024": 0.714,
+        "reno2026": 0.678,
+        "tartu2023": 0.746
+      }
+    },
+    {
+      "cv": "broadcast",
+      "variante": "plein+norm",
+      "auc": 0.684,
+      "ic_bas": 0.639,
+      "ic_haut": 0.726,
+      "gain_vs_plein": 0.064,
+      "gain_bas": 0.027,
+      "gain_haut": 0.099,
+      "par_retransmission": {
+        "commonwealth2026": 0.553,
+        "croatia2024": 0.805,
+        "malaga2025": 0.671,
+        "malta2026": 0.851,
+        "maltajr2024": 0.771,
+        "reno2026": 0.675,
+        "tartu2023": 0.746
+      }
+    }
+  ]
+}
