@@ -1,0 +1,58 @@
+{
+  "video_id": "jmJI3xfxC00",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 83,93 Masters 2",
+  "section": {
+    "n_all": 180,
+    "n_section": 60,
+    "section_index": 2,
+    "first_t": 8142.833,
+    "last_t": 11222.233,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 57,
+    "total": 58,
+    "rate": 0.9828,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 4
+      }
+    }
+  },
+  "n_low_confidence": 22,
+  "unmatched_detections": [
+    41.0,
+    51.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 24.0,
+      "t_verdict_hms": "2:35:37.63",
+      "athlete": "Albin Markwardt",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 58,
+  "results": {
+    "good": 54,
+    "no_lift": 4
+  },
+  "lights": {
+    "WWW": 52,
+    "RRR": 4,
+    "WWR": 1,
+    "WRR": 1
+  }
+}

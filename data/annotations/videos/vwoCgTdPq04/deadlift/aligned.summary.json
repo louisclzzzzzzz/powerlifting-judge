@@ -1,0 +1,59 @@
+{
+  "n_detected": 24,
+  "n_opl_attempts_group": 21,
+  "n_aligned": 21,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 21,
+    "total": 21,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 20,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 1
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 13,
+    "total": 13
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Tania Reiher",
+      "Bobby-Jo Williamson",
+      "Kylie Dwyer",
+      "Siri Hoogen",
+      "Joah Iannotta",
+      "Amelie Mayo",
+      "Maare Kauppinen"
+    ]
+  ],
+  "not_in_video": [
+    "Amy Suzan",
+    "Anne Turunen",
+    "Carolyn McAulay",
+    "Cicera Batista Tavares",
+    "Claudia Beatty",
+    "Dana Singleton-Kaplan",
+    "Emiko Sakurai",
+    "Emmannuelle Archambault",
+    "Florence Leccese",
+    "Sigríður Snorradóttir",
+    "Sylvia Atkinson #1",
+    "Terrie Redmore",
+    "Veronica Caorsi"
+  ],
+  "tie_notes": [],
+  "unmatched_detections": [
+    5,
+    14,
+    22
+  ],
+  "unmatched_opl": []
+}

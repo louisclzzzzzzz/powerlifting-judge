@@ -1,0 +1,90 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 58,
+  "n_low_confidence": 22,
+  "verdict_agreement": {
+    "agree": 57,
+    "total": 58,
+    "rate": 0.9828,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 4
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 37,
+    "total": 37
+  },
+  "disagreements": [
+    {
+      "det_id": 24.0,
+      "t_verdict_hms": "2:35:37.63",
+      "athlete": "Albin Markwardt",
+      "attempt": 3.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jorge Tejeda",
+      "Junichi Yokogi",
+      "Rajeev Rajagopal",
+      "Karim Houas",
+      "Diego Sevilla Marín",
+      "Kevin Steiger",
+      "Jesus Fragoso",
+      "David Spencer",
+      "Thomas Konstanty",
+      "Albin Markwardt"
+    ],
+    [
+      "Edson Kamogawa"
+    ],
+    [
+      "Mario Hernandez",
+      "Jóhann Tómas Sigurðsson",
+      "Brad McKim",
+      "Edward Ruland",
+      "Junichi Inui",
+      "Sean Minto",
+      "Fabrice Houbre",
+      "Alessandro Cuoghi",
+      "Dharminder Sharma #1"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 230 kg entre Karim Houas, Diego Sevilla Marín → ordre observé",
+    "vague 1, round 2 : égalité à 200 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé",
+    "vague 1, round 2 : égalité à 250 kg entre Karim Houas, Diego Sevilla Marín, Kevin Steiger → ordre observé",
+    "vague 1, round 3 : égalité à 210 kg entre Junichi Yokogi, Jorge Tejeda → ordre observé",
+    "vague 1, round 3 : égalité à 250 kg entre Rajeev Rajagopal, Albin Markwardt → ordre observé",
+    "vague 1, round 3 : égalité à 260 kg entre Karim Houas, Diego Sevilla Marín → ordre observé",
+    "vague 3, round 2 : égalité à 250 kg entre Junichi Inui, Edward Ruland → ordre NON observé (tirage inconnu), choisi par l'alignement : Edward Ruland, Junichi Inui",
+    "vague 3, round 2 : égalité à 270 kg entre Sean Minto, Fabrice Houbre → ordre NON observé (tirage inconnu), choisi par l'alignement : Sean Minto, Fabrice Houbre"
+  ],
+  "unmatched_detections": [
+    41.0,
+    51.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Edson Kamogawa",
+      "attempt": 2.0
+    },
+    {
+      "athlete": "Edson Kamogawa",
+      "attempt": 3.0
+    }
+  ]
+}

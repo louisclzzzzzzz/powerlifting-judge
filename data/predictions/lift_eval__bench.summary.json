@@ -1,0 +1,107 @@
+{
+  "lift": "bench",
+  "n": 1169,
+  "n_refus": 210,
+  "n_inverses": 9,
+  "athletes": 383,
+  "retransmissions": {
+    "reno2026": 790,
+    "malaga2025": 108,
+    "commonwealth2026": 78,
+    "malta2026": 61,
+    "maltajr2024": 54,
+    "croatia2024": 48,
+    "tartu2023": 30
+  },
+  "motifs": {
+    "autre_faute_ou_essai_non_termine": 177,
+    "unknown": 11,
+    "redescente_ou_bras_non_verrouilles": 8,
+    "redescente_ou_bras_non_verrouilles|autre_faute_ou_essai_non_termine": 7,
+    "autre_faute_ou_essai_non_termine|redescente_ou_bras_non_verrouilles": 2,
+    "autre_faute_ou_essai_non_termine|poitrine_non_touchee": 2,
+    "redescente_ou_bras_non_verrouilles|poitrine_non_touchee": 1,
+    "poitrine_non_touchee|autre_faute_ou_essai_non_termine": 1,
+    "poitrine_non_touchee": 1
+  },
+  "cycle_trouve": 0.8083832335329342,
+  "termine_squelette": 713,
+  "refus_termine_squelette": 98,
+  "plafond_arbitres": {
+    "arbitre_seul_ba": 0.954,
+    "majorite_ba": 0.979,
+    "non_unanimes": 0.092
+  },
+  "par_retransmission": {
+    "commonwealth2026": {
+      "n": 78,
+      "n_refus": 17,
+      "auc_essai": 0.851,
+      "auc_squelette": 0.618,
+      "auc_squelette_contexte": 0.856
+    },
+    "croatia2024": {
+      "n": 48,
+      "n_refus": 6,
+      "auc_essai": 0.754,
+      "auc_squelette": 0.742,
+      "auc_squelette_contexte": 0.798
+    },
+    "malaga2025": {
+      "n": 108,
+      "n_refus": 20,
+      "auc_essai": 0.814,
+      "auc_squelette": 0.684,
+      "auc_squelette_contexte": 0.844
+    },
+    "malta2026": {
+      "n": 61,
+      "n_refus": 9,
+      "auc_essai": 0.763,
+      "auc_squelette": 0.63,
+      "auc_squelette_contexte": 0.752
+    },
+    "maltajr2024": {
+      "n": 54,
+      "n_refus": 7,
+      "auc_essai": 0.719,
+      "auc_squelette": 0.693,
+      "auc_squelette_contexte": 0.742
+    },
+    "reno2026": {
+      "n": 790,
+      "n_refus": 149,
+      "auc_essai": 0.781,
+      "auc_squelette": 0.78,
+      "auc_squelette_contexte": 0.851
+    }
+  },
+  "variables_squelette": [
+    "bp_track_frac",
+    "bp_lying_frac",
+    "bp_n_cuts",
+    "bp_conf_arms",
+    "bp_found",
+    "bp_D",
+    "bp_pause_s",
+    "bp_sink",
+    "bp_descent_s",
+    "bp_press_s",
+    "bp_recovery",
+    "bp_v_down_max",
+    "bp_v_up_max",
+    "bp_v_min_press",
+    "bp_n_stalls",
+    "bp_elbow_bottom",
+    "bp_elbow_end",
+    "bp_elbow_deficit",
+    "bp_asym_end",
+    "bp_asym_press",
+    "bp_hip_rise",
+    "bp_head_rise",
+    "bp_feet_move",
+    "bp_others_near_press",
+    "bp_others_near_pause",
+    "bp_end_margin_s"
+  ]
+}

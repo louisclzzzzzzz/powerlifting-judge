@@ -1,0 +1,61 @@
+{
+  "n_detected": 51,
+  "n_opl_attempts_group": 51,
+  "n_aligned": 51,
+  "n_low_confidence": 0,
+  "verdict_agreement": {
+    "agree": 51,
+    "total": 51,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 41,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 10
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 33,
+    "total": 33
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Alma Kimura",
+      "Dagmar Agnarsdóttir",
+      "Gail St. Croix",
+      "Melanie Lester",
+      "Abbey Moon",
+      "Anne Nash",
+      "Edith Guennec",
+      "Gale Williams",
+      "Shelly Stettner"
+    ],
+    [
+      "Tricia Kell",
+      "Denise Goddard",
+      "Linda Boyham",
+      "Constance Crosby",
+      "Michele Aldous",
+      "Linda Gorham",
+      "Linda Franklin",
+      "Framboise Labat"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 40 kg entre Dagmar Agnarsdóttir, Gail St. Croix, Melanie Lester → ordre observé",
+    "vague 1, round 2 : égalité à 42.5 kg entre Dagmar Agnarsdóttir, Gail St. Croix, Alma Kimura → ordre observé",
+    "vague 1, round 2 : égalité à 52.5 kg entre Edith Guennec, Anne Nash → ordre observé",
+    "vague 1, round 3 : égalité à 45 kg entre Dagmar Agnarsdóttir, Gail St. Croix, Alma Kimura → ordre observé",
+    "vague 2, round 1 : égalité à 40 kg entre Denise Goddard, Linda Boyham → ordre observé",
+    "vague 2, round 1 : égalité à 72.5 kg entre Linda Franklin, Framboise Labat → ordre observé",
+    "vague 2, round 3 : égalité à 47.5 kg entre Denise Goddard, Linda Boyham → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

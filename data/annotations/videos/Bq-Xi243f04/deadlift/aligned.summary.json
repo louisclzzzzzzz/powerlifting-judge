@@ -1,0 +1,85 @@
+{
+  "n_detected": 64,
+  "n_opl_attempts_group": 58,
+  "n_aligned": 58,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 57,
+    "total": 58,
+    "rate": 0.9828,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 48,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 38,
+    "total": 38
+  },
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "3:09:58.77",
+      "athlete": "Michael Rodriguez #1",
+      "attempt": 3.0,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Joe McCullough",
+      "Yoshihisa Imai",
+      "David Gurvey",
+      "Shoichi Watanabe",
+      "Michael Feldhaus",
+      "James Nahirniak",
+      "Jay Thompson",
+      "Michael Rodriguez #1",
+      "Carlos Burgos"
+    ],
+    [
+      "Stéphan Latour",
+      "Hans-Erik Maack",
+      "Dumas Maugile",
+      "Eric Kupperstein",
+      "Seiji Harada",
+      "Makoto Doi",
+      "Laddie Gibson",
+      "David Kent",
+      "Stephen Varady",
+      "Sandro D'Angelo",
+      "Grant Sugarman"
+    ]
+  ],
+  "not_in_video": [
+    "Antonio Macía Pajarés",
+    "Raymond Robinson"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 170 kg entre Yoshihisa Imai, David Gurvey → ordre observé",
+    "vague 1, round 1 : égalité à 182.5 kg entre Michael Feldhaus, James Nahirniak → ordre observé",
+    "vague 1, round 1 : égalité à 220 kg entre Michael Rodriguez #1, Carlos Burgos → ordre observé",
+    "vague 1, round 2 : égalité à 185 kg entre Jay Thompson, Shoichi Watanabe → ordre observé",
+    "vague 1, round 3 : égalité à 202.5 kg entre Yoshihisa Imai, James Nahirniak → ordre observé",
+    "vague 2, round 1 : égalité à 205 kg entre Makoto Doi, Laddie Gibson → ordre observé",
+    "vague 2, round 1 : égalité à 210 kg entre David Kent, Stephen Varady → ordre observé"
+  ],
+  "unmatched_detections": [
+    2,
+    12,
+    22,
+    38,
+    49,
+    60
+  ],
+  "unmatched_opl": []
+}

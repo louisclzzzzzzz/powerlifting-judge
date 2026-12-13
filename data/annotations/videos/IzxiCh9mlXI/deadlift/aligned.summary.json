@@ -1,0 +1,76 @@
+{
+  "n_detected": 63,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 63,
+  "n_low_confidence": 0,
+  "verdict_agreement": {
+    "agree": 62,
+    "total": 63,
+    "rate": 0.9841,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [
+    {
+      "det_id": 21,
+      "t_verdict_hms": "2:47:17.37",
+      "athlete": "Ellen Frissen",
+      "attempt": 3,
+      "lights": "RWR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Maureen Rea",
+      "Keiko Fushimi",
+      "Izumi Komuro",
+      "Ellen Frissen",
+      "Denise Bird",
+      "Lisa Weiss #1",
+      "Pranee Pascoe",
+      "Janice Woerner",
+      "Barbara Canella",
+      "Linda Jensen"
+    ],
+    [
+      "Noriko Tsuji",
+      "Satomi Iiyama",
+      "Catherine Griffiths",
+      "Christine Nguyen",
+      "Chiaki Takada",
+      "Sophie Aprile",
+      "Annette Taylor",
+      "Marzia Girardi",
+      "Karen Humphreys",
+      "Jessica Marshall #1",
+      "Sara Soto Guzman"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 115 kg entre Izumi Komuro, Ellen Frissen, Denise Bird → ordre observé",
+    "vague 1, round 2 : égalité à 120 kg entre Ellen Frissen, Keiko Fushimi, Denise Bird → ordre observé",
+    "vague 1, round 2 : égalité à 132.5 kg entre Pranee Pascoe, Janice Woerner → ordre observé",
+    "vague 1, round 3 : égalité à 125 kg entre Keiko Fushimi, Denise Bird → ordre observé",
+    "vague 1, round 3 : égalité à 137.5 kg entre Barbara Canella, Lisa Weiss #1, Janice Woerner → ordre observé",
+    "vague 2, round 3 : égalité à 152.5 kg entre Sophie Aprile, Annette Taylor → ordre observé",
+    "vague 2, round 3 : égalité à 162.5 kg entre Marzia Girardi, Karen Humphreys → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

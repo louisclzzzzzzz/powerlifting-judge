@@ -1,0 +1,59 @@
+{
+  "n_detected": 34,
+  "n_opl_attempts_group": 26,
+  "n_aligned": 26,
+  "n_low_confidence": 10,
+  "verdict_agreement": {
+    "agree": 26,
+    "total": 26,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 20,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 16,
+    "total": 17
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Martin Simonsen",
+      "Nuutti Mansukoski",
+      "Christoph Würflinger",
+      "Jacek Juszczyk",
+      "Steve Ringoot",
+      "Jari Saario",
+      "Cenk Koçak",
+      "Temur Samkharadze",
+      "Aaron Thompson #1"
+    ]
+  ],
+  "not_in_video": [
+    "Mattia Cravedi",
+    "Siim Rast",
+    "Stanley Odin"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 300 kg entre Nuutti Mansukoski, Christoph Würflinger, Jacek Juszczyk → ordre observé",
+    "vague 1, round 2 : égalité à 325 kg entre Aaron Thompson #1, Christoph Würflinger → ordre observé"
+  ],
+  "unmatched_detections": [
+    2,
+    8,
+    10,
+    14,
+    21,
+    22,
+    27,
+    33
+  ],
+  "unmatched_opl": []
+}

@@ -1,0 +1,25 @@
+source_url,det_id,t_verdict,t_verdict_hms,athlete,country,flight,attempt,load_kg,opl_result,banner_result,detected_decision,agree,lights,cards,ocr_country,ocr_name,ocr_attempt,ocr_load,name_score,confidence,candidates,notes
+https://www.youtube.com/watch?v=vwoCgTdPq04,1,10613.8,2:56:53.80,Tania Reiher,Thailand,1.0,1.0,112.5,good,good,good,True,WWW,,,TANIA REIHER,1.0,112.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,2,10684.2,2:58:04.20,Bobby-Jo Williamson,New Zealand,1.0,1.0,147.5,good,good,good,True,WWW,,,BOBBY-JO WILLIAMSON,1.0,147.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,3,10730.467,2:58:50.47,Kylie Dwyer,Australia,1.0,1.0,155.0,good,good,good,True,WWW,,,KYLIE DWYER,1.0,155.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,4,10762.1,2:59:22.10,Siri Hoogen,USA,1.0,1.0,157.5,good,good,good,True,WWW,,,SIRI HOOGEN,1.0,157.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,5,10818.067,3:00:18.07,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,6,10878.733,3:01:18.73,Maare Kauppinen,Finland,1.0,1.0,170.0,good,good,good,True,WWW,,,,,,,0.3,Siri Hoogen#1 157.5kg (position) | Maare Kauppinen#1 170kg (position) | Joah Iannotta#1 180kg (position),aucun bandeau lu : appariement par la position seule ; ambigu : voir candidates
+https://www.youtube.com/watch?v=vwoCgTdPq04,7,10925.633,3:02:05.63,Joah Iannotta,USA,1.0,1.0,180.0,good,good,good,True,WWW,,,JOAH IANNOTTA,1.0,180.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,8,10971.167,3:02:51.17,Amelie Mayo,Canada,1.0,1.0,185.0,good,good,good,True,WWW,,,AMELIE MAYO,1.0,185.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,9,11038.433,3:03:58.43,Tania Reiher,Thailand,1.0,2.0,117.5,good,,good,True,WWW,,,TANIA REIHER,2.0,117.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,10,11099.733,3:04:59.73,Bobby-Jo Williamson,New Zealand,1.0,2.0,155.0,no_lift,no_lift,no_lift,True,RRR,,,BOBBY-JO WILLIAMSON,2.0,155.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,11,11141.767,3:05:41.77,Kylie Dwyer,Australia,1.0,2.0,165.0,good,good,good,True,WWW,,,KYLIE DWYER,2.0,165.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,12,11177.433,3:06:17.43,Siri Hoogen,USA,1.0,2.0,167.5,good,good,good,True,WWW,,,SIRI HOOGEN,2.0,167.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,13,11240.367,3:07:20.37,Maare Kauppinen,Finland,1.0,2.0,177.5,good,good,good,True,WWW,,,MAARE KAUPPINEN,2.0,177.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,14,11296.267,3:08:16.27,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,15,11347.933,3:09:07.93,Joah Iannotta,USA,1.0,2.0,190.0,good,good,good,True,WWW,,,JOAH IANNOTTA,2.0,190.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,16,11399.633,3:09:59.63,Amelie Mayo,Canada,1.0,2.0,197.5,good,good,good,True,WWW,,,AMELIE MAYO,2.0,197.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,17,11468.9,3:11:08.90,Tania Reiher,Thailand,1.0,3.0,122.5,good,,good,True,WWW,,,,,,,0.3,Amelie Mayo#2 197.5kg (position) | Tania Reiher#3 122.5kg (position) | Bobby-Jo Williamson#3 155kg (position),aucun bandeau lu : appariement par la position seule ; ambigu : voir candidates
+https://www.youtube.com/watch?v=vwoCgTdPq04,18,11529.9,3:12:09.90,Bobby-Jo Williamson,New Zealand,1.0,3.0,155.0,good,,good,True,WWW,,,BOBBY-JO WILLIAMSON,3.0,155.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,19,11600.0,3:13:20.00,Siri Hoogen,USA,1.0,3.0,172.5,good,,good,True,WWW,,,SIRI HOOGEN,3.0,172.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,20,11679.967,3:14:39.97,Kylie Dwyer,Australia,1.0,3.0,177.5,good,,good,True,WWW,,,MAARE KAUPPINEN,3.0,185.0,0.222,0.289,Maare Kauppinen#3 185kg (0.80) | Cicera Batista Tavares#3 215kg (0.45) | Anne Turunen#3 167.5kg (0.43),pays non lu ; charge OCR ≠ OPL ; nom OCR peu ressemblant (0.22) ; ambigu : voir candidates
+https://www.youtube.com/watch?v=vwoCgTdPq04,21,11741.1,3:15:41.10,Maare Kauppinen,Finland,1.0,3.0,185.0,good,,good,True,WWW,,,MAARE KAUPPINEN,3.0,185.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,22,11800.233,3:16:40.23,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,23,11848.333,3:17:28.33,Joah Iannotta,USA,1.0,3.0,197.5,good,,good,True,WWW,,,JOAH IANNOTTA,3.0,197.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,24,11927.0,3:18:47.00,Amelie Mayo,Canada,1.0,3.0,204.0,good,,good,True,WWW,,,AMELIE MAYO,3.0,204.0,1.0,0.8,,pays non lu

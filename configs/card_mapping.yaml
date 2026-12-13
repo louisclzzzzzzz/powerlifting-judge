@@ -77,6 +77,92 @@ squat:
       distinguer ces cas : un sous-motif éventuel doit venir de la revue vidéo, jamais d'une
       supposition.
 
+# Développé couché et soulevé de terre : ajoutés le 13 déc. 2026, même règlement (SHA-256 identique,
+# re-téléchargé et vérifié), tableau de l'art. 2.9 (p. 9) recoupé avec les listes de fautes des
+# art. 4.2 (p. 23) et 4.3 (p. 25). Lecture du texte extrait du PDF (pdftotext), pas encore relue à la main.
+
+bench:
+  red:
+    code: R
+    numero_echec: 1
+    motif_court: poitrine_non_touchee
+    motif: >-
+      La barre ne touche pas la poitrine ou la zone abdominale, ou touche la ceinture ; les coudes
+      ne descendent pas au niveau (ou sous) le haut de l'articulation de l'épaule.
+    art_4_2_fautes: [5, 10]
+    articles: ["2.9 (tableau, p. 9)", "4.2 fautes 5 et 10 (p. 23)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+
+  blue:
+    code: B
+    numero_echec: 2
+    motif_court: redescente_ou_bras_non_verrouilles
+    motif: >-
+      Toute redescente de l'ensemble de la barre pendant la poussée ; ne pas pousser jusqu'au
+      blocage des coudes à la fin du mouvement.
+    art_4_2_fautes: [4, 6]
+    articles: ["2.9 (tableau, p. 9)", "4.2 fautes 4 et 6 (p. 23)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+
+  yellow:
+    code: Y
+    numero_echec: 3
+    motif_court: autre_faute_ou_essai_non_termine
+    motif: >-
+      Chute brutale ou enfoncement de la barre après l'arrêt ; non-respect des signaux (Start,
+      Press, Rack) ; décollement de la tête, des épaules ou des fessiers, déplacement des mains ;
+      contact des suiveurs ; contact des pieds avec le banc ; contact délibéré avec les supports ;
+      non-respect du règlement de l'épreuve ; essai non terminé.
+    art_4_2_fautes: [1, 2, 3, 7, 8, 9, 11]
+    hors_liste_4_2: ["essai non terminé (présent seulement dans le tableau de l'art. 2.9)"]
+    articles: ["2.9 (tableau, p. 9)", "4.2 fautes 1, 2, 3, 7, 8, 9, 11 (p. 23)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+    attention: >-
+      Fourre-tout, comme au squat : « pas d'arrêt sur la poitrine » (signal Press), fessiers
+      décollés et essai non terminé ont la même couleur.
+
+deadlift:
+  red:
+    code: R
+    numero_echec: 1
+    motif_court: verrouillage_final
+    motif: >-
+      Ne pas verrouiller les genoux à la fin du mouvement ; ne pas se tenir droit, épaules en
+      arrière.
+    art_4_3_fautes: [2, 3]
+    articles: ["2.9 (tableau, p. 9)", "4.3 fautes 2 et 3 (p. 25)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+
+  blue:
+    code: B
+    numero_echec: 2
+    motif_court: redescente_ou_appui_cuisses
+    motif: >-
+      Tout mouvement de la barre vers le bas avant la position finale ; s'aider de l'appui des
+      cuisses pour monter la barre.
+    art_4_3_fautes: [1, 4]
+    articles: ["2.9 (tableau, p. 9)", "4.3 fautes 1 et 4 (p. 25)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+
+  yellow:
+    code: Y
+    numero_echec: 3
+    motif_court: autre_faute_ou_essai_non_termine
+    motif: >-
+      Reposer la barre avant le signal « Down » ; ne pas la contrôler des deux mains jusqu'au
+      plateau ; pas en avant, en arrière ou latéral ; non-respect du règlement de l'épreuve ;
+      essai non terminé.
+    art_4_3_fautes: [5, 6, 7, 8]
+    hors_liste_4_3: ["essai non terminé (présent seulement dans le tableau de l'art. 2.9)"]
+    articles: ["2.9 (tableau, p. 9)", "4.3 fautes 5, 6, 7, 8 (p. 25)"]
+    a_verifier: true
+    valide_par: "lecture du texte extrait du PDF (Claude), 2026-12-13 ; à relire à la main"
+
 # Règles de dérivation du champ `reason` (squats_v0.csv, étape 8)
 regles_reason:
   - "La décision suit la majorité des lumières : au moins 2 rouges = no_lift. ATTENTION : cette règle de majorité n'est pas écrite explicitement dans le texte FR (art. 2.8 et 7.4 ne définissent que blanc = accordé et rouge = refusé). C'est la convention appliquée, à confirmer par l'accord avec OPL (étape 6)."

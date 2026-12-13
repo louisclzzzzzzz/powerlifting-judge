@@ -1045,3 +1045,117 @@ Journal `logs/v5.log`. Toutes les étapes sont OK. Le message final « malaga v5
   (`-ft2-gel`) **0,655**, sonde attentive actuelle (`attn_vitl-depth-s3_ndepth`) **0,681**. L'affinage de
   V-JEPA n'apporte rien ; piste close. Juge officiel inchangé (0,781 athlète, 0,745 retransmission).
   Pas de prédictions `ft2_athlete` (pli interrompu). Journaux `logs/nuit_profondeur_17*.log`.
+
+## 2026-12-13 — développé couché et soulevé de terre (session de nuit autonome)
+
+Demande de l'utilisateur (00 h 30) : appliquer au bench et au deadlift ce qui a été fait au squat, pour
+finaliser le dépôt (projet de CV pour une candidature en thèse). Choix faits avec lui avant la nuit :
+pas de nouveau téléchargement (23 vidéos encore dans `data/raw/`), moments clés par le squelette seul
+(pas d'agents Sonnet), commits autorisés.
+
+- **00:34** Règlement IPF 2025 re-téléchargé (SHA-256 identique à celui de `card_mapping.yaml`).
+  Tableau de l'art. 2.9 et fautes des art. 4.2 (p. 23) et 4.3 (p. 25) → sections `bench` et `deadlift`
+  de `configs/card_mapping.yaml` (`a_verifier: true`, lecture du texte extrait, pas relue à la main) :
+  - bench : rouge = barre pas à la poitrine / coudes pas assez bas ; bleu = redescente pendant la
+    poussée ou coudes non verrouillés ; jaune = fourre-tout (signaux, fessiers, enfoncement, suiveurs,
+    essai non terminé) ;
+  - deadlift : rouge = verrouillage final (genoux, épaules) ; bleu = redescente ou appui sur les cuisses ;
+    jaune = fourre-tout (reposer avant « Down », pas, essai non terminé).
+- **00:35** Inventaire : `verdicts_all.csv` (scan des lumières sur toute la vidéo, fait pour le squat)
+  contient déjà les 3 mouvements, séparés par des trous de plus de 6 min. Sur les 23 vidéos locales :
+  ~1 240 verdicts par mouvement. Badges de Reno : au bench, refus surtout « YELLOW CARD » (147) ; au
+  deadlift, « YELLOW CARD » 98, rouge ~20, bleu ~16.
+- **00:40** Code (rétrocompatible, squat inchangé) :
+  - `src/opl_results.py` : `--lift Squat|Bench|Deadlift`, `--cached` (copie locale d'`entries.csv`,
+    mêmes données OPL que le squat, sans réseau) ;
+  - `src/ingest_video.py` : `--lift` ; sorties dans `videos/<id>/<lift>/` (`opl_attempts.csv`,
+    `verdicts_detected.csv` = 2e ou 3e partie, `banners_ocr.csv`, `aligned.csv`, `clips.csv`, `lifts.csv`),
+    bandeau propre au mouvement possible (`lower_third_<lift>.yaml`) ;
+  - `src/make_clips.py` : `--prefix` (clip_id `<vid>_bp_NNN`, `<vid>_dl_NNN`) ;
+  - `src/build_dataset.py` : `--lift` (motifs du mouvement ; badges de Reno traduits par couleur de carton).
+- **00:45** Test bench sur Malte 2026 (7_90qt_-zOE) : 66 verdicts, 61 alignés, **accord lumières/OPL
+  61/61**, cases du bandeau 41/41, 9 refus. ~10 min par vidéo et par mouvement (OCR 3 min, clips 6,5 min).
+- **00:45** File `scripts/queue_lifts_ingest.sh` lancée (`nohup caffeinate -i`, 3 en parallèle, 45
+  ingestions). Journal `logs/queue_lifts_ingest.log`, fin `logs/queue_lifts_ingest.done`.
+- **00:50** Commonwealth 2026 (kHoc8AY4bgo) : échec de l'alignement au bench et au deadlift (« aucune
+  athlète identifiée ») car le gabarit du bandeau cherche la case « SQUAT ». Ajout de
+  `configs/broadcasts/commonwealth2026/lower_third_bench.yaml` et `lower_third_deadlift.yaml` (case
+  « BENCH » / « DEADLIFT », cases des essais décalées de 12 px au deadlift). Relance : bench accord
+  78/78 ; deadlift 77/78 (1 désaccord : n° 74, lumières blanches, OPL `no_lift` → retiré comme « incertain »).
+- **00:55** Accélération de la pose : `src/fast_det.py`. YOLOX coupé avant le NMS (graphe ONNX
+  extrait, NMS refait en numpy avec les constantes du graphe : top 5 000, IoU 0,65, score > 0,3) et
+  exécuté sur CoreML ; RTMPose sur CoreML `MLProgram` + `CPUAndGPU`. Contrôle sur 3 clips × 20 images :
+  boîtes identiques au CPU (0,00 px). Le mode `mps` de rtmlib (ANE, fp16) a été écarté : 1 % des points
+  à plus de 5 % de la taille du corps.
+- **00:58** `src/lift_pose.py extract` : pose de toutes les personnes à 10 images/s sur le clip entier
+  (24 s), `data/features/pose_lift/<clip>.npz`. File `scripts/queue_lift_pose.sh` (3 morceaux, 2 fils
+  chacun, mode `--watch` : attend la fin de l'ingestion). Journaux `logs/lift_pose_<k>.log`, fin
+  `logs/lift_pose.done`. ~10 à 20 s par clip.
+- **01:00** Ingestion : `make_clips --preset veryfast` pour bench et deadlift (vaut pour les tâches
+  lancées après ce changement). Vidéo `-0uLQyV32dg` : son identifiant commence par un tiret et était lu
+  comme une option → échec dans la file ; relancée à part avec `--` (journaux
+  `logs/ingest_<lift>_-0uLQyV32dg.log`).
+- **01:05** `src/lift_features.py` (variables squelette, sans annotation manuelle des moments) :
+  - choix de l'athlète par Viterbi (coût de continuité du squat) sur les **14 dernières secondes** du
+    clip ; bench : personne allongée, poignets au-dessus des épaules ; deadlift : bras tendus le long du
+    corps, buste penché, au centre. Un chargeur et une athlète qui entre dans le champ trompaient la
+    première version ;
+  - bench : hauteur des poignets au-dessus des épaules (en longueurs de bras), dernier cycle
+    descente-poussée : pause, enfoncement, durées, vitesses, arrêts, angle des coudes en fin, asymétrie,
+    décollement des hanches et de la tête, pieds, personnes proches (suiveurs) ;
+  - deadlift : hauteur des poignets au-dessus des chevilles (en longueurs de jambe), dernier cycle :
+    montée, arrêts, redescente, angle des genoux et des hanches au sommet, inclinaison du buste,
+    re-flexion des genoux (appui sur les cuisses), pieds ;
+  - contrôle image par image sur 4 clips de Reno au deadlift (005, 010, 020, 030) : athlète et
+    moments corrects (ex. 005 : décollage 20,3 s, verrouillage 21,5 s, barre posée 23,7 s).
+- **01:10** Fusion provisoire (`merge_dataset --lift`) et variables sur les vidéos déjà prêtes :
+  bench 128 clips avec pose, cycle trouvé 88 % ; deadlift 32 clips, 81 %. Écriture de
+  `lift_features.py evaluate` (contexte = n° d'essai, charge relative, saut, échec précédent ;
+  régression logistique et arbres boostés ; CV par athlète et par retransmission ; populations « tous »
+  et par couleur de carton ; IC à 95 % par bootstrap sur les athlètes ; plafond des arbitres).
+- **01:18** Variables squelette, corrections après planches de contrôle (`data/frames/lift_sheets/`) :
+  - pause sur la poitrine : la courbe lissée sur 5 images (0,5 s) transformait le palier en « V »
+    (pause = 0 s pour presque tous les essais). Nouvelle mesure sur une courbe lissée sur 3 images,
+    barre à moins de 12 % de la course du point bas : pause ≥ 0,3 s vue sur 53 % des essais valides
+    seulement (38 % des refus). Le squelette 2D à 10 images/s ne juge pas la pause de façon fiable ;
+  - bench, état « personne » : quand l'athlète est masquée par un pareur, Viterbi prenait le pareur
+    penché. Une image dont l'élu a un score < 1,5 (athlète allongée ~2,9, pareur ~1,3) est ignorée,
+    seulement dans les plans où l'athlète est vue allongée (de face, depuis les pieds, l'athlète
+    allongée paraît « debout » à l'image) ;
+  - bench, fenêtre d'analyse = clip entier (23,5 s) au lieu des 14 dernières secondes : au
+    Commonwealth, les lumières arrivent tard et l'essai tombait avant la fenêtre. Cycle trouvé :
+    Commonwealth 38 → 56 %, Malte 85 → 93 %, Malte juniors 63 → 78 %, Reno 82 → 84 %. Deadlift :
+    14 s gardées (faux cycles des chargeurs) ;
+  - Commonwealth au bench reste difficile : caméra basse et lointaine, pareurs devant l'athlète.
+- **01:21** `lift_features.py moments` : `data/annotations/<lift>_v1_moments.csv` pour la sonde V-JEPA
+  (moments du squelette, sinon fenêtre fixe [fin − 9 s ; fin − 2 s], colonne `moments_source`).
+  Test d'extraction V-JEPA 2 ViT-L sur 3 clips : 1,5 s par clip.
+- **01:24** File `scripts/queue_lift_post.sh` lancée (`nohup caffeinate -i`, PID 32869) : attend
+  `logs/lift_pose.done`, puis fusion, variables, moments, évaluation squelette, extraction V-JEPA
+  (`--force`, clips bp/dl seulement) et sondes (CV athlète et retransmission). Journal
+  `logs/queue_lift_post.log`, fin `logs/queue_lift_post.done`.
+- **02:10** Deadlift, contrôle sur Malte, Commonwealth, Malte juniors et une 2e vidéo de Reno (357 clips
+  avec pose, cycle trouvé 83 %). Test de la fenêtre d'analyse 14 / 18 / 23,5 s : le clip entier trouve
+  plus de cycles (78 → 85 % à Reno), mais les planches (`data/frames/lift_sheets/dl_w14.jpg` contre
+  `dl_w23.jpg`, 8 clips où le résultat change) montrent que ces cycles en plus sont faux : athlète qui
+  entre, gros plans sur les jambes (Malte), vue de dessus. **14 s gardées au deadlift.** Limites vues :
+  réalisation multicaméra de Malte (gros plans, vue de dessus), chargeurs devant l'athlète au
+  Commonwealth, et essais qui finissent après le clip (athlète encore penchée sur la barre à 23,9 s).
+- **02:10** Ingestion : 15 vidéos-mouvements terminées, aucun échec depuis `-0uLQyV32dg`.
+- **02:25** Évaluation provisoire du deadlift (357 essais, 56 refus, 5 retransmissions ; à refaire sur le
+  jeu complet) : numéro d'essai seul AUC 0,78 ; squelette + contexte (arbres boostés) 0,80 (CV athlète)
+  et 0,82 (CV retransmission). Le squelette apporte peu au-delà du numéro d'essai. Un arbitre seul :
+  précision équilibrée 0,94. Rouge et bleu : moins de 10 refus chacun, pas de métrique par motif possible.
+  Variables seules les plus parlantes : genou qui se replie pendant la montée (AUC 0,67), genou au
+  sommet (0,67), arrêts pendant la montée (0,66).
+- **02:40** `lift_features.py evaluate` lit aussi les prédictions hors pli de la sonde V-JEPA
+  (`vjepa2_probe__vitl__<lift>_v1_moments__cv-*.oof.csv`, C = 0,1) et calcule une fusion (moyenne des
+  rangs avec « squelette + contexte, arbres ») ; `figure` → `docs/figures/lift_auc.png`.
+- **04:11** Ingestion terminée (`logs/queue_lifts_ingest.done`) : 46 vidéos-mouvements (23 vidéos ×
+  2), aucun échec hors `-0uLQyV32dg` (relancée à part, OK). Accord lumières / OPL :
+  - bench : 1 162 / 1 174 (99,0 %) ; 961 `good`, 211 `no_lift`, 2 `unknown` ;
+  - deadlift : 1 147 / 1 164 (98,5 %) ; 968 `good`, 193 `no_lift`, 3 `unknown`.
+  Retransmissions : Reno 2026 (17 vidéos), Malte 2026, Malte juniors 2024, Commonwealth 2026,
+  Malaga 2025 (2), Croatie 2024, Tartu 2023. Les désaccords sont écartés à la fusion (« incertains »).
+- **04:13** Pose terminée (`logs/lift_pose.done`) : 2 338 clips, aucun manquant. La file
+  `queue_lift_post.sh` démarre (fusion, variables, évaluation, V-JEPA).

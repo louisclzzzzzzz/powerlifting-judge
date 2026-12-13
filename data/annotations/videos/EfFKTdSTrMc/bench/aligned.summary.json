@@ -1,0 +1,90 @@
+{
+  "n_detected": 65,
+  "n_opl_attempts_group": 48,
+  "n_aligned": 48,
+  "n_low_confidence": 20,
+  "verdict_agreement": {
+    "agree": 47,
+    "total": 48,
+    "rate": 0.9792,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 42,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 32,
+    "total": 32
+  },
+  "disagreements": [
+    {
+      "det_id": 48,
+      "t_verdict_hms": "2:15:41.43",
+      "athlete": "Thorsteinn Ottarsson",
+      "attempt": 1.0,
+      "lights": "WWR",
+      "cards": "--Y",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Jelena Ivančić",
+      "Anna Kronborg Haar",
+      "Ziana Azariah",
+      "Erholove Izobodo-John",
+      "Katja Jørgensen",
+      "Bianca Sullivan"
+    ],
+    [
+      "Þorbjörg Matthíasdóttir",
+      "Stefanie Gierlinger",
+      "Victoria Cavalier-Hirth",
+      "Mónika Lovas",
+      "Matilda Hjälle",
+      "Amélie Mierger"
+    ],
+    [
+      "Thorsteinn Ottarsson",
+      "Steve Ringoot",
+      "Martin Simonsen",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Alison O'Reilly",
+    "Claudia Zamora Ferrus",
+    "Giada Palma",
+    "Patrík Korčok",
+    "Rubén Rico Martín",
+    "Sonita Muluh"
+  ],
+  "tie_notes": [],
+  "unmatched_detections": [
+    3,
+    8,
+    9,
+    16,
+    17,
+    21,
+    25,
+    26,
+    31,
+    38,
+    45,
+    50,
+    51,
+    55,
+    56,
+    61,
+    63
+  ],
+  "unmatched_opl": []
+}

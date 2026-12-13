@@ -1,0 +1,203 @@
+$ src.opl_results --meet epf/2506 --sex F --weight-class 76 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/opl_attempts_F76.csv --lift Bench --cached
+26 athlètes, 78 essais → data/annotations/videos/kB-pq-8VMqM/bench/opl_attempts_F76.csv
+résultats : {'good': 57, 'no_lift': 21}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet epf/2506 --sex M --weight-class 120 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/opl_attempts_M120.csv --lift Bench --cached
+19 athlètes, 57 essais → data/annotations/videos/kB-pq-8VMqM/bench/opl_attempts_M120.csv
+résultats : {'good': 46, 'no_lift': 11}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/kB-pq-8VMqM.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/banners_ocr.csv
+#  1 1:21:13.20  ITA | Eleonora Spisni | essai 1 @ 87.5 | curr:87.5 empt:- empt:-
+#  2 1:22:10.60  NED | Tessa Ophoff | essai 1 @ 97.5 | curr:97.5 empt:- empt:-
+#  3 1:23:11.90  POL | Zuzanna Mazur | essai 1 @ 100.0 | curr:100.0 empt:- empt:-
+#  4 1:24:07.23  ITA | Emma Maria, Proserpio | essai 1 @ 105.0 | curr:105.0 empt:- empt:-
+#  5 1:25:04.90  GBR | Temitope Nuga | essai 1 @ 107.5 | curr:107.5 empt:- empt:-
+#  6 1:25:55.20  GER | Mara Hames | essai 1 @ 110.0 | curr:110.0 empt:- empt:-
+#  7 1:26:57.40  FIN | Ellen Gronlund | essai 1 @ 110.0 | curr:110.0 empt:- empt:-
+#  8 1:27:43.57  ISL | Lucy . Stefanikova | essai 1 @ 112.5 | curr:112.5 empt:- empt:-
+#  9 1:28:36.87  NOR | Jorill Nese | essai 1 @ 112.5 | curr:112.5 empt:- empt:-
+# 10 1:29:34.00  GBR | Bettina Hanlon | essai 1 @ 112.5 | curr:112.5 empt:- empt:-
+# 11 1:30:33.43  SWE | Rudin | essai 1 @ 115.0 | curr:115.0 empt:- empt:-
+# 12 1:31:23.87  FRA | Clara Peyraud | essai 1 @ 120.0 | curr:120.0 empt:- empt:-
+# 13 1:32:51.47  FRA | Laura Mautalen | essai 1 @ 137.5 | curr:137.5 empt:- empt:-
+# 14 1:33:57.53  ITA | Eleonora Spisni | essai 2 @ 92.5 | good:87.5 curr:92.5 empt:-
+# 15 1:34:58.87  NED | Tessa Ophoff | essai 2 @ 102.5 | good:97.5 curr:102.5 empt:-
+# 16 1:35:57.60  POL | Zuzanna Mazur | essai 2 @ 105.0 | good:100.0 curr:105.0 empt:-
+# 17 1:36:57.70  ITA | Emma Maria. Proserpio | essai 2 @ 110.0 | good:105.0 curr:110.0 empt:-
+# 18 1:38:12.87  FIN | Ellen Gronlund | essai 2 @ 112.5 | good:110.0 curr:112.5 empt:-
+# 19 1:39:08.37  GBR | Temitope Nuga | essai 2 @ 115.0 | good:107.5 curr:115.0 empt:-
+# 20 1:41:45.97  GER | Mara Hames | essai 2 @ 117.5 | good:110.0 curr:117.5 empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 21 1:42:38.03  NOR | Jorill Nese | essai 2 @ 117.5 | good:112.5 curr:117.5 empt:-
+# 22 1:43:45.53  GBR | Bettina Hanlon | essai 2 @ 117.5 | good:112.5 curr:117.5 empt:-
+# 23 1:44:47.10  SWE | A | essai 2 @ 120.0 | good:115.0 curr:120.0 empt:-
+# 24 1:45:51.00  FRA | Clara Peyraud | essai 2 @ 125.0 | good:120.0 curr:125.0 empt:-
+# 25 1:47:01.90  FRA | NPY autalen BS | essai 2 @ 142.5 | good:137.5 curr:142.5 empt:-
+# 26 1:48:12.93  ITA | Goisni pisni | essai 3 @ 95.0 | good:87.5 good:92.5 curr:95.0
+# 27 1:49:16.57  NED | Gphoff | essai 3 @ 105.0 | good:97.5 good:102.5 curr:105.0
+# 28 1:50:11.33  POL | Maru azur | essai 3 @ 107.5 | good:100.0 good:105.0 curr:107.5
+# 29 1:51:05.87  ITA | Bro Maria, roserpio | essai 3 @ 110.0 | good:105.0 no_l:110.0 curr:110.0
+# 30 1:52:08.07  FIN | len Gronlund | essai 3 @ 115.0 | good:110.0 good:112.5 curr:115.0
+# 31 1:53:07.13  GBR | Temitope Nuga | essai 3 @ 117.5 | good:107.5 good:115.0 curr:117.5
+# 32 1:54:13.90  GBR | Hanlon | essai 3 @ 117.5 | good:112.5 no_l:117.5 curr:117.5
+# 33 1:56:21.13  ISL | Stefanikova | essai 3 @ 120.0 | good:112.5 good:117.5 curr:120.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 34 1:57:10.57  NOR | Nese | essai 3 @ 120.0 | good:112.5 good:117.5 curr:120.0
+# 35 1:58:19.23  SWE | Rudin | essai 3 @ 125.0 | good:115.0 good:120.0 curr:125.0
+# 36 1:59:16.70  FRA | Peyraud | essai 3 @ 130.0 | good:120.0 good:125.0 curr:130.0
+# 37 2:00:25.77  FRA | Mai autalen | essai 3 @ 145.0 | good:137.5 good:142.5 curr:145.0
+# 38 2:01:56.40  IRL | Blackwood | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+# 39 2:02:47.57  EST | alin | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+# 40 2:03:36.37  ISR | Sekenofsky | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 41 2:04:22.60  GBR | Chir nye | essai 1 @ 197.5 | curr:197.5 empt:- empt:-
+# 42 2:05:07.50  POL | ateusz , Crzesik | essai 1 @ 200.0 | curr:200.0 empt:- empt:-
+# 43 2:06:06.37  HUN | Budai | essai 1 @ 205.0 | curr:205.0 empt:- empt:-
+# 44 2:07:00.60  FRA | Bevr. eyraud | essai 1 @ 210.0 | curr:210.0 empt:- empt:-
+# 45 2:07:55.50  ESP | Victor ; Vazquez H-Carrillo | essai 1 @ 217.5 | curr:217.5 empt:- empt:-
+# 46 2:08:55.53  UKR | Mel nychuk | essai 1 @ 225.0 | curr:225.0 empt:- empt:-
+# 47 2:09:43.77  IRL | Blackwood | essai 2 @ 180.0 | good:170.0 curr:180.0 empt:-
+# 48 2:10:34.37  EST | alin | essai 2 @ 200.0 | good:190.0 curr:200.0 empt:-
+# 49 2:11:19.43  ISR | Sekenofsky | essai 2 @ 202.5 | good:195.0 curr:202.5 empt:-
+# 50 2:12:15.50  GBR | Chir nye | essai 2 @ 207.5 | good:197.5 curr:207.5 empt:-
+# 51 2:12:57.73  POL | Crees . rzesik | essai 2 @ 207.5 | good:200.0 curr:207.5 empt:-
+# 52 2:13:53.40  HUN | Budai | essai 2 @ 215.0 | good:205.0 curr:215.0 empt:-
+# 53 2:14:56.10  FRA | Nicolas Peyraud | essai 2 @ 220.0 | good:210.0 curr:220.0 empt:-
+# 54 2:15:57.13  ESP | Victor . Vazquez H-Carrillo | essai 2 @ 225.0 | good:217.5 curr:225.0 empt:-
+# 55 2:16:54.47  UKR | Mel nychuk | essai 2 @ 230.0 | good:225.0 curr:230.0 empt:-
+# 56 2:17:43.67  IRL | Blackwood | essai 3 @ 185.0 | good:170.0 good:180.0 curr:185.0
+# 57 2:18:35.67  EST | Salin | essai 3 @ 205.0 | good:190.0 good:200.0 curr:205.0
+# 58 2:19:22.27  GBR | Nonso Chinye | essai 3 @ 212.5 | good:197.5 good:207.5 curr:212.5
+# 59 2:20:10.50  ISR | Baruch Sekenofsky | essai 3 @ 212.5 | good:195.0 good:202.5 curr:212.5
+# 60 2:20:54.67  POL | Mateusz . Grzesik | essai 3 @ 212.5 | good:200.0 good:207.5 curr:212.5
+# 61 2:21:50.60  HUN | Kristof Bence Budai | essai 3 @ 222.5 | good:205.0 good:215.0 curr:222.5
+# 62 2:22:58.37  FRA | Nicolas Peyraud | essai 3 @ 225.0 | good:210.0 good:229.0 curr:225.0
+# 63 2:24:00.77  ESP | Victor . Vazquez H-Carrillo | essai 3 @ 227.5 | good:217.5 good:225.0 curr:227.5
+# 64 2:24:50.80  UKR | Taras Melnychuk | essai 3 @ 230.0 | good:225.0 no_l:230.0 curr:230.0
+→ data/annotations/videos/kB-pq-8VMqM/bench/banners_ocr.csv  (64/64 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/aligned.csv --video-url https://www.youtube.com/watch?v=kB-pq-8VMqM
+vagues : [13, 9] athlètes → 66 essais OPL attendus ; 64 verdicts détectés
+  vague 1 : Eleonora Spisni, Tessa Ophoff, Zuzanna Mazur, Emma Maria Proserpio, Temitope Nuga, Mara Hames, Ellen Grönlund, Lucie Stefaniková, Jorill Nese, Bettina Hanlon, Agnes Rudin, Clara Peyraud, Laura Mautalen
+  vague 2 : Andrew Blackwood, Siim Salin, Baruch Sekenofsky, Nonso Chinye, Mateusz Grzesik, Kristóf Bence Budai, Víctor Vázquez Hernández-Carrillo, Taras Melnichuk, Nicolas Peyraud
+alignés : 64 ; confiance < 0.8 : 5
+accord détection ↔ OPL : 64/64 = 100.0%
+cases du bandeau ↔ OPL : 43/43
+  note : vague 1, round 1 : égalité à 110 kg entre Mara Hames, Ellen Grönlund → ordre observé
+  note : vague 1, round 1 : égalité à 112.5 kg entre Lucie Stefaniková, Jorill Nese, Bettina Hanlon → ordre observé
+  note : vague 1, round 3 : égalité à 117.5 kg entre Temitope Nuga, Bettina Hanlon → ordre observé
+  note : vague 2, round 3 : égalité à 212.5 kg entre Nonso Chinye, Baruch Sekenofsky, Mateusz Grzesik → ordre observé
+  note : vague 1, round 2 : égalité à 117.5 kg entre Mara Hames, Jorill Nese, Bettina Hanlon, Lucie Stefaniková → ordre NON observé (tirage inconnu), choisi par l'alignement : Mara Hames, Jorill Nese, Bettina Hanlon, Lucie Stefaniková
+  note : vague 1, round 3 : égalité à 120 kg entre Lucie Stefaniková, Jorill Nese, Mara Hames → ordre NON observé (tirage inconnu), choisi par l'alignement : Lucie Stefaniková, Jorill Nese, Mara Hames
+  note : vague 2, round 2 : égalité à 207.5 kg entre Mateusz Grzesik, Nonso Chinye → ordre NON observé (tirage inconnu), choisi par l'alignement : Nonso Chinye, Mateusz Grzesik
+trous : [] [{'athlete': 'Lucie Stefaniková', 'attempt': 2}, {'athlete': 'Mara Hames', 'attempt': 3}]
+→ data/annotations/videos/kB-pq-8VMqM/bench/aligned.csv, data/annotations/videos/kB-pq-8VMqM/bench/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/kB-pq-8VMqM.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/malaga2025/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/clips.csv --prefix bp --preset veryfast
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+[h264 @ 0xaf3192300] mmco: unref short failure
+kB-pq-8VMqM_bp_001  1:20:48.20 → 1:21:12.20  (24.0 s, pre)
+kB-pq-8VMqM_bp_002  1:21:45.60 → 1:22:09.60  (24.0 s, pre)
+kB-pq-8VMqM_bp_003  1:22:46.90 → 1:23:10.90  (24.0 s, pre)
+kB-pq-8VMqM_bp_004  1:23:42.23 → 1:24:06.23  (24.0 s, pre)
+kB-pq-8VMqM_bp_005  1:24:39.90 → 1:25:03.90  (24.0 s, pre)
+kB-pq-8VMqM_bp_006  1:25:30.20 → 1:25:54.20  (24.0 s, pre)
+kB-pq-8VMqM_bp_007  1:26:32.40 → 1:26:56.40  (24.0 s, pre)
+kB-pq-8VMqM_bp_008  1:27:18.58 → 1:27:42.58  (24.0 s, pre)
+kB-pq-8VMqM_bp_009  1:28:11.88 → 1:28:35.88  (24.0 s, pre)
+kB-pq-8VMqM_bp_010  1:29:09.00 → 1:29:33.00  (24.0 s, pre)
+kB-pq-8VMqM_bp_011  1:30:08.43 → 1:30:32.43  (24.0 s, pre)
+kB-pq-8VMqM_bp_012  1:30:58.88 → 1:31:22.88  (24.0 s, pre)
+kB-pq-8VMqM_bp_013  1:32:26.48 → 1:32:50.48  (24.0 s, pre)
+kB-pq-8VMqM_bp_014  1:33:32.53 → 1:33:56.53  (24.0 s, pre)
+kB-pq-8VMqM_bp_015  1:34:33.88 → 1:34:57.88  (24.0 s, pre)
+kB-pq-8VMqM_bp_016  1:35:32.60 → 1:35:56.60  (24.0 s, pre)
+kB-pq-8VMqM_bp_017  1:36:32.70 → 1:36:56.70  (24.0 s, pre)
+kB-pq-8VMqM_bp_018  1:37:47.88 → 1:38:11.88  (24.0 s, pre)
+kB-pq-8VMqM_bp_019  1:38:43.38 → 1:39:07.38  (24.0 s, pre)
+kB-pq-8VMqM_bp_020  1:41:20.98 → 1:41:44.98  (24.0 s, pre)
+kB-pq-8VMqM_bp_021  1:42:13.03 → 1:42:37.03  (24.0 s, pre)
+kB-pq-8VMqM_bp_022  1:43:20.53 → 1:43:44.53  (24.0 s, pre)
+kB-pq-8VMqM_bp_023  1:44:22.10 → 1:44:46.10  (24.0 s, pre)
+kB-pq-8VMqM_bp_024  1:45:26.00 → 1:45:50.00  (24.0 s, pre)
+kB-pq-8VMqM_bp_025  1:46:36.90 → 1:47:00.90  (24.0 s, pre)
+kB-pq-8VMqM_bp_026  1:47:47.93 → 1:48:11.93  (24.0 s, pre)
+kB-pq-8VMqM_bp_027  1:48:51.58 → 1:49:15.58  (24.0 s, pre)
+kB-pq-8VMqM_bp_028  1:49:46.33 → 1:50:10.33  (24.0 s, pre)
+kB-pq-8VMqM_bp_029  1:50:40.88 → 1:51:04.88  (24.0 s, pre)
+kB-pq-8VMqM_bp_030  1:51:43.08 → 1:52:07.08  (24.0 s, pre)
+kB-pq-8VMqM_bp_031  1:52:42.13 → 1:53:06.13  (24.0 s, pre)
+kB-pq-8VMqM_bp_032  1:53:48.90 → 1:54:12.90  (24.0 s, pre)
+kB-pq-8VMqM_bp_033  1:55:56.13 → 1:56:20.13  (24.0 s, pre)
+kB-pq-8VMqM_bp_034  1:56:45.58 → 1:57:09.58  (24.0 s, pre)
+kB-pq-8VMqM_bp_035  1:57:54.23 → 1:58:18.23  (24.0 s, pre)
+kB-pq-8VMqM_bp_036  1:58:51.70 → 1:59:15.70  (24.0 s, pre)
+kB-pq-8VMqM_bp_037  2:00:00.78 → 2:00:24.78  (24.0 s, pre)
+kB-pq-8VMqM_bp_038  2:01:31.40 → 2:01:55.40  (24.0 s, pre)
+kB-pq-8VMqM_bp_039  2:02:22.58 → 2:02:46.58  (24.0 s, pre)
+kB-pq-8VMqM_bp_040  2:03:11.38 → 2:03:35.38  (24.0 s, pre)
+kB-pq-8VMqM_bp_041  2:03:57.60 → 2:04:21.60  (24.0 s, pre)
+kB-pq-8VMqM_bp_042  2:04:42.50 → 2:05:06.50  (24.0 s, pre)
+kB-pq-8VMqM_bp_043  2:05:41.38 → 2:06:05.38  (24.0 s, pre)
+kB-pq-8VMqM_bp_044  2:06:35.60 → 2:06:59.60  (24.0 s, pre)
+kB-pq-8VMqM_bp_045  2:07:30.50 → 2:07:54.50  (24.0 s, pre)
+kB-pq-8VMqM_bp_046  2:08:30.53 → 2:08:54.53  (24.0 s, pre)
+kB-pq-8VMqM_bp_047  2:09:18.78 → 2:09:42.78  (24.0 s, pre)
+kB-pq-8VMqM_bp_048  2:10:09.38 → 2:10:33.38  (24.0 s, pre)
+kB-pq-8VMqM_bp_049  2:10:54.43 → 2:11:18.43  (24.0 s, pre)
+kB-pq-8VMqM_bp_050  2:11:50.50 → 2:12:14.50  (24.0 s, pre)
+kB-pq-8VMqM_bp_051  2:12:32.73 → 2:12:56.73  (24.0 s, pre)
+kB-pq-8VMqM_bp_052  2:13:28.40 → 2:13:52.40  (24.0 s, pre)
+kB-pq-8VMqM_bp_053  2:14:31.10 → 2:14:55.10  (24.0 s, pre)
+kB-pq-8VMqM_bp_054  2:15:32.13 → 2:15:56.13  (24.0 s, pre)
+kB-pq-8VMqM_bp_055  2:16:29.48 → 2:16:53.48  (24.0 s, pre)
+kB-pq-8VMqM_bp_056  2:17:18.68 → 2:17:42.68  (24.0 s, pre)
+kB-pq-8VMqM_bp_057  2:18:10.68 → 2:18:34.68  (24.0 s, pre)
+kB-pq-8VMqM_bp_058  2:18:57.28 → 2:19:21.28  (24.0 s, pre)
+kB-pq-8VMqM_bp_059  2:19:45.50 → 2:20:09.50  (24.0 s, pre)
+kB-pq-8VMqM_bp_060  2:20:29.68 → 2:20:53.68  (24.0 s, pre)
+kB-pq-8VMqM_bp_061  2:21:25.60 → 2:21:49.60  (24.0 s, pre)
+kB-pq-8VMqM_bp_062  2:22:33.38 → 2:22:57.38  (24.0 s, pre)
+kB-pq-8VMqM_bp_063  2:23:35.78 → 2:23:59.78  (24.0 s, pre)
+kB-pq-8VMqM_bp_064  2:24:25.80 → 2:24:49.80  (24.0 s, pre)
+→ data/annotations/videos/kB-pq-8VMqM/bench/clips.csv (64 clips, 25.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/verdicts_detected.csv --lift bench --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kB-pq-8VMqM/bench/lifts.csv
+64 clips → data/annotations/videos/kB-pq-8VMqM/bench/lifts.csv
+result : {'good': 50, 'no_lift': 14}  (refusés : 14/64 = 22%)
+reason : {'none': 50, 'autre_faute_ou_essai_non_termine': 14}
+confidence min : 0.673

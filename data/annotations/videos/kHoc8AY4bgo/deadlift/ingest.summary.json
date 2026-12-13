@@ -1,0 +1,57 @@
+{
+  "video_id": "kHoc8AY4bgo",
+  "lift": "deadlift",
+  "broadcast": "commonwealth2026",
+  "meet": "commonwealthpf/2601",
+  "category": "M,M,M,M,M 105,105,120,120+,120+ Sub-Juniors,Juniors,Juniors,Juniors,Sub-Juniors",
+  "section": {
+    "n_all": 234,
+    "n_section": 78,
+    "section_index": 2,
+    "first_t": 10967.367,
+    "last_t": 15448.467,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 77,
+    "total": 78,
+    "rate": 0.9872,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 65,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "n_low_confidence": 19,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 74,
+      "t_verdict_hms": "4:10:44.03",
+      "athlete": "Zachary Beros",
+      "attempt": 3,
+      "lights": "RWW",
+      "cards": "B--",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 78,
+  "results": {
+    "good": 65,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 61,
+    "RRR": 10,
+    "WRW": 3,
+    "RWW": 2,
+    "RRW": 1,
+    "WRR": 1
+  }
+}

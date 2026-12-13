@@ -110,8 +110,21 @@ BADGE_REASONS = [
 ]
 
 
-def badge_reason(text: str) -> str | None:
-    """« NO LIFT / NOT DEEP ENOUGH » → profondeur_insuffisante ; texte non reconnu → None."""
+def badge_reason(text: str, mapping: dict | None = None, lift: str = "squat") -> str | None:
+    """« NO LIFT / NOT DEEP ENOUGH » → profondeur_insuffisante ; texte non reconnu → None.
+
+    Bench et deadlift : seules les couleurs de carton sont traduites (RED/BLUE/YELLOW CARD →
+    motifs de configs/card_mapping.yaml pour ce mouvement) ; tout autre texte → None (unknown).
+    """
+    if lift != "squat":
+        parts = [t.strip() for t in str(text or "").split("/") if t.strip()]
+        found = []
+        for t in parts:
+            for color in ("red", "blue", "yellow"):
+                if t == f"{color.upper()} CARD" and mapping[color]["motif_court"] not in found:
+                    found.append(mapping[color]["motif_court"])
+        others = [t for t in parts if "GOOD" not in t and t != "NO LIFT" and not t.endswith(" CARD")]
+        return None if (others or not found) else "|".join(found)
     parts = [t.strip() for t in str(text or "").split("/") if t.strip()]
     motifs = [t for t in parts if "GOOD" not in t and t != "NO LIFT"]
     if not motifs:
@@ -131,6 +144,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--mapping", type=Path, default=ROOT / "configs" / "card_mapping.yaml")
     p.add_argument("--out", type=Path, default=ANN / "squats_v0.csv")
     p.add_argument("--force", action="store_true", help="écraser un squats_v0.csv déjà revu")
+    p.add_argument("--lift", choices=["squat", "bench", "deadlift"], default="squat")
     p.add_argument("--verdicts", type=Path, help="verdicts_detected.csv ; sa colonne badge_text (Reno 2026) "
                    "donne le motif en clair quand il n'y a pas de cartons")
     args = p.parse_args(argv)
@@ -141,7 +155,7 @@ def main(argv: list[str] | None = None) -> int:
             sys.exit(f"{args.out.name} contient déjà des annotations manuelles : relance avec --force "
                      "pour l'écraser (les annotations seraient perdues).")
 
-    mapping = yaml.safe_load(args.mapping.read_text())["squat"]
+    mapping = yaml.safe_load(args.mapping.read_text())[args.lift]
     clips = pd.read_csv(args.clips)
     al = pd.read_csv(args.aligned)
     al = al[al.det_id.notna()].astype({"det_id": int})
@@ -167,7 +181,7 @@ def main(argv: list[str] | None = None) -> int:
         if btxt:
             # Badge (pas de cartons) : motif lu en clair quand la majorité est rouge.
             notes.append(f"badge : {btxt}")
-            breason = badge_reason(btxt)
+            breason = badge_reason(btxt, mapping, args.lift)
             if result == "good":
                 reason = "none"
             elif result == "no_lift" and r.lights.count("R") >= 2 and breason:
@@ -188,7 +202,7 @@ def main(argv: list[str] | None = None) -> int:
         rows.append({
             "clip_id": r.clip_id, "source_url": r.source_url, "t_start": r.t_start, "t_end": r.t_end,
             "t_verdict": r.t_verdict, "t_move_start": "", "t_bottom": "", "t_move_end": "", "athlete": r.athlete, "attempt": int(r.attempt), "load_kg": r.load_kg,
-            "lift": "squat", "result": result, "lights": r.lights, "cards": r.cards, "reason": reason,
+            "lift": args.lift, "result": result, "lights": r.lights, "cards": r.cards, "reason": reason,
             "hip_knee_visible": "", "camera_view": "unknown", "confidence": r.confidence,
             "notes": " ; ".join(notes),
         })

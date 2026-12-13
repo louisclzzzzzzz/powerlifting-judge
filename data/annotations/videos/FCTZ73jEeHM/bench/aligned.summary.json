@@ -1,0 +1,75 @@
+{
+  "n_detected": 33,
+  "n_opl_attempts_group": 33,
+  "n_aligned": 33,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 31,
+    "total": 33,
+    "rate": 0.9394,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 18,
+    "total": 20
+  },
+  "disagreements": [
+    {
+      "det_id": 28,
+      "t_verdict_hms": "1:28:19.20",
+      "athlete": "Didzis Bērziņš",
+      "attempt": 3,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 31,
+      "t_verdict_hms": "1:30:47.30",
+      "athlete": "Paul Doherty",
+      "attempt": 3,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jason Anderson",
+      "Reece Smith",
+      "Paul Doherty",
+      "Rubén Martínez Hoyo",
+      "Matthew Lucas #1",
+      "Jason Wong",
+      "Jari Saario",
+      "Didzis Bērziņš",
+      "Akira Nakajima",
+      "Michael Tuchscherer",
+      "Kimmo Matilainen"
+    ]
+  ],
+  "not_in_video": [
+    "Taras Tarasenko #1"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 172.5 kg entre Rubén Martínez Hoyo, Matthew Lucas #1 → ordre observé",
+    "vague 1, round 1 : égalité à 175 kg entre Jason Wong, Jari Saario → ordre observé",
+    "vague 1, round 2 : égalité à 182.5 kg entre Akira Nakajima, Jason Wong → ordre observé",
+    "vague 1, round 3 : égalité à 180 kg entre Matthew Lucas #1, Jari Saario → ordre observé",
+    "vague 1, round 2 : égalité à 180 kg entre Paul Doherty, Rubén Martínez Hoyo → ordre NON observé (tirage inconnu), choisi par l'alignement : Rubén Martínez Hoyo, Paul Doherty",
+    "vague 1, round 3 : égalité à 185 kg entre Akira Nakajima, Jason Wong, Didzis Bērziņš, Paul Doherty → ordre NON observé (tirage inconnu), choisi par l'alignement : Didzis Bērziņš, Akira Nakajima, Jason Wong, Paul Doherty"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

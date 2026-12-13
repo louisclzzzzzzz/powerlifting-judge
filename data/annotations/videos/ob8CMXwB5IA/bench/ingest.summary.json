@@ -1,0 +1,57 @@
+{
+  "video_id": "ob8CMXwB5IA",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 84,84+ Masters 1",
+  "section": {
+    "n_all": 163,
+    "n_section": 55,
+    "section_index": 1,
+    "first_t": 3938.6,
+    "last_t": 6985.933,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 53,
+    "total": 54,
+    "rate": 0.9815,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 44,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "n_low_confidence": 9,
+  "unmatched_detections": [
+    46
+  ],
+  "disagreements": [
+    {
+      "det_id": 13,
+      "t_verdict_hms": "1:16:28.97",
+      "athlete": "Lisa Retallack",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 54,
+  "results": {
+    "good": 44,
+    "no_lift": 10
+  },
+  "lights": {
+    "WWW": 42,
+    "RRR": 9,
+    "WRW": 2,
+    "RWW": 1
+  }
+}

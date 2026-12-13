@@ -1,0 +1,61 @@
+{
+  "video_id": "b0JSYyOdnQ0",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 59,66,74 Masters 2",
+  "section": {
+    "n_all": 142,
+    "n_section": 48,
+    "section_index": 1,
+    "first_t": 3887.7,
+    "last_t": 6534.1,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 44,
+    "total": 45,
+    "rate": 0.9778,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 32,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "n_low_confidence": 5,
+  "unmatched_detections": [
+    26,
+    34,
+    43
+  ],
+  "disagreements": [
+    {
+      "det_id": 35,
+      "t_verdict_hms": "1:36:07.83",
+      "athlete": "Bernie McGurk",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 45,
+  "results": {
+    "good": 32,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 30,
+    "RRR": 10,
+    "RWR": 2,
+    "RWW": 1,
+    "WRW": 1,
+    "WWR": 1
+  }
+}

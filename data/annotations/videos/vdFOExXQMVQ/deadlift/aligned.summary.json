@@ -1,0 +1,68 @@
+{
+  "n_detected": 58,
+  "n_opl_attempts_group": 52,
+  "n_aligned": 52,
+  "n_low_confidence": 8,
+  "verdict_agreement": {
+    "agree": 52,
+    "total": 52,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 39,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 34,
+    "total": 34
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Ivan Gabaldon Saez",
+      "Trevor Klein",
+      "Jakub Naguszewski",
+      "Finn O'Farrell",
+      "Ajay Mulhern",
+      "Gintaras Variakojis",
+      "Ryan Musto",
+      "Odysseas Markou",
+      "Pavel Benda",
+      "Eero Ruokoski"
+    ],
+    [
+      "Najeeb Alkooheji",
+      "Samuel St-Pierre",
+      "Benjamin Parraguez",
+      "Bjorn Andre Sutterud Westbye",
+      "Mohammed Abousinan",
+      "Josh Berriman",
+      "Joshua Ngoka",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Guan-Ting Ke",
+    "Kristiaan Ten"
+  ],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 260 kg entre Ivan Gabaldon Saez, Trevor Klein → ordre observé",
+    "vague 2, round 1 : égalité à 300 kg entre Bjorn Andre Sutterud Westbye, Mohammed Abousinan → ordre observé",
+    "vague 2, round 3 : égalité à 330 kg entre Bjorn Andre Sutterud Westbye, Benjamin Parraguez → ordre observé"
+  ],
+  "unmatched_detections": [
+    3,
+    14,
+    24,
+    39,
+    46,
+    53
+  ],
+  "unmatched_opl": []
+}

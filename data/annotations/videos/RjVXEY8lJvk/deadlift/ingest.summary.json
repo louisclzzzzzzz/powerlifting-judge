@@ -1,0 +1,55 @@
+{
+  "video_id": "RjVXEY8lJvk",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 57,63,69,76,84,84+ Masters 4",
+  "section": {
+    "n_all": 151,
+    "n_section": 49,
+    "section_index": 2,
+    "first_t": 8090.267,
+    "last_t": 11048.267,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 48,
+    "total": 49,
+    "rate": 0.9796,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 43,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "n_low_confidence": 1,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 32.0,
+      "t_verdict_hms": "2:45:30.77",
+      "athlete": "Linda Gorham",
+      "attempt": 1,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 49,
+  "results": {
+    "good": 43,
+    "no_lift": 6
+  },
+  "lights": {
+    "WWW": 42,
+    "RRR": 3,
+    "RRW": 2,
+    "WWR": 2
+  }
+}

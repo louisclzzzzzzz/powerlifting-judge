@@ -1,0 +1,44 @@
+{
+  "video_id": "-0uLQyV32dg",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 47,52 Masters 1",
+  "section": {
+    "n_all": 125,
+    "n_section": 41,
+    "section_index": 1,
+    "first_t": 4054.0,
+    "last_t": 6399.7,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 41,
+    "total": 41,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 34,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "n_low_confidence": 4,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 41,
+  "results": {
+    "good": 34,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 30,
+    "RRR": 7,
+    "WRW": 3,
+    "WWR": 1
+  }
+}

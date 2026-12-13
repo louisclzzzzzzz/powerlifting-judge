@@ -1,0 +1,109 @@
+{
+  "n_detected": 46,
+  "n_opl_attempts_group": 45,
+  "n_aligned": 44,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 43,
+    "total": 44,
+    "rate": 0.9773,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 31,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 30,
+    "total": 30
+  },
+  "disagreements": [
+    {
+      "det_id": 38.0,
+      "t_verdict_hms": "2:29:49.03",
+      "athlete": "Corentin Clément",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Jakub Sedláček",
+      "Mario Montaño Camacho",
+      "Richmond Baiden",
+      "Sil Maris",
+      "Trygve Sletten",
+      "Christian Ayandokun",
+      "William Pickering #1",
+      "Richard van Bezooijen"
+    ],
+    [
+      "Antonio Pérez Barros",
+      "Vladimir Mbassi",
+      "Timo Jakobi",
+      "Ben Pape",
+      "Toni Johannessen Amengual",
+      "Regin SGA Stergakis",
+      "Corentin Clément"
+    ]
+  ],
+  "not_in_video": [
+    "Aaron Blackmore",
+    "Alexander Örn Kárason",
+    "Bohdan Radysh",
+    "Bruno Santos",
+    "Cian Madden",
+    "Colin Morales",
+    "Daniel Emil Ussing",
+    "Emil Norling",
+    "Gordan Klasić",
+    "Harrison Asena Kidaha",
+    "Jacob Slump",
+    "Jaka Pikl",
+    "Jakub Bellak",
+    "Jonathan Celis",
+    "Karlo Mikešić",
+    "Kenneth Nwaezeigwe",
+    "Luigi Barone",
+    "Maksym Skrypkin",
+    "Margus Silbaum",
+    "Matej Šalić",
+    "Patryk Szeliga",
+    "Rudi Starc",
+    "Soeren Glent-Madsen",
+    "Szilárd Bereczki-Király",
+    "Tamás Temesvári",
+    "Thomas Jost #1",
+    "Uroš Pihler",
+    "Valentino Maraš",
+    "Viktor Samúelsson",
+    "Áron Hegedűs #1"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 300 kg entre Richmond Baiden, Richard van Bezooijen → ordre observé",
+    "vague 1, round 1 : égalité à 325 kg entre Trygve Sletten, Christian Ayandokun, William Pickering #1 → ordre observé",
+    "vague 1, round 3 : égalité à 335 kg entre Richmond Baiden, Trygve Sletten → ordre observé",
+    "vague 2, round 1 : égalité à 325 kg entre Ben Pape, Toni Johannessen Amengual → ordre observé",
+    "vague 2, round 2 : égalité à 345 kg entre Ben Pape, Toni Johannessen Amengual → ordre observé",
+    "vague 2, round 3 : égalité à 375 kg entre Regin SGA Stergakis, Corentin Clément → ordre observé",
+    "vague 1, round 2 : égalité à 345 kg entre William Pickering #1, Christian Ayandokun → ordre NON observé (tirage inconnu), choisi par l'alignement : Christian Ayandokun, William Pickering #1"
+  ],
+  "unmatched_detections": [
+    30.0,
+    44.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Richmond Baiden",
+      "attempt": 2.0
+    }
+  ]
+}

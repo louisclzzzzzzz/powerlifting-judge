@@ -1,0 +1,70 @@
+{
+  "n_detected": 57,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 51,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 35,
+    "total": 35
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Barry Lilley",
+      "Barry Patchett",
+      "Douglas Graham",
+      "Richard Flaum",
+      "John Terragni",
+      "Juán José Ortín Caballé",
+      "Ken Levine",
+      "Russ Marr"
+    ],
+    [
+      "Frank Tucker",
+      "Lorenzo Poletto",
+      "Michael Bitting",
+      "Valeriy Stepanenko",
+      "Robert Moore #13",
+      "Allen Profitt",
+      "Dave Schneider #1",
+      "Phil Rosenstern",
+      "Edmond Ims",
+      "Michael Lobb"
+    ]
+  ],
+  "not_in_video": [
+    "Roger Gedye",
+    "Venkata Sankara Rao Desaraju"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 170 kg entre John Terragni, Juán José Ortín Caballé → ordre observé",
+    "vague 1, round 2 : égalité à 182.5 kg entre John Terragni, Juán José Ortín Caballé → ordre observé",
+    "vague 1, round 3 : égalité à 195 kg entre John Terragni, Ken Levine → ordre observé",
+    "vague 2, round 1 : égalité à 150 kg entre Lorenzo Poletto, Michael Bitting → ordre observé",
+    "vague 2, round 2 : égalité à 165 kg entre Lorenzo Poletto, Valeriy Stepanenko → ordre observé",
+    "vague 2, round 3 : égalité à 157.5 kg entre Frank Tucker, Michael Bitting → ordre observé",
+    "vague 2, round 3 : égalité à 195 kg entre Robert Moore #13, Michael Lobb → ordre observé",
+    "vague 2, round 1 : égalité à 180 kg entre Robert Moore #13, Michael Lobb → ordre NON observé (tirage inconnu), choisi par l'alignement : Robert Moore #13, Michael Lobb"
+  ],
+  "unmatched_detections": [
+    34,
+    45,
+    55
+  ],
+  "unmatched_opl": []
+}

@@ -1,0 +1,16 @@
+{
+  "source": "opl-data raw (copie locale)",
+  "file": "data/raw/opl/ipf_2605/entries.csv",
+  "sha256": "3d4c6a7d38eba08abc259ab0d53918bfcae2ea453d13bbe23330e7836ad23119",
+  "retrieved_utc": "2026-12-12T23:45:26+00:00",
+  "filters": {
+    "sex": "F",
+    "weight_class_kg": "84",
+    "division": "Masters 4",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 2,
+  "n_attempts": 6,
+  "consistency_issues": []
+}

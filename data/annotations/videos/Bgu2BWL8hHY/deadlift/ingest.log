@@ -1,0 +1,180 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 69 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F69.csv --lift Deadlift --cached
+4 athlètes, 12 essais → data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F69.csv
+résultats : {'good': 12}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 76 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F76.csv --lift Deadlift --cached
+6 athlètes, 18 essais → data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F76.csv
+résultats : {'good': 13, 'no_lift': 5}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 84 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F84.csv --lift Deadlift --cached
+9 athlètes, 27 essais → data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F84.csv
+résultats : {'good': 21, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 84+ --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F84+.csv --lift Deadlift --cached
+3 athlètes, 9 essais → data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts_F84+.csv
+résultats : {'good': 8, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/Bgu2BWL8hHY.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/banners_ocr.csv
+#1 2:33:30.73 'MONIKA GLATZEL' essai 1 @ 105.0 [current,empty,empty]
+#2 2:34:27.90 'SILJA MANSIKKA-AHC' essai 1 @ 130.0 [current,empty,empty]
+#3 2:35:07.17 'ASHILD BJORNEREN' essai 1 @ 130.0 [current,empty,empty]
+#4 2:35:50.90 'BARBARA BEAUDIN' essai 1 @ 137.5 [current,empty,empty]
+#5 2:36:33.17 'PAMELA KING' essai 1 @ 140.0 [current,empty,empty]
+#6 2:37:17.83 'CAROLE CONDON' essai 1 @ 147.5 [current,empty,empty]
+#7 2:38:04.03 'GAIL-ANN BREESE' essai 1 @ 150.0 [current,empty,empty]
+#8 2:39:05.13 'FRANCES ANGELI' essai 1 @ 160.0 [current,empty,empty]
+#9 2:39:45.53 'HEATHER TAGG' essai 1 @ 162.5 [current,empty,empty]
+#10 2:40:35.60 'ROBERTA CARLSON' essai 1 @ 170.0 [current,empty,empty]
+#11 2:41:34.10 'MONIKA GLATZEL' essai 2 @ 110.0 [good,current,empty]
+#12 2:42:35.20 'SILJA MANSIKKA-AHC' essai 2 @ 140.0 [good,current,empty]
+#13 2:43:17.13 'ASHILD BJORNEREN' essai 2 @ 140.0 [good,current,empty]
+#14 2:44:54.97 'PAMELA KING' essai 2 @ 147.5 [good,current,empty]
+#15 2:45:35.47 'CAROLE CONDON' essai 2 @ 152.5 [good,current,empty]
+#16 2:46:36.03 'GAIL-ANN BREESE' essai 2 @ 160.0 [good,current,empty]
+#17 2:47:40.27 'FRANCES ANGELI' essai 2 @ 172.5 [good,current,empty]
+#18 2:48:18.97 'HEATHER TAGG' essai 2 @ 175.0 [good,current,empty]
+#19 2:48:56.77 'ROBERTA CARLSON' essai 2 @ 180.0 [good,current,empty]
+#20 2:49:51.20 'ROBERTA CARLSON' essai 2 @ 180.0 [good,current,empty]
+#21 2:50:38.00 'BARBARA BEAUDIN' essai 3 @ 142.5 [good,no_lift,current]
+#22 2:51:25.93 'SILA MANSIKKA-AHC' essai 3 @ 145.0 [good,good,current]
+#23 2:52:07.73 'ASHILD BJORNEREN' essai 3 @ 147.5 [good,good,current]
+#24 2:52:58.57 'PAMELA KING' essai 3 @ 157.5 [good,good,current]
+#25 2:54:03.33 'CAROLE CONDON' essai 3 @ 160.0 [good,good,current]
+#26 2:55:23.37 'GAIL-ANN BREESE' essai 3 @ 167.5 [good,good,current]
+#27 2:56:45.30 'FRANCES ANGELI' essai 3 @ 183.0 [good,good,current]
+#28 2:58:06.10 'HEATHER TAGG' essai 3 @ 184.0 [good,good,current]
+#29 2:59:06.83 'ROBERTA CARLSON' essai 3 @ 186.0 [good,good,current]
+#30 3:00:01.93 'JILLIAN DE CONINCK' essai 1 @ 125.0 [current,empty,empty]
+#31 3:00:43.90 'MARCIA HOMER' essai 1 @ 125.0 [current,empty,empty]
+#32 3:01:18.30 'UTE ELLRINGMANN' essai 1 @ 127.5 [current,empty,empty]
+#33 3:01:53.23 'BRENDA BILLINGS' essai 1 @ 130.0 [current,empty,empty]
+#34 3:02:40.37 'HEIDI MEELEY' essai 1 @ 132.5 [current,empty,empty]
+#35 3:03:27.23 'BRENDA HUNTER' essai 1 @ 140.0 [current,empty,empty]
+#36 3:03:59.33 'JACKIE BLASBERY' essai 1 @ 140.0 [current,empty,empty]
+#37 3:04:29.03 'TRACY CHIPPING' essai 1 @ 142.5 [current,empty,empty]
+#38 3:05:10.67 'GWENDOLINE CURREY' essai 1 @ 150.0 [current,empty,empty]
+#39 3:05:43.70 'KATHERINE LAWRENCE' essai 1 @ 150.0 [current,empty,empty]
+#40 3:06:39.07 'ELSA PALSDOTTIR' essai 1 @ 162.5 [current,empty,empty]
+#41 3:07:32.47 'ASA BLOMGREN' essai 1 @ 162.5 [current,empty,empty]
+#42 3:08:32.10 'JILLIAN DE CONINCK' essai 2 @ 135.0 [good,current,empty]
+#43 3:09:15.40 'MARCIA HOMER' essai 2 @ 135.0 [good,current,empty]
+#44 3:09:49.20 'MARCIA HOMER' essai 2 @ 135.0 [good,current,empty]
+#45 3:10:22.87 'BRENDA BILLINGS' essai 2 @ 137.5 [good,current,empty]
+#46 3:11:06.20 'HEIDI MEELEY' essai 2 @ 145.0 [good,current,empty]
+#47 3:11:55.80 'BRENDA HUNTER' essai 2 @ 150.0 [good,current,empty]
+#48 3:12:26.77 'JACKIE BLASBERY' essai 2 @ 150.0 [good,current,empty]
+#49 3:12:57.03 'TRACY CHIPPING' essai 2 @ 152.5 [good,current,empty]
+#50 3:13:36.93 'GWENDOLINE CURREY' essai 2 @ 162.5 [good,current,empty]
+#51 3:14:15.90 'KATHERINE LAWRENCE' essai 2 @ 162.5 [good,current,empty]
+#52 3:15:08.77 'ELSA PALSDOTTIR' essai 2 @ 167.5 [good,current,empty]
+#53 3:16:04.97 'ASA BLOMGREN' essai 2 @ 170.0 [good,current,empty]
+#54 3:17:13.17 'MARCIA HOMER' essai 3 @ 137.5 [good,good,current]
+#55 3:17:58.00 'JILLIAN DE CONINCK' essai 3 @ 140.0 [good,good,current]
+#56 3:18:35.47 'UTE ELLRINGMANN' essai 3 @ 142.5 [good,no_lift,current]
+#57 3:20:11.37 'BRENDA BILLINGS' essai 3 @ 142.5 [good,good,current]
+#58 3:21:15.87 'HEIDI MEELEY' essai 3 @ 145.0 [good,no_lift,current]
+#59 3:22:21.87 'BRENDA HUNTER' essai 3 @ 155.0 [good,good,current]
+#60 3:22:57.37 'JACKIE BLASBERY' essai 3 @ 155.0 [good,good,current]
+#61 3:23:33.87 'TRACY CHIPPING' essai 3 @ 160.0 [good,good,current]
+#62 3:24:37.43 'KATHERINE LAWRENCE' essai 3 @ 170.0 [good,good,current]
+#63 3:25:35.57 'ELSA PALSDOTTIR' essai 3 @ 170.5 [good,no_lift,current]
+#64 3:27:05.57 'ASA BLOMGREN' essai 3 @ 173.0 [good,good,current]
+#65 3:28:07.97 'GWENDOLINE CURREY' essai 3 @ 175.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/banners_ocr.csv (65/65 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=Bgu2BWL8hHY
+vagues : [10, 12] athlètes → 66 essais OPL attendus ; 65 verdicts détectés
+  vague 1 : Monika Glatzel, Silja Mansikka-Aho, Åshild Bjørnerem, Barbara Beaudin, Pamela King, Carole Condon, Gail-Ann Breese, Frances Angeli, Heather Tagg, Roberta Carlson #1
+  vague 2 : Jillian de Coninck, Marcia Homer, Ute Ellringmann, Brenda Billings, Heidi Meeley, Brenda Hunter, Jackie Blasbery, Tracy Chipping, Gwendoline Currey, Katherine Lawrence, Elsa Pálsdóttir, Åsa Blomgren
+alignés : 65 ; confiance < 0.8 : 9
+accord détection ↔ OPL : 65/65 = 100.0%
+cases du bandeau ↔ OPL : 43/43
+  note : vague 2, round 1 : égalité à 125 kg entre Jillian de Coninck, Marcia Homer → ordre observé
+  note : vague 2, round 1 : égalité à 140 kg entre Brenda Hunter, Jackie Blasbery → ordre observé
+  note : vague 2, round 1 : égalité à 150 kg entre Gwendoline Currey, Katherine Lawrence → ordre observé
+  note : vague 2, round 1 : égalité à 162.5 kg entre Elsa Pálsdóttir, Åsa Blomgren → ordre observé
+  note : vague 2, round 2 : égalité à 135 kg entre Jillian de Coninck, Marcia Homer → ordre observé
+  note : vague 2, round 2 : égalité à 150 kg entre Brenda Hunter, Jackie Blasbery → ordre observé
+  note : vague 2, round 2 : égalité à 162.5 kg entre Gwendoline Currey, Katherine Lawrence → ordre observé
+  note : vague 2, round 3 : égalité à 142.5 kg entre Ute Ellringmann, Brenda Billings → ordre observé
+  note : vague 2, round 3 : égalité à 155 kg entre Brenda Hunter, Jackie Blasbery → ordre observé
+  note : vague 1, round 1 : égalité à 130 kg entre Silja Mansikka-Aho, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Silja Mansikka-Aho, Åshild Bjørnerem
+  note : vague 1, round 2 : égalité à 140 kg entre Silja Mansikka-Aho, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Silja Mansikka-Aho, Åshild Bjørnerem
+  note : vague 2, round 2 : égalité à 137.5 kg entre Brenda Billings, Ute Ellringmann → ordre NON observé (tirage inconnu), choisi par l'alignement : Ute Ellringmann, Brenda Billings
+trous : [] [{'athlete': 'Barbara Beaudin', 'attempt': 2}]
+→ data/annotations/videos/Bgu2BWL8hHY/deadlift/aligned.csv, data/annotations/videos/Bgu2BWL8hHY/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/Bgu2BWL8hHY.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/clips.csv --prefix dl --preset veryfast
+Bgu2BWL8hHY_dl_001  2:33:05.73 → 2:33:29.73  (24.0 s, pre)
+Bgu2BWL8hHY_dl_002  2:34:02.90 → 2:34:26.90  (24.0 s, pre)
+Bgu2BWL8hHY_dl_003  2:34:42.18 → 2:35:06.18  (24.0 s, pre)
+Bgu2BWL8hHY_dl_004  2:35:25.90 → 2:35:49.90  (24.0 s, pre)
+Bgu2BWL8hHY_dl_005  2:36:08.18 → 2:36:32.18  (24.0 s, pre)
+Bgu2BWL8hHY_dl_006  2:36:52.83 → 2:37:16.83  (24.0 s, pre)
+Bgu2BWL8hHY_dl_007  2:37:39.03 → 2:38:03.03  (24.0 s, pre)
+Bgu2BWL8hHY_dl_008  2:38:40.13 → 2:39:04.13  (24.0 s, pre)
+Bgu2BWL8hHY_dl_009  2:39:20.53 → 2:39:44.53  (24.0 s, pre)
+Bgu2BWL8hHY_dl_010  2:40:10.60 → 2:40:34.60  (24.0 s, pre)
+Bgu2BWL8hHY_dl_011  2:41:09.10 → 2:41:33.10  (24.0 s, pre)
+Bgu2BWL8hHY_dl_012  2:42:10.20 → 2:42:34.20  (24.0 s, pre)
+Bgu2BWL8hHY_dl_013  2:42:52.13 → 2:43:16.13  (24.0 s, pre)
+Bgu2BWL8hHY_dl_014  2:44:29.98 → 2:44:53.98  (24.0 s, pre)
+Bgu2BWL8hHY_dl_015  2:45:10.48 → 2:45:34.48  (24.0 s, pre)
+Bgu2BWL8hHY_dl_016  2:46:11.03 → 2:46:35.03  (24.0 s, pre)
+Bgu2BWL8hHY_dl_017  2:47:15.28 → 2:47:39.28  (24.0 s, pre)
+Bgu2BWL8hHY_dl_018  2:47:53.98 → 2:48:17.98  (24.0 s, pre)
+Bgu2BWL8hHY_dl_019  2:48:31.78 → 2:48:55.78  (24.0 s, pre)
+Bgu2BWL8hHY_dl_020  2:49:26.20 → 2:49:50.20  (24.0 s, pre)
+Bgu2BWL8hHY_dl_021  2:50:13.00 → 2:50:37.00  (24.0 s, pre)
+Bgu2BWL8hHY_dl_022  2:51:00.93 → 2:51:24.93  (24.0 s, pre)
+Bgu2BWL8hHY_dl_023  2:51:42.73 → 2:52:06.73  (24.0 s, pre)
+Bgu2BWL8hHY_dl_024  2:52:33.58 → 2:52:57.58  (24.0 s, pre)
+Bgu2BWL8hHY_dl_025  2:53:38.33 → 2:54:02.33  (24.0 s, pre)
+Bgu2BWL8hHY_dl_026  2:54:58.38 → 2:55:22.38  (24.0 s, pre)
+Bgu2BWL8hHY_dl_027  2:56:20.30 → 2:56:44.30  (24.0 s, pre)
+Bgu2BWL8hHY_dl_028  2:57:41.10 → 2:58:05.10  (24.0 s, pre)
+Bgu2BWL8hHY_dl_029  2:58:41.83 → 2:59:05.83  (24.0 s, pre)
+Bgu2BWL8hHY_dl_030  2:59:36.93 → 3:00:00.93  (24.0 s, pre)
+Bgu2BWL8hHY_dl_031  3:00:18.90 → 3:00:42.90  (24.0 s, pre)
+Bgu2BWL8hHY_dl_032  3:00:53.30 → 3:01:17.30  (24.0 s, pre)
+Bgu2BWL8hHY_dl_033  3:01:28.23 → 3:01:52.23  (24.0 s, pre)
+Bgu2BWL8hHY_dl_034  3:02:15.38 → 3:02:39.38  (24.0 s, pre)
+Bgu2BWL8hHY_dl_035  3:03:02.23 → 3:03:26.23  (24.0 s, pre)
+Bgu2BWL8hHY_dl_036  3:03:34.33 → 3:03:58.33  (24.0 s, pre)
+Bgu2BWL8hHY_dl_037  3:04:04.50 → 3:04:28.03  (23.5 s, apres_panneau_precedent)  [début repoussé de 0.5 s (apres panneau precedent)]
+Bgu2BWL8hHY_dl_038  3:04:45.68 → 3:05:09.68  (24.0 s, pre)
+Bgu2BWL8hHY_dl_039  3:05:18.70 → 3:05:42.70  (24.0 s, pre)
+Bgu2BWL8hHY_dl_040  3:06:14.08 → 3:06:38.08  (24.0 s, pre)
+Bgu2BWL8hHY_dl_041  3:07:07.48 → 3:07:31.48  (24.0 s, pre)
+Bgu2BWL8hHY_dl_042  3:08:07.10 → 3:08:31.10  (24.0 s, pre)
+Bgu2BWL8hHY_dl_043  3:08:50.40 → 3:09:14.40  (24.0 s, pre)
+Bgu2BWL8hHY_dl_044  3:09:24.20 → 3:09:48.20  (24.0 s, pre)
+Bgu2BWL8hHY_dl_045  3:09:57.88 → 3:10:21.88  (24.0 s, pre)
+Bgu2BWL8hHY_dl_046  3:10:41.20 → 3:11:05.20  (24.0 s, pre)
+Bgu2BWL8hHY_dl_047  3:11:30.80 → 3:11:54.80  (24.0 s, pre)
+Bgu2BWL8hHY_dl_048  3:12:01.78 → 3:12:25.78  (24.0 s, pre)
+Bgu2BWL8hHY_dl_049  3:12:32.03 → 3:12:56.03  (24.0 s, pre)
+Bgu2BWL8hHY_dl_050  3:13:11.93 → 3:13:35.93  (24.0 s, pre)
+Bgu2BWL8hHY_dl_051  3:13:50.90 → 3:14:14.90  (24.0 s, pre)
+Bgu2BWL8hHY_dl_052  3:14:43.78 → 3:15:07.78  (24.0 s, pre)
+Bgu2BWL8hHY_dl_053  3:15:39.98 → 3:16:03.98  (24.0 s, pre)
+Bgu2BWL8hHY_dl_054  3:16:48.18 → 3:17:12.18  (24.0 s, pre)
+Bgu2BWL8hHY_dl_055  3:17:33.00 → 3:17:57.00  (24.0 s, pre)
+Bgu2BWL8hHY_dl_056  3:18:10.48 → 3:18:34.48  (24.0 s, pre)
+Bgu2BWL8hHY_dl_057  3:19:46.38 → 3:20:10.38  (24.0 s, pre)
+Bgu2BWL8hHY_dl_058  3:20:50.88 → 3:21:14.88  (24.0 s, pre)
+Bgu2BWL8hHY_dl_059  3:21:56.88 → 3:22:20.88  (24.0 s, pre)
+Bgu2BWL8hHY_dl_060  3:22:32.38 → 3:22:56.38  (24.0 s, pre)
+Bgu2BWL8hHY_dl_061  3:23:08.88 → 3:23:32.88  (24.0 s, pre)
+Bgu2BWL8hHY_dl_062  3:24:12.43 → 3:24:36.43  (24.0 s, pre)
+Bgu2BWL8hHY_dl_063  3:25:10.58 → 3:25:34.58  (24.0 s, pre)
+Bgu2BWL8hHY_dl_064  3:26:40.58 → 3:27:04.58  (24.0 s, pre)
+Bgu2BWL8hHY_dl_065  3:27:42.98 → 3:28:06.98  (24.0 s, pre)
+→ data/annotations/videos/Bgu2BWL8hHY/deadlift/clips.csv (65 clips, 26.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bgu2BWL8hHY/deadlift/lifts.csv
+65 clips → data/annotations/videos/Bgu2BWL8hHY/deadlift/lifts.csv
+result : {'good': 54, 'no_lift': 11}  (refusés : 11/65 = 17%)
+reason : {'none': 54, 'autre_faute_ou_essai_non_termine': 10, 'redescente_ou_appui_cuisses': 1}
+confidence min : 0.123

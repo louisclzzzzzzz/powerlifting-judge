@@ -1,0 +1,77 @@
+{
+  "n_detected": 49,
+  "n_opl_attempts_group": 50,
+  "n_aligned": 49,
+  "n_low_confidence": 1,
+  "verdict_agreement": {
+    "agree": 48,
+    "total": 49,
+    "rate": 0.9796,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 43,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 30,
+    "total": 30
+  },
+  "disagreements": [
+    {
+      "det_id": 32.0,
+      "t_verdict_hms": "2:45:30.77",
+      "athlete": "Linda Gorham",
+      "attempt": 1,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Abbey Moon",
+      "Gail St. Croix",
+      "Dagmar Agnarsdóttir",
+      "Anne Nash",
+      "Gale Williams",
+      "Melanie Lester",
+      "Edith Guennec",
+      "Alma Kimura",
+      "Shelly Stettner"
+    ],
+    [
+      "Denise Goddard",
+      "Michele Aldous",
+      "Linda Boyham",
+      "Tricia Kell",
+      "Constance Crosby",
+      "Linda Gorham",
+      "Framboise Labat",
+      "Linda Franklin"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 132.5 kg entre Gale Williams, Anne Nash → ordre observé",
+    "vague 2, round 1 : égalité à 100 kg entre Denise Goddard, Michele Aldous → ordre observé",
+    "vague 2, round 1 : égalité à 105 kg entre Linda Boyham, Tricia Kell → ordre observé",
+    "vague 2, round 2 : égalité à 107.5 kg entre Denise Goddard, Michele Aldous → ordre observé",
+    "vague 2, round 2 : égalité à 112.5 kg entre Linda Boyham, Tricia Kell → ordre observé",
+    "vague 2, round 2 : égalité à 115 kg entre Constance Crosby, Linda Gorham → ordre observé",
+    "vague 2, round 3 : égalité à 117.5 kg entre Michele Aldous, Constance Crosby, Linda Boyham → ordre NON observé (tirage inconnu), choisi par l'alignement : Michele Aldous, Constance Crosby, Linda Boyham"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Linda Boyham",
+      "attempt": 3
+    }
+  ]
+}

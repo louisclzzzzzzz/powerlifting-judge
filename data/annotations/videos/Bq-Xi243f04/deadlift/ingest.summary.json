@@ -1,0 +1,63 @@
+{
+  "video_id": "Bq-Xi243f04",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 59,66,74,83 Masters 3",
+  "section": {
+    "n_all": 194,
+    "n_section": 64,
+    "section_index": 2,
+    "first_t": 9745.3,
+    "last_t": 13617.467,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 57,
+    "total": 58,
+    "rate": 0.9828,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 48,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "n_low_confidence": 6,
+  "unmatched_detections": [
+    2,
+    12,
+    22,
+    38,
+    49,
+    60
+  ],
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "3:09:58.77",
+      "athlete": "Michael Rodriguez #1",
+      "attempt": 3.0,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 58,
+  "results": {
+    "good": 49,
+    "no_lift": 9
+  },
+  "lights": {
+    "WWW": 45,
+    "RRR": 8,
+    "WRR": 2,
+    "WWR": 2,
+    "WRW": 1
+  }
+}

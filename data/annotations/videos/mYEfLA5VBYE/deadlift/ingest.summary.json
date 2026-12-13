@@ -1,0 +1,54 @@
+{
+  "video_id": "mYEfLA5VBYE",
+  "lift": "deadlift",
+  "broadcast": "tartu2023",
+  "meet": "epf/2310",
+  "category": "M 120+ Open",
+  "section": {
+    "n_all": 104,
+    "n_section": 34,
+    "section_index": 2,
+    "first_t": 6920.567,
+    "last_t": 9004.133,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 26,
+    "total": 26,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 20,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 10,
+  "unmatched_detections": [
+    2,
+    8,
+    10,
+    14,
+    21,
+    22,
+    27,
+    33
+  ],
+  "disagreements": [],
+  "n_clips": 26,
+  "results": {
+    "good": 19,
+    "no_lift": 6,
+    "unknown": 1
+  },
+  "lights": {
+    "WWW": 19,
+    "RRR": 5,
+    "WRR": 1,
+    "WWR": 1
+  }
+}

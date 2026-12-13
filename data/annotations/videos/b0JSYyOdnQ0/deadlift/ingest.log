@@ -1,0 +1,128 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 59 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M59.csv --lift Deadlift --cached
+2 athlètes, 6 essais → data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M59.csv
+résultats : {'no_lift': 3, 'good': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 66 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M66.csv --lift Deadlift --cached
+6 athlètes, 18 essais → data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M66.csv
+résultats : {'good': 14, 'no_lift': 4}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 74 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M74.csv --lift Deadlift --cached
+8 athlètes, 24 essais → data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts_M74.csv
+résultats : {'good': 17, 'no_lift': 7}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/b0JSYyOdnQ0.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/banners_ocr.csv
+#1 1:59:39.70 'WARREN KIKUCHI' essai 1 @ 145.0 [current,empty,empty]
+#2 2:00:26.23 'ANDY LIDDLE' essai 1 @ 155.0 [current,empty,empty]
+#3 2:01:13.83 'DIRK VERBRUGGEN' essai 1 @ 175.0 [current,empty,empty]
+#4 2:02:00.47 'RON BRINKER' essai 1 @ 187.5 [current,empty,empty]
+#5 2:03:09.40 'TOMONORI HANAOKA' essai 1 @ 195.0 [current,empty,empty]
+#6 2:04:13.17 'KAZUYUKI KOMOBUCHI' essai 1 @ 195.0 [current,empty,empty]
+#7 2:05:10.97 'RICHARD BRINK' essai 1 @ 205.0 [current,empty,empty]
+#9 2:07:30.47 'WARREN KIKUCHI' essai 2 @ 157.5 [good,current,empty]
+#10 2:08:24.10 'ANDY LIDDLE' essai 2 @ 167.5 [good,current,empty]
+#11 2:09:14.73 'DIRK VERBRUGGEN' essai 2 @ 182.5 [good,current,empty]
+#12 2:10:12.17 'TOMONORI HANAOKA' essai 2 @ 195.0 [no_lift,current,empty]
+#13 2:11:01.43 'RON BRINKER' essai 2 @ 197.5 [good,current,empty]
+#14 2:12:15.63 'KAZUYUKI KOMOBUCHI' essai 2 @ 212.5 [good,current,empty]
+#15 2:13:17.13 'RICHARD BRINK' essai 2 @ 217.5 [good,current,empty]
+#16 2:14:19.87 'JEAN-SEBASTIEN RHEAUME' essai 2 @ 227.5 [good,current,empty]
+#17 2:15:40.80 'ANDY LIDDLE' essai 3 @ 167.5 [good,no_lift,current]
+#18 2:16:36.53 'WARREN KIKUCHI' essai 3 @ 167.5 [good,good,current]
+#19 2:19:55.20 'TOMONORI HANAOKA' essai 3 @ 210.0 [no_lift,good,current]
+#20 2:20:42.80 'RON BRINKER' essai 3 @ 212.5 [good,good,current]
+#21 2:22:14.23 'KAZUYUK KOMOBUCHI' essai 3 @ 220.0 [good,good,current]
+#22 2:23:27.83 'RICHARD BRINK' essai 3 @ 227.5 [good,good,current]
+#23 2:24:55.40 'JEAN-SEBASTIEN RHEAUME' essai 3 @ 235.0 [good,good,current]
+#24 2:26:01.70 'MARTIN WEDEL' essai 1 @ 180.0 [current,empty,empty]
+#25 2:26:40.87 'MARTIN WEDEL' essai 1 @ 180.0 [current,empty,empty]
+#26 2:27:28.30 'JOHNY PAELINCK' essai 1 @ 195.0 [current,empty,empty]
+#27 2:28:22.53 'MARKO FORSELL' essai 1 @ 200.0 [current,empty,empty]
+#28 2:29:17.00 'DONALD BIGHAM' essai 1 @ 215.0 [current,empty,empty]
+#29 2:30:12.50 'SETH STOHLMANN' essai 1 @ 217.5 [current,empty,empty]
+#30 2:31:03.27 'BERNARD MCGURK' essai 1 @ 220.0 [current,empty,empty]
+#31 2:32:25.93 'SHUN KWOK' essai 1 @ 252.5 [current,empty,empty]
+#32 2:33:44.97 'MARTIN WEDEL' essai 2 @ 195.0 [good,current,empty]
+#33 2:34:26.40 'RUBEN SERFATY' essai 2 @ 200.0 [good,current,empty]
+#34 2:35:28.17 'JOHNY PAELINCK' essai 2 @ 210.0 [good,current,empty]
+#35 2:36:09.97 'MARKO FORSELL' essai 2 @ 210.0 [good,current,empty]
+#36 2:37:11.30 'SETH STOHLMANN' essai 2 @ 230.0 [good,current,empty]
+#37 2:38:04.30 'BERNARD MCGURK' essai 2 @ 235.0 [good,current,empty]
+#38 2:39:04.30 'DONALD BIGHAM' essai 2 @ 245.0 [good,current,empty]
+#39 2:40:17.47 'SHUN KWOK' essai 2 @ 252.5 [no_lift,current,empty]
+#40 2:41:31.00 'MARTIN WEDEL' essai 3 @ 202.5 [good,good,current]
+#41 2:42:32.77 'JOHNY PAELINCK' essai 3 @ 210.0 [good,no_lift,current]
+#42 2:43:11.67 'JOHNY PAELINCK' essai 3 @ 210.0 [good,no_lift,current]
+#43 2:44:19.80 'MARKO FORSELL' essai 3 @ 215.0 [good,good,current]
+#44 2:45:27.07 'SETH STOHLMANN' essai 3 @ 242.5 [good,good,current]
+#45 2:47:05.20 'BERNARD MCGURK' essai 3 @ 245.0 [good,good,current]
+#46 2:48:03.67 'DONALD BIGHAM' essai 3 @ 247.5 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/banners_ocr.csv (45/46 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=b0JSYyOdnQ0
+vagues : [8, 8] athlètes → 48 essais OPL attendus ; 46 verdicts détectés
+  vague 1 : Warren Kikuchi, Andy Liddle, Dirk Verbruggen, Ron Brinker, Tomonori Hanaoka, Kazuyuki Komobuchi, Richard Brink, Jean-Sébastien Rhéaume
+  vague 2 : Martin Wedel, Johny Paelinck, Marko Forsell, Donald Bigham, Seth Stohlmann, Bernie McGurk, Shun Kwok, Ruben Serfaty
+alignés : 46 ; confiance < 0.8 : 5
+accord détection ↔ OPL : 46/46 = 100.0%
+cases du bandeau ↔ OPL : 29/30
+  note : vague 1, round 1 : égalité à 195 kg entre Tomonori Hanaoka, Kazuyuki Komobuchi → ordre observé
+  note : vague 1, round 3 : égalité à 167.5 kg entre Andy Liddle, Warren Kikuchi → ordre observé
+  note : vague 2, round 2 : égalité à 210 kg entre Johny Paelinck, Marko Forsell → ordre observé
+  note : vague 2, round 3 : égalité à 210 kg entre Johny Paelinck, Ruben Serfaty → ordre NON observé (tirage inconnu), choisi par l'alignement : Johny Paelinck, Ruben Serfaty
+trous : [] [{'athlete': 'Dirk Verbruggen', 'attempt': 3}, {'athlete': 'Shun Kwok', 'attempt': 3}]
+→ data/annotations/videos/b0JSYyOdnQ0/deadlift/aligned.csv, data/annotations/videos/b0JSYyOdnQ0/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/b0JSYyOdnQ0.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/clips.csv --prefix dl --preset veryfast
+b0JSYyOdnQ0_dl_001  1:59:14.70 → 1:59:38.70  (24.0 s, pre)
+b0JSYyOdnQ0_dl_002  2:00:01.23 → 2:00:25.23  (24.0 s, pre)
+b0JSYyOdnQ0_dl_003  2:00:48.83 → 2:01:12.83  (24.0 s, pre)
+b0JSYyOdnQ0_dl_004  2:01:35.48 → 2:01:59.48  (24.0 s, pre)
+b0JSYyOdnQ0_dl_005  2:02:44.40 → 2:03:08.40  (24.0 s, pre)
+b0JSYyOdnQ0_dl_006  2:03:48.18 → 2:04:12.18  (24.0 s, pre)
+b0JSYyOdnQ0_dl_007  2:04:45.98 → 2:05:09.98  (24.0 s, pre)
+b0JSYyOdnQ0_dl_008  2:05:41.58 → 2:06:05.58  (24.0 s, pre)
+b0JSYyOdnQ0_dl_009  2:07:05.48 → 2:07:29.48  (24.0 s, pre)
+b0JSYyOdnQ0_dl_010  2:07:59.10 → 2:08:23.10  (24.0 s, pre)
+b0JSYyOdnQ0_dl_011  2:08:49.73 → 2:09:13.73  (24.0 s, pre)
+b0JSYyOdnQ0_dl_012  2:09:47.18 → 2:10:11.18  (24.0 s, pre)
+b0JSYyOdnQ0_dl_013  2:10:36.43 → 2:11:00.43  (24.0 s, pre)
+b0JSYyOdnQ0_dl_014  2:11:50.63 → 2:12:14.63  (24.0 s, pre)
+b0JSYyOdnQ0_dl_015  2:12:52.13 → 2:13:16.13  (24.0 s, pre)
+b0JSYyOdnQ0_dl_016  2:13:54.88 → 2:14:18.88  (24.0 s, pre)
+b0JSYyOdnQ0_dl_017  2:15:15.80 → 2:15:39.80  (24.0 s, pre)
+b0JSYyOdnQ0_dl_018  2:16:11.53 → 2:16:35.53  (24.0 s, pre)
+b0JSYyOdnQ0_dl_019  2:19:30.20 → 2:19:54.20  (24.0 s, pre)
+b0JSYyOdnQ0_dl_020  2:20:17.80 → 2:20:41.80  (24.0 s, pre)
+b0JSYyOdnQ0_dl_021  2:21:49.23 → 2:22:13.23  (24.0 s, pre)
+b0JSYyOdnQ0_dl_022  2:23:02.83 → 2:23:26.83  (24.0 s, pre)
+b0JSYyOdnQ0_dl_023  2:24:30.40 → 2:24:54.40  (24.0 s, pre)
+b0JSYyOdnQ0_dl_024  2:25:36.70 → 2:26:00.70  (24.0 s, pre)
+b0JSYyOdnQ0_dl_025  2:26:15.88 → 2:26:39.88  (24.0 s, pre)
+b0JSYyOdnQ0_dl_026  2:27:03.30 → 2:27:27.30  (24.0 s, pre)
+b0JSYyOdnQ0_dl_027  2:27:57.53 → 2:28:21.53  (24.0 s, pre)
+b0JSYyOdnQ0_dl_028  2:28:52.00 → 2:29:16.00  (24.0 s, pre)
+b0JSYyOdnQ0_dl_029  2:29:47.50 → 2:30:11.50  (24.0 s, pre)
+b0JSYyOdnQ0_dl_030  2:30:38.28 → 2:31:02.28  (24.0 s, pre)
+b0JSYyOdnQ0_dl_031  2:32:00.93 → 2:32:24.93  (24.0 s, pre)
+b0JSYyOdnQ0_dl_032  2:33:19.98 → 2:33:43.98  (24.0 s, pre)
+b0JSYyOdnQ0_dl_033  2:34:01.40 → 2:34:25.40  (24.0 s, pre)
+b0JSYyOdnQ0_dl_034  2:35:03.18 → 2:35:27.18  (24.0 s, pre)
+b0JSYyOdnQ0_dl_035  2:35:44.98 → 2:36:08.98  (24.0 s, pre)
+b0JSYyOdnQ0_dl_036  2:36:46.30 → 2:37:10.30  (24.0 s, pre)
+b0JSYyOdnQ0_dl_037  2:37:39.30 → 2:38:03.30  (24.0 s, pre)
+b0JSYyOdnQ0_dl_038  2:38:39.30 → 2:39:03.30  (24.0 s, pre)
+b0JSYyOdnQ0_dl_039  2:39:52.48 → 2:40:16.48  (24.0 s, pre)
+b0JSYyOdnQ0_dl_040  2:41:06.00 → 2:41:30.00  (24.0 s, pre)
+b0JSYyOdnQ0_dl_041  2:42:07.78 → 2:42:31.78  (24.0 s, pre)
+b0JSYyOdnQ0_dl_042  2:42:46.68 → 2:43:10.68  (24.0 s, pre)
+b0JSYyOdnQ0_dl_043  2:43:54.80 → 2:44:18.80  (24.0 s, pre)
+b0JSYyOdnQ0_dl_044  2:45:02.08 → 2:45:26.08  (24.0 s, pre)
+b0JSYyOdnQ0_dl_045  2:46:40.20 → 2:47:04.20  (24.0 s, pre)
+b0JSYyOdnQ0_dl_046  2:47:38.68 → 2:48:02.68  (24.0 s, pre)
+→ data/annotations/videos/b0JSYyOdnQ0/deadlift/clips.csv (46 clips, 18.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/deadlift/lifts.csv
+46 clips → data/annotations/videos/b0JSYyOdnQ0/deadlift/lifts.csv
+result : {'good': 33, 'no_lift': 12, 'unknown': 1}  (refusés : 12/46 = 26%)
+reason : {'none': 33, 'autre_faute_ou_essai_non_termine': 7, 'verrouillage_final|redescente_ou_appui_cuisses': 2, 'verrouillage_final|autre_faute_ou_essai_non_termine': 1, 'redescente_ou_appui_cuisses': 1, 'unknown': 1, 'verrouillage_final': 1}
+confidence min : 0.300

@@ -1,0 +1,40 @@
+# DÉVELOPPÉ COUCHÉ (13 déc. 2026) : même bandeau, case bleue « BENCH » (gabarit à 6080 s, Freddie Warren,
+# 1er bench). Mêmes champs ; `best` = ligne « B ».
+# Bandeau d'athlète de la retransmission Commonwealth Classic 2026, Winnipeg (commonwealthpf/2601), kHoc8AY4bgo.
+# Géométrie mesurée le 9 déc. 2026 sur l'image à 3300 s (Kyle Colella, 3e squat) :
+#
+#   [105 KG] Kyle Colella                         IF SUCCESSFUL 8th → 5th
+#   [ SQUAT ]  247.5   265   [275]                S 265 / B - / D -
+#
+# Ancre : la case bleue « SQUAT » (70, 615)-(175, 680). Elle devient BENCH / DEADLIFT ensuite :
+# l'ancre ne trouve donc que les bandeaux du squat.
+# Pas de pays à l'écran : le champ `country` vise un coin vide du fond (OCR vide).
+# Charges écrites en couleur avec un trait dessous : vert = valide, rouge = refusé,
+# jaune (dans un cadre) = essai en cours, tiret blanc = pas encore demandé.
+# `best` = meilleur squat validé (« S 265 »).
+video_id: kHoc8AY4bgo
+anchor:
+  template_video: data/raw/kHoc8AY4bgo.mp4
+  ref_time: 6080.0
+  rect_xyxy: [70, 615, 175, 680]
+  match_min: 0.8
+  search_xyxy: [0, 540, 600, 720]
+fields:
+  rank: [2, -39, 56, -16]      # « 105 KG »
+  country: [-5, -40, -1, -36]
+  name: [63, -39, 310, -15]    # prénom et nom
+  slot1: [120, 10, 188, 42]   # chiffres seuls (y 625-657) ; le trait coloré est dessous
+  slot2: [192, 10, 260, 42]
+  slot3: [264, 10, 328, 42]
+  best: [358, 25, 402, 43]
+slot_colors:
+  good: [40, 85]
+  no_lift: [[0, 10], [165, 180]]
+  best: [200, 200]             # pas de case « meilleur » parmi les essais
+  current: [15, 35]
+  min_sat: 90
+  min_val: 100
+  min_colored_frac: 0.06       # texte + trait seulement, pas de case pleine
+  min_text_frac: 0.9           # le blanc n'est jamais l'essai en cours ici
+slot_ocr_mode: otsu           # charges en couleur sur fond sombre
+scan: {fps: 2, frames_per_banner: 6}

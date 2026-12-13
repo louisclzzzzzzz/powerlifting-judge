@@ -1,0 +1,129 @@
+{
+  "n_detected": 67,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 66,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 63,
+    "total": 66,
+    "rate": 0.9545,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 49,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 3,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 43,
+    "total": 44
+  },
+  "disagreements": [
+    {
+      "det_id": 20,
+      "t_verdict_hms": "2:50:52.43",
+      "athlete": "Eleonora Spisni",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "B-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 54,
+      "t_verdict_hms": "3:25:26.33",
+      "athlete": "Siim Salin",
+      "attempt": 2.0,
+      "lights": "WRR",
+      "cards": "-RR",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 63,
+      "t_verdict_hms": "3:35:39.67",
+      "athlete": "Mateusz Grzesik",
+      "attempt": 3.0,
+      "lights": "RWR",
+      "cards": "Y-B",
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Jorill Nese",
+      "Agnes Rudin",
+      "Tessa Ophoff",
+      "Mara Hames",
+      "Ellen Grönlund",
+      "Eleonora Spisni",
+      "Emma Maria Proserpio",
+      "Bettina Hanlon",
+      "Temitope Nuga",
+      "Lucie Stefaniková",
+      "Zuzanna Mazur",
+      "Laura Mautalen",
+      "Clara Peyraud"
+    ],
+    [
+      "Andrew Blackwood",
+      "Baruch Sekenofsky",
+      "Siim Salin",
+      "Kristóf Bence Budai",
+      "Taras Melnichuk",
+      "Mateusz Grzesik",
+      "Víctor Vázquez Hernández-Carrillo",
+      "Nonso Chinye",
+      "Nicolas Peyraud"
+    ]
+  ],
+  "not_in_video": [
+    "Argo Erit",
+    "Barbora Josková",
+    "Cassio Gois",
+    "Cátia Vinagre",
+    "Daniele Pola",
+    "Enikő Tóth",
+    "Fanni Petresevics",
+    "Helene Marie Eckardt",
+    "Helgi Sigurðsson",
+    "Jesper Vogelius",
+    "Justyna Szarek",
+    "Krisztián Cseszkó",
+    "Linda Suna",
+    "Marino Josip Katalinić",
+    "Marta Lopes",
+    "Mia Kovacs",
+    "Natalja Kurusina",
+    "Nuša Železnik",
+    "Percy Covic",
+    "Rosa Erimo Sabadell",
+    "Tadej Kovačič",
+    "Tin Valinčić",
+    "Valerie Velemanová"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 200 kg entre Mara Hames, Ellen Grönlund, Eleonora Spisni → ordre observé",
+    "vague 1, round 1 : égalité à 210 kg entre Temitope Nuga, Lucie Stefaniková → ordre observé",
+    "vague 1, round 1 : égalité à 220 kg entre Laura Mautalen, Clara Peyraud → ordre observé",
+    "vague 1, round 2 : égalité à 212.5 kg entre Ellen Grönlund, Emma Maria Proserpio → ordre observé",
+    "vague 1, round 2 : égalité à 215 kg entre Eleonora Spisni, Bettina Hanlon → ordre observé",
+    "vague 1, round 2 : égalité à 222.5 kg entre Temitope Nuga, Lucie Stefaniková → ordre observé",
+    "vague 1, round 2 : égalité à 235 kg entre Laura Mautalen, Clara Peyraud → ordre observé",
+    "vague 1, round 3 : égalité à 212.5 kg entre Emma Maria Proserpio, Tessa Ophoff → ordre observé",
+    "vague 1, round 3 : égalité à 225 kg entre Eleonora Spisni, Bettina Hanlon → ordre observé",
+    "vague 1, round 3 : égalité à 232.5 kg entre Temitope Nuga, Lucie Stefaniková → ordre observé",
+    "vague 2, round 1 : égalité à 330 kg entre Víctor Vázquez Hernández-Carrillo, Nicolas Peyraud → ordre observé",
+    "vague 2, round 3 : égalité à 347.5 kg entre Siim Salin, Mateusz Grzesik → ordre observé",
+    "vague 2, round 3 : égalité à 355 kg entre Víctor Vázquez Hernández-Carrillo, Baruch Sekenofsky → ordre observé"
+  ],
+  "unmatched_detections": [
+    29
+  ],
+  "unmatched_opl": []
+}

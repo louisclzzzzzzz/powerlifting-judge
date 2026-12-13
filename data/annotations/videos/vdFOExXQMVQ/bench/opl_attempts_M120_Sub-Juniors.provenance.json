@@ -1,0 +1,16 @@
+{
+  "source": "opl-data raw (copie locale)",
+  "file": "data/raw/opl/ipf_2407/entries.csv",
+  "sha256": "46ee738954ec633298e282338a8bf7bb297bb17c45feb6bff044560d5af60a03",
+  "retrieved_utc": "2026-12-12T23:46:23+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "120",
+    "division": "Sub-Juniors",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 6,
+  "n_attempts": 18,
+  "consistency_issues": []
+}

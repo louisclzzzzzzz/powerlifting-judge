@@ -1,0 +1,68 @@
+{
+  "video_id": "huO-oHQcm_4",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 83,93 Masters 1",
+  "section": {
+    "n_all": 170,
+    "n_section": 57,
+    "section_index": 1,
+    "first_t": 4777.833,
+    "last_t": 8125.4,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 51,
+    "total": 53,
+    "rate": 0.9623,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 39,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "n_low_confidence": 34,
+  "unmatched_detections": [
+    1.0,
+    11.0,
+    15.0,
+    25.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 38.0,
+      "t_verdict_hms": "1:57:28.57",
+      "athlete": "Robin Vis",
+      "attempt": 1.0,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 39.0,
+      "t_verdict_hms": "1:58:13.83",
+      "athlete": "Tsuyoshi Hidaka",
+      "attempt": 1.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "n_clips": 53,
+  "results": {
+    "good": 40,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 40,
+    "RRR": 13
+  }
+}

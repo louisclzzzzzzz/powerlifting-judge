@@ -1,0 +1,59 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,5966.5,1:39:26.50,True,5957.5,5964.5,,8.0,,,,DOUGLAS GRAHAM,DOUGLAS GRAHAM,current,50.0,empty,,empty,,1.0,50.0,
+2,6009.5,1:40:09.50,True,6000.5,6007.5,,8.0,,,,DOUGLAS GRAHAM,DOUGLAS GRAHAM,current,50.0,empty,,empty,,1.0,50.0,
+3,6093.733,1:41:33.73,True,6084.73,6091.73,,8.0,,,,RICHARD FLAUM,RICHARD FLAUM,current,52.5,empty,,empty,,1.0,52.5,
+4,6168.633,1:42:48.63,True,6159.63,6166.63,,8.0,,,,BARRY LILLEY,BARRY LILLEY,current,55.0,empty,,empty,,1.0,55.0,
+5,6246.967,1:44:06.97,True,6237.97,6244.97,,8.0,,,,BARRY PATCHETT,BARRY PATCHETT ¦ BARRY PATCHETT -,current,75.0,empty,,empty,,1.0,75.0,
+6,6310.233,1:45:10.23,True,6301.23,6308.23,,8.0,,,,JUAN JOSE ORTIN CABALLE,JUAN JOSE ORTIN CABALLE,current,,empty,,empty,,1.0,,charge de l'essai en cours illisible
+7,6392.267,1:46:32.27,True,6383.27,6390.27,,8.0,,,,RUSS MARR,RUSS MARR,current,100.0,empty,,empty,,1.0,100.0,
+8,6451.2,1:47:31.20,True,6442.2,6449.2,,8.0,,,,JOHN TERRAGNI,JOHN TERRAGNI,current,107.5,empty,,empty,,1.0,107.5,
+9,6531.467,1:48:51.47,True,6522.47,6529.47,,8.0,,,,KENNETH LEVINE,KENNETH LEVINE,current,127.5,empty,,empty,,1.0,127.5,
+10,6600.733,1:50:00.73,True,6591.73,6598.73,,8.0,,,,DOUGLAS GRAHAM,DOUGLAS GRAHAM,empty,,current,50.0,empty,,2.0,50.0,case d'un essai précédent ni verte ni rouge
+11,6689.5,1:51:29.50,True,6680.5,6687.5,,8.0,,,,RICHARD FLAUM,RICHARD FLAUM,good,52.5,current,57.5,empty,,2.0,57.5,
+12,6755.133,1:52:35.13,True,6746.13,6753.13,,8.0,,,,BARRY LILLEY,BARRY LILLEY,good,55.0,current,60.0,empty,,2.0,60.0,
+13,6891.767,1:54:51.77,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+14,6956.533,1:55:56.53,True,6947.53,6954.53,,8.0,,,,JUAN JOSE ORTIN CABALLE,JUAN JOSE ORTIN CABALLE,good,90.0,current,95.0,empty,,2.0,95.0,
+15,7028.0,1:57:08.00,True,7019.0,7026.0,,8.0,,,,RUSS MARR,RUSS MARR,good,100.0,current,107.5,empty,,2.0,107.5,
+16,7083.3,1:58:03.30,True,7074.3,7081.3,,8.0,,,,JOHN TERRAGNI,JOHN TERRAGNI,good,107.5,current,112.5,empty,,2.0,112.5,
+17,7169.833,1:59:29.83,True,7160.83,7167.83,,8.0,,,,KENNETH LEVINE,KENNETH LEVINE,good,127.5,current,135.0,empty,,2.0,135.0,
+18,7245.267,2:00:45.27,True,7236.27,7243.27,,8.0,,,,DOUGLAS GRAHAM,DOUGLAS GRAHAM,empty,,good,50.0,current,55.0,3.0,55.0,case d'un essai précédent ni verte ni rouge
+19,7322.1,2:02:02.10,True,7313.1,7320.1,,8.0,,,,RICHARD FLAUM,RICHARD FLAUM,good,52.5,good,57.5,current,,3.0,,charge de l'essai en cours illisible
+20,7394.933,2:03:14.93,True,7385.93,7392.93,,8.0,,,,BARRY LILLEY,BARRY LILLEY,good,55.0,good,60.0,current,65.0,3.0,65.0,
+21,7527.433,2:05:27.43,True,7515.43,7519.43,,5.0,,,,BARRY PATCHETT,BARRY PATCHETT,good,75.0,good,80.0,current,85.0,3.0,85.0,
+22,7586.967,2:06:26.97,True,7577.97,7584.97,,8.0,,,,JUAN JOSE ORTIN CABALLE,JUAN JOSE ORTIN CABALLE,good,90.0,good,95.0,current,97.5,3.0,97.5,
+23,7678.967,2:07:58.97,True,7669.97,7676.97,,8.0,,,,RUSS MARR,RUSS MARR,good,100.0,good,107.5,current,110.0,3.0,110.0,
+24,7745.567,2:09:05.57,True,7736.57,7743.57,,8.0,,,,JOHN TERRAGNI,JOHN TERRAGNI,good,107.5,good,112.5,current,115.0,3.0,115.0,
+25,7839.067,2:10:39.07,True,7830.07,7837.07,,8.0,,,,KENNETH LEVINE,KENNETH LEVINE,good,127.5,good,135.0,current,140.5,3.0,140.5,
+26,7977.433,2:12:57.43,True,7968.43,7975.43,,8.0,,,,FRANK TUCKER,FRANK TUCKER,current,70.0,empty,,empty,,1.0,70.0,
+27,8072.667,2:14:32.67,True,8063.67,8070.67,,8.0,,,,PHILLIP ROSENSTERN,PHILLIP ROSENSTERN,current,82.5,empty,,empty,,1.0,82.5,
+28,8132.933,2:15:32.93,True,8123.93,8130.93,,8.0,,,,VALERIY STEPANENKO,VALERIY STEPANENKO,current,85.0,empty,,empty,,1.0,85.0,
+29,8183.367,2:16:23.37,True,8174.37,8181.37,,8.0,,,,MICHAEL LOBB,MICHAEL LOBB,current,90.0,empty,,empty,,1.0,90.0,
+30,8244.967,2:17:24.97,True,8235.97,8242.97,,8.0,,,,DAVE SCHNEIDER,DAVE SCHNEIDER,current,95.0,empty,,empty,,1.0,95.0,
+31,8299.6,2:18:19.60,True,8290.6,8297.6,,8.0,,,,LORENZO POLETTO,LORENZO POLETTO,current,100.0,empty,,empty,,1.0,100.0,
+32,8361.933,2:19:21.93,True,8352.93,8359.93,,8.0,,,,EDMOND IMS,EDMOND IMS,current,110.0,empty,,empty,,1.0,110.0,
+33,8414.567,2:20:14.57,True,8405.57,8412.57,,8.0,,,,MICHAEL BITTING,MICHAEL BITTING,current,110.0,empty,,empty,,1.0,110.0,
+34,8486.4,2:21:26.40,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+35,8551.767,2:22:31.77,True,8542.77,8549.77,,8.0,,,,ROBERT MOORE,ROBERT MOORE,current,125.0,empty,,empty,,1.0,125.0,
+36,8619.5,2:23:39.50,True,8610.5,8617.5,,8.0,,,,ALLEN PROFITT,ALLEN PROFITT,current,125.0,empty,,empty,,1.0,125.0,
+37,8683.033,2:24:43.03,True,8674.03,8681.03,,8.0,,,,FRANK TUCKER,FRANK TUCKER,good,70.0,current,75.0,empty,,2.0,75.0,
+38,8749.5,2:25:49.50,True,8740.5,8747.5,,8.0,,,,PHILLIP ROSENSTERN,PHILLIP ROSENSTERN,good,62.5,current,90.0,empty,,2.0,90.0,
+39,8805.767,2:26:45.77,True,8796.77,8803.77,,8.0,,,,VALERIY STEPANENKO,VALERIY STEPANENKO,good,85.0,current,90.0,empty,,2.0,90.0,
+40,8868.333,2:27:48.33,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+41,8935.567,2:28:55.57,True,8926.57,8933.57,,8.0,,,,DAVE SCHNEIDER,DAVE SCHNEIDER ¦ DAVE SCHNEIDER -,good,95.0,current,102.5,empty,,2.0,102.5,
+42,9000.367,2:30:00.37,True,8991.37,8998.37,,8.0,,,,LORENZO POLETTO,LORENZO POLETTO,good,100.0,current,105.0,empty,,2.0,105.0,
+43,9060.4,2:31:00.40,True,9051.4,9058.4,,8.0,,,,EDMOND IMS,EDMOND IMS,good,110.0,current,115.0,empty,,2.0,115.0,
+44,9112.2,2:31:52.20,True,9103.2,9110.2,,8.0,,,,MICHAEL BITTING,MICHAEL BITTING,good,110.0,current,115.0,empty,,2.0,115.0,
+45,9182.133,2:33:02.13,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+46,9238.933,2:33:58.93,True,9193.93,9200.93,,8.0,,,,ROBERT MOORE,ROBERT MOORE,good,125.0,current,130.0,empty,,2.0,130.0,
+47,9307.467,2:35:07.47,True,9298.47,9305.47,,8.0,,,,ALLEN PROFITT,ALLEN PROFITT,good,125.0,current,132.5,empty,,2.0,132.5,
+48,9374.8,2:36:14.80,True,9365.8,9372.8,,8.0,,,,FRANK TUCKER,FRANK TUCKER,good,70.0,good,75.0,current,,3.0,,charge de l'essai en cours illisible
+49,9442.7,2:37:22.70,True,9433.7,9440.7,,8.0,,,,PHILLIP ROSENSTERN,PHILLIP ROSENSTERN,good,62.5,good,90.0,current,92.5,3.0,92.5,
+50,9501.933,2:38:21.93,True,9492.93,9499.93,,8.0,,,,VALERIY STEPANENKO,VALERIY STEPANENKO,good,85.0,good,90.0,current,95.0,3.0,95.0,
+51,9557.267,2:39:17.27,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+52,9622.533,2:40:22.53,True,9613.53,9620.53,,8.0,,,,DAVE SCHNEIDER,DAVE SCHNEIDER,good,95.0,good,102.5,current,107.5,3.0,107.5,
+53,9678.7,2:41:18.70,True,9669.7,9676.7,,8.0,,,,LORENZO POLETTO,LORENZO POLETTO,good,100.0,good,105.0,current,110.0,3.0,110.0,
+54,9741.633,2:42:21.63,True,9732.63,9739.63,,8.0,,,,MICHAEL BITTING,MICHAEL BITTING,good,110.0,good,115.0,current,117.5,3.0,117.5,
+55,9794.033,2:43:14.03,True,9785.03,9792.03,,8.0,,,,EDMOND IMS,EDMOND IMS,good,110.0,good,115.0,current,120.0,3.0,120.0,
+56,9866.567,2:44:26.57,True,9844.57,9856.57,,8.0,,,,ROGER GEDYE,ROGER GEDYE,good,120.0,good,125.0,current,127.5,3.0,127.5,
+57,9928.367,2:45:28.37,True,9890.37,9893.37,,4.0,,,,ROBERT MOORE,ROBERT MOORE,good,125.0,good,130.0,current,132.5,3.0,132.5,
+58,10005.967,2:46:45.97,True,9996.97,10003.97,,8.0,,,,ALLEN PROFITT,ALLEN PROFITT,good,125.0,good,132.5,current,137.5,3.0,137.5,

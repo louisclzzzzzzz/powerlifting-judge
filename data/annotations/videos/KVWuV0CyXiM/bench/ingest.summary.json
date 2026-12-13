@@ -1,0 +1,58 @@
+{
+  "video_id": "KVWuV0CyXiM",
+  "lift": "bench",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "M 93,105 Open",
+  "section": {
+    "n_all": 139,
+    "n_section": 46,
+    "section_index": 1,
+    "first_t": 3582.6,
+    "last_t": 6318.533,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 43,
+    "total": 44,
+    "rate": 0.9773,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 38,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "n_low_confidence": 4,
+  "unmatched_detections": [
+    37.0,
+    44.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 10.0,
+      "t_verdict_hms": "1:08:27.50",
+      "athlete": "Trygve Sletten",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": "Y--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 44,
+  "results": {
+    "good": 38,
+    "no_lift": 6
+  },
+  "lights": {
+    "WWW": 36,
+    "RRR": 5,
+    "RWW": 2,
+    "WWR": 1
+  }
+}

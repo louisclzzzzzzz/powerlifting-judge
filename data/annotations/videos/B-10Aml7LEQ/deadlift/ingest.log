@@ -1,0 +1,171 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 59 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M59.csv --lift Deadlift --cached
+1 athlètes, 3 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M59.csv
+résultats : {'good': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 66 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M66.csv --lift Deadlift --cached
+2 athlètes, 6 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M66.csv
+résultats : {'good': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 74 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M74.csv --lift Deadlift --cached
+3 athlètes, 9 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M74.csv
+résultats : {'good': 8, 'missing': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 83 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M83.csv --lift Deadlift --cached
+3 athlètes, 9 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M83.csv
+résultats : {'good': 8, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 93 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M93.csv --lift Deadlift --cached
+3 athlètes, 9 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M93.csv
+résultats : {'good': 8, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 105 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M105.csv --lift Deadlift --cached
+5 athlètes, 15 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M105.csv
+résultats : {'good': 14, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 120 --division Masters 4 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M120.csv --lift Deadlift --cached
+3 athlètes, 9 essais → data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts_M120.csv
+résultats : {'good': 9}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/B-10Aml7LEQ.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/banners_ocr.csv
+#1 2:58:39.00 'BARRY LILLEY' essai 1 @ 100.0 [current,empty,empty]
+#2 2:59:50.57 'BARRY PATCHETT' essai 1 @ 130.0 [current,empty,empty]
+#3 3:00:48.43 'DOUGLAS GRAHAM' essai 1 @ 135.0 [current,empty,empty]
+#4 3:02:05.13 'RICHARD FLAUM' essai 1 @ 145.0 [current,empty,empty]
+#5 3:02:56.10 'JOHN TERRAGNI' essai 1 @ 170.0 [current,empty,empty]
+#6 3:03:38.70 'JUAN JOSE ORTIN CABALLE' essai 1 @ 170.0 [current,empty,empty]
+#7 3:04:32.50 'KENNETH LEVINE' essai 1 @ 177.5 [current,empty,empty]
+#8 3:05:34.23 'RUSS MARR' essai 1 @ 210.0 [current,empty,empty]
+#9 3:07:27.13 'BARRY LILLEY' essai 2 @ 110.0 [good,current,empty]
+#10 3:08:32.30 'BARRY PATCHETT' essai 2 @ 135.0 [good,current,empty]
+#11 3:09:32.27 'DOUGLAS GRAHAM' essai 2 @ 145.0 [good,current,empty]
+#12 3:10:55.03 'RICHARD FLAUM' essai 2 @ 152.5 [good,current,empty]
+#13 3:11:56.13 'JOHN TERRAGNI' essai 2 @ 182.5 [good,current,empty]
+#14 3:12:30.20 'JUAN JOSE ORTIN CABALLE' essai 2 @ 182.5 [good,current,empty]
+#15 3:13:24.30 'KENNETH LEVINE' essai 2 @ 185.0 [good,current,empty]
+#16 3:14:36.40 'RUSS MARR' essai 2 @ 217.5 [good,current,empty]
+#17 3:15:53.23 'BARRY LILLEY' essai 3 @ 120.0 [good,good,current]
+#19 3:18:22.93 'DOUGLAS GRAHAM' essai 3 @ 152.5 [good,good,current]
+#20 3:19:45.97 'RICHARD FLAUM' essai 3 @ 165.0 [good,good,current]
+#21 3:20:44.73 'JUAN JOSE ORTIN CABALLE' essai 3 @ 187.5 [good,good,current]
+#22 3:21:39.67 'JOHN TERRAGNI' essai 3 @ 195.0 [good,good,current]
+#23 3:22:32.73 'KENNETH LEVINE' essai 3 @ 195.0 [good,good,current]
+#24 3:23:45.60 'RUSS MARR' essai 3 @ 225.0 [good,good,current]
+#25 3:25:00.27 'FRANK TUCKER' essai 1 @ 120.0 [current,empty,empty]
+#26 3:26:19.33 'LORENZO POLETTO' essai 1 @ 150.0 [current,empty,empty]
+#27 3:27:03.87 'MICHAEL BITTING' essai 1 @ 150.0 [current,empty,empty]
+#28 3:27:53.23 'VALERIY STEPANENKO' essai 1 @ 152.5 [current,empty,empty]
+#29 3:28:39.07 'ROBERT MOORE' essai 1 @ 180.0 [current,empty,empty]
+#30 3:29:12.67 'ROBERT MOORE' essai 1 @ 180.0 [current,empty,empty]
+#31 3:30:00.10 'ALLEN PROFITT' essai 1 @ 185.0 [current,empty,empty]
+#32 3:30:53.80 'DAVE SCHNEIDER' essai 1 @ 195.0 [current,empty,empty]
+#33 3:31:47.47 'PHILLIP ROSENSTERN' essai 1 @ 210.0 [current,empty,empty]
+#35 3:34:06.37 'EDMOND IMS' essai 1 @ 240.0 [current,empty,empty]
+#36 3:35:15.57 'FRANK TUCKER' essai 2 @ 142.5 [good,current,empty]
+#37 3:36:13.30 'MICHAEL BITTING' essai 2 @ 155.0 [good,current,empty]
+#38 3:37:09.73 'LORENZO POLETTO' essai 2 @ 165.0 [good,current,empty]
+#39 3:38:06.53 'VALERIY STEPANENKO' essai 2 @ 165.0 [good,current,empty]
+#40 3:38:57.83 'ROBERT MOORE' essai 2 @ 190.0 [good,current,empty]
+#41 3:39:39.40 'MICHAEL LOBB' essai 2 @ 192.5 [good,current,empty]
+#42 3:40:32.37 'ALLEN PROFITT' essai 2 @ 195.0 [good,current,empty]
+#43 3:41:39.20 'DAVE SCHNEIDER' essai 2 @ 207.5 [good,current,empty]
+#44 3:42:40.93 'PHILLIP ROSENSTERN' essai 2 @ 227.5 [good,current,empty]
+#46 3:44:40.47 'EDMOND IMS' essai 2 @ 262.5 [good,current,empty]
+#47 3:46:05.00 'FRANK TUCKER' essai 3 @ 157.5 [good,good,current]
+#48 3:46:56.67 'MICHAEL BITTING' essai 3 @ 157.5 [good,good,current]
+#49 3:48:03.70 'LORENZO POLETTO' essai 3 @ 177.5 [good,good,current]
+#50 3:49:27.60 'VALERIY STEPANENKO' essai 3 @ 180.0 [good,good,current]
+#51 3:50:20.47 'ROBERT MOORE' essai 3 @ 195.0 [good,good,current]
+#52 3:51:24.47 'MICHAEL LOBB' essai 3 @ 195.0 [good,good,current]
+#53 3:52:44.20 'ALLEN PROFITT' essai 3 @ 200.0 [good,good,current]
+#54 3:53:54.43 'DAVE SCHNEIDER' essai 3 @ 210.0 [good,good,current]
+#56 3:57:47.07 'PHILLIP ROSENSTERN' essai 3 @ 240.0 [good,good,current]
+#57 3:58:52.90 'EDMOND IMS' essai 3 @ 267.5 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/banners_ocr.csv (53/57 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=B-10Aml7LEQ
+vagues : [8, 10] athlètes → 54 essais OPL attendus ; 57 verdicts détectés
+  vague 1 : Barry Lilley, Barry Patchett, Douglas Graham, Richard Flaum, John Terragni, Juán José Ortín Caballé, Ken Levine, Russ Marr
+  vague 2 : Frank Tucker, Lorenzo Poletto, Michael Bitting, Valeriy Stepanenko, Robert Moore #13, Allen Profitt, Dave Schneider #1, Phil Rosenstern, Edmond Ims, Michael Lobb
+alignés : 54 ; confiance < 0.8 : 5
+accord détection ↔ OPL : 54/54 = 100.0%
+cases du bandeau ↔ OPL : 35/35
+  note : vague 1, round 1 : égalité à 170 kg entre John Terragni, Juán José Ortín Caballé → ordre observé
+  note : vague 1, round 2 : égalité à 182.5 kg entre John Terragni, Juán José Ortín Caballé → ordre observé
+  note : vague 1, round 3 : égalité à 195 kg entre John Terragni, Ken Levine → ordre observé
+  note : vague 2, round 1 : égalité à 150 kg entre Lorenzo Poletto, Michael Bitting → ordre observé
+  note : vague 2, round 2 : égalité à 165 kg entre Lorenzo Poletto, Valeriy Stepanenko → ordre observé
+  note : vague 2, round 3 : égalité à 157.5 kg entre Frank Tucker, Michael Bitting → ordre observé
+  note : vague 2, round 3 : égalité à 195 kg entre Robert Moore #13, Michael Lobb → ordre observé
+  note : vague 2, round 1 : égalité à 180 kg entre Robert Moore #13, Michael Lobb → ordre NON observé (tirage inconnu), choisi par l'alignement : Robert Moore #13, Michael Lobb
+trous : [34, 45, 55] []
+→ data/annotations/videos/B-10Aml7LEQ/deadlift/aligned.csv, data/annotations/videos/B-10Aml7LEQ/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/B-10Aml7LEQ.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/clips.csv --prefix dl --preset veryfast
+B-10Aml7LEQ_dl_001  2:58:14.00 → 2:58:38.00  (24.0 s, pre)
+B-10Aml7LEQ_dl_002  2:59:25.58 → 2:59:49.58  (24.0 s, pre)
+B-10Aml7LEQ_dl_003  3:00:23.43 → 3:00:47.43  (24.0 s, pre)
+B-10Aml7LEQ_dl_004  3:01:40.13 → 3:02:04.13  (24.0 s, pre)
+B-10Aml7LEQ_dl_005  3:02:31.10 → 3:02:55.10  (24.0 s, pre)
+B-10Aml7LEQ_dl_006  3:03:13.70 → 3:03:37.70  (24.0 s, pre)
+B-10Aml7LEQ_dl_007  3:04:07.50 → 3:04:31.50  (24.0 s, pre)
+B-10Aml7LEQ_dl_008  3:05:09.23 → 3:05:33.23  (24.0 s, pre)
+B-10Aml7LEQ_dl_009  3:07:02.13 → 3:07:26.13  (24.0 s, pre)
+B-10Aml7LEQ_dl_010  3:08:07.30 → 3:08:31.30  (24.0 s, pre)
+B-10Aml7LEQ_dl_011  3:09:07.28 → 3:09:31.28  (24.0 s, pre)
+B-10Aml7LEQ_dl_012  3:10:30.03 → 3:10:54.03  (24.0 s, pre)
+B-10Aml7LEQ_dl_013  3:11:31.13 → 3:11:55.13  (24.0 s, pre)
+B-10Aml7LEQ_dl_014  3:12:05.20 → 3:12:29.20  (24.0 s, pre)
+B-10Aml7LEQ_dl_015  3:12:59.30 → 3:13:23.30  (24.0 s, pre)
+B-10Aml7LEQ_dl_016  3:14:11.40 → 3:14:35.40  (24.0 s, pre)
+B-10Aml7LEQ_dl_017  3:15:28.23 → 3:15:52.23  (24.0 s, pre)
+B-10Aml7LEQ_dl_018  3:16:45.70 → 3:17:09.70  (24.0 s, pre)
+B-10Aml7LEQ_dl_019  3:17:57.93 → 3:18:21.93  (24.0 s, pre)
+B-10Aml7LEQ_dl_020  3:19:20.98 → 3:19:44.98  (24.0 s, pre)
+B-10Aml7LEQ_dl_021  3:20:19.73 → 3:20:43.73  (24.0 s, pre)
+B-10Aml7LEQ_dl_022  3:21:14.68 → 3:21:38.68  (24.0 s, pre)
+B-10Aml7LEQ_dl_023  3:22:07.73 → 3:22:31.73  (24.0 s, pre)
+B-10Aml7LEQ_dl_024  3:23:20.60 → 3:23:44.60  (24.0 s, pre)
+B-10Aml7LEQ_dl_025  3:24:35.28 → 3:24:59.28  (24.0 s, pre)
+B-10Aml7LEQ_dl_026  3:25:54.33 → 3:26:18.33  (24.0 s, pre)
+B-10Aml7LEQ_dl_027  3:26:38.88 → 3:27:02.88  (24.0 s, pre)
+B-10Aml7LEQ_dl_028  3:27:28.23 → 3:27:52.23  (24.0 s, pre)
+B-10Aml7LEQ_dl_029  3:28:14.08 → 3:28:38.08  (24.0 s, pre)
+B-10Aml7LEQ_dl_030  3:28:47.68 → 3:29:11.68  (24.0 s, pre)
+B-10Aml7LEQ_dl_031  3:29:35.10 → 3:29:59.10  (24.0 s, pre)
+B-10Aml7LEQ_dl_032  3:30:28.80 → 3:30:52.80  (24.0 s, pre)
+B-10Aml7LEQ_dl_033  3:31:22.48 → 3:31:46.48  (24.0 s, pre)
+B-10Aml7LEQ_dl_034  3:32:38.78 → 3:33:02.78  (24.0 s, pre)
+B-10Aml7LEQ_dl_035  3:33:41.38 → 3:34:05.38  (24.0 s, pre)
+B-10Aml7LEQ_dl_036  3:34:50.58 → 3:35:14.58  (24.0 s, pre)
+B-10Aml7LEQ_dl_037  3:35:48.30 → 3:36:12.30  (24.0 s, pre)
+B-10Aml7LEQ_dl_038  3:36:44.73 → 3:37:08.73  (24.0 s, pre)
+B-10Aml7LEQ_dl_039  3:37:41.53 → 3:38:05.53  (24.0 s, pre)
+B-10Aml7LEQ_dl_040  3:38:32.83 → 3:38:56.83  (24.0 s, pre)
+B-10Aml7LEQ_dl_041  3:39:14.40 → 3:39:38.40  (24.0 s, pre)
+B-10Aml7LEQ_dl_042  3:40:07.38 → 3:40:31.38  (24.0 s, pre)
+B-10Aml7LEQ_dl_043  3:41:14.20 → 3:41:38.20  (24.0 s, pre)
+B-10Aml7LEQ_dl_044  3:42:15.93 → 3:42:39.93  (24.0 s, pre)
+B-10Aml7LEQ_dl_045  3:43:14.50 → 3:43:38.50  (24.0 s, pre)
+B-10Aml7LEQ_dl_046  3:44:15.48 → 3:44:39.48  (24.0 s, pre)
+B-10Aml7LEQ_dl_047  3:45:40.00 → 3:46:04.00  (24.0 s, pre)
+B-10Aml7LEQ_dl_048  3:46:31.68 → 3:46:55.68  (24.0 s, pre)
+B-10Aml7LEQ_dl_049  3:47:38.70 → 3:48:02.70  (24.0 s, pre)
+B-10Aml7LEQ_dl_050  3:49:02.60 → 3:49:26.60  (24.0 s, pre)
+B-10Aml7LEQ_dl_051  3:49:55.48 → 3:50:19.48  (24.0 s, pre)
+B-10Aml7LEQ_dl_052  3:50:59.48 → 3:51:23.48  (24.0 s, pre)
+B-10Aml7LEQ_dl_053  3:52:19.20 → 3:52:43.20  (24.0 s, pre)
+B-10Aml7LEQ_dl_054  3:53:29.43 → 3:53:53.43  (24.0 s, pre)
+B-10Aml7LEQ_dl_055  3:55:41.43 → 3:56:05.43  (24.0 s, pre)
+B-10Aml7LEQ_dl_056  3:57:22.08 → 3:57:46.08  (24.0 s, pre)
+B-10Aml7LEQ_dl_057  3:58:27.90 → 3:58:51.90  (24.0 s, pre)
+→ data/annotations/videos/B-10Aml7LEQ/deadlift/clips.csv (57 clips, 22.8 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/B-10Aml7LEQ/deadlift/lifts.csv
+54 clips → data/annotations/videos/B-10Aml7LEQ/deadlift/lifts.csv
+result : {'good': 51, 'no_lift': 3}  (refusés : 3/54 = 6%)
+reason : {'none': 51, 'unknown': 3}
+confidence min : 0.300

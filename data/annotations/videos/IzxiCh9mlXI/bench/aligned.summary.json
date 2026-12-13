@@ -1,0 +1,82 @@
+{
+  "n_detected": 61,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 61,
+  "n_low_confidence": 4,
+  "verdict_agreement": {
+    "agree": 61,
+    "total": 61,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 40,
+    "total": 40
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Barbara Canella",
+      "Denise Bird",
+      "Maureen Rea",
+      "Keiko Fushimi",
+      "Lisa Weiss #1",
+      "Pranee Pascoe",
+      "Janice Woerner",
+      "Izumi Komuro",
+      "Linda Jensen",
+      "Ellen Frissen"
+    ],
+    [
+      "Noriko Tsuji",
+      "Marzia Girardi",
+      "Satomi Iiyama",
+      "Sophie Aprile",
+      "Catherine Griffiths",
+      "Christine Nguyen",
+      "Annette Taylor",
+      "Jessica Marshall #1",
+      "Chiaki Takada",
+      "Sara Soto Guzman",
+      "Karen Humphreys"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 55 kg entre Lisa Weiss #1, Pranee Pascoe, Janice Woerner → ordre observé",
+    "vague 1, round 2 : égalité à 52.5 kg entre Denise Bird, Maureen Rea → ordre observé",
+    "vague 1, round 2 : égalité à 57.5 kg entre Pranee Pascoe, Janice Woerner → ordre observé",
+    "vague 1, round 3 : égalité à 52.5 kg entre Barbara Canella, Ellen Frissen, Maureen Rea → ordre observé",
+    "vague 1, round 3 : égalité à 55 kg entre Keiko Fushimi, Denise Bird → ordre observé",
+    "vague 1, round 3 : égalité à 60 kg entre Pranee Pascoe, Janice Woerner → ordre observé",
+    "vague 2, round 1 : égalité à 50 kg entre Satomi Iiyama, Sophie Aprile → ordre observé",
+    "vague 2, round 1 : égalité à 52.5 kg entre Catherine Griffiths, Christine Nguyen → ordre observé",
+    "vague 2, round 2 : égalité à 55 kg entre Christine Nguyen, Satomi Iiyama → ordre observé",
+    "vague 2, round 2 : égalité à 65 kg entre Jessica Marshall #1, Karen Humphreys → ordre observé",
+    "vague 2, round 3 : égalité à 57.5 kg entre Christine Nguyen, Satomi Iiyama → ordre observé",
+    "vague 1, round 1 : égalité à 47.5 kg entre Barbara Canella, Denise Bird, Maureen Rea, Ellen Frissen → ordre NON observé (tirage inconnu), choisi par l'alignement : Barbara Canella, Ellen Frissen, Denise Bird, Maureen Rea",
+    "vague 1, round 2 : égalité à 50 kg entre Ellen Frissen, Barbara Canella → ordre NON observé (tirage inconnu), choisi par l'alignement : Ellen Frissen, Barbara Canella",
+    "vague 2, round 1 : égalité à 62.5 kg entre Chiaki Takada, Karen Humphreys → ordre NON observé (tirage inconnu), choisi par l'alignement : Chiaki Takada, Karen Humphreys",
+    "vague 2, round 3 : égalité à 67.5 kg entre Karen Humphreys, Jessica Marshall #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Karen Humphreys, Jessica Marshall #1"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Barbara Canella",
+      "attempt": 2
+    },
+    {
+      "athlete": "Jessica Marshall #1",
+      "attempt": 3
+    }
+  ]
+}

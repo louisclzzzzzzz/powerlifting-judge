@@ -1,7 +1,7 @@
 """Étape 3 — Résultats par essai depuis OpenPowerlifting (OPL).
 
 Récupère les entrées d'une compétition, filtre une catégorie, et produit un CSV avec
-une ligne par essai de squat : athlète, numéro d'essai, charge (valeur absolue), résultat.
+une ligne par essai du mouvement choisi (squat par défaut, --lift Bench / Deadlift) : athlète, numéro d'essai, charge (valeur absolue), résultat.
 
 Sources, dans l'ordre :
   1. ``entries.csv`` brut du dépôt opl-data (GitLab), épinglé sur le dernier commit
@@ -121,8 +121,15 @@ def _parse_attempt(value: str) -> tuple[float | None, str, str]:
     return abs(x), ("good" if x > 0 else "no_lift"), ""
 
 
+def best_col(lift: str) -> str:
+    # nom historique pour le squat (fichiers opl_squats.csv déjà produits) ; générique sinon
+    return "best3_squat_kg" if lift == "Squat" else "best3_kg"
+
+
 def to_attempts(entries: pd.DataFrame, meet_id: str, lift: str = "Squat") -> pd.DataFrame:
     rows = []
+    bc = best_col(lift)
+    cols = [bc if c == "best3_squat_kg" else c for c in OUT_COLUMNS]
     for _, e in entries.iterrows():
         for k in (1, 2, 3):
             raw = e.get(f"{lift}{k}Kg", "")
@@ -132,23 +139,23 @@ def to_attempts(entries: pd.DataFrame, meet_id: str, lift: str = "Squat") -> pd.
                 "division": e["Division"], "weight_class_kg": e["WeightClassKg"],
                 "bodyweight_kg": e.get("BodyweightKg", ""), "lift": lift.lower(),
                 "attempt": k, "load_kg": load, "result": result, "opl_value": raw,
-                "best3_squat_kg": e.get(f"Best3{lift}Kg", ""), "place": e.get("Place", ""),
+                bc: e.get(f"Best3{lift}Kg", ""), "place": e.get("Place", ""),
                 "meet_id": meet_id, "notes": note,
             })
-    return pd.DataFrame(rows, columns=OUT_COLUMNS)
+    return pd.DataFrame(rows, columns=cols)
 
 
-def check_consistency(att: pd.DataFrame) -> list[str]:
+def check_consistency(att: pd.DataFrame, lift: str = "Squat") -> list[str]:
     """Contrôles de cohérence. Renvoie la liste des anomalies (et les note dans `notes`)."""
     issues: list[tuple[str, str]] = []
     for athlete, g in att.groupby("athlete", sort=False):
         g = g.sort_values("attempt")
         good = g.loc[g.result == "good", "load_kg"]
-        best = g["best3_squat_kg"].iloc[0]
+        best = g[best_col(lift)].iloc[0]
         expected = f"{good.max():g}" if len(good) else ""
         best_norm = f"{float(best):g}" if best not in ("", None) and float(best) > 0 else ""
         if expected != best_norm:
-            issues.append((athlete, f"max des essais valides={expected or '∅'} ≠ Best3SquatKg={best or '∅'}"))
+            issues.append((athlete, f"max des essais valides={expected or '∅'} ≠ Best3{lift}Kg={best or '∅'}"))
         loads = g["load_kg"].dropna().tolist()
         if any(b < a for a, b in zip(loads, loads[1:])):
             issues.append((athlete, f"charges décroissantes entre essais {loads} (interdit en IPF)"))
@@ -169,6 +176,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--division", default="Open")
     p.add_argument("--equipment", default="Raw", help="Raw = Classic en IPF")
     p.add_argument("--source", choices=["auto", "raw", "bulk"], default="auto")
+    p.add_argument("--cached", action="store_true",
+                   help="utiliser data/raw/opl/<meet>/entries.csv s'il existe (pas de réseau)")
+    p.add_argument("--lift", choices=["Squat", "Bench", "Deadlift"], default="Squat",
+                   help="mouvement (colonnes OPL <lift>1Kg…<lift>3Kg, Best3<lift>Kg)")
     p.add_argument("--out", type=Path, default=ROOT / "data" / "annotations" / "opl_squats.csv")
     args = p.parse_args(argv)
 
@@ -176,7 +187,15 @@ def main(argv: list[str] | None = None) -> int:
     cache_dir.mkdir(parents=True, exist_ok=True)
 
     entries, prov = None, None
-    if args.source in ("auto", "raw"):
+    cached = cache_dir / "entries.csv"
+    if args.cached and cached.exists():
+        # Copie locale déjà téléchargée (pour le squat) : mêmes données OPL pour les 3 mouvements,
+        # sans requête réseau. Le commit d'origine est dans les fichiers *.provenance.json du squat.
+        content = cached.read_bytes()
+        entries = pd.read_csv(io.BytesIO(content), dtype=str, keep_default_na=False)
+        prov = {"source": "opl-data raw (copie locale)", "file": str(cached.relative_to(ROOT)),
+                "sha256": hashlib.sha256(content).hexdigest()}
+    if entries is None and args.source in ("auto", "raw"):
         try:
             entries, prov = fetch_raw(args.meet, cache_dir)
         except requests.RequestException as exc:
@@ -200,8 +219,8 @@ def main(argv: list[str] | None = None) -> int:
     if sel.empty:
         sys.exit("Aucune entrée après filtrage : vérifie --sex/--weight-class/--division/--equipment.")
 
-    att = to_attempts(sel, args.meet)
-    issues = check_consistency(att)
+    att = to_attempts(sel, args.meet, args.lift)
+    issues = check_consistency(att, args.lift)
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     att.to_csv(args.out, index=False)

@@ -1,0 +1,95 @@
+{
+  "n_detected": 78,
+  "n_opl_attempts_group": 78,
+  "n_aligned": 78,
+  "n_low_confidence": 19,
+  "verdict_agreement": {
+    "agree": 77,
+    "total": 78,
+    "rate": 0.9872,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 65,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 52,
+    "total": 52
+  },
+  "disagreements": [
+    {
+      "det_id": 74,
+      "t_verdict_hms": "4:10:44.03",
+      "athlete": "Zachary Beros",
+      "attempt": 3,
+      "lights": "RWW",
+      "cards": "B--",
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Freddie Warren",
+      "Nico Vrachliotis",
+      "Henry Zhang",
+      "Jack Hallett",
+      "William Thorogood",
+      "Oscar Whitfield"
+    ],
+    [
+      "Morgan Howard-Browne",
+      "Kyle Colella",
+      "Bryce Thornhill",
+      "Leo Wright #1",
+      "Sennen Coleman",
+      "Aidan Connealy",
+      "Ford McDougall",
+      "Joshua Hely",
+      "Peter Scofield",
+      "Ghawi-jamil Ghaoui",
+      "Joshua Mcsween"
+    ],
+    [
+      "Ryan Davies",
+      "Ty Humphries",
+      "Ethan Akerman",
+      "Matthew Andrews",
+      "Zachary Beros",
+      "Sebastian Nock",
+      "Idris Taylor",
+      "Gerard Murphy #1",
+      "Joseph McDonald #1"
+    ]
+  ],
+  "not_in_video": [
+    "Aidan McDowell",
+    "Alexander James Brown",
+    "Cameron Scott",
+    "Cian Cassidy-Baxter",
+    "Ethan Taylor #4",
+    "Jay Hudson",
+    "Lachlan Bond",
+    "Max Gregory",
+    "Nathaniel Clarke",
+    "Noah Tremblett",
+    "Riley Bresky",
+    "Timothy Lee #4",
+    "Tom Easter"
+  ],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 265 kg entre Leo Wright #1, Sennen Coleman → ordre observé",
+    "vague 2, round 1 : égalité à 267.5 kg entre Aidan Connealy, Ford McDougall → ordre observé",
+    "vague 2, round 2 : égalité à 280 kg entre Leo Wright #1, Sennen Coleman, Bryce Thornhill → ordre observé",
+    "vague 2, round 2 : égalité à 290 kg entre Aidan Connealy, Ford McDougall → ordre observé",
+    "vague 3, round 2 : égalité à 285 kg entre Zachary Beros, Sebastian Nock → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

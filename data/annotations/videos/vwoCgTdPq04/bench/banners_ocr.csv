@@ -1,0 +1,25 @@
+det_id,t_verdict,t_verdict_hms,banner_found,banner_t_start,banner_t_end,banner_score,n_frames_ocr,country,rank,best_load,name,name_variants,slot1_state,slot1_load,slot2_state,slot2_load,slot3_state,slot3_load,ocr_attempt,ocr_load,notes
+1,6594.233,1:49:54.23,True,6585.23,6592.23,,8.0,,,,TANIA REIHER,TANIA REIHER,current,57.5,empty,,empty,,1.0,57.5,
+2,6645.767,1:50:45.77,True,6636.77,6643.77,,8.0,,,,KYLIE DWYER,KYLIE DWYER,current,60.0,empty,,empty,,1.0,60.0,
+3,6708.133,1:51:48.13,True,6699.13,6706.13,,8.0,,,,AMELIE MAYO,AMELIE MAYO,current,65.0,empty,,empty,,1.0,65.0,
+4,6752.5,1:52:32.50,True,6738.13,6750.13,,8.0,,,,MAARE KAUPPINEN,MAARE KAUPPINEN,current,70.0,empty,,empty,,1.0,70.0,
+5,6835.367,1:53:55.37,True,6826.37,6833.37,,8.0,,,,BOBBY-JO WILLIAMSON,BOBBY-JO WILLIAMSON,current,82.5,empty,,empty,,1.0,82.5,
+6,6888.233,1:54:48.23,True,6879.23,6886.23,,8.0,,,,SIRI HOOGEN,SIRI HOOGEN,current,82.5,empty,,empty,,1.0,82.5,
+7,6962.767,1:56:02.77,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+8,7005.333,1:56:45.33,True,6996.77,7003.77,,8.0,,,,JOAH IANNOTTA,JOAH IANNOTTA,current,105.0,empty,,empty,,1.0,105.0,
+9,7064.4,1:57:44.40,True,7019.4,7024.4,,6.0,,,,TANIA REIHER,TANIA REIHER,good,57.5,current,62.5,empty,,2.0,62.5,
+10,7118.133,1:58:38.13,True,7109.13,7116.13,,8.0,,,,KYLIE DWYER,KYLIE DWYER,good,60.0,current,65.0,empty,,2.0,65.0,
+11,7167.633,1:59:27.63,True,7158.63,7165.63,,8.0,,,,AMELIE MAYO,AMELIE MAYO,good,65.0,current,70.0,empty,,2.0,70.0,
+12,7225.233,2:00:25.23,True,7216.23,7223.23,,8.0,,,,MAARE KAUPPINEN,MAARE KAUPPINEN,good,70.0,current,75.0,empty,,2.0,75.0,
+13,7296.7,2:01:36.70,True,7287.7,7294.7,,8.0,,,,BOBBY-JO WILLIAMSON,BOBBY-JO WILLIAMSON,good,82.5,current,85.0,empty,,2.0,85.0,
+14,7351.633,2:02:31.63,True,7342.63,7349.63,,8.0,,,,SIRI HOOGEN,SIRI HOOGEN,good,82.5,current,87.5,empty,,2.0,87.5,
+15,7422.467,2:03:42.47,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+16,7467.367,2:04:27.37,True,7458.47,7465.47,,8.0,,,,JOAH IANNOTTA,JOAH IANNOTTA,good,105.0,current,110.0,empty,,2.0,110.0,
+17,7531.333,2:05:31.33,True,7517.33,7529.33,,8.0,,,,TANIA REIHER,TANIA REIHER,good,57.5,good,62.5,current,65.0,3.0,65.0,
+18,7592.533,2:06:32.53,True,7583.53,7590.53,,8.0,,,,KYLIE DWYER,KYLIE DWYER,good,60.0,good,65.0,current,70.0,3.0,70.0,
+19,7639.433,2:07:19.43,True,7630.53,7637.53,,8.0,,,,AMELIE MAYO,AMELIE MAYO,good,65.0,good,70.0,current,72.5,3.0,72.5,
+20,7704.167,2:08:24.17,True,7677.17,7689.17,,8.0,,,,MAARE KAUPPINEN,MAARE KAUPPINEN,good,70.0,good,,current,,3.0,,charge de l'essai en cours illisible
+21,7777.133,2:09:37.13,True,7768.13,7775.13,,8.0,,,,BOBBY-JO WILLIAMSON,BOBBY-JO WILLIAMSON,good,82.5,good,85.0,current,87.5,3.0,87.5,
+22,7835.8,2:10:35.80,True,7826.8,7833.8,,8.0,,,,SIRI HOOGEN,SIRI HOOGEN,good,82.5,good,87.5,current,92.5,3.0,92.5,
+23,7903.267,2:11:43.27,False,,,,,,,,,,,,,,,,,,tableau : aucune ligne surlignée avec essai en cours
+24,7957.4,2:12:37.40,True,7948.4,7955.4,,8.0,,,,JOAH IANNOTTA,JOAH IANNOTTA,good,105.0,good,110.0,current,112.5,3.0,112.5,

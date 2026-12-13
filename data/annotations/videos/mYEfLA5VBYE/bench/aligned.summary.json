@@ -1,0 +1,55 @@
+{
+  "n_detected": 35,
+  "n_opl_attempts_group": 30,
+  "n_aligned": 30,
+  "n_low_confidence": 9,
+  "verdict_agreement": {
+    "agree": 30,
+    "total": 30,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 2
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 20,
+    "total": 20
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Jari Saario",
+      "Christoph Würflinger",
+      "Aaron Thompson #1",
+      "Steve Ringoot",
+      "Jacek Juszczyk",
+      "Stanley Odin",
+      "Martin Simonsen",
+      "Temur Samkharadze",
+      "Cenk Koçak",
+      "Nuutti Mansukoski"
+    ]
+  ],
+  "not_in_video": [
+    "Mattia Cravedi",
+    "Siim Rast"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 205 kg entre Steve Ringoot, Jacek Juszczyk → ordre observé"
+  ],
+  "unmatched_detections": [
+    2,
+    3,
+    15,
+    26,
+    29
+  ],
+  "unmatched_opl": []
+}

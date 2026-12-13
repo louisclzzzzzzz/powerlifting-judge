@@ -241,11 +241,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--only", type=int, nargs="*", help="det_id à traiter")
     p.add_argument("--no-verify", action="store_true")
     p.add_argument("--segment", choices=["context", "movement"], default="context")
+    p.add_argument("--prefix", default="sq", help="mouvement dans clip_id : sq, bp (bench), dl (deadlift)")
+    p.add_argument("--preset", help="preset x264, surcharge encode.preset de la config (bench/deadlift : veryfast)")
     p.add_argument("--squats", type=Path, default=ANN / "squats_v0.csv",
                    help="source des moments clés pour --segment movement")
     args = p.parse_args(argv)
 
     cfg = yaml.safe_load(args.config.read_text())
+    if args.preset:
+        cfg["encode"]["preset"] = args.preset   # noté dans clips.provenance.json (config)
     if args.segment == "movement":
         return main_movement(args, cfg)
     pre = args.pre if args.pre is not None else cfg["pre_s"]
@@ -300,7 +304,7 @@ def main(argv: list[str] | None = None) -> int:
         if t_end - t_start < cfg["min_duration_s"]:
             notes.append(f"clip court ({t_end - t_start:.1f} s)")
 
-        clip_id = f"{video_id}_sq_{det:03d}"
+        clip_id = f"{video_id}_{args.prefix}_{det:03d}"
         out = CLIPS_DIR / f"{clip_id}.mp4"
         cmd = cut(args.video, out, k0, n, fps, enc)
         row = {"clip_id": clip_id, "det_id": det, "source_url": a.source_url, "video_id": video_id,

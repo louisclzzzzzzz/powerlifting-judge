@@ -1,0 +1,76 @@
+{
+  "n_detected": 55,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 9,
+  "verdict_agreement": {
+    "agree": 53,
+    "total": 54,
+    "rate": 0.9815,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 44,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [
+    {
+      "det_id": 13,
+      "t_verdict_hms": "1:16:28.97",
+      "athlete": "Lisa Retallack",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Selma Chauvin",
+      "Lina Strinnholm",
+      "Lisa Retallack",
+      "Sandi Klempner",
+      "Iolanda Costa Zolyome",
+      "Alexis Salkin-Hayto",
+      "Alexis Goldstein",
+      "Sheri Miles",
+      "Stefanie Glanzmann"
+    ],
+    [
+      "Brydie Anderson",
+      "Carmen Hernandez",
+      "Nga Te Ahuru",
+      "Inara Kuisele",
+      "Laititia Hinaata Teriinoho",
+      "Kristine Bayntun",
+      "Zuzana Bitterová",
+      "Claire Roberts",
+      "Maria Taccone"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 3 : égalité à 75 kg entre Stefanie Glanzmann, Selma Chauvin → ordre observé",
+    "vague 2, round 1 : égalité à 82.5 kg entre Carmen Hernandez, Nga Te Ahuru → ordre observé",
+    "vague 2, round 1 : égalité à 107.5 kg entre Claire Roberts, Maria Taccone → ordre observé",
+    "vague 2, round 3 : égalité à 107.5 kg entre Laititia Hinaata Teriinoho, Kristine Bayntun → ordre observé",
+    "vague 2, round 3 : égalité à 115 kg entre Zuzana Bitterová, Maria Taccone → ordre observé",
+    "vague 1, round 1 : égalité à 100 kg entre Alexis Goldstein, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Alexis Goldstein",
+    "vague 1, round 2 : égalité à 105 kg entre Alexis Goldstein, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Alexis Goldstein",
+    "vague 2, round 2 : égalité à 112.5 kg entre Zuzana Bitterová, Maria Taccone → ordre NON observé (tirage inconnu), choisi par l'alignement : Zuzana Bitterová, Maria Taccone"
+  ],
+  "unmatched_detections": [
+    46
+  ],
+  "unmatched_opl": []
+}

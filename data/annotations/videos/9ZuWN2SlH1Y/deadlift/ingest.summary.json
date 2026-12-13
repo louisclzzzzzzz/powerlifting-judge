@@ -1,0 +1,44 @@
+{
+  "video_id": "9ZuWN2SlH1Y",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 47,52,57,63 Masters 2",
+  "section": {
+    "n_all": 162,
+    "n_section": 54,
+    "section_index": 2,
+    "first_t": 7788.6,
+    "last_t": 11064.4,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 50,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 4
+      }
+    }
+  },
+  "n_low_confidence": 0,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 54,
+  "results": {
+    "good": 50,
+    "no_lift": 4
+  },
+  "lights": {
+    "WWW": 41,
+    "RWW": 8,
+    "RRR": 4,
+    "WWR": 1
+  }
+}

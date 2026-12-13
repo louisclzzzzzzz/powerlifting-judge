@@ -1,0 +1,124 @@
+athlete,country,sex,division,weight_class_kg,bodyweight_kg,lift,attempt,load_kg,result,opl_value,best3_kg,place,meet_id,notes
+Max Gregory,England,M,Sub-Juniors,105,100.04,deadlift,1,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Max Gregory,England,M,Sub-Juniors,105,100.04,deadlift,2,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Max Gregory,England,M,Sub-Juniors,105,100.04,deadlift,3,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Tom Easter,England,M,Sub-Juniors,105,93.94,deadlift,1,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Tom Easter,England,M,Sub-Juniors,105,93.94,deadlift,2,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Tom Easter,England,M,Sub-Juniors,105,93.94,deadlift,3,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Oscar Whitfield,England,M,Sub-Juniors,105,101.22,deadlift,1,247.5,good,247.5,267.5,1,commonwealthpf/2601,
+Oscar Whitfield,England,M,Sub-Juniors,105,101.22,deadlift,2,260.0,good,260.0,267.5,1,commonwealthpf/2601,
+Oscar Whitfield,England,M,Sub-Juniors,105,101.22,deadlift,3,267.5,good,267.5,267.5,1,commonwealthpf/2601,
+William Thorogood,England,M,Sub-Juniors,105,103.26,deadlift,1,242.5,good,242.5,265.0,2,commonwealthpf/2601,
+William Thorogood,England,M,Sub-Juniors,105,103.26,deadlift,2,257.5,good,257.5,265.0,2,commonwealthpf/2601,
+William Thorogood,England,M,Sub-Juniors,105,103.26,deadlift,3,265.0,good,265.0,265.0,2,commonwealthpf/2601,
+Henry Zhang,Scotland,M,Sub-Juniors,105,93.12,deadlift,1,220.0,good,220.0,255.0,3,commonwealthpf/2601,
+Henry Zhang,Scotland,M,Sub-Juniors,105,93.12,deadlift,2,235.0,good,235.0,255.0,3,commonwealthpf/2601,
+Henry Zhang,Scotland,M,Sub-Juniors,105,93.12,deadlift,3,255.0,good,255.0,255.0,3,commonwealthpf/2601,
+Jack Hallett,Wales,M,Sub-Juniors,105,100.96,deadlift,1,225.0,good,225.0,242.5,4,commonwealthpf/2601,
+Jack Hallett,Wales,M,Sub-Juniors,105,100.96,deadlift,2,237.5,good,237.5,242.5,4,commonwealthpf/2601,
+Jack Hallett,Wales,M,Sub-Juniors,105,100.96,deadlift,3,242.5,good,242.5,242.5,4,commonwealthpf/2601,
+Nico Vrachliotis,Scotland,M,Sub-Juniors,105,103.38,deadlift,1,205.0,good,205.0,225.0,5,commonwealthpf/2601,
+Nico Vrachliotis,Scotland,M,Sub-Juniors,105,103.38,deadlift,2,225.0,good,225.0,225.0,5,commonwealthpf/2601,
+Nico Vrachliotis,Scotland,M,Sub-Juniors,105,103.38,deadlift,3,232.5,no_lift,-232.5,225.0,5,commonwealthpf/2601,
+Ethan Taylor #4,England,M,Juniors,105,97.92,deadlift,1,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Ethan Taylor #4,England,M,Juniors,105,97.92,deadlift,2,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Ethan Taylor #4,England,M,Juniors,105,97.92,deadlift,3,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Riley Bresky,Canada,M,Juniors,105,95.14,deadlift,1,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Riley Bresky,Canada,M,Juniors,105,95.14,deadlift,2,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Riley Bresky,Canada,M,Juniors,105,95.14,deadlift,3,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Jay Hudson,England,M,Juniors,105,101.78,deadlift,1,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Jay Hudson,England,M,Juniors,105,101.78,deadlift,2,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Jay Hudson,England,M,Juniors,105,101.78,deadlift,3,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Lachlan Bond,New Zealand,M,Juniors,105,102.68,deadlift,1,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Lachlan Bond,New Zealand,M,Juniors,105,102.68,deadlift,2,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Lachlan Bond,New Zealand,M,Juniors,105,102.68,deadlift,3,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Aidan McDowell,Scotland,M,Juniors,105,103.28,deadlift,1,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Aidan McDowell,Scotland,M,Juniors,105,103.28,deadlift,2,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Aidan McDowell,Scotland,M,Juniors,105,103.28,deadlift,3,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Timothy Lee #4,Scotland,M,Juniors,105,103.48,deadlift,1,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Timothy Lee #4,Scotland,M,Juniors,105,103.48,deadlift,2,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Timothy Lee #4,Scotland,M,Juniors,105,103.48,deadlift,3,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Joshua Mcsween,Trinidad and Tobago,M,Juniors,105,99.02,deadlift,1,327.5,good,327.5,371.0,1,commonwealthpf/2601,
+Joshua Mcsween,Trinidad and Tobago,M,Juniors,105,99.02,deadlift,2,352.5,good,352.5,371.0,1,commonwealthpf/2601,
+Joshua Mcsween,Trinidad and Tobago,M,Juniors,105,99.02,deadlift,3,371.0,good,371.0,371.0,1,commonwealthpf/2601,
+Ghawi-jamil Ghaoui,Australia,M,Juniors,105,104.62,deadlift,1,310.0,good,310.0,345.0,2,commonwealthpf/2601,
+Ghawi-jamil Ghaoui,Australia,M,Juniors,105,104.62,deadlift,2,330.0,good,330.0,345.0,2,commonwealthpf/2601,
+Ghawi-jamil Ghaoui,Australia,M,Juniors,105,104.62,deadlift,3,345.0,good,345.0,345.0,2,commonwealthpf/2601,
+Peter Scofield,England,M,Juniors,105,103.24,deadlift,1,295.0,good,295.0,317.5,3,commonwealthpf/2601,
+Peter Scofield,England,M,Juniors,105,103.24,deadlift,2,317.5,good,317.5,317.5,3,commonwealthpf/2601,
+Peter Scofield,England,M,Juniors,105,103.24,deadlift,3,330.0,no_lift,-330.0,317.5,3,commonwealthpf/2601,
+Bryce Thornhill,England,M,Juniors,105,101.06,deadlift,1,260.0,good,260.0,280.0,4,commonwealthpf/2601,
+Bryce Thornhill,England,M,Juniors,105,101.06,deadlift,2,280.0,good,280.0,280.0,4,commonwealthpf/2601,
+Bryce Thornhill,England,M,Juniors,105,101.06,deadlift,3,300.0,no_lift,-300.0,280.0,4,commonwealthpf/2601,
+Joshua Hely,Australia,M,Juniors,105,102.38,deadlift,1,275.0,good,275.0,307.5,5,commonwealthpf/2601,
+Joshua Hely,Australia,M,Juniors,105,102.38,deadlift,2,295.0,good,295.0,307.5,5,commonwealthpf/2601,
+Joshua Hely,Australia,M,Juniors,105,102.38,deadlift,3,307.5,good,307.5,307.5,5,commonwealthpf/2601,
+Sennen Coleman,Scotland,M,Juniors,105,103.24,deadlift,1,265.0,good,265.0,280.0,6,commonwealthpf/2601,
+Sennen Coleman,Scotland,M,Juniors,105,103.24,deadlift,2,280.0,good,280.0,280.0,6,commonwealthpf/2601,
+Sennen Coleman,Scotland,M,Juniors,105,103.24,deadlift,3,285.0,no_lift,-285.0,280.0,6,commonwealthpf/2601,
+Aidan Connealy,N.Ireland,M,Juniors,105,101.9,deadlift,1,267.5,good,267.5,267.5,7,commonwealthpf/2601,
+Aidan Connealy,N.Ireland,M,Juniors,105,101.9,deadlift,2,290.0,no_lift,-290.0,267.5,7,commonwealthpf/2601,
+Aidan Connealy,N.Ireland,M,Juniors,105,101.9,deadlift,3,290.0,no_lift,-290.0,267.5,7,commonwealthpf/2601,
+Kyle Colella,Wales,M,Juniors,105,103.76,deadlift,1,240.0,good,240.0,267.5,8,commonwealthpf/2601,
+Kyle Colella,Wales,M,Juniors,105,103.76,deadlift,2,260.0,good,260.0,267.5,8,commonwealthpf/2601,
+Kyle Colella,Wales,M,Juniors,105,103.76,deadlift,3,267.5,good,267.5,267.5,8,commonwealthpf/2601,
+Leo Wright #1,Scotland,M,Juniors,105,103.0,deadlift,1,265.0,good,265.0,280.0,9,commonwealthpf/2601,
+Leo Wright #1,Scotland,M,Juniors,105,103.0,deadlift,2,280.0,good,280.0,280.0,9,commonwealthpf/2601,
+Leo Wright #1,Scotland,M,Juniors,105,103.0,deadlift,3,295.0,no_lift,-295.0,280.0,9,commonwealthpf/2601,
+Ford McDougall,Wales,M,Juniors,105,103.3,deadlift,1,267.5,good,267.5,290.0,10,commonwealthpf/2601,
+Ford McDougall,Wales,M,Juniors,105,103.3,deadlift,2,290.0,good,290.0,290.0,10,commonwealthpf/2601,
+Ford McDougall,Wales,M,Juniors,105,103.3,deadlift,3,310.0,no_lift,-310.0,290.0,10,commonwealthpf/2601,
+Morgan Howard-Browne,Isle of Man,M,Juniors,105,101.66,deadlift,1,225.0,good,225.0,252.5,11,commonwealthpf/2601,
+Morgan Howard-Browne,Isle of Man,M,Juniors,105,101.66,deadlift,2,240.0,good,240.0,252.5,11,commonwealthpf/2601,
+Morgan Howard-Browne,Isle of Man,M,Juniors,105,101.66,deadlift,3,252.5,good,252.5,252.5,11,commonwealthpf/2601,
+Ty Humphries,Canada,M,Juniors,120,116.7,deadlift,1,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Ty Humphries,Canada,M,Juniors,120,116.7,deadlift,2,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Ty Humphries,Canada,M,Juniors,120,116.7,deadlift,3,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Cian Cassidy-Baxter,England,M,Juniors,120,116.26,deadlift,1,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Cian Cassidy-Baxter,England,M,Juniors,120,116.26,deadlift,2,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Cian Cassidy-Baxter,England,M,Juniors,120,116.26,deadlift,3,,missing,,,2,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Noah Tremblett,Canada,M,Juniors,120,117.4,deadlift,1,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Noah Tremblett,Canada,M,Juniors,120,117.4,deadlift,2,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Noah Tremblett,Canada,M,Juniors,120,117.4,deadlift,3,,missing,,,3,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Nathaniel Clarke,Scotland,M,Juniors,120,119.32,deadlift,1,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Nathaniel Clarke,Scotland,M,Juniors,120,119.32,deadlift,2,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Nathaniel Clarke,Scotland,M,Juniors,120,119.32,deadlift,3,,missing,,,4,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Alexander James Brown,Scotland,M,Juniors,120,118.28,deadlift,1,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Alexander James Brown,Scotland,M,Juniors,120,118.28,deadlift,2,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Alexander James Brown,Scotland,M,Juniors,120,118.28,deadlift,3,,missing,,,5,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Cameron Scott,N.Ireland,M,Juniors,120,115.22,deadlift,1,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Cameron Scott,N.Ireland,M,Juniors,120,115.22,deadlift,2,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Cameron Scott,N.Ireland,M,Juniors,120,115.22,deadlift,3,,missing,,,6,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné)
+Joseph McDonald #1,Trinidad and Tobago,M,Juniors,120,119.6,deadlift,1,340.0,good,340.0,375.5,1,commonwealthpf/2601,
+Joseph McDonald #1,Trinidad and Tobago,M,Juniors,120,119.6,deadlift,2,375.5,good,375.5,375.5,1,commonwealthpf/2601,
+Joseph McDonald #1,Trinidad and Tobago,M,Juniors,120,119.6,deadlift,3,396.0,no_lift,-396.0,375.5,1,commonwealthpf/2601,
+Idris Taylor,Wales,M,Juniors,120,119.02,deadlift,1,285.0,good,285.0,317.5,2,commonwealthpf/2601,
+Idris Taylor,Wales,M,Juniors,120,119.02,deadlift,2,305.0,good,305.0,317.5,2,commonwealthpf/2601,
+Idris Taylor,Wales,M,Juniors,120,119.02,deadlift,3,317.5,good,317.5,317.5,2,commonwealthpf/2601,
+Matthew Andrews,Australia,M,Juniors,120,110.56,deadlift,1,257.5,good,257.5,285.0,3,commonwealthpf/2601,
+Matthew Andrews,Australia,M,Juniors,120,110.56,deadlift,2,272.5,good,272.5,285.0,3,commonwealthpf/2601,
+Matthew Andrews,Australia,M,Juniors,120,110.56,deadlift,3,285.0,good,285.0,285.0,3,commonwealthpf/2601,
+Ty Humphries,Canada,M,Juniors,120,117.42,deadlift,1,247.5,good,247.5,262.5,4,commonwealthpf/2601,incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Ty Humphries,Canada,M,Juniors,120,117.42,deadlift,2,262.5,good,262.5,262.5,4,commonwealthpf/2601,incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Ty Humphries,Canada,M,Juniors,120,117.42,deadlift,3,265.0,no_lift,-265.0,262.5,4,commonwealthpf/2601,incohérence: max des essais valides=262.5 ≠ Best3DeadliftKg=∅
+Ryan Davies,Wales,M,Juniors,120,119.26,deadlift,1,245.0,good,245.0,270.0,5,commonwealthpf/2601,
+Ryan Davies,Wales,M,Juniors,120,119.26,deadlift,2,257.5,good,257.5,270.0,5,commonwealthpf/2601,
+Ryan Davies,Wales,M,Juniors,120,119.26,deadlift,3,270.0,good,270.0,270.0,5,commonwealthpf/2601,
+Gerard Murphy #1,Scotland,M,Juniors,120+,144.92,deadlift,1,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Gerard Murphy #1,Scotland,M,Juniors,120+,144.92,deadlift,2,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Gerard Murphy #1,Scotland,M,Juniors,120+,144.92,deadlift,3,,missing,,,1,commonwealthpf/2601,champ vide dans OPL : essai non enregistré (non tenté ou non renseigné) | incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Gerard Murphy #1,Scotland,M,Juniors,120+,145.06,deadlift,1,305.0,good,305.0,332.5,1,commonwealthpf/2601,incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Gerard Murphy #1,Scotland,M,Juniors,120+,145.06,deadlift,2,320.0,good,320.0,332.5,1,commonwealthpf/2601,incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Gerard Murphy #1,Scotland,M,Juniors,120+,145.06,deadlift,3,332.5,good,332.5,332.5,1,commonwealthpf/2601,incohérence: max des essais valides=332.5 ≠ Best3DeadliftKg=∅
+Sebastian Nock,England,M,Juniors,120+,134.46,deadlift,1,270.0,good,270.0,297.5,2,commonwealthpf/2601,
+Sebastian Nock,England,M,Juniors,120+,134.46,deadlift,2,285.0,good,285.0,297.5,2,commonwealthpf/2601,
+Sebastian Nock,England,M,Juniors,120+,134.46,deadlift,3,297.5,good,297.5,297.5,2,commonwealthpf/2601,
+Zachary Beros,Canada,M,Juniors,120+,120.18,deadlift,1,265.0,good,265.0,285.0,3,commonwealthpf/2601,
+Zachary Beros,Canada,M,Juniors,120+,120.18,deadlift,2,285.0,good,285.0,285.0,3,commonwealthpf/2601,
+Zachary Beros,Canada,M,Juniors,120+,120.18,deadlift,3,292.5,no_lift,-292.5,285.0,3,commonwealthpf/2601,
+Ethan Akerman,Canada,M,Juniors,120+,132.42,deadlift,1,255.0,good,255.0,270.0,4,commonwealthpf/2601,
+Ethan Akerman,Canada,M,Juniors,120+,132.42,deadlift,2,270.0,good,270.0,270.0,4,commonwealthpf/2601,
+Ethan Akerman,Canada,M,Juniors,120+,132.42,deadlift,3,275.0,no_lift,-275.0,270.0,4,commonwealthpf/2601,
+Freddie Warren,England,M,Sub-Juniors,120+,170.68,deadlift,1,170.0,good,170.0,185.0,1,commonwealthpf/2601,
+Freddie Warren,England,M,Sub-Juniors,120+,170.68,deadlift,2,185.0,good,185.0,185.0,1,commonwealthpf/2601,
+Freddie Warren,England,M,Sub-Juniors,120+,170.68,deadlift,3,197.5,no_lift,-197.5,185.0,1,commonwealthpf/2601,

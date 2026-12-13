@@ -1,0 +1,95 @@
+{
+  "n_detected": 57,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 53,
+  "n_low_confidence": 34,
+  "verdict_agreement": {
+    "agree": 51,
+    "total": 53,
+    "rate": 0.9623,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 39,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [
+    {
+      "det_id": 38.0,
+      "t_verdict_hms": "1:57:28.57",
+      "athlete": "Robin Vis",
+      "attempt": 1.0,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 39.0,
+      "t_verdict_hms": "1:58:13.83",
+      "athlete": "Tsuyoshi Hidaka",
+      "attempt": 1.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "flights": [
+    [
+      "Tommy Johansson",
+      "Alejandro Morales",
+      "Makoto Sakagami",
+      "Craig Strong",
+      "Jeroen Winnen",
+      "Steve Cormier #1",
+      "Jaime Velasquez",
+      "Julien Razananjariny",
+      "Jimmy De Jesus",
+      "Simon Gee #1",
+      "Kiril Valchanov"
+    ],
+    [
+      "Mārtiņš Lielups",
+      "Jussi Harmaala",
+      "Nathan Kulas",
+      "Robin Vis",
+      "Tsuyoshi Hidaka",
+      "Liam Snusher",
+      "Axel Raymond"
+    ]
+  ],
+  "not_in_video": [
+    "Eduardo Carneiro de Assis"
+  ],
+  "tie_notes": [
+    "vague 2, round 3 : égalité à 147.5 kg entre Tsuyoshi Hidaka, Robin Vis → ordre observé",
+    "vague 1, round 1 : égalité à 155 kg entre Jeroen Winnen, Jimmy De Jesus → ordre NON observé (tirage inconnu), choisi par l'alignement : Jimmy De Jesus, Jeroen Winnen",
+    "vague 1, round 2 : égalité à 155 kg entre Julien Razananjariny, Makoto Sakagami → ordre NON observé (tirage inconnu), choisi par l'alignement : Makoto Sakagami, Julien Razananjariny",
+    "vague 1, round 2 : égalité à 160 kg entre Craig Strong, Jeroen Winnen → ordre NON observé (tirage inconnu), choisi par l'alignement : Craig Strong, Jeroen Winnen",
+    "vague 1, round 2 : égalité à 175 kg entre Simon Gee #1, Jaime Velasquez → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Simon Gee #1",
+    "vague 2, round 1 : égalité à 140 kg entre Robin Vis, Tsuyoshi Hidaka → ordre NON observé (tirage inconnu), choisi par l'alignement : Robin Vis, Tsuyoshi Hidaka",
+    "vague 2, round 1 : égalité à 160 kg entre Jussi Harmaala, Axel Raymond, Liam Snusher → ordre NON observé (tirage inconnu), choisi par l'alignement : Axel Raymond, Liam Snusher, Jussi Harmaala"
+  ],
+  "unmatched_detections": [
+    1.0,
+    11.0,
+    15.0,
+    25.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Craig Strong",
+      "attempt": 2.0
+    }
+  ]
+}

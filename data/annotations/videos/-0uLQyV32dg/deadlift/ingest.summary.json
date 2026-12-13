@@ -1,0 +1,55 @@
+{
+  "video_id": "-0uLQyV32dg",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 47,52 Masters 1",
+  "section": {
+    "n_all": 125,
+    "n_section": 42,
+    "section_index": 2,
+    "first_t": 7642.4,
+    "last_t": 9836.433,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 41,
+    "total": 42,
+    "rate": 0.9762,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 35,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 1,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 9,
+      "t_verdict_hms": "2:13:47.27",
+      "athlete": "Tiffany Tran #1",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 42,
+  "results": {
+    "good": 35,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 34,
+    "RRR": 5,
+    "WRW": 2,
+    "WRR": 1
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "video_id": "FCTZ73jEeHM",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 120,120+ Masters 1",
+  "section": {
+    "n_all": 104,
+    "n_section": 34,
+    "section_index": 2,
+    "first_t": 6643.133,
+    "last_t": 8349.7,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 29,
+    "total": 32,
+    "rate": 0.9062,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 23,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 2,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 14,
+  "unmatched_detections": [
+    2.0,
+    14.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 11.0,
+      "t_verdict_hms": "1:58:29.27",
+      "athlete": "Didzis Bērziņš",
+      "attempt": 1.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 15.0,
+      "t_verdict_hms": "2:02:21.00",
+      "athlete": "Kimmo Matilainen",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    },
+    {
+      "det_id": 22.0,
+      "t_verdict_hms": "2:07:40.90",
+      "athlete": "Reece Smith",
+      "attempt": 2.0,
+      "lights": "RRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": "good"
+    }
+  ],
+  "n_clips": 32,
+  "results": {
+    "good": 25,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 17,
+    "RRR": 8,
+    "RWW": 6,
+    "WRW": 1
+  }
+}

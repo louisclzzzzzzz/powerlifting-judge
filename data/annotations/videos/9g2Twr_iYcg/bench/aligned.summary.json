@@ -1,0 +1,55 @@
+{
+  "n_detected": 18,
+  "n_opl_attempts_group": 18,
+  "n_aligned": 18,
+  "n_low_confidence": 0,
+  "verdict_agreement": {
+    "agree": 18,
+    "total": 18,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 17,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 1
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 12,
+    "total": 12
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Matteo Xaxa",
+      "Iván Cancel",
+      "Tsunao Kudou",
+      "Bill Tenerelli",
+      "Brice Bourdeau",
+      "Shawn Frasquillo"
+    ]
+  ],
+  "not_in_video": [
+    "Carlos Mata #1",
+    "David White #1",
+    "Dean Trottier",
+    "Johnny Hel",
+    "Jonathon Artale",
+    "Jorge Gutho Pereira de Paula Mendes",
+    "Raúl Osuna Sánchez-Infante",
+    "Victor Herrera #3",
+    "Yuki Shibuya",
+    "Åke Erskjäns"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 127.5 kg entre Bill Tenerelli, Brice Bourdeau → ordre observé",
+    "vague 1, round 2 : égalité à 132.5 kg entre Bill Tenerelli, Brice Bourdeau → ordre observé",
+    "vague 1, round 3 : égalité à 135 kg entre Tsunao Kudou, Bill Tenerelli, Brice Bourdeau → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

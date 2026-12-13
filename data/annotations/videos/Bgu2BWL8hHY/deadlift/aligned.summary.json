@@ -1,0 +1,76 @@
+{
+  "n_detected": 65,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 65,
+  "n_low_confidence": 9,
+  "verdict_agreement": {
+    "agree": 65,
+    "total": 65,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 54,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 11
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 43,
+    "total": 43
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Monika Glatzel",
+      "Silja Mansikka-Aho",
+      "Åshild Bjørnerem",
+      "Barbara Beaudin",
+      "Pamela King",
+      "Carole Condon",
+      "Gail-Ann Breese",
+      "Frances Angeli",
+      "Heather Tagg",
+      "Roberta Carlson #1"
+    ],
+    [
+      "Jillian de Coninck",
+      "Marcia Homer",
+      "Ute Ellringmann",
+      "Brenda Billings",
+      "Heidi Meeley",
+      "Brenda Hunter",
+      "Jackie Blasbery",
+      "Tracy Chipping",
+      "Gwendoline Currey",
+      "Katherine Lawrence",
+      "Elsa Pálsdóttir",
+      "Åsa Blomgren"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 125 kg entre Jillian de Coninck, Marcia Homer → ordre observé",
+    "vague 2, round 1 : égalité à 140 kg entre Brenda Hunter, Jackie Blasbery → ordre observé",
+    "vague 2, round 1 : égalité à 150 kg entre Gwendoline Currey, Katherine Lawrence → ordre observé",
+    "vague 2, round 1 : égalité à 162.5 kg entre Elsa Pálsdóttir, Åsa Blomgren → ordre observé",
+    "vague 2, round 2 : égalité à 135 kg entre Jillian de Coninck, Marcia Homer → ordre observé",
+    "vague 2, round 2 : égalité à 150 kg entre Brenda Hunter, Jackie Blasbery → ordre observé",
+    "vague 2, round 2 : égalité à 162.5 kg entre Gwendoline Currey, Katherine Lawrence → ordre observé",
+    "vague 2, round 3 : égalité à 142.5 kg entre Ute Ellringmann, Brenda Billings → ordre observé",
+    "vague 2, round 3 : égalité à 155 kg entre Brenda Hunter, Jackie Blasbery → ordre observé",
+    "vague 1, round 1 : égalité à 130 kg entre Silja Mansikka-Aho, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Silja Mansikka-Aho, Åshild Bjørnerem",
+    "vague 1, round 2 : égalité à 140 kg entre Silja Mansikka-Aho, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Silja Mansikka-Aho, Åshild Bjørnerem",
+    "vague 2, round 2 : égalité à 137.5 kg entre Brenda Billings, Ute Ellringmann → ordre NON observé (tirage inconnu), choisi par l'alignement : Ute Ellringmann, Brenda Billings"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Barbara Beaudin",
+      "attempt": 2
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "n_detected": 42,
+  "n_opl_attempts_group": 42,
+  "n_aligned": 42,
+  "n_low_confidence": 1,
+  "verdict_agreement": {
+    "agree": 41,
+    "total": 42,
+    "rate": 0.9762,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 35,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 28,
+    "total": 28
+  },
+  "disagreements": [
+    {
+      "det_id": 9,
+      "t_verdict_hms": "2:13:47.27",
+      "athlete": "Tiffany Tran #1",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Johanna Arevalo",
+      "Hatsumi Inui",
+      "Kana Koyama",
+      "Katie Paskin",
+      "Becky Revalk",
+      "Martina Pisano",
+      "Thao Pham #1",
+      "Tiffany Tran #1",
+      "Claudia Sherman",
+      "Yuka Ueno",
+      "Megumi Saito",
+      "Elisa Guidi",
+      "Stef Kean",
+      "Britt Kapteina"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 137.5 kg entre Martina Pisano, Thao Pham #1 → ordre observé",
+    "vague 1, round 1 : égalité à 140 kg entre Tiffany Tran #1, Claudia Sherman, Yuka Ueno → ordre observé",
+    "vague 1, round 2 : égalité à 130 kg entre Britt Kapteina, Kana Koyama → ordre observé",
+    "vague 1, round 2 : égalité à 145 kg entre Martina Pisano, Tiffany Tran #1 → ordre observé",
+    "vague 1, round 2 : égalité à 150 kg entre Claudia Sherman, Yuka Ueno → ordre observé",
+    "vague 1, round 3 : égalité à 145 kg entre Tiffany Tran #1, Becky Revalk → ordre observé",
+    "vague 1, round 3 : égalité à 160 kg entre Claudia Sherman, Yuka Ueno → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

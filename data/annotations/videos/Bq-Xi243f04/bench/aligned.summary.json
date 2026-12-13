@@ -1,0 +1,75 @@
+{
+  "n_detected": 64,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 64,
+  "n_low_confidence": 6,
+  "verdict_agreement": {
+    "agree": 64,
+    "total": 64,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 45,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 19
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 41,
+    "total": 41
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "James Nahirniak",
+      "David Gurvey",
+      "Jay Thompson",
+      "Joe McCullough",
+      "Michael Feldhaus",
+      "Shoichi Watanabe",
+      "Carlos Burgos",
+      "Yoshihisa Imai",
+      "Raymond Robinson",
+      "Michael Rodriguez #1"
+    ],
+    [
+      "Eric Kupperstein",
+      "Antonio Macía Pajarés",
+      "Sandro D'Angelo",
+      "Hans-Erik Maack",
+      "Seiji Harada",
+      "Grant Sugarman",
+      "Dumas Maugile",
+      "David Kent",
+      "Makoto Doi",
+      "Laddie Gibson",
+      "Stéphan Latour",
+      "Stephen Varady"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 100 kg entre Jay Thompson, Joe McCullough → ordre observé",
+    "vague 1, round 2 : égalité à 115 kg entre Michael Feldhaus, Shoichi Watanabe → ordre observé",
+    "vague 2, round 1 : égalité à 110 kg entre Seiji Harada, Grant Sugarman, Dumas Maugile → ordre observé",
+    "vague 2, round 2 : égalité à 120 kg entre Seiji Harada, Grant Sugarman, Dumas Maugile → ordre observé",
+    "vague 2, round 3 : égalité à 125 kg entre David Kent, Grant Sugarman, Dumas Maugile → ordre observé",
+    "vague 2, round 1 : égalité à 50 kg entre Stephen Varady, Stéphan Latour → ordre NON observé (tirage inconnu), choisi par l'alignement : Stephen Varady, Stéphan Latour",
+    "vague 2, round 2 : égalité à 107.5 kg entre Sandro D'Angelo, Antonio Macía Pajarés → ordre NON observé (tirage inconnu), choisi par l'alignement : Antonio Macía Pajarés, Sandro D'Angelo"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Stephen Varady",
+      "attempt": 1
+    },
+    {
+      "athlete": "Stéphan Latour",
+      "attempt": 1
+    }
+  ]
+}

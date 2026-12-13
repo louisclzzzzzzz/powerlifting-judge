@@ -1,0 +1,147 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 84 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/opl_attempts_F84.csv --lift Bench --cached
+9 athlètes, 27 essais → data/annotations/videos/ob8CMXwB5IA/bench/opl_attempts_F84.csv
+résultats : {'good': 22, 'no_lift': 5}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 84+ --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/opl_attempts_F84+.csv --lift Bench --cached
+9 athlètes, 27 essais → data/annotations/videos/ob8CMXwB5IA/bench/opl_attempts_F84+.csv
+résultats : {'good': 22, 'no_lift': 5}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/ob8CMXwB5IA.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/banners_ocr.csv
+#1 1:05:38.60 'SELMA CHAUVIN' essai 1 @ 65.0 [current,empty,empty]
+#2 1:06:24.63 'SELMA CHAUVIN' essai 1 @ 65.0 [current,empty,empty]
+#3 1:07:20.27 'LINA STRINNHOLM' essai 1 @ None [current,empty,empty]
+#4 1:08:15.20 'LISA RETALLACK' essai 1 @ 82.5 [current,empty,empty]
+#5 1:09:05.73 'SANDI KLEMPNER' essai 1 @ 90.0 [current,empty,empty]
+#6 1:09:57.33 'IOLANDA COSTA ZOLYOME' essai 1 @ 95.0 [current,empty,empty]
+#7 1:10:52.00 'ALEXIS SALKIN' essai 1 @ 100.0 [current,empty,empty]
+#8 1:11:59.37 'ALEXIS GOLDSTEIN' essai 1 @ 100.0 [current,empty,empty]
+#9 1:13:02.63 'SHERI MILES' essai 1 @ 102.5 [current,empty,empty]
+#10 1:13:53.17 'SELMA CHAUVIN' essai 2 @ 70.0 [good,current,empty]
+#11 1:14:38.20 'STEFANIE GLANZMANN' essai 2 @ 72.5 [good,current,empty]
+#12 1:15:31.87 'LINA STRINNHOLM' essai 2 @ 85.0 [good,current,empty]
+#13 1:16:28.97 'LISA RETALLACK' essai 2 @ 87.5 [good,current,empty]
+#14 1:17:17.70 'SANDI KLEMPNER' essai 2 @ 95.0 [good,current,empty]
+#15 1:18:10.73 'IOLANDA COSTA ZOLYOME' essai 2 @ 100.0 [good,current,empty]
+#16 1:19:07.97 'ALEXIS SALKIN' essai 2 @ 105.0 [good,current,empty]
+#17 1:20:15.17 'ALEXIS GOLDSTEIN' essai 2 @ 105.0 [good,current,empty]
+#18 1:21:18.67 'SHERI MILES' essai 2 @ 110.0 [good,current,empty]
+#19 1:22:06.57 'STEFANIE GLANZMANN' essai 3 @ 75.0 [good,good,current]
+#20 1:22:46.57 'SELMA CHAUVIN' essai 3 @ 75.0 [good,good,current]
+#21 1:23:47.27 'LISA RETALLACK' essai 3 @ 87.5 [good,no_lift,current]
+#22 1:24:41.27 'LINA STRINNHOLM' essai 3 @ 90.0 [good,good,current]
+#23 1:25:35.90 'SANDI KLEMPNER' essai 3 @ 97.5 [good,good,current]
+#24 1:26:30.43 'IOLANDA COSTA ZOLYOME' essai 3 @ 105.0 [good,good,current]
+#25 1:27:32.97 'ALEXIS GOLDSTEIN' essai 3 @ 107.5 [good,good,current]
+#26 1:28:29.10 'ALEXIS SALKIN' essai 3 @ 110.0 [good,good,current]
+#27 1:29:37.27 'SHERI MILES' essai 3 @ 112.5 [good,good,current]
+#28 1:30:39.77 'BRYDIE ANDERSON' essai 1 @ 72.5 [current,empty,empty]
+#29 1:31:31.10 'CARMEN HERNANDEZ' essai 1 @ 82.5 [current,empty,empty]
+#30 1:32:21.80 'NGA TE AHURU-' essai 1 @ 82.5 [current,empty,empty]
+#31 1:33:11.30 'INARA KUISELE' essai 1 @ 87.5 [current,empty,empty]
+#32 1:33:58.20 'LAITITIA HINAATA TERIINOHO' essai 1 @ 100.0 [current,empty,empty]
+#33 1:34:50.07 'KRISTINE BAYNTUN' essai 1 @ 102.5 [current,empty,empty]
+#34 1:35:42.27 'ZUZANA BITTEROVA' essai 1 @ 105.0 [current,empty,empty]
+#35 1:36:26.87 'CLAIRE ROBERTS' essai 1 @ 107.5 [current,empty,empty]
+#36 1:37:40.57 'MARIA TACCONE' essai 1 @ 107.5 [current,empty,empty]
+#37 1:38:38.57 'BRYDIE ANDERSON' essai 2 @ 77.5 [good,current,empty]
+#38 1:39:32.13 'NGA TE AHURU' essai 2 @ 85.0 [good,current,empty]
+#39 1:40:12.33 'CARMEN HERNANDEZ' essai 2 @ 87.5 [good,current,empty]
+#40 1:41:02.77 'INARA KUISELE' essai 2 @ 92.5 [good,current,empty]
+#41 1:41:58.83 'KRISTINE BAYNTUN' essai 2 @ 105.0 [good,current,empty]
+#42 1:42:41.47 'KRISTINE BAYNTUN' essai 2 @ 105.0 [good,current,empty]
+#43 1:45:48.80 'ZUZANA BITTEROVA' essai 2 @ 112.5 [good,current,empty]
+#44 1:46:40.13 'LAITITIA HINAATA TERIINOHO' essai 2 @ 107.5 [good,current,empty]
+#45 1:47:31.87 'CLAIRE ROBERTS' essai 2 @ 115.0 [good,current,empty]
+#46 1:48:25.80 'LAITITIA HINAATA TERIINOHO' essai 2 @ 107.5 [good,current,empty]
+#47 1:49:32.30 'BRYDIE ANDERSON' essai 3 @ 80.0 [good,good,current]
+#48 1:50:34.87 'NGA TE AHURU' essai 3 @ 87.5 [good,good,current]
+#49 1:51:19.60 'CARMEN HERNANDEZ' essai 3 @ None [good,good,current]
+#50 1:52:10.83 'INARA KUISELE' essai 3 @ 95.0 [good,good,current]
+#51 1:52:57.73 'LAITITIA HINAATA TERIINOHO' essai 3 @ 107.5 [good,no_lift,current]
+#52 1:53:42.53 'KRISTINE BAYNTUN' essai 3 @ 107.5 [good,good,current]
+#53 1:54:37.57 'ZUZANA BITTEROVA' essai 3 @ 115.0 [good,good,current]
+#54 1:55:36.60 'MARIA TACCONE' essai 3 @ 115.0 [good,good,current]
+#55 1:56:25.93 'CLAIRE ROBERTS' essai 3 @ 117.5 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/banners_ocr.csv (55/55 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/aligned.csv --video-url https://www.youtube.com/watch?v=ob8CMXwB5IA
+vagues : [9, 9] athlètes → 54 essais OPL attendus ; 55 verdicts détectés
+  vague 1 : Selma Chauvin, Lina Strinnholm, Lisa Retallack, Sandi Klempner, Iolanda Costa Zolyome, Alexis Salkin-Hayto, Alexis Goldstein, Sheri Miles, Stefanie Glanzmann
+  vague 2 : Brydie Anderson, Carmen Hernandez, Nga Te Ahuru, Inara Kuisele, Laititia Hinaata Teriinoho, Kristine Bayntun, Zuzana Bitterová, Claire Roberts, Maria Taccone
+alignés : 54 ; confiance < 0.8 : 9
+accord détection ↔ OPL : 53/54 = 98.2%
+cases du bandeau ↔ OPL : 36/36
+  désaccord #13 1:16:28.97 Lisa Retallack essai 2 : RWW/nan → OPL no_lift, bandeau no_lift
+  note : vague 1, round 3 : égalité à 75 kg entre Stefanie Glanzmann, Selma Chauvin → ordre observé
+  note : vague 2, round 1 : égalité à 82.5 kg entre Carmen Hernandez, Nga Te Ahuru → ordre observé
+  note : vague 2, round 1 : égalité à 107.5 kg entre Claire Roberts, Maria Taccone → ordre observé
+  note : vague 2, round 3 : égalité à 107.5 kg entre Laititia Hinaata Teriinoho, Kristine Bayntun → ordre observé
+  note : vague 2, round 3 : égalité à 115 kg entre Zuzana Bitterová, Maria Taccone → ordre observé
+  note : vague 1, round 1 : égalité à 100 kg entre Alexis Goldstein, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Alexis Goldstein
+  note : vague 1, round 2 : égalité à 105 kg entre Alexis Goldstein, Alexis Salkin-Hayto → ordre NON observé (tirage inconnu), choisi par l'alignement : Alexis Salkin-Hayto, Alexis Goldstein
+  note : vague 2, round 2 : égalité à 112.5 kg entre Zuzana Bitterová, Maria Taccone → ordre NON observé (tirage inconnu), choisi par l'alignement : Zuzana Bitterová, Maria Taccone
+trous : [46] []
+→ data/annotations/videos/ob8CMXwB5IA/bench/aligned.csv, data/annotations/videos/ob8CMXwB5IA/bench/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/ob8CMXwB5IA.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/clips.csv --prefix bp --preset veryfast
+ob8CMXwB5IA_bp_001  1:05:13.60 → 1:05:37.60  (24.0 s, pre)
+ob8CMXwB5IA_bp_002  1:05:59.63 → 1:06:23.63  (24.0 s, pre)
+ob8CMXwB5IA_bp_003  1:06:55.28 → 1:07:19.28  (24.0 s, pre)
+ob8CMXwB5IA_bp_004  1:07:50.20 → 1:08:14.20  (24.0 s, pre)
+ob8CMXwB5IA_bp_005  1:08:40.73 → 1:09:04.73  (24.0 s, pre)
+ob8CMXwB5IA_bp_006  1:09:32.33 → 1:09:56.33  (24.0 s, pre)
+ob8CMXwB5IA_bp_007  1:10:27.00 → 1:10:51.00  (24.0 s, pre)
+ob8CMXwB5IA_bp_008  1:11:34.38 → 1:11:58.38  (24.0 s, pre)
+ob8CMXwB5IA_bp_009  1:12:37.63 → 1:13:01.63  (24.0 s, pre)
+ob8CMXwB5IA_bp_010  1:13:28.18 → 1:13:52.18  (24.0 s, pre)
+ob8CMXwB5IA_bp_011  1:14:13.20 → 1:14:37.20  (24.0 s, pre)
+ob8CMXwB5IA_bp_012  1:15:06.88 → 1:15:30.88  (24.0 s, pre)
+ob8CMXwB5IA_bp_013  1:16:03.98 → 1:16:27.98  (24.0 s, pre)
+ob8CMXwB5IA_bp_014  1:16:52.70 → 1:17:16.70  (24.0 s, pre)
+ob8CMXwB5IA_bp_015  1:17:45.73 → 1:18:09.73  (24.0 s, pre)
+ob8CMXwB5IA_bp_016  1:18:42.98 → 1:19:06.98  (24.0 s, pre)
+ob8CMXwB5IA_bp_017  1:19:50.18 → 1:20:14.18  (24.0 s, pre)
+ob8CMXwB5IA_bp_018  1:20:53.68 → 1:21:17.68  (24.0 s, pre)
+ob8CMXwB5IA_bp_019  1:21:41.58 → 1:22:05.58  (24.0 s, pre)
+ob8CMXwB5IA_bp_020  1:22:21.58 → 1:22:45.58  (24.0 s, pre)
+ob8CMXwB5IA_bp_021  1:23:22.28 → 1:23:46.28  (24.0 s, pre)
+ob8CMXwB5IA_bp_022  1:24:16.28 → 1:24:40.28  (24.0 s, pre)
+ob8CMXwB5IA_bp_023  1:25:10.90 → 1:25:34.90  (24.0 s, pre)
+ob8CMXwB5IA_bp_024  1:26:05.43 → 1:26:29.43  (24.0 s, pre)
+ob8CMXwB5IA_bp_025  1:27:07.98 → 1:27:31.98  (24.0 s, pre)
+ob8CMXwB5IA_bp_026  1:28:04.10 → 1:28:28.10  (24.0 s, pre)
+ob8CMXwB5IA_bp_027  1:29:12.28 → 1:29:36.28  (24.0 s, pre)
+ob8CMXwB5IA_bp_028  1:30:14.78 → 1:30:38.78  (24.0 s, pre)
+ob8CMXwB5IA_bp_029  1:31:06.10 → 1:31:30.10  (24.0 s, pre)
+ob8CMXwB5IA_bp_030  1:31:56.80 → 1:32:20.80  (24.0 s, pre)
+ob8CMXwB5IA_bp_031  1:32:46.30 → 1:33:10.30  (24.0 s, pre)
+ob8CMXwB5IA_bp_032  1:33:33.20 → 1:33:57.20  (24.0 s, pre)
+ob8CMXwB5IA_bp_033  1:34:25.08 → 1:34:49.08  (24.0 s, pre)
+ob8CMXwB5IA_bp_034  1:35:17.28 → 1:35:41.28  (24.0 s, pre)
+ob8CMXwB5IA_bp_035  1:36:01.88 → 1:36:25.88  (24.0 s, pre)
+ob8CMXwB5IA_bp_036  1:37:15.58 → 1:37:39.58  (24.0 s, pre)
+ob8CMXwB5IA_bp_037  1:38:13.58 → 1:38:37.58  (24.0 s, pre)
+ob8CMXwB5IA_bp_038  1:39:07.13 → 1:39:31.13  (24.0 s, pre)
+ob8CMXwB5IA_bp_039  1:39:47.33 → 1:40:11.33  (24.0 s, pre)
+ob8CMXwB5IA_bp_040  1:40:37.78 → 1:41:01.78  (24.0 s, pre)
+ob8CMXwB5IA_bp_041  1:41:33.83 → 1:41:57.83  (24.0 s, pre)
+ob8CMXwB5IA_bp_042  1:42:16.48 → 1:42:40.48  (24.0 s, pre)
+ob8CMXwB5IA_bp_043  1:45:23.80 → 1:45:47.80  (24.0 s, pre)
+ob8CMXwB5IA_bp_044  1:46:15.13 → 1:46:39.13  (24.0 s, pre)
+ob8CMXwB5IA_bp_045  1:47:06.88 → 1:47:30.88  (24.0 s, pre)
+ob8CMXwB5IA_bp_046  1:48:00.80 → 1:48:24.80  (24.0 s, pre)
+ob8CMXwB5IA_bp_047  1:49:07.30 → 1:49:31.30  (24.0 s, pre)
+ob8CMXwB5IA_bp_048  1:50:09.88 → 1:50:33.88  (24.0 s, pre)
+ob8CMXwB5IA_bp_049  1:50:54.60 → 1:51:18.60  (24.0 s, pre)
+ob8CMXwB5IA_bp_050  1:51:45.83 → 1:52:09.83  (24.0 s, pre)
+ob8CMXwB5IA_bp_051  1:52:32.73 → 1:52:56.73  (24.0 s, pre)
+ob8CMXwB5IA_bp_052  1:53:17.53 → 1:53:41.53  (24.0 s, pre)
+ob8CMXwB5IA_bp_053  1:54:12.58 → 1:54:36.58  (24.0 s, pre)
+ob8CMXwB5IA_bp_054  1:55:11.60 → 1:55:35.60  (24.0 s, pre)
+ob8CMXwB5IA_bp_055  1:56:00.93 → 1:56:24.93  (24.0 s, pre)
+→ data/annotations/videos/ob8CMXwB5IA/bench/clips.csv (55 clips, 22.0 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/verdicts_detected.csv --lift bench --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/ob8CMXwB5IA/bench/lifts.csv
+54 clips → data/annotations/videos/ob8CMXwB5IA/bench/lifts.csv
+result : {'good': 44, 'no_lift': 10}  (refusés : 10/54 = 19%)
+reason : {'none': 44, 'autre_faute_ou_essai_non_termine': 9, 'unknown': 1}
+confidence min : 0.368

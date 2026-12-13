@@ -1,0 +1,316 @@
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 105 --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Sub-Juniors.csv --lift Bench --cached
+7 athlètes, 21 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Sub-Juniors.csv
+résultats : {'good': 15, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 105 --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Juniors.csv --lift Bench --cached
+17 athlètes, 51 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Juniors.csv
+résultats : {'good': 41, 'no_lift': 10}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120 --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120_Juniors.csv --lift Bench --cached
+11 athlètes, 33 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120_Juniors.csv
+résultats : {'good': 22, 'no_lift': 11}
+source : opl-data raw (copie locale) @ None
+incohérences : ['Ty Humphries: max des essais valides=207.5 ≠ Best3BenchKg=200', 'Ty Humphries: charges décroissantes entre essais [190.0, 207.5, 200.0, 217.5, 205.0, 217.5] (interdit en IPF)']
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120+ --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Juniors.csv --lift Bench --cached
+5 athlètes, 15 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Juniors.csv
+résultats : {'good': 12, 'no_lift': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : ['Gerard Murphy #1: max des essais valides=180 ≠ Best3BenchKg=130', 'Gerard Murphy #1: charges décroissantes entre essais [120.0, 175.0, 125.0, 180.0, 130.0, 185.0] (interdit en IPF)']
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120+ --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Sub-Juniors.csv --lift Bench --cached
+1 athlètes, 3 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Sub-Juniors.csv
+résultats : {'good': 2, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/kHoc8AY4bgo.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv
+#  1 1:41:40.27  bandeau non trouvé
+#  2 1:42:31.37  bandeau non trouvé
+#  3 1:43:23.57  bandeau non trouvé
+#  4 1:44:23.93  bandeau non trouvé
+#  5 1:45:06.07  bandeau non trouvé
+#  6 1:45:48.03  bandeau non trouvé
+#  7 1:46:48.13  bandeau non trouvé
+#  8 1:47:52.77  bandeau non trouvé
+#  9 1:48:42.77  bandeau non trouvé
+# 10 1:49:29.13  bandeau non trouvé
+# 11 1:50:08.40  bandeau non trouvé
+# 12 1:50:49.40  bandeau non trouvé
+# 13 1:51:44.40  bandeau non trouvé
+# 14 1:52:46.07  bandeau non trouvé
+# 15 1:53:31.03  bandeau non trouvé
+# 16 1:54:16.17  bandeau non trouvé
+# 17 1:55:08.23  bandeau non trouvé
+# 18 1:55:48.10  bandeau non trouvé
+# 19 1:56:34.90  bandeau non trouvé
+# 20 1:57:59.97  bandeau non trouvé
+# 21 1:58:47.13  bandeau non trouvé
+# 22 1:59:32.90  bandeau non trouvé
+# 23 2:00:36.67  bandeau non trouvé
+# 24 2:01:33.00  bandeau non trouvé
+# 25 2:02:19.30  bandeau non trouvé
+# 26 2:03:04.93  bandeau non trouvé
+# 27 2:03:52.93  bandeau non trouvé
+# 28 2:05:05.60  bandeau non trouvé
+# 29 2:05:53.03  bandeau non trouvé
+# 30 2:06:41.93  bandeau non trouvé
+# 31 2:07:54.27  bandeau non trouvé
+# 32 2:08:47.47  bandeau non trouvé
+# 33 2:09:46.90  bandeau non trouvé
+# 34 2:10:39.30  bandeau non trouvé
+# 35 2:11:30.27  bandeau non trouvé
+# 36 2:12:33.77  bandeau non trouvé
+# 37 2:13:17.33  bandeau non trouvé
+# 38 2:14:09.00  bandeau non trouvé
+# 39 2:15:26.30  bandeau non trouvé
+# 40 2:16:19.37  bandeau non trouvé
+# 41 2:17:09.30  bandeau non trouvé
+# 42 2:18:04.30  bandeau non trouvé
+# 43 2:18:58.73  bandeau non trouvé
+# 44 2:19:46.50  bandeau non trouvé
+# 45 2:20:41.50  bandeau non trouvé
+# 46 2:21:32.20  bandeau non trouvé
+# 47 2:22:39.80  bandeau non trouvé
+# 48 2:23:24.00  bandeau non trouvé
+# 49 2:24:17.77  bandeau non trouvé
+# 50 2:25:14.97  bandeau non trouvé
+# 51 2:26:08.10  bandeau non trouvé
+# 52 2:27:02.10  bandeau non trouvé
+# 53 2:27:44.80  bandeau non trouvé
+# 54 2:28:31.47  bandeau non trouvé
+# 55 2:29:20.20  bandeau non trouvé
+# 56 2:30:13.83  bandeau non trouvé
+# 57 2:31:05.60  bandeau non trouvé
+# 58 2:31:57.93  bandeau non trouvé
+# 59 2:33:02.37  bandeau non trouvé
+# 60 2:34:09.23  bandeau non trouvé
+# 61 2:35:01.70  bandeau non trouvé
+# 62 2:35:56.30  bandeau non trouvé
+# 63 2:36:49.93  bandeau non trouvé
+# 64 2:37:36.17  bandeau non trouvé
+# 65 2:38:25.77  bandeau non trouvé
+# 66 2:39:22.53  bandeau non trouvé
+# 67 2:40:15.40  bandeau non trouvé
+# 68 2:41:21.27  bandeau non trouvé
+# 69 2:42:43.13  bandeau non trouvé
+# 70 2:43:47.87  bandeau non trouvé
+# 71 2:44:43.23  bandeau non trouvé
+# 72 2:45:36.30  bandeau non trouvé
+# 73 2:46:20.87  bandeau non trouvé
+# 74 2:47:16.77  bandeau non trouvé
+# 75 2:48:13.77  bandeau non trouvé
+# 76 2:49:09.27  bandeau non trouvé
+# 77 2:50:23.53  bandeau non trouvé
+# 78 2:51:31.27  bandeau non trouvé
+→ data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv  (0/78 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/aligned.csv --video-url https://www.youtube.com/watch?v=kHoc8AY4bgo
+Aucune athlète identifiée : impossible de construire la séquence attendue.
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 105 --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Sub-Juniors.csv --lift Bench --cached
+7 athlètes, 21 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Sub-Juniors.csv
+résultats : {'good': 15, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 105 --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Juniors.csv --lift Bench --cached
+17 athlètes, 51 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M105_Juniors.csv
+résultats : {'good': 41, 'no_lift': 10}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120 --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120_Juniors.csv --lift Bench --cached
+11 athlètes, 33 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120_Juniors.csv
+résultats : {'good': 22, 'no_lift': 11}
+source : opl-data raw (copie locale) @ None
+incohérences : ['Ty Humphries: max des essais valides=207.5 ≠ Best3BenchKg=200', 'Ty Humphries: charges décroissantes entre essais [190.0, 207.5, 200.0, 217.5, 205.0, 217.5] (interdit en IPF)']
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120+ --division Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Juniors.csv --lift Bench --cached
+5 athlètes, 15 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Juniors.csv
+résultats : {'good': 12, 'no_lift': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : ['Gerard Murphy #1: max des essais valides=180 ≠ Best3BenchKg=130', 'Gerard Murphy #1: charges décroissantes entre essais [120.0, 175.0, 125.0, 180.0, 130.0, 185.0] (interdit en IPF)']
+$ src.opl_results --meet commonwealthpf/2601 --sex M --weight-class 120+ --division Sub-Juniors --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Sub-Juniors.csv --lift Bench --cached
+1 athlètes, 3 essais → data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts_M120+_Sub-Juniors.csv
+résultats : {'good': 2, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/kHoc8AY4bgo.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv
+#  1 1:41:40.27   | Freddie Warren | essai 1 @ 120.0 | curr:120.0 empt:- empt:-
+#  2 1:42:31.37   | Nico Vrachliotis | essai 1 @ 122.5 | curr:122.5 empt:- empt:-  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+#  3 1:43:23.57   | Oscar Whitfield | essai 1 @ 130.0 | curr:130.0 empt:- empt:-
+#  4 1:44:23.93   | Henry Zhang | essai 1 @ 140.0 | curr:140.0 empt:- empt:-
+#  5 1:45:06.07   | Jack Hallett | essai 1 @ 140.0 | curr:140.0 empt:- empt:-
+#  6 1:45:48.03   | William Thorogood _ | essai 1 @ 147.5 | curr:147.5 empt:- empt:-
+#  7 1:46:48.13   | Freddie Warren , | essai 2 @ 125.0 | good:120.0 curr:125.0 empt:-
+#  8 1:47:52.77   | Nico Vrachliotis | essai 2 @ 132.5 | good:122.5 curr:132.5 empt:-
+#  9 1:48:42.77   | Oscar Whitfield | essai 2 @ 137.5 | good:130.0 curr:137.5 empt:-
+# 10 1:49:29.13   | Henry Zhang | essai 2 @ 147.5 | good:140.0 curr:147.5 empt:-
+# 11 1:50:08.40   | Jack Hallett | essai 2 @ 147.5 | good:140.0 curr:147.5 empt:-
+# 12 1:50:49.40   | William Thorogood | essai 2 @ 155.0 | good:147.5 curr:155.0 empt:-
+# 13 1:51:44.40   | Freddie Warren | essai 3 @ 127.5 | good:120.0 good:125.0 curr:127.5
+# 14 1:52:46.07   | Nico Vrachliotis | essai 3 @ 137.5 | good:122.5 good:132.5 curr:137.5
+# 15 1:53:31.03   | Oscar Whitfield | essai 3 @ 142.5 | good:130.0 good:157.5 curr:142.5
+# 16 1:54:16.17   | Jack Hallett | essai 3 @ 152.5 | good:140.0 good:147.5 curr:152.5
+# 17 1:55:08.23   | Henry Zhang | essai 3 @ 155.0 | good:140.0 good:147.5 curr:155.0
+# 18 1:55:48.10   | William Thorogood | essai 3 @ 160.0 | good:147.5 good:155.0 curr:160.0
+# 19 1:56:34.90   | Morgan Howard-Browne | essai 1 @ 127.5 | curr:127.5 empt:- empt:-
+# 20 1:57:59.97   | Ford McDougall | essai 1 @ 140.0 | curr:140.0 empt:- empt:-
+# 21 1:58:47.13   | Leo Wright | essai 1 @ 150.0 | curr:150.0 empt:- empt:-
+# 22 1:59:32.90   | Kyle Colella | essai 1 @ 152.5 | curr:152.5 empt:- empt:-
+# 23 2:00:36.67   | Peter Scofield . | essai 1 @ 155.0 | curr:155.0 empt:- empt:-
+# 24 2:01:33.00   | Aidan Connealy | essai 1 @ 157.5 | curr:157.5 empt:- empt:-
+# 25 2:02:19.30   | Joshua Hely ; | essai 1 @ 157.5 | curr:157.5 empt:- empt:-
+# 26 2:03:04.93   | Sennen Coleman . | essai 1 @ 167.5 | curr:167.5 empt:- empt:-
+# 27 2:03:52.93   | Bryce Thornhill | essai 1 @ 172.5 | curr:172.5 empt:- empt:-
+# 28 2:05:05.60   | Joshua Mcsween | essai 1 @ 185.0 | curr:185.0 empt:- empt:-
+# 29 2:05:53.03   | Ghawi-jamil Ghaoui | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+# 30 2:06:41.93   | Morgan Howard-Browne | essai 2 @ 155.0 | good:127.5 curr:155.0 empt:-
+# 31 2:07:54.27   | Ford McDougall | essai 2 @ 147.5 | good:140.0 curr:147.5 empt:-
+# 32 2:08:47.47   | Leo Wright | essai 2 @ 152.5 | good:150.0 curr:152.5 empt:-
+# 33 2:09:46.90   | Kyle Colella | essai 2 @ 160.0 | good:152.5 curr:160.0 empt:-
+# 34 2:10:39.30   | Peter Scofield | essai 2 @ 162.5 | good:155.0 curr:162.5 empt:-
+# 35 2:11:30.27   | Joshua Hely | essai 2 @ 165.0 | good:157.5 curr:165.0 empt:-
+# 36 2:12:33.77   | Aidan Connealy | essai 2 @ 167.5 | good:157.5 curr:167.5 empt:-
+# 37 2:13:17.33   | Sennen Coleman | essai 2 @ 175.0 | good:167.5 curr:175.0 empt:-
+# 38 2:14:09.00   | Bryce Thornhill | essai 2 @ 177.5 | good:172.5 curr:177.5 empt:-
+# 39 2:15:26.30   | Joshua Mcsween . | essai 2 @ 192.5 | good:185.0 curr:192.5 empt:-
+# 40 2:16:19.37   | Ghawi-jamil Ghaoui | essai 2 @ 200.0 | good:190.0 curr:200.0 empt:-
+# 41 2:17:09.30   | Morgan Howard-Browne | essai 3 @ 145.0 | good:127.5 good:155.0 curr:145.0
+# 42 2:18:04.30   | Ford McDougall | essai 3 @ 152.5 | good:140.0 good:147.5 curr:152.5
+# 43 2:18:58.73   | Leo Wright fi Sia | essai 3 @ 155.0 | good:150.0 good:152.5 curr:155.0
+# 44 2:19:46.50   | Kyle Colella | essai 3 @ 165.0 | good:152.5 good:160.0 curr:165.0
+# 45 2:20:41.50   | Peter Scofield | essai 3 @ 167.5 | good:155.0 good:162.5 curr:167.5
+# 46 2:21:32.20   | Joshua Hely | essai 3 @ 170.0 | good:157.5 good:165.0 curr:170.0
+# 47 2:22:39.80   | Aidan Connealy | essai 3 @ 175.0 | good:157.5 good:167.5 curr:175.0
+# 48 2:23:24.00   | Sennen Coleman | essai 3 @ 180.0 | good:167.5 good:175.0 curr:180.0
+# 49 2:24:17.77   | Bruce Thornhill ™ | essai 3 @ 180.0 | good:172.5 good:177.5 curr:180.0
+# 50 2:25:14.97   | Joshua Mcsween | essai 3 @ 202.5 | good:185.0 good:192.5 curr:202.5
+# 51 2:26:08.10   | Ghawi-jamil Ghaoui | essai 3 @ 207.5 | good:190.0 good:200.0 curr:207.5
+# 52 2:27:02.10   | Ryan Davies | essai 1 @ 152.5 | curr:152.5 empt:- empt:-
+# 53 2:27:44.80   | Zachary Beros | essai 1 @ 167.5 | curr:167.5 empt:- empt:-
+# 54 2:28:31.47   | Matthew Andrews | essai 1 @ 167.5 | curr:167.5 empt:- empt:-
+# 55 2:29:20.20   | Sebastian Nock | essai 1 @ 170.0 | curr:170.0 empt:- empt:-
+# 56 2:30:13.83   | Gerard Murphy ” | essai 1 @ 175.0 | curr:175.0 empt:- empt:-
+# 57 2:31:05.60   | Ethan Akerman ” | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+# 58 2:31:57.93   | Idris Taylor : | essai 1 @ 197.5 | curr:197.5 empt:- empt:-
+# 59 2:33:02.37   | Ty Humphries ” | essai 1 @ 207.5 | curr:207.5 empt:- empt:-
+# 60 2:34:09.23   | Joseph McDonald ” | essai 1 @ 235.0 | curr:235.0 empt:- empt:-
+# 61 2:35:01.70   | Ryan Davies | essai 2 @ 155.0 | good:152.5 curr:155.0 empt:-
+# 62 2:35:56.30   | Matthew Andrews | essai 2 @ 172.5 | good:167.5 curr:172.5 empt:-
+# 63 2:36:49.93   | Zachary Beros | essai 2 @ 177.5 | good:167.5 curr:177.5 empt:-
+# 64 2:37:36.17   | Sebastian Nock | essai 2 @ 177.5 | good:170.0 curr:177.5 empt:-
+# 65 2:38:25.77   | Gerard Murphy | essai 2 @ 180.0 | good:175.0 curr:180.0 empt:-
+# 66 2:39:22.53   | Idris Taylor | essai 2 @ 205.0 | good:197.5 curr:205.0 empt:-
+# 67 2:40:15.40   | Ethan Akerman ; | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-
+# 68 2:41:21.27   | Ty Humphries | | essai 2 @ 217.5 | good:207.5 curr:217.5 empt:-
+# 69 2:42:43.13   | Joseph McDonald __ | essai 2 @ 247.5 | good:235.0 curr:247.5 empt:-
+# 70 2:43:47.87   | Ryan Davies | essai 3 @ 162.5 | good:152.5 good:155.0 curr:162.5
+# 71 2:44:43.23   | Matthew Andrews | essai 3 @ 177.5 | good:167.5 good:172.5 curr:177.5
+# 72 2:45:36.30   | Zachary Beros | essai 3 @ 182.5 | good:167.5 good:177.5 curr:182.5
+# 73 2:46:20.87   | Sebastian Nock | essai 3 @ 182.5 | good:170.0 good:177.5 curr:182.5
+# 74 2:47:16.77   | Gerard Murphy | essai 3 @ 185.0 | good:175.0 good:180.0 curr:185.0
+# 75 2:48:13.77   | Ethan Akerman | | essai 3 @ 205.0 | good:195.0 no_l:- curr:205.0
+# 76 2:49:09.27   | Idris Taylor | essai 3 @ 207.5 | good:197.5 good:205.0 curr:207.5
+# 77 2:50:23.53   | Ty Humphries | essai 3 @ 217.5 | good:207.5 no_l:245.0 curr:217.5
+# 78 2:51:31.27   | Joseph McDonald | essai 3 @ 247.5 | good:235.0 no_l:- curr:247.5
+→ data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv  (78/78 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/aligned.csv --video-url https://www.youtube.com/watch?v=kHoc8AY4bgo
+vagues : [6, 11, 9] athlètes → 84 essais OPL attendus ; 78 verdicts détectés
+  vague 1 : Freddie Warren, Nico Vrachliotis, Oscar Whitfield, Henry Zhang, Jack Hallett, William Thorogood
+  vague 2 : Morgan Howard-Browne, Ford McDougall, Leo Wright #1, Kyle Colella, Peter Scofield, Aidan Connealy, Joshua Hely, Sennen Coleman, Bryce Thornhill, Joshua Mcsween, Ghawi-jamil Ghaoui
+  vague 3 : Ryan Davies, Zachary Beros, Matthew Andrews, Sebastian Nock, Gerard Murphy #1, Ethan Akerman, Idris Taylor, Ty Humphries, Joseph McDonald #1
+alignés : 78 ; confiance < 0.8 : 7
+accord détection ↔ OPL : 78/78 = 100.0%
+cases du bandeau ↔ OPL : 55/56
+  note : vague 1, round 1 : égalité à 140 kg entre Henry Zhang, Jack Hallett → ordre observé
+  note : vague 1, round 2 : égalité à 147.5 kg entre Henry Zhang, Jack Hallett → ordre observé
+  note : vague 2, round 1 : égalité à 157.5 kg entre Aidan Connealy, Joshua Hely → ordre observé
+  note : vague 2, round 3 : égalité à 180 kg entre Sennen Coleman, Bryce Thornhill → ordre observé
+  note : vague 3, round 1 : égalité à 167.5 kg entre Zachary Beros, Matthew Andrews → ordre observé
+  note : vague 3, round 2 : égalité à 177.5 kg entre Zachary Beros, Sebastian Nock → ordre observé
+  note : vague 3, round 2 : égalité à 205 kg entre Idris Taylor, Ethan Akerman → ordre observé
+  note : vague 3, round 3 : égalité à 182.5 kg entre Zachary Beros, Sebastian Nock → ordre observé
+  note : vague 3, round 3 : égalité à 205 kg entre Ethan Akerman, Ty Humphries → ordre observé
+trous : [] [{'athlete': 'Gerard Murphy #1', 'attempt': 1}, {'athlete': 'Ty Humphries', 'attempt': 1}, {'athlete': 'Gerard Murphy #1', 'attempt': 2}, {'athlete': 'Ty Humphries', 'attempt': 2}, {'athlete': 'Gerard Murphy #1', 'attempt': 3}, {'athlete': 'Ty Humphries', 'attempt': 3}]
+→ data/annotations/videos/kHoc8AY4bgo/bench/aligned.csv, data/annotations/videos/kHoc8AY4bgo/bench/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/kHoc8AY4bgo.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/commonwealth2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/clips.csv --prefix bp
+kHoc8AY4bgo_bp_001  1:41:15.28 → 1:41:39.28  (24.0 s, pre)
+kHoc8AY4bgo_bp_002  1:42:06.38 → 1:42:30.38  (24.0 s, pre)
+kHoc8AY4bgo_bp_003  1:42:58.58 → 1:43:22.58  (24.0 s, pre)
+kHoc8AY4bgo_bp_004  1:43:58.93 → 1:44:22.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_005  1:44:41.08 → 1:45:05.08  (24.0 s, pre)
+kHoc8AY4bgo_bp_006  1:45:23.03 → 1:45:47.03  (24.0 s, pre)
+kHoc8AY4bgo_bp_007  1:46:23.13 → 1:46:47.13  (24.0 s, pre)
+kHoc8AY4bgo_bp_008  1:47:27.78 → 1:47:51.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_009  1:48:17.78 → 1:48:41.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_010  1:49:04.13 → 1:49:28.13  (24.0 s, pre)
+kHoc8AY4bgo_bp_011  1:49:43.40 → 1:50:07.40  (24.0 s, pre)
+kHoc8AY4bgo_bp_012  1:50:24.40 → 1:50:48.40  (24.0 s, pre)
+kHoc8AY4bgo_bp_013  1:51:19.40 → 1:51:43.40  (24.0 s, pre)
+kHoc8AY4bgo_bp_014  1:52:21.08 → 1:52:45.08  (24.0 s, pre)
+kHoc8AY4bgo_bp_015  1:53:06.03 → 1:53:30.03  (24.0 s, pre)
+kHoc8AY4bgo_bp_016  1:53:51.18 → 1:54:15.18  (24.0 s, pre)
+kHoc8AY4bgo_bp_017  1:54:43.23 → 1:55:07.23  (24.0 s, pre)
+kHoc8AY4bgo_bp_018  1:55:23.10 → 1:55:47.10  (24.0 s, pre)
+kHoc8AY4bgo_bp_019  1:56:09.90 → 1:56:33.90  (24.0 s, pre)
+kHoc8AY4bgo_bp_020  1:57:34.98 → 1:57:58.98  (24.0 s, pre)
+kHoc8AY4bgo_bp_021  1:58:22.13 → 1:58:46.13  (24.0 s, pre)
+kHoc8AY4bgo_bp_022  1:59:07.90 → 1:59:31.90  (24.0 s, pre)
+kHoc8AY4bgo_bp_023  2:00:11.68 → 2:00:35.68  (24.0 s, pre)
+kHoc8AY4bgo_bp_024  2:01:08.00 → 2:01:32.00  (24.0 s, pre)
+kHoc8AY4bgo_bp_025  2:01:54.30 → 2:02:18.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_026  2:02:39.93 → 2:03:03.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_027  2:03:27.93 → 2:03:51.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_028  2:04:40.60 → 2:05:04.60  (24.0 s, pre)
+kHoc8AY4bgo_bp_029  2:05:28.03 → 2:05:52.03  (24.0 s, pre)
+kHoc8AY4bgo_bp_030  2:06:16.93 → 2:06:40.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_031  2:07:29.28 → 2:07:53.28  (24.0 s, pre)
+kHoc8AY4bgo_bp_032  2:08:22.48 → 2:08:46.48  (24.0 s, pre)
+kHoc8AY4bgo_bp_033  2:09:21.90 → 2:09:45.90  (24.0 s, pre)
+kHoc8AY4bgo_bp_034  2:10:14.30 → 2:10:38.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_035  2:11:05.28 → 2:11:29.28  (24.0 s, pre)
+kHoc8AY4bgo_bp_036  2:12:08.78 → 2:12:32.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_037  2:12:52.33 → 2:13:16.33  (24.0 s, pre)
+kHoc8AY4bgo_bp_038  2:13:44.00 → 2:14:08.00  (24.0 s, pre)
+kHoc8AY4bgo_bp_039  2:15:01.30 → 2:15:25.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_040  2:15:54.38 → 2:16:18.38  (24.0 s, pre)
+kHoc8AY4bgo_bp_041  2:16:44.30 → 2:17:08.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_042  2:17:39.30 → 2:18:03.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_043  2:18:33.73 → 2:18:57.73  (24.0 s, pre)
+kHoc8AY4bgo_bp_044  2:19:21.50 → 2:19:45.50  (24.0 s, pre)
+kHoc8AY4bgo_bp_045  2:20:16.50 → 2:20:40.50  (24.0 s, pre)
+kHoc8AY4bgo_bp_046  2:21:07.20 → 2:21:31.20  (24.0 s, pre)
+kHoc8AY4bgo_bp_047  2:22:14.80 → 2:22:38.80  (24.0 s, pre)
+kHoc8AY4bgo_bp_048  2:22:59.00 → 2:23:23.00  (24.0 s, pre)
+kHoc8AY4bgo_bp_049  2:23:52.78 → 2:24:16.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_050  2:24:49.98 → 2:25:13.98  (24.0 s, pre)
+kHoc8AY4bgo_bp_051  2:25:43.10 → 2:26:07.10  (24.0 s, pre)
+kHoc8AY4bgo_bp_052  2:26:37.10 → 2:27:01.10  (24.0 s, pre)
+kHoc8AY4bgo_bp_053  2:27:19.80 → 2:27:43.80  (24.0 s, pre)
+kHoc8AY4bgo_bp_054  2:28:06.48 → 2:28:30.48  (24.0 s, pre)
+kHoc8AY4bgo_bp_055  2:28:55.20 → 2:29:19.20  (24.0 s, pre)
+kHoc8AY4bgo_bp_056  2:29:48.83 → 2:30:12.83  (24.0 s, pre)
+kHoc8AY4bgo_bp_057  2:30:40.60 → 2:31:04.60  (24.0 s, pre)
+kHoc8AY4bgo_bp_058  2:31:32.93 → 2:31:56.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_059  2:32:37.38 → 2:33:01.38  (24.0 s, pre)
+kHoc8AY4bgo_bp_060  2:33:44.23 → 2:34:08.23  (24.0 s, pre)
+kHoc8AY4bgo_bp_061  2:34:36.70 → 2:35:00.70  (24.0 s, pre)
+kHoc8AY4bgo_bp_062  2:35:31.30 → 2:35:55.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_063  2:36:24.93 → 2:36:48.93  (24.0 s, pre)
+kHoc8AY4bgo_bp_064  2:37:11.18 → 2:37:35.18  (24.0 s, pre)
+kHoc8AY4bgo_bp_065  2:38:00.78 → 2:38:24.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_066  2:38:57.53 → 2:39:21.53  (24.0 s, pre)
+kHoc8AY4bgo_bp_067  2:39:50.40 → 2:40:14.40  (24.0 s, pre)
+kHoc8AY4bgo_bp_068  2:40:56.28 → 2:41:20.28  (24.0 s, pre)
+kHoc8AY4bgo_bp_069  2:42:18.13 → 2:42:42.13  (24.0 s, pre)
+kHoc8AY4bgo_bp_070  2:43:22.88 → 2:43:46.88  (24.0 s, pre)
+kHoc8AY4bgo_bp_071  2:44:18.23 → 2:44:42.23  (24.0 s, pre)
+kHoc8AY4bgo_bp_072  2:45:11.30 → 2:45:35.30  (24.0 s, pre)
+kHoc8AY4bgo_bp_073  2:45:55.88 → 2:46:19.88  (24.0 s, pre)
+kHoc8AY4bgo_bp_074  2:46:51.78 → 2:47:15.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_075  2:47:48.78 → 2:48:12.78  (24.0 s, pre)
+kHoc8AY4bgo_bp_076  2:48:44.28 → 2:49:08.28  (24.0 s, pre)
+kHoc8AY4bgo_bp_077  2:49:58.53 → 2:50:22.53  (24.0 s, pre)
+kHoc8AY4bgo_bp_078  2:51:06.28 → 2:51:30.28  (24.0 s, pre)
+→ data/annotations/videos/kHoc8AY4bgo/bench/clips.csv (78 clips, 31.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/verdicts_detected.csv --lift bench --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/kHoc8AY4bgo/bench/lifts.csv
+78 clips → data/annotations/videos/kHoc8AY4bgo/bench/lifts.csv
+result : {'good': 61, 'no_lift': 17}  (refusés : 17/78 = 22%)
+reason : {'none': 61, 'autre_faute_ou_essai_non_termine': 10, 'redescente_ou_bras_non_verrouilles': 3, 'autre_faute_ou_essai_non_termine|poitrine_non_touchee': 2, 'poitrine_non_touchee|autre_faute_ou_essai_non_termine': 1, 'autre_faute_ou_essai_non_termine|redescente_ou_bras_non_verrouilles': 1}
+confidence min : 0.600

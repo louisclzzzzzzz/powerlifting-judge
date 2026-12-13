@@ -1,0 +1,66 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 60,
+  "n_aligned": 60,
+  "n_low_confidence": 20,
+  "verdict_agreement": {
+    "agree": 60,
+    "total": 60,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 39,
+    "total": 39
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Rajeev Rajagopal",
+      "Thomas Konstanty",
+      "Kevin Steiger",
+      "David Spencer",
+      "Jorge Tejeda",
+      "Diego Sevilla Marín",
+      "Jesus Fragoso",
+      "Junichi Yokogi",
+      "Karim Houas",
+      "Albin Markwardt"
+    ],
+    [
+      "Mario Hernandez",
+      "Jóhann Tómas Sigurðsson",
+      "Edson Kamogawa",
+      "Sean Minto",
+      "Brad McKim",
+      "Fabrice Houbre",
+      "Junichi Inui",
+      "Alessandro Cuoghi",
+      "Edward Ruland",
+      "Dharminder Sharma #1"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 115 kg entre Thomas Konstanty, Kevin Steiger → ordre observé",
+    "vague 1, round 2 : égalité à 135 kg entre Albin Markwardt, Jorge Tejeda → ordre observé",
+    "vague 1, round 3 : égalité à 117.5 kg entre Thomas Konstanty, Kevin Steiger → ordre observé",
+    "vague 2, round 1 : égalité à 125 kg entre Jóhann Tómas Sigurðsson, Dharminder Sharma #1 → ordre NON observé (tirage inconnu), choisi par l'alignement : Jóhann Tómas Sigurðsson, Dharminder Sharma #1",
+    "vague 2, round 1 : égalité à 137.5 kg entre Sean Minto, Edson Kamogawa → ordre NON observé (tirage inconnu), choisi par l'alignement : Edson Kamogawa, Sean Minto",
+    "vague 2, round 1 : égalité à 160 kg entre Junichi Inui, Alessandro Cuoghi → ordre NON observé (tirage inconnu), choisi par l'alignement : Junichi Inui, Alessandro Cuoghi",
+    "vague 2, round 2 : égalité à 145 kg entre Sean Minto, Edson Kamogawa → ordre NON observé (tirage inconnu), choisi par l'alignement : Edson Kamogawa, Sean Minto",
+    "vague 2, round 3 : égalité à 150 kg entre Brad McKim, Sean Minto, Edson Kamogawa → ordre NON observé (tirage inconnu), choisi par l'alignement : Edson Kamogawa, Brad McKim, Sean Minto",
+    "vague 2, round 3 : égalité à 177.5 kg entre Junichi Inui, Alessandro Cuoghi → ordre NON observé (tirage inconnu), choisi par l'alignement : Junichi Inui, Alessandro Cuoghi"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

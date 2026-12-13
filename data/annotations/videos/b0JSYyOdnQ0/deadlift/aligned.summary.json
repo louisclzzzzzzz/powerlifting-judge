@@ -1,0 +1,66 @@
+{
+  "n_detected": 46,
+  "n_opl_attempts_group": 48,
+  "n_aligned": 46,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 46,
+    "total": 46,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 34,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 29,
+    "total": 30
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Warren Kikuchi",
+      "Andy Liddle",
+      "Dirk Verbruggen",
+      "Ron Brinker",
+      "Tomonori Hanaoka",
+      "Kazuyuki Komobuchi",
+      "Richard Brink",
+      "Jean-Sébastien Rhéaume"
+    ],
+    [
+      "Martin Wedel",
+      "Johny Paelinck",
+      "Marko Forsell",
+      "Donald Bigham",
+      "Seth Stohlmann",
+      "Bernie McGurk",
+      "Shun Kwok",
+      "Ruben Serfaty"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 195 kg entre Tomonori Hanaoka, Kazuyuki Komobuchi → ordre observé",
+    "vague 1, round 3 : égalité à 167.5 kg entre Andy Liddle, Warren Kikuchi → ordre observé",
+    "vague 2, round 2 : égalité à 210 kg entre Johny Paelinck, Marko Forsell → ordre observé",
+    "vague 2, round 3 : égalité à 210 kg entre Johny Paelinck, Ruben Serfaty → ordre NON observé (tirage inconnu), choisi par l'alignement : Johny Paelinck, Ruben Serfaty"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Dirk Verbruggen",
+      "attempt": 3
+    },
+    {
+      "athlete": "Shun Kwok",
+      "attempt": 3
+    }
+  ]
+}

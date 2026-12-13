@@ -1,0 +1,19 @@
+source_url,det_id,t_verdict,t_verdict_hms,athlete,country,flight,attempt,load_kg,opl_result,banner_result,detected_decision,agree,lights,cards,ocr_country,ocr_name,ocr_attempt,ocr_load,name_score,confidence,candidates,notes
+https://www.youtube.com/watch?v=9g2Twr_iYcg,1,3341.2,0:55:41.20,Matteo Xaxa,Italy,1,1,100.0,good,good,good,True,WWW,,,MATTEO XAXA,1,100.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,2,3404.967,0:56:44.97,Iván Cancel,Puerto Rico,1,1,120.0,good,good,good,True,WWW,,,IVAN CANCEL,1,120.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,3,3455.4,0:57:35.40,Tsunao Kudou,Japan,1,1,125.0,good,good,good,True,WWW,,,TSUNAO KUDOU,1,125.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,4,3498.2,0:58:18.20,Bill Tenerelli,USA,1,1,127.5,good,good,good,True,WWW,,,WILLIAM TENERELLI,1,127.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,5,3560.2,0:59:20.20,Brice Bourdeau,Canada,1,1,127.5,good,good,good,True,WWW,,,BRICE BOURDEAU,1,127.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,6,3605.3,1:00:05.30,Shawn Frasquillo,USA,1,1,140.0,good,good,good,True,WWW,,,SHAWN FRASQUILLO,1,140.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,7,3666.133,1:01:06.13,Matteo Xaxa,Italy,1,2,105.0,good,good,good,True,WWW,,,MATTEO XAXA,2,105.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,8,3728.0,1:02:08.00,Iván Cancel,Puerto Rico,1,2,125.0,good,good,good,True,WWW,,,IVAN CANCEL,2,125.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,9,3775.4,1:02:55.40,Tsunao Kudou,Japan,1,2,130.0,good,good,good,True,WRW,,,TSUNAO KUDOU,2,130.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,10,3814.733,1:03:34.73,Bill Tenerelli,USA,1,2,132.5,good,good,good,True,RWW,,,WILLIAM TENERELLI,2,132.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,11,3864.767,1:04:24.77,Brice Bourdeau,Canada,1,2,132.5,good,good,good,True,WWW,,,BRICE BOURDEAU,2,132.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,12,3915.733,1:05:15.73,Shawn Frasquillo,USA,1,2,150.0,good,good,good,True,WWW,,,SHAWN FRASQUILLO,2,150.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,13,3982.967,1:06:22.97,Matteo Xaxa,Italy,1,3,107.5,no_lift,,no_lift,True,RRR,,,MATTEO XAXA,3,107.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,14,4050.733,1:07:30.73,Iván Cancel,Puerto Rico,1,3,127.5,good,,good,True,RWW,,,IVAN CANCEL,3,127.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,15,4100.733,1:08:20.73,Tsunao Kudou,Japan,1,3,135.0,good,,good,True,RWW,,,TSUNAO KUDOU,3,135.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,16,4140.167,1:09:00.17,Bill Tenerelli,USA,1,3,135.0,good,,good,True,WWW,,,WILLIAM TENERELLI,3,135.0,1.0,0.8,Bill Tenerelli#3 135kg (0.80) | Johnny Hel#3 135kg (0.72) | David White #1#3 135kg (0.64),pays non lu ; ambigu : voir candidates
+https://www.youtube.com/watch?v=9g2Twr_iYcg,17,4195.933,1:09:55.93,Brice Bourdeau,Canada,1,3,135.0,good,,good,True,WWW,,,BRICE BOURDEAU,3,135.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,18,4241.833,1:10:41.83,Shawn Frasquillo,USA,1,3,155.0,good,,good,True,WWR,,,SHAWN FRASQUILLO,3,155.0,1.0,0.8,,pays non lu

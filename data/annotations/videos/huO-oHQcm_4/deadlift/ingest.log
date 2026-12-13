@@ -1,0 +1,143 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 83 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/opl_attempts_M83.csv --lift Deadlift --cached
+12 athlètes, 36 essais → data/annotations/videos/huO-oHQcm_4/deadlift/opl_attempts_M83.csv
+résultats : {'good': 30, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 93 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/opl_attempts_M93.csv --lift Deadlift --cached
+7 athlètes, 21 essais → data/annotations/videos/huO-oHQcm_4/deadlift/opl_attempts_M93.csv
+résultats : {'good': 15, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/huO-oHQcm_4.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/banners_ocr.csv
+#1 2:26:27.70 'ALEJANDRO MORALE' essai 1 @ 200.0 [current,empty,empty]
+#2 2:27:46.40 'JIMMY DE JESU' essai 1 @ 220.0 [current,empty,empty]
+#3 2:28:44.53 'MAKOTO SAKAGAM' essai 1 @ 220.0 [current,empty,empty]
+#4 2:29:40.70 'EDUARDO CARNEIRO DE ASSI' essai 1 @ 240.0 [current,empty,empty]
+#5 2:30:23.43 'CRAIG STRONG' essai 1 @ 250.0 [current,empty,empty]
+#6 2:30:58.00 'JEROEN WINNEN' essai 1 @ 250.0 [current,empty,empty]
+#7 2:31:59.60 'JAIME VELASQUEZ' essai 1 @ 260.0 [current,empty,empty]
+#8 2:32:48.63 'SIMON GEE' essai 1 @ 262.5 [current,empty,empty]
+#9 2:33:36.63 'JULIEN RAZANANJARIN' essai 1 @ 267.5 [current,empty,empty]
+#10 2:34:17.60 'KIRIL VALCHANO' essai 1 @ 270.0 [current,empty,empty]
+#11 2:35:24.97 'STEVE CORMIEF' essai 1 @ 280.0 [current,empty,empty]
+#12 2:36:30.03 'ALEJANDRO MORALE' essai 2 @ 207.5 [good,current,empty]
+#13 2:37:44.07 'MAKOTO SAKAGAM' essai 2 @ 230.0 [good,current,empty]
+#14 2:38:39.20 'TOMMY JOHANSSOI' essai 2 @ 232.5 [good,current,empty]
+#15 2:39:17.63 'JIMMY DE JESUS' essai 2 @ 237.5 [good,current,empty]
+#16 2:40:28.03 'JIMMY DE JESUS' essai 2 @ 237.5 [good,current,empty]
+#17 2:41:18.63 'JIMMY DE JESUS' essai 2 @ 237.5 [good,current,empty]
+#18 2:41:56.57 'JIMMY DE JESUS' essai 2 @ 237.5 [good,current,empty]
+#19 2:43:04.83 'JIMMY DE JESU' essai 2 @ 237.5 [good,current,empty]
+#20 2:44:40.43 'JIMMY DE JESU' essai 2 @ 237.5 [good,current,empty]
+#21 2:45:29.47 'JIMMY DE JESU' essai 2 @ 237.5 [good,current,empty]
+#22 2:46:50.10 'JULIEN RAZANANJARIN' essai 2 @ 287.5 [good,current,empty]
+#23 2:47:48.43 'STEVE CORMIEI' essai 2 @ 295.0 [good,current,empty]
+#24 2:49:06.10 'ALEJANDRO MORALE' essai 3 @ 212.5 [good,good,current]
+#25 2:50:57.30 'MAKOTO SAKAGAM' essai 3 @ 235.0 [good,good,current]
+#26 2:51:57.40 'TOMMY JOHANSSOI' essai 3 @ 245.0 [good,good,current]
+#27 2:53:05.00 'JIMMY DE JESU' essai 3 @ 250.0 [good,good,current]
+#28 2:54:23.93 'EDUARDO CARNEIRO DE ASSI' essai 3 @ 267.5 [good,good,current]
+#29 2:55:27.10 'JEROEN WINNEP' essai 3 @ 280.0 [good,good,current]
+#30 2:56:18.53 'CRAIG STRONG' essai 3 @ 287.5 [good,good,current]
+#31 2:57:07.30 'KIRIL VALCHANO' essai 3 @ 290.0 [good,good,current]
+#32 2:58:00.03 'JULIEN RAZANANJARIN' essai 3 @ 292.5 [good,good,current]
+#33 2:59:09.50 'JAIME VELASQUE' essai 3 @ 295.0 [good,good,current]
+#34 3:00:13.97 'SIMON GEE' essai 3 @ 295.0 [good,good,current]
+#35 3:01:34.60 'STEVE CORMIEF' essai 3 @ 300.0 [good,good,current]
+#36 3:02:54.30 'MARTINS LIELUPS' essai 1 @ 210.0 [current,empty,empty]
+#37 3:04:03.10 'TSUYOSHI HIDAKA' essai 1 @ 230.0 [current,empty,empty]
+#38 3:04:58.37 'JUSSI HARMAALA' essai 1 @ 260.0 [current,empty,empty]
+#39 3:05:54.27 'AXEL RAYMOND' essai 1 @ 270.0 [current,empty,empty]
+#40 3:06:31.70 'LIAM SNUSHER' essai 1 @ 270.0 [current,empty,empty]
+#41 3:07:17.07 'ROBIN VIS' essai 1 @ 275.0 [current,empty,empty]
+#42 3:07:52.03 'NATHAN KULAS' essai 1 @ 310.0 [current,empty,empty]
+#43 3:08:55.87 'MARTINS LIELUPS' essai 2 @ 227.5 [good,current,empty]
+#44 3:10:00.30 'TSUYOSHI HIDAKA' essai 2 @ 250.0 [good,current,empty]
+#45 3:10:56.60 'JUSSI HARMAALA' essai 2 @ 280.0 [good,current,empty]
+#46 3:12:09.10 'AXEL RAYMOND' essai 2 @ 287.5 [no_lift,current,empty]
+#48 3:13:31.70 'ROBIN VIS' essai 2 @ 292.5 [good,current,empty]
+#49 3:14:13.23 'NATHAN KULAS' essai 2 @ 325.0 [good,current,empty]
+#50 3:15:10.60 'MARTINS LIELUPS' essai 3 @ 240.0 [good,good,current]
+#51 3:16:29.37 'TSUYOSHI HIDAKA' essai 3 @ 265.0 [good,good,current]
+#52 3:17:27.57 'JUSSI HARMAALA' essai 3 @ 282.5 [good,no_lift,current]
+#54 3:19:15.67 'AXEL RAYMOND' essai 3 @ 300.0 [no_lift,good,current]
+#55 3:20:10.90 'ROBIN VIS' essai 3 @ 302.5 [good,good,current]
+#56 3:21:18.63 'NATHAN KULAS' essai 3 @ 337.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/banners_ocr.csv (54/56 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=huO-oHQcm_4
+vagues : [12, 7] athlètes → 57 essais OPL attendus ; 56 verdicts détectés
+  vague 1 : Alejandro Morales, Jimmy De Jesus, Makoto Sakagami, Eduardo Carneiro de Assis, Craig Strong, Jeroen Winnen, Jaime Velasquez, Simon Gee #1, Julien Razananjariny, Kiril Valchanov, Steve Cormier #1, Tommy Johansson
+  vague 2 : Mārtiņš Lielups, Tsuyoshi Hidaka, Jussi Harmaala, Axel Raymond, Liam Snusher, Robin Vis, Nathan Kulas
+alignés : 56 ; confiance < 0.8 : 29
+accord détection ↔ OPL : 56/56 = 100.0%
+cases du bandeau ↔ OPL : 36/36
+  note : vague 1, round 1 : égalité à 250 kg entre Craig Strong, Jeroen Winnen → ordre observé
+  note : vague 2, round 1 : égalité à 270 kg entre Axel Raymond, Liam Snusher → ordre observé
+  note : vague 1, round 1 : égalité à 220 kg entre Jimmy De Jesus, Makoto Sakagami → ordre NON observé (tirage inconnu), choisi par l'alignement : Jimmy De Jesus, Makoto Sakagami
+  note : vague 1, round 2 : égalité à 270 kg entre Craig Strong, Jeroen Winnen → ordre NON observé (tirage inconnu), choisi par l'alignement : Craig Strong, Jeroen Winnen
+  note : vague 1, round 3 : égalité à 295 kg entre Simon Gee #1, Jaime Velasquez → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Simon Gee #1
+trous : [] [{'athlete': 'Tommy Johansson', 'attempt': 1}]
+→ data/annotations/videos/huO-oHQcm_4/deadlift/aligned.csv, data/annotations/videos/huO-oHQcm_4/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/huO-oHQcm_4.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/clips.csv --prefix dl --preset veryfast
+huO-oHQcm_4_dl_001  2:26:02.70 → 2:26:26.70  (24.0 s, pre)
+huO-oHQcm_4_dl_002  2:27:21.40 → 2:27:45.40  (24.0 s, pre)
+huO-oHQcm_4_dl_003  2:28:19.53 → 2:28:43.53  (24.0 s, pre)
+huO-oHQcm_4_dl_004  2:29:15.70 → 2:29:39.70  (24.0 s, pre)
+huO-oHQcm_4_dl_005  2:29:58.43 → 2:30:22.43  (24.0 s, pre)
+huO-oHQcm_4_dl_006  2:30:33.00 → 2:30:57.00  (24.0 s, pre)
+huO-oHQcm_4_dl_007  2:31:34.60 → 2:31:58.60  (24.0 s, pre)
+huO-oHQcm_4_dl_008  2:32:23.63 → 2:32:47.63  (24.0 s, pre)
+huO-oHQcm_4_dl_009  2:33:11.63 → 2:33:35.63  (24.0 s, pre)
+huO-oHQcm_4_dl_010  2:33:52.60 → 2:34:16.60  (24.0 s, pre)
+huO-oHQcm_4_dl_011  2:34:59.98 → 2:35:23.98  (24.0 s, pre)
+huO-oHQcm_4_dl_012  2:36:05.03 → 2:36:29.03  (24.0 s, pre)
+huO-oHQcm_4_dl_013  2:37:19.08 → 2:37:43.08  (24.0 s, pre)
+huO-oHQcm_4_dl_014  2:38:14.20 → 2:38:38.20  (24.0 s, pre)
+huO-oHQcm_4_dl_015  2:38:52.63 → 2:39:16.63  (24.0 s, pre)
+huO-oHQcm_4_dl_016  2:40:03.03 → 2:40:27.03  (24.0 s, pre)
+huO-oHQcm_4_dl_017  2:40:53.63 → 2:41:17.63  (24.0 s, pre)
+huO-oHQcm_4_dl_018  2:41:31.58 → 2:41:55.58  (24.0 s, pre)
+huO-oHQcm_4_dl_019  2:42:39.83 → 2:43:03.83  (24.0 s, pre)
+huO-oHQcm_4_dl_020  2:44:15.43 → 2:44:39.43  (24.0 s, pre)
+huO-oHQcm_4_dl_021  2:45:04.48 → 2:45:28.48  (24.0 s, pre)
+huO-oHQcm_4_dl_022  2:46:25.10 → 2:46:49.10  (24.0 s, pre)
+huO-oHQcm_4_dl_023  2:47:23.43 → 2:47:47.43  (24.0 s, pre)
+huO-oHQcm_4_dl_024  2:48:41.10 → 2:49:05.10  (24.0 s, pre)
+huO-oHQcm_4_dl_025  2:50:32.30 → 2:50:56.30  (24.0 s, pre)
+huO-oHQcm_4_dl_026  2:51:32.40 → 2:51:56.40  (24.0 s, pre)
+huO-oHQcm_4_dl_027  2:52:40.00 → 2:53:04.00  (24.0 s, pre)
+huO-oHQcm_4_dl_028  2:53:58.93 → 2:54:22.93  (24.0 s, pre)
+huO-oHQcm_4_dl_029  2:55:02.10 → 2:55:26.10  (24.0 s, pre)
+huO-oHQcm_4_dl_030  2:55:53.53 → 2:56:17.53  (24.0 s, pre)
+huO-oHQcm_4_dl_031  2:56:42.30 → 2:57:06.30  (24.0 s, pre)
+huO-oHQcm_4_dl_032  2:57:35.03 → 2:57:59.03  (24.0 s, pre)
+huO-oHQcm_4_dl_033  2:58:44.50 → 2:59:08.50  (24.0 s, pre)
+huO-oHQcm_4_dl_034  2:59:48.98 → 3:00:12.98  (24.0 s, pre)
+huO-oHQcm_4_dl_035  3:01:09.60 → 3:01:33.60  (24.0 s, pre)
+huO-oHQcm_4_dl_036  3:02:29.30 → 3:02:53.30  (24.0 s, pre)
+huO-oHQcm_4_dl_037  3:03:38.10 → 3:04:02.10  (24.0 s, pre)
+huO-oHQcm_4_dl_038  3:04:33.38 → 3:04:57.38  (24.0 s, pre)
+huO-oHQcm_4_dl_039  3:05:29.28 → 3:05:53.28  (24.0 s, pre)
+huO-oHQcm_4_dl_040  3:06:06.70 → 3:06:30.70  (24.0 s, pre)
+huO-oHQcm_4_dl_041  3:06:52.08 → 3:07:16.08  (24.0 s, pre)
+huO-oHQcm_4_dl_042  3:07:27.03 → 3:07:51.03  (24.0 s, pre)
+huO-oHQcm_4_dl_043  3:08:30.88 → 3:08:54.88  (24.0 s, pre)
+huO-oHQcm_4_dl_044  3:09:35.30 → 3:09:59.30  (24.0 s, pre)
+huO-oHQcm_4_dl_045  3:10:31.60 → 3:10:55.60  (24.0 s, pre)
+huO-oHQcm_4_dl_046  3:11:44.10 → 3:12:08.10  (24.0 s, pre)
+huO-oHQcm_4_dl_047  3:12:29.58 → 3:12:53.58  (24.0 s, pre)
+huO-oHQcm_4_dl_048  3:13:06.70 → 3:13:30.70  (24.0 s, pre)
+huO-oHQcm_4_dl_049  3:13:48.23 → 3:14:12.23  (24.0 s, pre)
+huO-oHQcm_4_dl_050  3:14:45.60 → 3:15:09.60  (24.0 s, pre)
+huO-oHQcm_4_dl_051  3:16:04.38 → 3:16:28.38  (24.0 s, pre)
+huO-oHQcm_4_dl_052  3:17:02.58 → 3:17:26.58  (24.0 s, pre)
+huO-oHQcm_4_dl_053  3:17:51.70 → 3:18:15.70  (24.0 s, pre)
+huO-oHQcm_4_dl_054  3:18:50.68 → 3:19:14.68  (24.0 s, pre)
+huO-oHQcm_4_dl_055  3:19:45.90 → 3:20:09.90  (24.0 s, pre)
+huO-oHQcm_4_dl_056  3:20:53.63 → 3:21:17.63  (24.0 s, pre)
+→ data/annotations/videos/huO-oHQcm_4/deadlift/clips.csv (56 clips, 22.4 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/huO-oHQcm_4/deadlift/lifts.csv
+56 clips → data/annotations/videos/huO-oHQcm_4/deadlift/lifts.csv
+result : {'good': 44, 'no_lift': 12}  (refusés : 12/56 = 21%)
+reason : {'none': 44, 'autre_faute_ou_essai_non_termine': 11, 'redescente_ou_appui_cuisses|autre_faute_ou_essai_non_termine': 1}
+confidence min : 0.232

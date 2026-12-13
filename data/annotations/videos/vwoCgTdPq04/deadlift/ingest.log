@@ -1,0 +1,70 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 69 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/opl_attempts_F69.csv --lift Deadlift --cached
+12 athlètes, 36 essais → data/annotations/videos/vwoCgTdPq04/deadlift/opl_attempts_F69.csv
+résultats : {'good': 28, 'no_lift': 8}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 76 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/opl_attempts_F76.csv --lift Deadlift --cached
+8 athlètes, 24 essais → data/annotations/videos/vwoCgTdPq04/deadlift/opl_attempts_F76.csv
+résultats : {'good': 23, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vwoCgTdPq04.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/banners_ocr.csv
+#1 2:56:53.80 'TANIA REIHER' essai 1 @ 112.5 [current,empty,empty]
+#2 2:58:04.20 'BOBBY-JO WILLIAMSON' essai 1 @ 147.5 [current,empty,empty]
+#3 2:58:50.47 'KYLIE DWYER' essai 1 @ 155.0 [current,empty,empty]
+#4 2:59:22.10 'SIRI HOOGEN' essai 1 @ 157.5 [current,empty,empty]
+#7 3:02:05.63 'JOAH IANNOTTA' essai 1 @ 180.0 [current,empty,empty]
+#8 3:02:51.17 'AMELIE MAYO' essai 1 @ 185.0 [current,empty,empty]
+#9 3:03:58.43 'TANIA REIHER' essai 2 @ 117.5 [good,current,empty]
+#10 3:04:59.73 'BOBBY-JO WILLIAMSON' essai 2 @ 155.0 [good,current,empty]
+#11 3:05:41.77 'KYLIE DWYER' essai 2 @ 165.0 [good,current,empty]
+#12 3:06:17.43 'SIRI HOOGEN' essai 2 @ 167.5 [good,current,empty]
+#13 3:07:20.37 'MAARE KAUPPINEN' essai 2 @ 177.5 [good,current,empty]
+#15 3:09:07.93 'JOAH IANNOTTA' essai 2 @ 190.0 [good,current,empty]
+#16 3:09:59.63 'AMELIE MAYO' essai 2 @ 197.5 [good,current,empty]
+#18 3:12:09.90 'BOBBY-JO WILLIAMSON' essai 3 @ 155.0 [good,no_lift,current]
+#19 3:13:20.00 'SIRI HOOGEN' essai 3 @ 172.5 [good,good,current]
+#20 3:14:39.97 'MAARE KAUPPINEN' essai 3 @ 185.0 [good,good,current]
+#21 3:15:41.10 'MAARE KAUPPINEN' essai 3 @ 185.0 [good,good,current]
+#23 3:17:28.33 'JOAH IANNOTTA' essai 3 @ 197.5 [good,good,current]
+#24 3:18:47.00 'AMELIE MAYO' essai 3 @ 204.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/banners_ocr.csv (19/24 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=vwoCgTdPq04
+vagues : [7] athlètes → 21 essais OPL attendus ; 24 verdicts détectés
+  vague 1 : Tania Reiher, Bobby-Jo Williamson, Kylie Dwyer, Siri Hoogen, Joah Iannotta, Amelie Mayo, Maare Kauppinen
+alignés : 21 ; confiance < 0.8 : 6
+accord détection ↔ OPL : 21/21 = 100.0%
+cases du bandeau ↔ OPL : 13/13
+trous : [5, 14, 22] []
+→ data/annotations/videos/vwoCgTdPq04/deadlift/aligned.csv, data/annotations/videos/vwoCgTdPq04/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/vwoCgTdPq04.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/clips.csv --prefix dl --preset veryfast
+vwoCgTdPq04_dl_001  2:56:28.80 → 2:56:52.80  (24.0 s, pre)
+vwoCgTdPq04_dl_002  2:57:39.20 → 2:58:03.20  (24.0 s, pre)
+vwoCgTdPq04_dl_003  2:58:25.48 → 2:58:49.48  (24.0 s, pre)
+vwoCgTdPq04_dl_004  2:58:57.10 → 2:59:21.10  (24.0 s, pre)
+vwoCgTdPq04_dl_005  2:59:53.08 → 3:00:17.08  (24.0 s, pre)
+vwoCgTdPq04_dl_006  3:00:53.73 → 3:01:17.73  (24.0 s, pre)
+vwoCgTdPq04_dl_007  3:01:40.63 → 3:02:04.63  (24.0 s, pre)
+vwoCgTdPq04_dl_008  3:02:26.18 → 3:02:50.18  (24.0 s, pre)
+vwoCgTdPq04_dl_009  3:03:33.43 → 3:03:57.43  (24.0 s, pre)
+vwoCgTdPq04_dl_010  3:04:34.73 → 3:04:58.73  (24.0 s, pre)
+vwoCgTdPq04_dl_011  3:05:16.78 → 3:05:40.78  (24.0 s, pre)
+vwoCgTdPq04_dl_012  3:05:52.43 → 3:06:16.43  (24.0 s, pre)
+vwoCgTdPq04_dl_013  3:06:55.38 → 3:07:19.38  (24.0 s, pre)
+vwoCgTdPq04_dl_014  3:07:51.28 → 3:08:15.28  (24.0 s, pre)
+vwoCgTdPq04_dl_015  3:08:42.93 → 3:09:06.93  (24.0 s, pre)
+vwoCgTdPq04_dl_016  3:09:34.63 → 3:09:58.63  (24.0 s, pre)
+vwoCgTdPq04_dl_017  3:10:43.90 → 3:11:07.90  (24.0 s, pre)
+vwoCgTdPq04_dl_018  3:11:44.90 → 3:12:08.90  (24.0 s, pre)
+vwoCgTdPq04_dl_019  3:12:55.00 → 3:13:19.00  (24.0 s, pre)
+vwoCgTdPq04_dl_020  3:14:14.98 → 3:14:38.98  (24.0 s, pre)
+vwoCgTdPq04_dl_021  3:15:16.10 → 3:15:40.10  (24.0 s, pre)
+vwoCgTdPq04_dl_022  3:16:15.23 → 3:16:39.23  (24.0 s, pre)
+vwoCgTdPq04_dl_023  3:17:03.33 → 3:17:27.33  (24.0 s, pre)
+vwoCgTdPq04_dl_024  3:18:22.00 → 3:18:46.00  (24.0 s, pre)
+→ data/annotations/videos/vwoCgTdPq04/deadlift/clips.csv (24 clips, 9.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/vwoCgTdPq04/deadlift/lifts.csv
+21 clips → data/annotations/videos/vwoCgTdPq04/deadlift/lifts.csv
+result : {'good': 20, 'no_lift': 1}  (refusés : 1/21 = 5%)
+reason : {'none': 20, 'autre_faute_ou_essai_non_termine': 1}
+confidence min : 0.289

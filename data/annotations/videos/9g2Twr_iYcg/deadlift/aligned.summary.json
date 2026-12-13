@@ -1,0 +1,79 @@
+{
+  "n_detected": 19,
+  "n_opl_attempts_group": 21,
+  "n_aligned": 19,
+  "n_low_confidence": 2,
+  "verdict_agreement": {
+    "agree": 18,
+    "total": 19,
+    "rate": 0.9474,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 16,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 2
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 12,
+    "total": 12
+  },
+  "disagreements": [
+    {
+      "det_id": 15.0,
+      "t_verdict_hms": "2:03:09.13",
+      "athlete": "Tsunao Kudou",
+      "attempt": 3,
+      "lights": "WWR",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Matteo Xaxa",
+      "Tsunao Kudou",
+      "Iván Cancel",
+      "Shawn Frasquillo",
+      "Bill Tenerelli",
+      "Brice Bourdeau"
+    ],
+    [
+      "Jorge Gutho Pereira de Paula Mendes"
+    ]
+  ],
+  "not_in_video": [
+    "Carlos Mata #1",
+    "David White #1",
+    "Dean Trottier",
+    "Johnny Hel",
+    "Jonathon Artale",
+    "Raúl Osuna Sánchez-Infante",
+    "Victor Herrera #3",
+    "Yuki Shibuya",
+    "Åke Erskjäns"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 210 kg entre Matteo Xaxa, Tsunao Kudou, Iván Cancel → ordre observé",
+    "vague 1, round 1 : égalité à 220 kg entre Bill Tenerelli, Brice Bourdeau → ordre observé",
+    "vague 1, round 2 : égalité à 217.5 kg entre Matteo Xaxa, Iván Cancel → ordre observé",
+    "vague 1, round 2 : égalité à 225 kg entre Tsunao Kudou, Shawn Frasquillo → ordre observé",
+    "vague 1, round 3 : égalité à 237.5 kg entre Tsunao Kudou, Shawn Frasquillo → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Jorge Gutho Pereira de Paula Mendes",
+      "attempt": 2
+    },
+    {
+      "athlete": "Jorge Gutho Pereira de Paula Mendes",
+      "attempt": 3
+    }
+  ]
+}

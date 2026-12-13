@@ -1,0 +1,46 @@
+{
+  "video_id": "kHoc8AY4bgo",
+  "lift": "bench",
+  "broadcast": "commonwealth2026",
+  "meet": "commonwealthpf/2601",
+  "category": "M,M,M,M,M 105,105,120,120+,120+ Sub-Juniors,Juniors,Juniors,Juniors,Sub-Juniors",
+  "section": {
+    "n_all": 234,
+    "n_section": 78,
+    "section_index": 1,
+    "first_t": 6100.267,
+    "last_t": 10291.267,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 78,
+    "total": 78,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 61,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 17
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 78,
+  "results": {
+    "good": 61,
+    "no_lift": 17
+  },
+  "lights": {
+    "WWW": 55,
+    "RRR": 14,
+    "WRW": 5,
+    "WRR": 2,
+    "RWW": 1,
+    "RRW": 1
+  }
+}

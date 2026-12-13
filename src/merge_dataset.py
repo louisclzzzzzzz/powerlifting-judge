@@ -16,7 +16,13 @@ Filtres sur les clips auto :
 - clip écarté si l'alignement est peu sûr (confidence < 0.5) ET que les lumières contredisent OPL :
   dans ce cas le label est plus probablement celui d'une autre athlète qu'un renversement du jury.
 
+Développé couché et soulevé de terre (`--lift bench|deadlift`, 13 déc. 2026) : lit
+videos/<id>/<lift>/lifts.csv, sans exigence de moments clés (ils viennent ensuite du squelette,
+`src.lift_pose`). Mêmes règles `reversed` et « alignement douteux ». Sortie par défaut :
+bench_v1.csv ou deadlift_v1.csv.
+
 Usage :
+    python -m src.merge_dataset --lift bench
     python -m src.merge_dataset
     python -m src.merge_dataset --videos 9ukzMorOT9g --no-v0 --out squats_reno_side.csv
 """
@@ -48,6 +54,40 @@ def majority(lights) -> str:
     return "good" if lights.count("W") >= 2 else "no_lift"
 
 
+def merge_lift(args) -> int:
+    """Bench / deadlift : tous les essais alignés, sans moments (venus plus tard du squelette)."""
+    out_path = ANN / (args.out if args.out != OUT.name else f"{args.lift}_v1.csv")
+    parts, stats = [], []
+    for d in sorted(VIDEOS.iterdir()):
+        f = d / args.lift / "lifts.csv"
+        if not f.exists() or (args.videos and d.name not in args.videos):
+            continue
+        df = pd.read_csv(f)
+        maj = df.lights.map(majority)
+        contradict = (maj != "unknown") & (maj != df.result)
+        unsure = (df.confidence < 0.5) & contradict
+        stats.append((d.name, len(df), int((~unsure).sum()), f"alignement douteux {int(unsure.sum())}"))
+        df = df[~unsure].copy()
+        df["video_id"] = d.name
+        df["review_status"] = "auto"
+        s = json.loads((d / args.lift / "ingest.summary.json").read_text())
+        df["broadcast"] = s.get("broadcast") or LEGACY_BROADCAST.get(d.name, "unknown")
+        parts.append(df)
+    out = pd.concat(parts, ignore_index=True)
+    out["angle"] = out.broadcast.map(ANGLE).fillna("unknown")
+    out["lights_majority"] = out.lights.map(majority)
+    out["reversed"] = (out.lights_majority != "unknown") & (out.lights_majority != out.result)
+    out.to_csv(out_path, index=False)
+    print(f"{out_path.name} : {len(out)} essais, {out.athlete.nunique()} athlètes, "
+          f"{out.video_id.nunique()} vidéos")
+    for vid, n0, n1, why in stats:
+        print(f"  {vid:<12} {n1:>3}/{n0:<3} gardés  ({why})")
+    print(out.groupby(["broadcast", "result"]).size().unstack(fill_value=0).to_string())
+    print(f"inversés (lumières ≠ OPL) : {int(out.reversed.sum())}")
+    print(out[out.result == "no_lift"].reason.value_counts().to_string())
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--videos", nargs="*", help="limiter à ces vidéos (défaut : toutes)")
@@ -55,7 +95,10 @@ def main(argv=None) -> int:
     p.add_argument("--out", default=OUT.name, help="fichier de sortie dans data/annotations")
     p.add_argument("--claude", action="store_true",
                    help="moments Claude (moments_claude.csv) pour les clips sans moments agy ou signalés par agy")
+    p.add_argument("--lift", choices=["squat", "bench", "deadlift"], default="squat")
     args = p.parse_args(argv)
+    if args.lift != "squat":
+        return merge_lift(args)
     out_path = ANN / args.out
     v0 = pd.read_csv(ANN / "squats_v0.csv")
     v0 = v0[v0.review_status == "validated"].copy()

@@ -1,0 +1,170 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 59 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M59.csv --lift Bench --cached
+2 athlètes, 6 essais → data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M59.csv
+résultats : {'good': 4, 'no_lift': 2}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 66 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M66.csv --lift Bench --cached
+5 athlètes, 15 essais → data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M66.csv
+résultats : {'good': 11, 'no_lift': 4}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 74 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M74.csv --lift Bench --cached
+5 athlètes, 15 essais → data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M74.csv
+résultats : {'good': 13, 'no_lift': 2}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 83 --division Masters 3 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M83.csv --lift Bench --cached
+10 athlètes, 30 essais → data/annotations/videos/Bq-Xi243f04/bench/opl_attempts_M83.csv
+résultats : {'good': 19, 'no_lift': 11}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/Bq-Xi243f04.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/banners_ocr.csv
+#1 1:27:03.40 'JAMES NAHIRNIAK' essai 1 @ 82.5 [current,empty,empty]
+#2 1:28:14.67 'DAVID GURVEY' essai 1 @ 92.5 [current,empty,empty]
+#3 1:29:14.27 'JAY THOMPSON' essai 1 @ 100.0 [current,empty,empty]
+#4 1:30:03.67 'JOE MCCULLOUGH' essai 1 @ 100.0 [current,empty,empty]
+#5 1:30:59.20 'MICHAEL FELDHAUS' essai 1 @ 107.5 [current,empty,empty]
+#6 1:31:57.17 'SHOICHI WATANABE' essai 1 @ 110.0 [current,empty,empty]
+#7 1:32:49.90 'CARLOS BURGOS' essai 1 @ 115.0 [current,empty,empty]
+#8 1:33:55.33 'YOSHIHISA IMAI' essai 1 @ 120.0 [current,empty,empty]
+#9 1:35:09.07 'RAYMOND ROBINSON' essai 1 @ 125.0 [current,empty,empty]
+#10 1:36:02.73 'MICHAEL RODRIGUEZ' essai 1 @ 135.0 [current,empty,empty]
+#11 1:36:59.43 'JAMES NAHIRNIAK' essai 2 @ 87.5 [good,current,empty]
+#12 1:37:53.63 'DAVID GURVEY' essai 2 @ 95.0 [no_lift,current,empty]
+#13 1:38:56.17 'JOE MCCULLOUGH' essai 2 @ 105.0 [good,current,empty]
+#14 1:39:43.43 'JAY THOMPSON' essai 2 @ 110.0 [good,current,empty]
+#15 1:40:42.07 'MICHAEL FELDHAUS' essai 2 @ 115.0 [good,current,empty]
+#16 1:42:01.97 'SHOICHI WATANABE' essai 2 @ 115.0 [good,current,empty]
+#17 1:43:02.60 'CARLOS BURGOS' essai 2 @ 120.0 [good,current,empty]
+#18 1:44:41.00 'YOSHIHISA IMAI' essai 2 @ 126.5 [good,current,empty]
+#20 1:47:03.70 'MICHAEL RODRIGUEZ' essai 2 @ 140.0 [good,current,empty]
+#21 1:47:57.83 'JAMES NAHIRNIAK' essai 3 @ 90.0 [good,good,current]
+#22 1:49:14.37 'DAVID GURVEY' essai 3 @ 100.0 [no_lift,good,current]
+#23 1:50:06.67 'JOE MCCULLOUGH' essai 3 @ 107.5 [good,good,current]
+#24 1:50:54.67 'JAY THOMPSON' essai 3 @ 112.5 [good,good,current]
+#25 1:52:11.93 'SHOICHI WATANABE' essai 3 @ 117.5 [good,good,current]
+#26 1:53:06.97 'MICHAEL FELDHAUS' essai 3 @ 120.0 [good,good,current]
+#27 1:53:57.80 'CARLOS BURGOS' essai 3 @ 125.0 [good,good,current]
+#28 1:55:16.90 'YOSHIHISA IMAI' essai 3 @ 130.5 [good,good,current]
+#30 1:57:46.93 'MICHAEL RODRIGUEZ' essai 3 @ 144.0 [good,good,current]
+#31 2:01:04.87 'ERIC KUPPERSTEIN' essai 1 @ 55.0 [current,empty,empty]
+#32 2:02:10.60 'ANTONIO MACIA PAJARES' essai 1 @ 100.0 [current,empty,empty]
+#33 2:02:49.60 'SANDRO DANGELO' essai 1 @ 102.5 [current,empty,empty]
+#34 2:03:48.87 'HANS-ERIK MAACK' essai 1 @ 107.5 [current,empty,empty]
+#35 2:04:44.73 'SEIJI HARADA' essai 1 @ 110.0 [current,empty,empty]
+#36 2:05:38.77 'GRANT SUGARMAN' essai 1 @ 110.0 [current,empty,empty]
+#37 2:06:24.23 'DUMAS MAUGILE' essai 1 @ 110.0 [current,empty,empty]
+#38 2:07:22.27 'DAVID KENT' essai 1 @ 117.5 [current,empty,empty]
+#39 2:08:28.87 'MAKOTO DOI' essai 1 @ 135.0 [current,empty,empty]
+#40 2:09:25.40 'LADDIE GIBSON' essai 1 @ 142.5 [current,empty,empty]
+#41 2:10:30.47 'STEPHAN LATOUR' essai 2 @ 55.0 [good,current,empty]
+#42 2:11:25.83 'ERIC KUPPERSTEIN' essai 2 @ 60.0 [good,current,empty]
+#43 2:12:16.37 'STEPHEN VARADY' essai 2 @ 75.0 [good,current,empty]
+#44 2:13:05.70 'STEPHEN VARADY' essai 2 @ 75.0 [good,current,empty]
+#45 2:13:49.40 'SANDRO DANGELO' essai 2 @ 107.5 [good,current,empty]
+#46 2:14:34.90 'HANS-ERIK MAACK' essai 2 @ 110.0 [good,current,empty]
+#47 2:15:40.90 'SEIJI HARADA' essai 2 @ 120.0 [good,current,empty]
+#48 2:16:43.50 'GRANT SUGARMAN' essai 2 @ 120.0 [good,current,empty]
+#49 2:17:33.80 'DUMAS MAUGILE' essai 2 @ 120.0 [good,current,empty]
+#50 2:18:20.73 'DAVID KENT' essai 2 @ 122.5 [good,current,empty]
+#51 2:19:25.00 'MAKOTO DOI' essai 2 @ 140.0 [good,current,empty]
+#52 2:20:16.07 'LADDIE GIBSON' essai 2 @ 142.5 [no_lift,current,empty]
+#53 2:21:21.87 'STEPHAN LATOUR' essai 3 @ 60.0 [good,good,current]
+#54 2:22:21.00 'ERIC KUPPERSTEIN' essai 3 @ 62.5 [good,good,current]
+#55 2:23:15.57 'STEPHEN VARADY' essai 3 @ 100.0 [good,good,current]
+#57 2:24:50.03 'SANDRO DANGELO' essai 3 @ 110.0 [good,good,current]
+#58 2:25:42.67 'HANS-ERIK MAACK' essai 3 @ 112.5 [good,good,current]
+#59 2:26:55.80 'SEIJI HARADA' essai 3 @ 122.5 [good,good,current]
+#60 2:27:45.47 'DAVID KENT' essai 3 @ 125.0 [good,good,current]
+#61 2:28:44.07 'GRANT SUGARMAN' essai 3 @ 125.0 [good,good,current]
+#62 2:29:36.63 'DUMAS MAUGILE' essai 3 @ 125.0 [good,good,current]
+#63 2:30:29.80 'LADDIE GIBSON' essai 3 @ 142.5 [no_lift,no_lift,current]
+#64 2:31:34.93 'MAKOTO DOI' essai 3 @ 145.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/banners_ocr.csv (61/64 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/aligned.csv --video-url https://www.youtube.com/watch?v=Bq-Xi243f04
+vagues : [10, 12] athlètes → 66 essais OPL attendus ; 64 verdicts détectés
+  vague 1 : James Nahirniak, David Gurvey, Jay Thompson, Joe McCullough, Michael Feldhaus, Shoichi Watanabe, Carlos Burgos, Yoshihisa Imai, Raymond Robinson, Michael Rodriguez #1
+  vague 2 : Eric Kupperstein, Antonio Macía Pajarés, Sandro D'Angelo, Hans-Erik Maack, Seiji Harada, Grant Sugarman, Dumas Maugile, David Kent, Makoto Doi, Laddie Gibson, Stéphan Latour, Stephen Varady
+alignés : 64 ; confiance < 0.8 : 6
+accord détection ↔ OPL : 64/64 = 100.0%
+cases du bandeau ↔ OPL : 41/41
+  note : vague 1, round 1 : égalité à 100 kg entre Jay Thompson, Joe McCullough → ordre observé
+  note : vague 1, round 2 : égalité à 115 kg entre Michael Feldhaus, Shoichi Watanabe → ordre observé
+  note : vague 2, round 1 : égalité à 110 kg entre Seiji Harada, Grant Sugarman, Dumas Maugile → ordre observé
+  note : vague 2, round 2 : égalité à 120 kg entre Seiji Harada, Grant Sugarman, Dumas Maugile → ordre observé
+  note : vague 2, round 3 : égalité à 125 kg entre David Kent, Grant Sugarman, Dumas Maugile → ordre observé
+  note : vague 2, round 1 : égalité à 50 kg entre Stephen Varady, Stéphan Latour → ordre NON observé (tirage inconnu), choisi par l'alignement : Stephen Varady, Stéphan Latour
+  note : vague 2, round 2 : égalité à 107.5 kg entre Sandro D'Angelo, Antonio Macía Pajarés → ordre NON observé (tirage inconnu), choisi par l'alignement : Antonio Macía Pajarés, Sandro D'Angelo
+trous : [] [{'athlete': 'Stephen Varady', 'attempt': 1}, {'athlete': 'Stéphan Latour', 'attempt': 1}]
+→ data/annotations/videos/Bq-Xi243f04/bench/aligned.csv, data/annotations/videos/Bq-Xi243f04/bench/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/Bq-Xi243f04.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/clips.csv --prefix bp --preset veryfast
+Bq-Xi243f04_bp_001  1:26:38.40 → 1:27:02.40  (24.0 s, pre)
+Bq-Xi243f04_bp_002  1:27:49.68 → 1:28:13.68  (24.0 s, pre)
+Bq-Xi243f04_bp_003  1:28:49.28 → 1:29:13.28  (24.0 s, pre)
+Bq-Xi243f04_bp_004  1:29:38.68 → 1:30:02.68  (24.0 s, pre)
+Bq-Xi243f04_bp_005  1:30:34.20 → 1:30:58.20  (24.0 s, pre)
+Bq-Xi243f04_bp_006  1:31:32.18 → 1:31:56.18  (24.0 s, pre)
+Bq-Xi243f04_bp_007  1:32:24.90 → 1:32:48.90  (24.0 s, pre)
+Bq-Xi243f04_bp_008  1:33:30.33 → 1:33:54.33  (24.0 s, pre)
+Bq-Xi243f04_bp_009  1:34:44.08 → 1:35:08.08  (24.0 s, pre)
+Bq-Xi243f04_bp_010  1:35:37.73 → 1:36:01.73  (24.0 s, pre)
+Bq-Xi243f04_bp_011  1:36:34.43 → 1:36:58.43  (24.0 s, pre)
+Bq-Xi243f04_bp_012  1:37:28.63 → 1:37:52.63  (24.0 s, pre)
+Bq-Xi243f04_bp_013  1:38:31.18 → 1:38:55.18  (24.0 s, pre)
+Bq-Xi243f04_bp_014  1:39:18.43 → 1:39:42.43  (24.0 s, pre)
+Bq-Xi243f04_bp_015  1:40:17.08 → 1:40:41.08  (24.0 s, pre)
+Bq-Xi243f04_bp_016  1:41:36.98 → 1:42:00.98  (24.0 s, pre)
+Bq-Xi243f04_bp_017  1:42:37.60 → 1:43:01.60  (24.0 s, pre)
+Bq-Xi243f04_bp_018  1:44:16.00 → 1:44:40.00  (24.0 s, pre)
+Bq-Xi243f04_bp_019  1:45:37.63 → 1:46:01.63  (24.0 s, pre)
+Bq-Xi243f04_bp_020  1:46:38.70 → 1:47:02.70  (24.0 s, pre)
+Bq-Xi243f04_bp_021  1:47:32.83 → 1:47:56.83  (24.0 s, pre)
+Bq-Xi243f04_bp_022  1:48:49.38 → 1:49:13.38  (24.0 s, pre)
+Bq-Xi243f04_bp_023  1:49:41.68 → 1:50:05.68  (24.0 s, pre)
+Bq-Xi243f04_bp_024  1:50:29.68 → 1:50:53.68  (24.0 s, pre)
+Bq-Xi243f04_bp_025  1:51:46.93 → 1:52:10.93  (24.0 s, pre)
+Bq-Xi243f04_bp_026  1:52:41.98 → 1:53:05.98  (24.0 s, pre)
+Bq-Xi243f04_bp_027  1:53:32.80 → 1:53:56.80  (24.0 s, pre)
+Bq-Xi243f04_bp_028  1:54:51.90 → 1:55:15.90  (24.0 s, pre)
+Bq-Xi243f04_bp_029  1:55:56.18 → 1:56:20.18  (24.0 s, pre)
+Bq-Xi243f04_bp_030  1:57:21.93 → 1:57:45.93  (24.0 s, pre)
+Bq-Xi243f04_bp_031  2:00:39.88 → 2:01:03.88  (24.0 s, pre)
+Bq-Xi243f04_bp_032  2:01:45.60 → 2:02:09.60  (24.0 s, pre)
+Bq-Xi243f04_bp_033  2:02:24.60 → 2:02:48.60  (24.0 s, pre)
+Bq-Xi243f04_bp_034  2:03:23.88 → 2:03:47.88  (24.0 s, pre)
+Bq-Xi243f04_bp_035  2:04:19.73 → 2:04:43.73  (24.0 s, pre)
+Bq-Xi243f04_bp_036  2:05:13.78 → 2:05:37.78  (24.0 s, pre)
+Bq-Xi243f04_bp_037  2:05:59.23 → 2:06:23.23  (24.0 s, pre)
+Bq-Xi243f04_bp_038  2:06:57.28 → 2:07:21.28  (24.0 s, pre)
+Bq-Xi243f04_bp_039  2:08:03.88 → 2:08:27.88  (24.0 s, pre)
+Bq-Xi243f04_bp_040  2:09:00.40 → 2:09:24.40  (24.0 s, pre)
+Bq-Xi243f04_bp_041  2:10:05.48 → 2:10:29.48  (24.0 s, pre)
+Bq-Xi243f04_bp_042  2:11:00.83 → 2:11:24.83  (24.0 s, pre)
+Bq-Xi243f04_bp_043  2:11:51.38 → 2:12:15.38  (24.0 s, pre)
+Bq-Xi243f04_bp_044  2:12:40.70 → 2:13:04.70  (24.0 s, pre)
+Bq-Xi243f04_bp_045  2:13:24.40 → 2:13:48.40  (24.0 s, pre)
+Bq-Xi243f04_bp_046  2:14:09.90 → 2:14:33.90  (24.0 s, pre)
+Bq-Xi243f04_bp_047  2:15:15.90 → 2:15:39.90  (24.0 s, pre)
+Bq-Xi243f04_bp_048  2:16:18.50 → 2:16:42.50  (24.0 s, pre)
+Bq-Xi243f04_bp_049  2:17:08.80 → 2:17:32.80  (24.0 s, pre)
+Bq-Xi243f04_bp_050  2:17:55.73 → 2:18:19.73  (24.0 s, pre)
+Bq-Xi243f04_bp_051  2:19:00.00 → 2:19:24.00  (24.0 s, pre)
+Bq-Xi243f04_bp_052  2:19:51.08 → 2:20:15.08  (24.0 s, pre)
+Bq-Xi243f04_bp_053  2:20:56.88 → 2:21:20.88  (24.0 s, pre)
+Bq-Xi243f04_bp_054  2:21:56.00 → 2:22:20.00  (24.0 s, pre)
+Bq-Xi243f04_bp_055  2:22:50.58 → 2:23:14.58  (24.0 s, pre)
+Bq-Xi243f04_bp_056  2:23:40.48 → 2:24:04.48  (24.0 s, pre)
+Bq-Xi243f04_bp_057  2:24:25.03 → 2:24:49.03  (24.0 s, pre)
+Bq-Xi243f04_bp_058  2:25:17.68 → 2:25:41.68  (24.0 s, pre)
+Bq-Xi243f04_bp_059  2:26:30.80 → 2:26:54.80  (24.0 s, pre)
+Bq-Xi243f04_bp_060  2:27:20.48 → 2:27:44.48  (24.0 s, pre)
+Bq-Xi243f04_bp_061  2:28:19.08 → 2:28:43.08  (24.0 s, pre)
+Bq-Xi243f04_bp_062  2:29:11.63 → 2:29:35.63  (24.0 s, pre)
+Bq-Xi243f04_bp_063  2:30:04.80 → 2:30:28.80  (24.0 s, pre)
+Bq-Xi243f04_bp_064  2:31:09.93 → 2:31:33.93  (24.0 s, pre)
+→ data/annotations/videos/Bq-Xi243f04/bench/clips.csv (64 clips, 25.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/verdicts_detected.csv --lift bench --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/Bq-Xi243f04/bench/lifts.csv
+64 clips → data/annotations/videos/Bq-Xi243f04/bench/lifts.csv
+result : {'good': 45, 'no_lift': 19}  (refusés : 19/64 = 30%)
+reason : {'none': 45, 'autre_faute_ou_essai_non_termine': 19}
+confidence min : 0.300

@@ -1,0 +1,99 @@
+{
+  "n_detected": 64,
+  "n_opl_attempts_group": 66,
+  "n_aligned": 64,
+  "n_low_confidence": 5,
+  "verdict_agreement": {
+    "agree": 64,
+    "total": 64,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 50,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 43,
+    "total": 43
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Eleonora Spisni",
+      "Tessa Ophoff",
+      "Zuzanna Mazur",
+      "Emma Maria Proserpio",
+      "Temitope Nuga",
+      "Mara Hames",
+      "Ellen Grönlund",
+      "Lucie Stefaniková",
+      "Jorill Nese",
+      "Bettina Hanlon",
+      "Agnes Rudin",
+      "Clara Peyraud",
+      "Laura Mautalen"
+    ],
+    [
+      "Andrew Blackwood",
+      "Siim Salin",
+      "Baruch Sekenofsky",
+      "Nonso Chinye",
+      "Mateusz Grzesik",
+      "Kristóf Bence Budai",
+      "Víctor Vázquez Hernández-Carrillo",
+      "Taras Melnichuk",
+      "Nicolas Peyraud"
+    ]
+  ],
+  "not_in_video": [
+    "Argo Erit",
+    "Barbora Josková",
+    "Cassio Gois",
+    "Cátia Vinagre",
+    "Daniele Pola",
+    "Enikő Tóth",
+    "Fanni Petresevics",
+    "Helene Marie Eckardt",
+    "Helgi Sigurðsson",
+    "Jesper Vogelius",
+    "Justyna Szarek",
+    "Krisztián Cseszkó",
+    "Linda Suna",
+    "Marino Josip Katalinić",
+    "Marta Lopes",
+    "Mia Kovacs",
+    "Natalja Kurusina",
+    "Nuša Železnik",
+    "Percy Covic",
+    "Rosa Erimo Sabadell",
+    "Tadej Kovačič",
+    "Tin Valinčić",
+    "Valerie Velemanová"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 110 kg entre Mara Hames, Ellen Grönlund → ordre observé",
+    "vague 1, round 1 : égalité à 112.5 kg entre Lucie Stefaniková, Jorill Nese, Bettina Hanlon → ordre observé",
+    "vague 1, round 3 : égalité à 117.5 kg entre Temitope Nuga, Bettina Hanlon → ordre observé",
+    "vague 2, round 3 : égalité à 212.5 kg entre Nonso Chinye, Baruch Sekenofsky, Mateusz Grzesik → ordre observé",
+    "vague 1, round 2 : égalité à 117.5 kg entre Mara Hames, Jorill Nese, Bettina Hanlon, Lucie Stefaniková → ordre NON observé (tirage inconnu), choisi par l'alignement : Mara Hames, Jorill Nese, Bettina Hanlon, Lucie Stefaniková",
+    "vague 1, round 3 : égalité à 120 kg entre Lucie Stefaniková, Jorill Nese, Mara Hames → ordre NON observé (tirage inconnu), choisi par l'alignement : Lucie Stefaniková, Jorill Nese, Mara Hames",
+    "vague 2, round 2 : égalité à 207.5 kg entre Mateusz Grzesik, Nonso Chinye → ordre NON observé (tirage inconnu), choisi par l'alignement : Nonso Chinye, Mateusz Grzesik"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Lucie Stefaniková",
+      "attempt": 2
+    },
+    {
+      "athlete": "Mara Hames",
+      "attempt": 3
+    }
+  ]
+}

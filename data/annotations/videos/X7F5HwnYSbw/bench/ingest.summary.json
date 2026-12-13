@@ -1,0 +1,66 @@
+{
+  "video_id": "X7F5HwnYSbw",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 93,105,120,120+ Masters 3",
+  "section": {
+    "n_all": 186,
+    "n_section": 63,
+    "section_index": 1,
+    "first_t": 4704.533,
+    "last_t": 8248.133,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 61,
+    "total": 63,
+    "rate": 0.9683,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 2
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 8
+      }
+    }
+  },
+  "n_low_confidence": 8,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "1:42:06.03",
+      "athlete": "Harri Hagfors",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "1:58:27.70",
+      "athlete": "Harold Veilleux",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 63,
+  "results": {
+    "good": 53,
+    "no_lift": 10
+  },
+  "lights": {
+    "WWW": 48,
+    "RRR": 7,
+    "WRW": 6,
+    "WRR": 1,
+    "RWW": 1
+  }
+}

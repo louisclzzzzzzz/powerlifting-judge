@@ -1,0 +1,62 @@
+{
+  "n_detected": 55,
+  "n_opl_attempts_group": 55,
+  "n_aligned": 55,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 55,
+    "total": 55,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 42,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 13
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 34,
+    "total": 34
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Tony Nikkel",
+      "Darren Greville",
+      "Jan Altersten",
+      "Ryan J Stills",
+      "Pjotr van den Hoek",
+      "Scott Robertson",
+      "Frédéric Spitz"
+    ],
+    [
+      "Daniel Velazquez",
+      "Craig McMillan",
+      "Nicolás Urioste",
+      "Robert Fuller",
+      "Darren Scarfe",
+      "Peter Michaud",
+      "Dagbjartur Finnsson",
+      "Sean Manders",
+      "Karel Rada #1",
+      "Bob Eucker",
+      "Ichinnorov Teskhuu",
+      "Kenneth Cameron"
+    ]
+  ],
+  "not_in_video": [
+    "Roger Rogers"
+  ],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 150 kg entre Robert Fuller, Darren Scarfe, Peter Michaud → ordre observé",
+    "vague 2, round 1 : égalité à 160 kg entre Sean Manders, Karel Rada #1, Bob Eucker → ordre observé",
+    "vague 2, round 2 : égalité à 167.5 kg entre Karel Rada #1, Bob Eucker → ordre observé",
+    "vague 2, round 3 : égalité à 170 kg entre Sean Manders, Ichinnorov Teskhuu, Bob Eucker, Darren Scarfe → ordre observé"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

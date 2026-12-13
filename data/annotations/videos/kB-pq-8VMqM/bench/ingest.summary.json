@@ -1,0 +1,46 @@
+{
+  "video_id": "kB-pq-8VMqM",
+  "lift": "bench",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "F,M 76,120 Open",
+  "section": {
+    "n_all": 198,
+    "n_section": 64,
+    "section_index": 1,
+    "first_t": 4873.2,
+    "last_t": 8690.8,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 64,
+    "total": 64,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 50,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "n_low_confidence": 5,
+  "unmatched_detections": [],
+  "disagreements": [],
+  "n_clips": 64,
+  "results": {
+    "good": 50,
+    "no_lift": 14
+  },
+  "lights": {
+    "WWW": 46,
+    "RRR": 13,
+    "WWR": 2,
+    "RWW": 1,
+    "WRW": 1,
+    "WRR": 1
+  }
+}

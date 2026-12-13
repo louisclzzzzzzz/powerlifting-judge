@@ -1,0 +1,77 @@
+{
+  "n_detected": 65,
+  "n_opl_attempts_group": 65,
+  "n_aligned": 65,
+  "n_low_confidence": 12,
+  "verdict_agreement": {
+    "agree": 65,
+    "total": 65,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 40,
+    "total": 40
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Silja Mansikka-Aho",
+      "Monika Glatzel",
+      "Barbara Beaudin",
+      "Åshild Bjørnerem",
+      "Gail-Ann Breese",
+      "Roberta Carlson #1",
+      "Heather Tagg",
+      "Pamela King",
+      "Frances Angeli",
+      "Carole Condon"
+    ],
+    [
+      "Ute Ellringmann",
+      "Marcia Homer",
+      "Jillian de Coninck",
+      "Brenda Hunter",
+      "Gwendoline Currey",
+      "Heidi Meeley",
+      "Brenda Billings",
+      "Elsa Pálsdóttir",
+      "Jackie Blasbery",
+      "Tracy Chipping",
+      "Katherine Lawrence",
+      "Åsa Blomgren"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 72.5 kg entre Roberta Carlson #1, Heather Tagg → ordre observé",
+    "vague 1, round 2 : égalité à 75 kg entre Frances Angeli, Pamela King, Carole Condon → ordre observé",
+    "vague 1, round 3 : égalité à 77.5 kg entre Carole Condon, Heather Tagg → ordre observé",
+    "vague 2, round 1 : égalité à 60 kg entre Brenda Hunter, Gwendoline Currey → ordre observé",
+    "vague 2, round 1 : égalité à 62.5 kg entre Heidi Meeley, Brenda Billings → ordre observé",
+    "vague 2, round 2 : égalité à 65 kg entre Brenda Hunter, Gwendoline Currey, Brenda Billings → ordre observé",
+    "vague 2, round 2 : égalité à 67.5 kg entre Elsa Pálsdóttir, Heidi Meeley → ordre observé",
+    "vague 2, round 2 : égalité à 75 kg entre Jackie Blasbery, Åsa Blomgren → ordre observé",
+    "vague 2, round 3 : égalité à 67.5 kg entre Brenda Hunter, Gwendoline Currey, Brenda Billings → ordre observé",
+    "vague 2, round 3 : égalité à 70 kg entre Elsa Pálsdóttir, Heidi Meeley → ordre observé",
+    "vague 1, round 1 : égalité à 60 kg entre Barbara Beaudin, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Barbara Beaudin, Åshild Bjørnerem",
+    "vague 1, round 1 : égalité à 67.5 kg entre Roberta Carlson #1, Heather Tagg, Carole Condon → ordre NON observé (tirage inconnu), choisi par l'alignement : Roberta Carlson #1, Carole Condon, Heather Tagg",
+    "vague 1, round 2 : égalité à 65 kg entre Gail-Ann Breese, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Gail-Ann Breese, Åshild Bjørnerem",
+    "vague 1, round 3 : égalité à 67.5 kg entre Gail-Ann Breese, Åshild Bjørnerem → ordre NON observé (tirage inconnu), choisi par l'alignement : Gail-Ann Breese, Åshild Bjørnerem",
+    "vague 2, round 1 : égalité à 70 kg entre Jackie Blasbery, Åsa Blomgren → ordre NON observé (tirage inconnu), choisi par l'alignement : Jackie Blasbery, Åsa Blomgren",
+    "vague 2, round 2 : égalité à 55 kg entre Marcia Homer, Ute Ellringmann → ordre NON observé (tirage inconnu), choisi par l'alignement : Ute Ellringmann, Marcia Homer",
+    "vague 2, round 3 : égalité à 57.5 kg entre Marcia Homer, Ute Ellringmann → ordre NON observé (tirage inconnu), choisi par l'alignement : Ute Ellringmann, Marcia Homer",
+    "vague 2, round 3 : égalité à 80 kg entre Jackie Blasbery, Tracy Chipping → ordre NON observé (tirage inconnu), choisi par l'alignement : Tracy Chipping, Jackie Blasbery"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

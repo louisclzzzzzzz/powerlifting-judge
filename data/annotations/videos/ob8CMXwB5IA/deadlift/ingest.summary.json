@@ -1,0 +1,60 @@
+{
+  "video_id": "ob8CMXwB5IA",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 84,84+ Masters 1",
+  "section": {
+    "n_all": 163,
+    "n_section": 54,
+    "section_index": 2,
+    "first_t": 7612.267,
+    "last_t": 10310.733,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 52,
+    "total": 53,
+    "rate": 0.9811,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 46,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "n_low_confidence": 13,
+  "unmatched_detections": [
+    32.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 48.0,
+      "t_verdict_hms": "2:46:09.10",
+      "athlete": "Maria Taccone",
+      "attempt": 3.0,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 53,
+  "results": {
+    "good": 46,
+    "no_lift": 7
+  },
+  "lights": {
+    "WWW": 43,
+    "RRR": 4,
+    "WRW": 2,
+    "RRW": 1,
+    "RWR": 1,
+    "RWW": 1,
+    "WWR": 1
+  }
+}

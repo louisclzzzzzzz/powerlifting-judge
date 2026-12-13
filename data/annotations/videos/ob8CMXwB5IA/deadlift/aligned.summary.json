@@ -1,0 +1,82 @@
+{
+  "n_detected": 54,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 53,
+  "n_low_confidence": 13,
+  "verdict_agreement": {
+    "agree": 52,
+    "total": 53,
+    "rate": 0.9811,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 46,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 6
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [
+    {
+      "det_id": 48.0,
+      "t_verdict_hms": "2:46:09.10",
+      "athlete": "Maria Taccone",
+      "attempt": 3.0,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Selma Chauvin",
+      "Lina Strinnholm",
+      "Stefanie Glanzmann",
+      "Alexis Salkin-Hayto",
+      "Sandi Klempner",
+      "Iolanda Costa Zolyome",
+      "Lisa Retallack",
+      "Sheri Miles",
+      "Alexis Goldstein"
+    ],
+    [
+      "Brydie Anderson",
+      "Zuzana Bitterová",
+      "Maria Taccone",
+      "Inara Kuisele",
+      "Kristine Bayntun",
+      "Nga Te Ahuru",
+      "Claire Roberts",
+      "Carmen Hernandez",
+      "Laititia Hinaata Teriinoho"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 2 : égalité à 162.5 kg entre Stefanie Glanzmann, Lina Strinnholm → ordre observé",
+    "vague 1, round 3 : égalité à 167.5 kg entre Stefanie Glanzmann, Lina Strinnholm → ordre observé",
+    "vague 2, round 1 : égalité à 180 kg entre Zuzana Bitterová, Maria Taccone → ordre observé",
+    "vague 2, round 1 : égalité à 190 kg entre Inara Kuisele, Kristine Bayntun → ordre observé",
+    "vague 2, round 2 : égalité à 190 kg entre Zuzana Bitterová, Maria Taccone → ordre observé",
+    "vague 2, round 3 : égalité à 207.5 kg entre Laititia Hinaata Teriinoho, Carmen Hernandez, Kristine Bayntun → ordre observé",
+    "vague 2, round 3 : égalité à 220 kg entre Inara Kuisele, Claire Roberts → ordre observé",
+    "vague 2, round 1 : égalité à 192.5 kg entre Nga Te Ahuru, Laititia Hinaata Teriinoho → ordre NON observé (tirage inconnu), choisi par l'alignement : Nga Te Ahuru, Laititia Hinaata Teriinoho",
+    "vague 2, round 2 : égalité à 202.5 kg entre Kristine Bayntun, Laititia Hinaata Teriinoho → ordre NON observé (tirage inconnu), choisi par l'alignement : Laititia Hinaata Teriinoho, Kristine Bayntun"
+  ],
+  "unmatched_detections": [
+    32.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Brydie Anderson",
+      "attempt": 2.0
+    }
+  ]
+}

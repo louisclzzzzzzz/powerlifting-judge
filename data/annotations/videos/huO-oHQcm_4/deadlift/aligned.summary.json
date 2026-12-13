@@ -1,0 +1,66 @@
+{
+  "n_detected": 56,
+  "n_opl_attempts_group": 57,
+  "n_aligned": 56,
+  "n_low_confidence": 29,
+  "verdict_agreement": {
+    "agree": 56,
+    "total": 56,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 44,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Alejandro Morales",
+      "Jimmy De Jesus",
+      "Makoto Sakagami",
+      "Eduardo Carneiro de Assis",
+      "Craig Strong",
+      "Jeroen Winnen",
+      "Jaime Velasquez",
+      "Simon Gee #1",
+      "Julien Razananjariny",
+      "Kiril Valchanov",
+      "Steve Cormier #1",
+      "Tommy Johansson"
+    ],
+    [
+      "Mārtiņš Lielups",
+      "Tsuyoshi Hidaka",
+      "Jussi Harmaala",
+      "Axel Raymond",
+      "Liam Snusher",
+      "Robin Vis",
+      "Nathan Kulas"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 250 kg entre Craig Strong, Jeroen Winnen → ordre observé",
+    "vague 2, round 1 : égalité à 270 kg entre Axel Raymond, Liam Snusher → ordre observé",
+    "vague 1, round 1 : égalité à 220 kg entre Jimmy De Jesus, Makoto Sakagami → ordre NON observé (tirage inconnu), choisi par l'alignement : Jimmy De Jesus, Makoto Sakagami",
+    "vague 1, round 2 : égalité à 270 kg entre Craig Strong, Jeroen Winnen → ordre NON observé (tirage inconnu), choisi par l'alignement : Craig Strong, Jeroen Winnen",
+    "vague 1, round 3 : égalité à 295 kg entre Simon Gee #1, Jaime Velasquez → ordre NON observé (tirage inconnu), choisi par l'alignement : Jaime Velasquez, Simon Gee #1"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Tommy Johansson",
+      "attempt": 1
+    }
+  ]
+}

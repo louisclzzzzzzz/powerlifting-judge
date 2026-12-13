@@ -1,0 +1,213 @@
+$ src.opl_results --meet epf/2604 --sex F --weight-class 76 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/opl_attempts_F76.csv --lift Deadlift --cached
+17 athlètes, 51 essais → data/annotations/videos/7_90qt_-zOE/deadlift/opl_attempts_F76.csv
+résultats : {'good': 41, 'no_lift': 10}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet epf/2604 --sex M --weight-class 105 --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/opl_attempts_M105.csv --lift Deadlift --cached
+27 athlètes, 81 essais → data/annotations/videos/7_90qt_-zOE/deadlift/opl_attempts_M105.csv
+résultats : {'good': 60, 'no_lift': 19, 'missing': 2}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/7_90qt_-zOE.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/banners_ocr.csv
+#  1 2:35:25.43  GER | Eckardt | essai 1 @ 172.5 | curr:172.5 empt:- empt:-
+#  2 2:36:30.83  POL | Szarek | essai 1 @ 185.0 | curr:185.0 empt:- empt:-
+#  3 2:37:03.93  POR | Reis | essai 1 @ 190.0 | curr:190.0 empt:- empt:-
+#  4 2:37:53.20  HUN | Petresevics | essai 1 @ 195.0 | curr:195.0 empt:- empt:-
+#  5 2:38:27.73  NED | Ophoff | essai 1 @ 202.5 | curr:202.5 empt:- empt:-
+#  6 2:39:09.40  HUN | Sallai | essai 1 @ 205.0 | curr:205.0 empt:- empt:-
+#  7 2:39:52.27  GER | Hames | essai 1 @ 212.5 | curr:212.5 empt:- empt:-
+#  8 2:40:57.33  GBR | Hanlon | essai 1 @ 215.0 | curr:215.0 empt:- empt:-
+#  9 2:41:52.07  FRA | Peyraud | essai 1 @ 220.0 | curr:220.0 empt:- empt:-
+# 10 2:42:49.63  GER | Eckardt. | essai 2 @ 185.0 | good:172.5 curr:185.0 empt:-
+# 11 2:43:46.03  POL | Szarek | essai 2 @ 195.0 | good:185.0 curr:195.0 empt:-
+# 12 2:44:38.53  HUN | Petresevics | essai 2 @ 205.0 | good:195.0 curr:205.0 empt:-
+# 13 2:45:13.07  POR | Reis | essai 2 @ 205.0 | good:190.0 curr:205.0 empt:-
+# 14 2:45:52.53  NED | Ophoff | essai 2 @ 215.0 | good:202.5 curr:215.0 empt:-
+# 15 2:46:36.57  HUN | Sallai | essai 2 @ 215.0 | good:205.0 curr:215.0 empt:-
+# 16 2:47:44.33  GER | Hames | essai 2 @ 225.0 | good:212.5 curr:225.0 empt:-
+# 17 2:48:39.63  GBR | Hanlon | essai 2 @ 227.5 | good:215.0 curr:227.5 empt:-
+# 18 2:49:37.87  FRA | Peyraud | essai 2 @ 232.5 | good:220.0 curr:232.5 empt:-
+# 19 2:50:33.27  GER | Eckardt | essai 3 @ 190.0 | good:172.5 good:185.0 curr:190.0
+# 20 2:51:37.67  POL | Szarek | essai 3 @ 202.5 | good:185.0 good:195.0 curr:202.5
+# 21 2:52:35.37  POR | Reis. | essai 3 @ 210.0 | good:190.0 good:205.0 curr:210.0
+# 22 2:53:34.33  HUN | Petresevics | essai 3 @ 212.5 | good:195.0 good:205.0 curr:212.5
+# 23 2:54:32.93  NED | Ophoff | essai 3 @ 222.5 | good:202.5 good:215.0 curr:222.5
+# 24 2:55:31.50  HUN | Sallai | essai 3 @ 225.0 | good:205.0 good:215.0 curr:225.0
+# 25 2:56:51.90  GBR | Hanlon | essai 3 @ 227.5 | good:215.0 no_l:227.5 curr:227.5
+# 26 2:57:46.10  GER | Hames | essai 3 @ 227.5 | good:212.5 good:225.0 curr:227.5
+# 27 2:58:56.43  FRA | Peyraud | essai 3 @ 245.0 | good:220.0 good:232.5 curr:245.0
+# 28 3:00:26.40  BEL | Celis | essai 1 @ 275.0 | curr:275.0 empt:- empt:-
+# 29 3:01:07.90  HUN | Szilard | essai 1 @ 290.0 | curr:290.0 empt:- empt:-
+# 30 3:02:15.90  GER | Duecker | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+# 31 3:03:03.57  NED | de Ruiter | essai 1 @ 305.0 | curr:305.0 empt:- empt:-
+# 32 3:03:52.20  SLO | Pihler | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+# 33 3:04:36.00  ITA | Marzolla | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+# 34 3:05:27.07  NED | Slump | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+# 35 3:06:09.13  GER | Jakobi | essai 1 @ 322.5 | curr:322.5 empt:- empt:-
+# 36 3:07:25.80  CRO | Mikesic | essai 1 @ 325.0 | curr:325.0 empt:- empt:-
+# 37 3:08:12.17  NOR | Johannesen Ameng | essai 1 @ 325.0 | curr:325.0 empt:- empt:-
+# 38 3:08:53.17  ESP | Perez Barros | essai 1 @ 327.5 | curr:327.5 empt:- empt:-
+# 39 3:09:29.50  UKR | Novopysmennyi | essai 1 @ 335.0 | curr:335.0 empt:- empt:-
+# 40 3:10:21.20  DEN | Stergakis | essai 1 @ 335.0 | curr:335.0 empt:- empt:-
+# 41 3:11:16.93  SWE | Norling | essai 1 @ 355.0 | curr:355.0 empt:- empt:-
+# 42 3:12:21.47  BEL | Celis | essai 2 @ 300.0 | good:275.0 curr:300.0 empt:-
+# 43 3:13:14.67  HUN | Szilard — | essai 2 @ 302.5 | good:290.0 curr:302.5 empt:-
+# 44 3:14:33.87  GER | Duecker | essai 2 @ 317.5 | good:300.0 curr:317.5 empt:-
+# 45 3:15:21.33  NED | de Ruiter | essai 2 @ 322.5 | good:305.0 curr:322.5 empt:-
+# 46 3:16:38.70  GER | Jakobi | essai 2 @ 337.5 | good:322.5 curr:337.5 empt:-
+# 47 3:17:31.97  CRO | Mikesic _ | essai 2 @ 340.0 | good:325.0 curr:340.0 empt:-
+# 48 3:18:25.70  SLO | Pihler | essai 2 @ 340.0 | good:320.0 curr:340.0 empt:-
+# 49 3:19:29.53  NED | Slump | essai 2 @ 340.0 | good:320.0 curr:340.0 empt:-
+# 50 3:20:24.63  UKR | Novopysmennyi | essai 2 @ 342.5 | good:335.0 curr:342.5 empt:-
+# 51 3:21:27.23  ITA | Marzolla | essai 2 @ 345.0 | good:320.0 curr:345.0 empt:-
+# 52 3:22:03.03  ESP | Perez Barros | essai 2 @ 350.0 | good:327.5 curr:350.0 empt:-
+# 53 3:22:51.10  NOR | Johannesen Ameng | essai 2 @ 350.0 | good:325.0 curr:350.0 empt:-
+# 54 3:24:00.10  DEN | Stergakis | essai 2 @ 360.0 | good:335.0 curr:360.0 empt:-
+# 55 3:25:12.93  SWE | Norling | essai 2 @ 370.0 | good:355.0 curr:370.0 empt:-
+# 56 3:26:23.77  HUN | Szilard | essai 3 @ 307.5 | good:290.0 good:302.5 curr:307.5
+# 57 3:27:05.37  BEL | Celis | essai 3 @ 307.5 | good:275.0 good:300.0 curr:307.5
+# 58 3:28:25.97  GER | Duecker | essai 3 @ 322.5 | good:300.0 good:317.5 curr:322.5
+# 59 3:29:45.13  NED | de Ruiter | essai 3 @ 325.0 | good:305.0 no_l:322.5 curr:325.0
+# 60 3:30:44.97  UKR | Novopysmennyi | essai 3 @ 342.5 | good:335.0 no_l:342.5 curr:342.5
+# 61 3:31:52.23  GER | Jakobi | essai 3 @ 347.5 | good:322.5 good:337.5 curr:347.5
+# 62 3:32:47.63  CRO | Mikesic | essai 3 @ 347.5 | good:325.0 good:340.0 curr:347.5
+# 63 3:33:43.60  NED | Slump | essai 3 @ 350.0 | good:320.0 good:340.0 curr:350.0
+# 64 3:34:52.67  SLO | Pihler | essai 3 @ 355.0 | good:320.0 good:340.0 curr:355.0
+# 65 3:35:55.43  ITA | Marzolla | essai 3 @ 360.0 | good:320.0 good:345.0 curr:360.0
+# 66 3:36:56.73  NOR | Johannesen Ameng | essai 3 @ 362.5 | good:325.0 good:350.0 curr:362.5
+# 67 3:38:11.13  ESP | Perez Barros | essai 3 @ 365.0 | good:327.5 good:350.0 curr:365.0
+# 68 3:39:27.60  SWE | Norling | essai 3 @ 375.0 | good:355.0 good:370.0 curr:375.0
+# 69 3:40:41.37  DEN | Stergakis | essai 3 @ 375.0 | good:335.0 good:260.0 curr:375.0
+→ data/annotations/videos/7_90qt_-zOE/deadlift/banners_ocr.csv  (69/69 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=7_90qt_-zOE
+vagues : [9, 12] athlètes → 63 essais OPL attendus ; 69 verdicts détectés
+  vague 1 : Helene Marie Eckardt, Justyna Szarek, Rafaela Reis, Fanni Petresevics, Tessa Ophoff, Eszter Sallai, Mara Hames, Bettina Hanlon, Clara Peyraud
+  vague 2 : Jonathan Celis, Jody de Ruiter, Uroš Pihler, Matteo Marzolla, Jacob Slump, Timo Jakobi, Karlo Mikešić, Toni Johannessen Amengual, Antonio Pérez Barros, Anatolii Novopismennyi, Regin SGA Stergakis, Emil Norling
+alignés : 63 ; confiance < 0.8 : 6
+accord détection ↔ OPL : 63/63 = 100.0%
+cases du bandeau ↔ OPL : 42/42
+  note : vague 1, round 2 : égalité à 205 kg entre Fanni Petresevics, Rafaela Reis → ordre observé
+  note : vague 1, round 2 : égalité à 215 kg entre Tessa Ophoff, Eszter Sallai → ordre observé
+  note : vague 1, round 3 : égalité à 227.5 kg entre Bettina Hanlon, Mara Hames → ordre observé
+  note : vague 2, round 1 : égalité à 320 kg entre Uroš Pihler, Matteo Marzolla, Jacob Slump → ordre observé
+  note : vague 2, round 1 : égalité à 325 kg entre Karlo Mikešić, Toni Johannessen Amengual → ordre observé
+  note : vague 2, round 1 : égalité à 335 kg entre Anatolii Novopismennyi, Regin SGA Stergakis → ordre observé
+  note : vague 2, round 2 : égalité à 340 kg entre Karlo Mikešić, Uroš Pihler, Jacob Slump → ordre observé
+  note : vague 2, round 2 : égalité à 350 kg entre Antonio Pérez Barros, Toni Johannessen Amengual → ordre observé
+  note : vague 2, round 3 : égalité à 347.5 kg entre Timo Jakobi, Karlo Mikešić → ordre observé
+  note : vague 2, round 3 : égalité à 375 kg entre Emil Norling, Regin SGA Stergakis → ordre observé
+trous : [29, 30, 43, 44, 56, 58] []
+→ data/annotations/videos/7_90qt_-zOE/deadlift/aligned.csv, data/annotations/videos/7_90qt_-zOE/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/7_90qt_-zOE.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/malta2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/clips.csv --prefix dl
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0xa14c61f80] mmco: unref short failure
+    Last message repeated 1 times
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+[h264 @ 0x9c6c8dc00] mmco: unref short failure
+7_90qt_-zOE_dl_001  2:35:00.43 → 2:35:24.43  (24.0 s, pre)
+7_90qt_-zOE_dl_002  2:36:05.83 → 2:36:29.83  (24.0 s, pre)
+7_90qt_-zOE_dl_003  2:36:38.93 → 2:37:02.93  (24.0 s, pre)
+7_90qt_-zOE_dl_004  2:37:28.20 → 2:37:52.20  (24.0 s, pre)
+7_90qt_-zOE_dl_005  2:38:02.73 → 2:38:26.73  (24.0 s, pre)
+7_90qt_-zOE_dl_006  2:38:44.40 → 2:39:08.40  (24.0 s, pre)
+7_90qt_-zOE_dl_007  2:39:27.28 → 2:39:51.28  (24.0 s, pre)
+7_90qt_-zOE_dl_008  2:40:32.33 → 2:40:56.33  (24.0 s, pre)
+7_90qt_-zOE_dl_009  2:41:27.08 → 2:41:51.08  (24.0 s, pre)
+7_90qt_-zOE_dl_010  2:42:24.63 → 2:42:48.63  (24.0 s, pre)
+7_90qt_-zOE_dl_011  2:43:21.03 → 2:43:45.03  (24.0 s, pre)
+7_90qt_-zOE_dl_012  2:44:13.53 → 2:44:37.53  (24.0 s, pre)
+7_90qt_-zOE_dl_013  2:44:48.08 → 2:45:12.08  (24.0 s, pre)
+7_90qt_-zOE_dl_014  2:45:27.53 → 2:45:51.53  (24.0 s, pre)
+7_90qt_-zOE_dl_015  2:46:11.58 → 2:46:35.58  (24.0 s, pre)
+7_90qt_-zOE_dl_016  2:47:19.33 → 2:47:43.33  (24.0 s, pre)
+7_90qt_-zOE_dl_017  2:48:14.63 → 2:48:38.63  (24.0 s, pre)
+7_90qt_-zOE_dl_018  2:49:12.88 → 2:49:36.88  (24.0 s, pre)
+7_90qt_-zOE_dl_019  2:50:08.28 → 2:50:32.28  (24.0 s, pre)
+7_90qt_-zOE_dl_020  2:51:12.68 → 2:51:36.68  (24.0 s, pre)
+7_90qt_-zOE_dl_021  2:52:10.38 → 2:52:34.38  (24.0 s, pre)
+7_90qt_-zOE_dl_022  2:53:09.33 → 2:53:33.33  (24.0 s, pre)
+7_90qt_-zOE_dl_023  2:54:07.93 → 2:54:31.93  (24.0 s, pre)
+7_90qt_-zOE_dl_024  2:55:06.50 → 2:55:30.50  (24.0 s, pre)
+7_90qt_-zOE_dl_025  2:56:26.90 → 2:56:50.90  (24.0 s, pre)
+7_90qt_-zOE_dl_026  2:57:21.10 → 2:57:45.10  (24.0 s, pre)
+7_90qt_-zOE_dl_027  2:58:31.43 → 2:58:55.43  (24.0 s, pre)
+7_90qt_-zOE_dl_028  3:00:01.40 → 3:00:25.40  (24.0 s, pre)
+7_90qt_-zOE_dl_029  3:00:42.90 → 3:01:06.90  (24.0 s, pre)
+7_90qt_-zOE_dl_030  3:01:50.90 → 3:02:14.90  (24.0 s, pre)
+7_90qt_-zOE_dl_031  3:02:38.58 → 3:03:02.58  (24.0 s, pre)
+7_90qt_-zOE_dl_032  3:03:27.20 → 3:03:51.20  (24.0 s, pre)
+7_90qt_-zOE_dl_033  3:04:11.00 → 3:04:35.00  (24.0 s, pre)
+7_90qt_-zOE_dl_034  3:05:02.08 → 3:05:26.08  (24.0 s, pre)
+7_90qt_-zOE_dl_035  3:05:44.13 → 3:06:08.13  (24.0 s, pre)
+7_90qt_-zOE_dl_036  3:07:00.80 → 3:07:24.80  (24.0 s, pre)
+7_90qt_-zOE_dl_037  3:07:47.18 → 3:08:11.18  (24.0 s, pre)
+7_90qt_-zOE_dl_038  3:08:28.18 → 3:08:52.18  (24.0 s, pre)
+7_90qt_-zOE_dl_039  3:09:04.50 → 3:09:28.50  (24.0 s, pre)
+7_90qt_-zOE_dl_040  3:09:56.20 → 3:10:20.20  (24.0 s, pre)
+7_90qt_-zOE_dl_041  3:10:51.93 → 3:11:15.93  (24.0 s, pre)
+7_90qt_-zOE_dl_042  3:11:56.48 → 3:12:20.48  (24.0 s, pre)
+7_90qt_-zOE_dl_043  3:12:49.68 → 3:13:13.68  (24.0 s, pre)
+7_90qt_-zOE_dl_044  3:14:08.88 → 3:14:32.88  (24.0 s, pre)
+7_90qt_-zOE_dl_045  3:14:56.33 → 3:15:20.33  (24.0 s, pre)
+7_90qt_-zOE_dl_046  3:16:13.70 → 3:16:37.70  (24.0 s, pre)
+7_90qt_-zOE_dl_047  3:17:06.98 → 3:17:30.98  (24.0 s, pre)
+7_90qt_-zOE_dl_048  3:18:00.70 → 3:18:24.70  (24.0 s, pre)
+7_90qt_-zOE_dl_049  3:19:04.53 → 3:19:28.53  (24.0 s, pre)
+7_90qt_-zOE_dl_050  3:19:59.63 → 3:20:23.63  (24.0 s, pre)
+7_90qt_-zOE_dl_051  3:21:02.23 → 3:21:26.23  (24.0 s, pre)
+7_90qt_-zOE_dl_052  3:21:38.03 → 3:22:02.03  (24.0 s, pre)
+7_90qt_-zOE_dl_053  3:22:26.10 → 3:22:50.10  (24.0 s, pre)
+7_90qt_-zOE_dl_054  3:23:35.10 → 3:23:59.10  (24.0 s, pre)
+7_90qt_-zOE_dl_055  3:24:47.93 → 3:25:11.93  (24.0 s, pre)
+7_90qt_-zOE_dl_056  3:25:58.78 → 3:26:22.78  (24.0 s, pre)
+7_90qt_-zOE_dl_057  3:26:40.38 → 3:27:04.38  (24.0 s, pre)
+7_90qt_-zOE_dl_058  3:28:00.98 → 3:28:24.98  (24.0 s, pre)
+7_90qt_-zOE_dl_059  3:29:20.13 → 3:29:44.13  (24.0 s, pre)
+7_90qt_-zOE_dl_060  3:30:19.98 → 3:30:43.98  (24.0 s, pre)
+7_90qt_-zOE_dl_061  3:31:27.23 → 3:31:51.23  (24.0 s, pre)
+7_90qt_-zOE_dl_062  3:32:22.63 → 3:32:46.63  (24.0 s, pre)
+7_90qt_-zOE_dl_063  3:33:18.60 → 3:33:42.60  (24.0 s, pre)
+7_90qt_-zOE_dl_064  3:34:27.68 → 3:34:51.68  (24.0 s, pre)
+7_90qt_-zOE_dl_065  3:35:30.43 → 3:35:54.43  (24.0 s, pre)
+7_90qt_-zOE_dl_066  3:36:31.73 → 3:36:55.73  (24.0 s, pre)
+7_90qt_-zOE_dl_067  3:37:46.13 → 3:38:10.13  (24.0 s, pre)
+7_90qt_-zOE_dl_068  3:39:02.60 → 3:39:26.60  (24.0 s, pre)
+7_90qt_-zOE_dl_069  3:40:16.38 → 3:40:40.38  (24.0 s, pre)
+→ data/annotations/videos/7_90qt_-zOE/deadlift/clips.csv (69 clips, 27.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/7_90qt_-zOE/deadlift/lifts.csv
+63 clips → data/annotations/videos/7_90qt_-zOE/deadlift/lifts.csv
+result : {'good': 53, 'no_lift': 10}  (refusés : 10/63 = 16%)
+reason : {'none': 53, 'autre_faute_ou_essai_non_termine': 7, 'redescente_ou_appui_cuisses': 2, 'autre_faute_ou_essai_non_termine|verrouillage_final|redescente_ou_appui_cuisses': 1}
+confidence min : 0.800

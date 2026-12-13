@@ -1,0 +1,92 @@
+$ src.opl_results --meet epf/2310 --sex M --weight-class 120+ --division Open --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/opl_attempts_M120+.csv --lift Deadlift --cached
+12 athlètes, 36 essais → data/annotations/videos/mYEfLA5VBYE/deadlift/opl_attempts_M120+.csv
+résultats : {'good': 26, 'no_lift': 9, 'missing': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_banners --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/mYEfLA5VBYE.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/lower_third.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/banners_ocr.csv
+#  1 1:55:20.57  DEN | SIMONSEN | essai 1 @ 270.0 | curr:270.0 empt:- empt:-
+#  2 1:56:38.57  ITAL | CRAVED! | essai 1 @ 280.0 | curr:280.0 empt:- empt:-
+#  3 1:57:13.07  FINL | MANSUKOSKI | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  4 1:57:49.07  AUS | WUERFLINGER | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  5 1:58:32.60  POL | JUSZCZYK | essai 1 @ 300.0 | curr:300.0 empt:- empt:-
+#  6 1:59:25.10  bandeau non trouvé
+#  7 2:00:35.60  BEL | RINGOOT | essai 1 @ 320.0 | curr:320.0 empt:- empt:-
+#  8 2:01:32.60  ESTC | RAST | essai 1 @ 325.0 | curr:325.0 empt:- empt:-
+#  9 2:02:23.60  FINL | SAARIO | essai 1 @ 330.0 | curr:330.0 empt:- empt:-
+# 10 2:03:19.10  FRA |  | essai 1 @ 340.0 | curr:340.0 empt:- empt:-
+# 11 2:04:10.10  TUR | KOCAK | essai 1 @ 350.0 | curr:350.0 empt:- empt:-
+# 12 2:05:04.10  GEO | SAMKHARADZE | essai 1 @ 380.0 | curr:380.0 empt:- empt:-
+# 13 2:06:31.10  DEN | SIMONSEN | essai 2 @ 285.0 | good:- curr:285.0 empt:-
+# 14 2:07:35.60  ITAL | CRAVED! | essai 2 @ 300.0 | good:280.0 curr:300.0 empt:-
+# 15 2:08:29.60  POL | JUSZCZYK | essai 2 @ 312.5 | good:300.0 curr:312.5 empt:-
+# 16 2:09:26.60  GRE | THOMPSON | essai 2 @ 325.0 | good:310.0 curr:325.0 empt:-
+# 17 2:10:11.60  AUS | WUERFLINGER | essai 2 @ 325.0 | good:300.0 curr:325.0 empt:-
+# 18 2:10:50.60  FINL | MANSUKOSKI | essai 2 @ 335.0 | good:300.0 curr:335.0 empt:-
+# 19 2:12:02.60  BEL | RINGOOT | essai 2 @ 345.0 | good:320.0 curr:345.0 empt:-
+# 20 2:12:58.13  FINL | SAARIO | essai 2 @ 350.0 | good:330.0 curr:350.0 empt:-
+# 21 2:13:41.63  ESTC | RAST | essai 2 @ 350.0 | good:325.0 curr:350.0 empt:-
+# 22 2:14:43.10  FRA |  | essai 2 @ 365.0 | good:340.0 curr:365.0 empt:-
+# 23 2:15:40.13  TUR | KOCAK | essai 2 @ 370.0 | good:350.0 curr:370.0 empt:-
+# 24 2:16:43.10  GEO | SAMKHARADZE | essai 2 @ 398.0 | good:380.0 curr:398.0 empt:-
+# 25 2:18:14.60  DEN | SIMONSEN | essai 3 @ 292.5 | good:270.0 good:286.0 curr:292.5
+# 26 2:19:16.10  POL | JUSZCZYK | essai 3 @ 312.5 | good:300.0 no_l:312.5 curr:312.5
+# 27 2:20:31.13  ITAL | CRAVEDI | essai 3 @ 315.0 | good:280.0 good:300.0 curr:315.0
+# 28 2:21:41.63  GRE | THOMPSON | essai 3 @ 330.0 | good:310.0 good:325.0 curr:330.0
+# 29 2:22:38.60  AUS | WUERFLINGER | essai 3 @ 345.0 | good:300.0 good:325.0 curr:345.0
+# 30 2:25:01.53  ESTC | RAST | essai 3 @ 350.0 | good:325.0 no_l:350.0 curr:350.0  [2 apparitions du bandeau dans la fenêtre, la dernière est gardée]
+# 31 2:26:01.10  FINL | MANSUKOSKI | essai 3 @ 355.0 | good:300.0 good:335.0 curr:355.0
+# 32 2:26:53.60  FINL | SAARIO | essai 3 @ 360.0 | good:330.0 good:350.0 curr:360.0
+# 33 2:28:40.13  bandeau non trouvé
+# 34 2:30:04.13  TUR | KOCAK | essai 3 @ 400.5 | good:350.0 good:370.0 curr:400.5
+→ data/annotations/videos/mYEfLA5VBYE/deadlift/banners_ocr.csv  (32/34 bandeaux lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=mYEfLA5VBYE
+vagues : [9] athlètes → 26 essais OPL attendus ; 34 verdicts détectés
+  vague 1 : Martin Simonsen, Nuutti Mansukoski, Christoph Würflinger, Jacek Juszczyk, Steve Ringoot, Jari Saario, Cenk Koçak, Temur Samkharadze, Aaron Thompson #1
+alignés : 26 ; confiance < 0.8 : 10
+accord détection ↔ OPL : 26/26 = 100.0%
+cases du bandeau ↔ OPL : 16/17
+  note : vague 1, round 1 : égalité à 300 kg entre Nuutti Mansukoski, Christoph Würflinger, Jacek Juszczyk → ordre observé
+  note : vague 1, round 2 : égalité à 325 kg entre Aaron Thompson #1, Christoph Würflinger → ordre observé
+trous : [2, 8, 10, 14, 21, 22, 27, 33] []
+→ data/annotations/videos/mYEfLA5VBYE/deadlift/aligned.csv, data/annotations/videos/mYEfLA5VBYE/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/mYEfLA5VBYE.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/tartu2023/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/clips.csv --prefix dl --preset veryfast
+mYEfLA5VBYE_dl_001  1:54:55.60 → 1:55:19.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_002  1:56:13.60 → 1:56:37.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_003  1:56:48.10 → 1:57:12.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_004  1:57:24.10 → 1:57:48.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_005  1:58:07.60 → 1:58:31.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_006  1:59:00.10 → 1:59:24.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_007  2:00:10.60 → 2:00:34.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_008  2:01:07.60 → 2:01:31.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_009  2:01:58.60 → 2:02:22.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_010  2:02:54.10 → 2:03:18.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_011  2:03:45.10 → 2:04:09.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_012  2:04:39.10 → 2:05:03.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_013  2:06:06.10 → 2:06:30.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_014  2:07:10.60 → 2:07:34.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_015  2:08:04.60 → 2:08:28.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_016  2:09:01.60 → 2:09:25.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_017  2:09:46.60 → 2:10:10.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_018  2:10:25.60 → 2:10:49.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_019  2:11:37.60 → 2:12:01.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_020  2:12:33.13 → 2:12:57.13  (24.0 s, pre)
+mYEfLA5VBYE_dl_021  2:13:16.63 → 2:13:40.63  (24.0 s, pre)
+mYEfLA5VBYE_dl_022  2:14:18.10 → 2:14:42.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_023  2:15:15.13 → 2:15:39.13  (24.0 s, pre)
+mYEfLA5VBYE_dl_024  2:16:18.10 → 2:16:42.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_025  2:17:49.60 → 2:18:13.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_026  2:18:51.10 → 2:19:15.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_027  2:20:06.13 → 2:20:30.13  (24.0 s, pre)
+mYEfLA5VBYE_dl_028  2:21:16.63 → 2:21:40.63  (24.0 s, pre)
+mYEfLA5VBYE_dl_029  2:22:13.60 → 2:22:37.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_030  2:24:36.53 → 2:25:00.53  (24.0 s, pre)
+mYEfLA5VBYE_dl_031  2:25:36.10 → 2:26:00.10  (24.0 s, pre)
+mYEfLA5VBYE_dl_032  2:26:28.60 → 2:26:52.60  (24.0 s, pre)
+mYEfLA5VBYE_dl_033  2:28:15.13 → 2:28:39.13  (24.0 s, pre)
+mYEfLA5VBYE_dl_034  2:29:39.13 → 2:30:03.13  (24.0 s, pre)
+→ data/annotations/videos/mYEfLA5VBYE/deadlift/clips.csv (34 clips, 13.6 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/mYEfLA5VBYE/deadlift/lifts.csv
+26 clips → data/annotations/videos/mYEfLA5VBYE/deadlift/lifts.csv
+result : {'good': 19, 'no_lift': 6, 'unknown': 1}  (refusés : 6/26 = 23%)
+reason : {'none': 19, 'autre_faute_ou_essai_non_termine': 5, 'verrouillage_final': 1, 'unknown': 1}
+confidence min : 0.300

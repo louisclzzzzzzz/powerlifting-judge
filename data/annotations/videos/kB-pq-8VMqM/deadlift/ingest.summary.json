@@ -1,0 +1,80 @@
+{
+  "video_id": "kB-pq-8VMqM",
+  "lift": "deadlift",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "F,M 76,120 Open",
+  "section": {
+    "n_all": 198,
+    "n_section": 67,
+    "section_index": 2,
+    "first_t": 9325.833,
+    "last_t": 13264.6,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 63,
+    "total": 66,
+    "rate": 0.9545,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 49,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 3,
+        "opl_no_lift": 14
+      }
+    }
+  },
+  "n_low_confidence": 3,
+  "unmatched_detections": [
+    29
+  ],
+  "disagreements": [
+    {
+      "det_id": 20,
+      "t_verdict_hms": "2:50:52.43",
+      "athlete": "Eleonora Spisni",
+      "attempt": 2.0,
+      "lights": "RWR",
+      "cards": "B-R",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 54,
+      "t_verdict_hms": "3:25:26.33",
+      "athlete": "Siim Salin",
+      "attempt": 2.0,
+      "lights": "WRR",
+      "cards": "-RR",
+      "opl_result": "good",
+      "banner_result": "good"
+    },
+    {
+      "det_id": 63,
+      "t_verdict_hms": "3:35:39.67",
+      "athlete": "Mateusz Grzesik",
+      "attempt": 3.0,
+      "lights": "RWR",
+      "cards": "Y-B",
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 66,
+  "results": {
+    "good": 51,
+    "no_lift": 14,
+    "unknown": 1
+  },
+  "lights": {
+    "WWW": 37,
+    "WWR": 11,
+    "RRR": 11,
+    "RWR": 3,
+    "WRR": 3,
+    "WRW": 1
+  }
+}

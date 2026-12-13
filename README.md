@@ -391,6 +391,38 @@ dépendance de plus. Il n'écoute que sur 127.0.0.1.
   valeurs pré-remplies par Claude). Détails : [REPORT.md](REPORT.md).
 
 
+## Développé couché et soulevé de terre (13 déc. 2026)
+
+Même chaîne que le squat, sur les mêmes vidéos : le scan des lumières (`verdicts_all.csv`) couvre
+déjà les trois mouvements, séparés par des pauses de plus de 6 min.
+
+| Étape | Commande | Sortie |
+|---|---|---|
+| Ingestion d'un mouvement | `python -m src.ingest_video <id> --lift bench` (ou `deadlift`) | `data/annotations/videos/<id>/<lift>/` |
+| Toutes les vidéos | `scripts/queue_lifts_ingest.sh` | idem, `logs/ingest_<lift>_<id>.log` |
+| Fusion | `python -m src.merge_dataset --lift bench` | `data/annotations/bench_v1.csv`, `deadlift_v1.csv` |
+| Pose 2D (venv `.venv-mlx`) | `python -m src.lift_pose extract --shard k/3` | `data/features/pose_lift/<clip>.npz` |
+| Variables squelette | `python -m src.lift_features features --lift bench` | `data/features/lift_features__bench.csv` |
+| Moments pour V-JEPA | `python -m src.lift_features moments --lift bench` | `data/annotations/bench_v1_moments.csv` |
+| Évaluation | `python -m src.lift_features evaluate --lift bench` | `data/predictions/lift_eval__bench.*` |
+| Planche de contrôle | `python -m src.lift_features sheet --lift bench --clips <id> …` | `data/frames/sheet_bench.jpg` |
+| Sonde V-JEPA 2 | `python -m src.vjepa_probe --dataset bench_v1_moments.csv extract` puis `probe --cv athlete` | `data/predictions/vjepa2_probe__vitl__bench_v1_moments__*` |
+
+Différences avec le squat :
+- `--lift` choisit la 2e ou la 3e partie du scan des lumières, la colonne OPL (`best3_kg` en plus
+  des essais), le préfixe des clips (`_bp_`, `_dl_`) et la section de `configs/card_mapping.yaml`.
+- Motifs (règlement IPF 2025, art. 2.9, 4.2 et 4.3) :
+  - bench : rouge = barre pas posée sur la poitrine ; bleu = redescente pendant la poussée ou bras
+    non verrouillés ; jaune = signaux, fessiers ou tête décollés, pieds, suiveurs, essai non terminé ;
+  - deadlift : rouge = verrouillage final (genoux, épaules) ; bleu = redescente ou appui sur les
+    cuisses ; jaune = reposer avant le signal, pas de contrôle, pieds, essai non terminé.
+- Badges de Reno : seule la couleur du carton est traduite (« YELLOW CARD » → motif jaune).
+- Bandeau propre au mouvement si besoin : `configs/broadcasts/<retransmission>/lower_third_<lift>.yaml`
+  (Commonwealth : le gabarit cherche la case « BENCH » ou « DEADLIFT »).
+- Pas de revue manuelle ni de moments annotés : les moments clés viennent du squelette (début du
+  mouvement, point bas ou verrouillage, fin).
+- Pose accélérée (`src/fast_det.py`) : YOLOX et RTMPose sur CoreML, résultats identiques au CPU.
+
 ## Arborescence
 
 ```

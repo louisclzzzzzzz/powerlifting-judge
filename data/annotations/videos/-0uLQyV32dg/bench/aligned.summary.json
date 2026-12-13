@@ -1,0 +1,69 @@
+{
+  "n_detected": 41,
+  "n_opl_attempts_group": 42,
+  "n_aligned": 41,
+  "n_low_confidence": 4,
+  "verdict_agreement": {
+    "agree": 41,
+    "total": 41,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 34,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 25,
+    "total": 25
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Johanna Arevalo",
+      "Tiffany Tran #1",
+      "Megumi Saito",
+      "Katie Paskin",
+      "Hatsumi Inui",
+      "Claudia Sherman",
+      "Kana Koyama",
+      "Becky Revalk",
+      "Yuka Ueno",
+      "Martina Pisano",
+      "Thao Pham #1",
+      "Stef Kean",
+      "Elisa Guidi",
+      "Britt Kapteina"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 60 kg entre Claudia Sherman, Kana Koyama → ordre observé",
+    "vague 1, round 1 : égalité à 62.5 kg entre Becky Revalk, Yuka Ueno → ordre observé",
+    "vague 1, round 1 : égalité à 67.5 kg entre Martina Pisano, Thao Pham #1 → ordre observé",
+    "vague 1, round 2 : égalité à 57.5 kg entre Britt Kapteina, Katie Paskin, Tiffany Tran #1 → ordre observé",
+    "vague 1, round 2 : égalité à 60 kg entre Megumi Saito, Hatsumi Inui → ordre observé",
+    "vague 1, round 2 : égalité à 65 kg entre Becky Revalk, Claudia Sherman, Yuka Ueno → ordre observé",
+    "vague 1, round 2 : égalité à 70 kg entre Martina Pisano, Thao Pham #1 → ordre observé",
+    "vague 1, round 2 : égalité à 77.5 kg entre Stef Kean, Elisa Guidi → ordre observé",
+    "vague 1, round 3 : égalité à 60 kg entre Katie Paskin, Tiffany Tran #1 → ordre observé",
+    "vague 1, round 3 : égalité à 62.5 kg entre Megumi Saito, Hatsumi Inui → ordre observé",
+    "vague 1, round 3 : égalité à 65 kg entre Claudia Sherman, Kana Koyama → ordre observé",
+    "vague 1, round 3 : égalité à 67.5 kg entre Becky Revalk, Yuka Ueno → ordre observé",
+    "vague 1, round 3 : égalité à 72.5 kg entre Martina Pisano, Thao Pham #1 → ordre observé",
+    "vague 1, round 1 : égalité à 55 kg entre Megumi Saito, Katie Paskin, Britt Kapteina → ordre NON observé (tirage inconnu), choisi par l'alignement : Britt Kapteina, Megumi Saito, Katie Paskin",
+    "vague 1, round 3 : égalité à 80 kg entre Elisa Guidi, Stef Kean → ordre NON observé (tirage inconnu), choisi par l'alignement : Elisa Guidi, Stef Kean"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": [
+    {
+      "athlete": "Stef Kean",
+      "attempt": 3
+    }
+  ]
+}

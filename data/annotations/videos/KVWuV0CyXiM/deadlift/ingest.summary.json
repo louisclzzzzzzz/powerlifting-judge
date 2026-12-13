@@ -1,0 +1,58 @@
+{
+  "video_id": "KVWuV0CyXiM",
+  "lift": "deadlift",
+  "broadcast": "malaga2025",
+  "meet": "epf/2506",
+  "category": "M 93,105 Open",
+  "section": {
+    "n_all": 139,
+    "n_section": 46,
+    "section_index": 2,
+    "first_t": 6790.433,
+    "last_t": 9678.2,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 43,
+    "total": 44,
+    "rate": 0.9773,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 31,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "n_low_confidence": 5,
+  "unmatched_detections": [
+    30.0,
+    44.0
+  ],
+  "disagreements": [
+    {
+      "det_id": 38.0,
+      "t_verdict_hms": "2:29:49.03",
+      "athlete": "Corentin Clément",
+      "attempt": 2.0,
+      "lights": "WWW",
+      "cards": "---",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "n_clips": 44,
+  "results": {
+    "good": 31,
+    "no_lift": 13
+  },
+  "lights": {
+    "WWW": 30,
+    "RRR": 11,
+    "WWR": 2,
+    "RWR": 1
+  }
+}

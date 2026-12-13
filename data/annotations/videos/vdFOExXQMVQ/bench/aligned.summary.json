@@ -1,0 +1,70 @@
+{
+  "n_detected": 60,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 8,
+  "verdict_agreement": {
+    "agree": 54,
+    "total": 54,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 47,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Eero Ruokoski",
+      "Ajay Mulhern",
+      "Jakub Naguszewski",
+      "Odysseas Markou",
+      "Finn O'Farrell",
+      "Ryan Musto",
+      "Gintaras Variakojis",
+      "Ivan Gabaldon Saez",
+      "Pavel Benda",
+      "Trevor Klein"
+    ],
+    [
+      "Najeeb Alkooheji",
+      "Mohammed Abousinan",
+      "Samuel St-Pierre",
+      "Josh Berriman",
+      "Benjamin Parraguez",
+      "Bjorn Andre Sutterud Westbye",
+      "Joshua Ngoka",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Guan-Ting Ke",
+    "Kristiaan Ten"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 165 kg entre Finn O'Farrell, Ryan Musto → ordre observé",
+    "vague 1, round 1 : égalité à 167.5 kg entre Gintaras Variakojis, Ivan Gabaldon Saez → ordre observé",
+    "vague 1, round 2 : égalité à 180 kg entre Ivan Gabaldon Saez, Ryan Musto → ordre observé",
+    "vague 2, round 2 : égalité à 192.5 kg entre Samuel St-Pierre, Josh Berriman → ordre observé",
+    "vague 2, round 3 : égalité à 197.5 kg entre Samuel St-Pierre, Josh Berriman → ordre observé"
+  ],
+  "unmatched_detections": [
+    3,
+    14,
+    25,
+    38,
+    47,
+    54
+  ],
+  "unmatched_opl": []
+}

@@ -1,0 +1,113 @@
+{
+  "lift": "deadlift",
+  "n": 1160,
+  "n_refus": 192,
+  "n_inverses": 16,
+  "athletes": 381,
+  "retransmissions": {
+    "reno2026": 786,
+    "malaga2025": 108,
+    "commonwealth2026": 78,
+    "malta2026": 63,
+    "maltajr2024": 52,
+    "croatia2024": 48,
+    "tartu2023": 25
+  },
+  "motifs": {
+    "autre_faute_ou_essai_non_termine": 138,
+    "verrouillage_final": 12,
+    "redescente_ou_appui_cuisses": 12,
+    "unknown": 11,
+    "verrouillage_final|redescente_ou_appui_cuisses": 6,
+    "redescente_ou_appui_cuisses|autre_faute_ou_essai_non_termine": 3,
+    "autre_faute_ou_essai_non_termine|verrouillage_final|redescente_ou_appui_cuisses": 2,
+    "verrouillage_final|autre_faute_ou_essai_non_termine": 2,
+    "autre_faute_ou_essai_non_termine|verrouillage_final": 2,
+    "autre_faute_ou_essai_non_termine|redescente_ou_appui_cuisses": 1,
+    "verrouillage_final|autre_faute_ou_essai_non_termine|redescente_ou_appui_cuisses": 1,
+    "verrouillage_final|redescente_ou_appui_cuisses|autre_faute_ou_essai_non_termine": 1,
+    "redescente_ou_appui_cuisses|verrouillage_final": 1
+  },
+  "cycle_trouve": 0.8163793103448276,
+  "termine_squelette": 785,
+  "refus_termine_squelette": 104,
+  "plafond_arbitres": {
+    "arbitre_seul_ba": 0.945,
+    "majorite_ba": 0.975,
+    "non_unanimes": 0.105
+  },
+  "par_retransmission": {
+    "commonwealth2026": {
+      "n": 78,
+      "n_refus": 13,
+      "auc_essai": 0.869,
+      "auc_squelette": 0.611,
+      "auc_squelette_contexte": 0.834
+    },
+    "croatia2024": {
+      "n": 48,
+      "n_refus": 7,
+      "auc_essai": 0.89,
+      "auc_squelette": 0.913,
+      "auc_squelette_contexte": 0.948
+    },
+    "malaga2025": {
+      "n": 108,
+      "n_refus": 26,
+      "auc_essai": 0.733,
+      "auc_squelette": 0.75,
+      "auc_squelette_contexte": 0.784
+    },
+    "malta2026": {
+      "n": 63,
+      "n_refus": 10,
+      "auc_essai": 0.777,
+      "auc_squelette": 0.736,
+      "auc_squelette_contexte": 0.774
+    },
+    "maltajr2024": {
+      "n": 52,
+      "n_refus": 13,
+      "auc_essai": 0.814,
+      "auc_squelette": 0.671,
+      "auc_squelette_contexte": 0.787
+    },
+    "reno2026": {
+      "n": 786,
+      "n_refus": 117,
+      "auc_essai": 0.781,
+      "auc_squelette": 0.744,
+      "auc_squelette_contexte": 0.831
+    },
+    "tartu2023": {
+      "n": 25,
+      "n_refus": 6,
+      "auc_essai": 0.807,
+      "auc_squelette": 0.649,
+      "auc_squelette_contexte": 0.781
+    }
+  },
+  "variables_squelette": [
+    "dl_track_frac",
+    "dl_n_cuts",
+    "dl_conf_legs",
+    "dl_found",
+    "dl_rise",
+    "dl_bar_top",
+    "dl_ascent_s",
+    "dl_hold_s",
+    "dl_lower_s",
+    "dl_v_up_max",
+    "dl_v_min_ascent",
+    "dl_n_stalls",
+    "dl_v_down_max",
+    "dl_knee_top",
+    "dl_hip_top",
+    "dl_lean_top",
+    "dl_hip_height_top",
+    "dl_knee_start",
+    "dl_knee_rebend",
+    "dl_feet_move",
+    "dl_end_margin_s"
+  ]
+}

@@ -1,0 +1,22 @@
+source_url,det_id,t_verdict,t_verdict_hms,athlete,country,flight,attempt,load_kg,opl_result,banner_result,detected_decision,agree,lights,cards,ocr_country,ocr_name,ocr_attempt,ocr_load,name_score,confidence,candidates,notes
+https://www.youtube.com/watch?v=9g2Twr_iYcg,1.0,6676.7,1:51:16.70,Matteo Xaxa,Italy,1,1,210.0,good,good,good,True,WWW,,,MATTEO XAXA,1.0,210.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,2.0,6720.233,1:52:00.23,Tsunao Kudou,Japan,1,1,210.0,good,good,good,True,WWW,,,TSUNAO KUDOU,1.0,210.0,1.0,0.8,Tsunao Kudou#1 210kg (0.80) | Raúl Osuna Sánchez-Infante#1 210kg (0.76) | Matteo Xaxa#1 210kg (0.51),pays non lu ; ambigu : voir candidates
+https://www.youtube.com/watch?v=9g2Twr_iYcg,3.0,6776.533,1:52:56.53,Iván Cancel,Puerto Rico,1,1,210.0,good,good,good,True,WWR,,,IVAN CANCEL,1.0,210.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,4.0,6812.867,1:53:32.87,Shawn Frasquillo,USA,1,1,215.0,good,good,good,True,WWW,,,SHAWN FRASQUILLO,1.0,215.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,5.0,6839.833,1:53:59.83,Bill Tenerelli,USA,1,1,220.0,good,good,good,True,WWW,,,WILLIAM TENERELLI,1.0,220.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,6.0,6882.233,1:54:42.23,Brice Bourdeau,Canada,1,1,220.0,good,good,good,True,WWW,,,BRICE BOURDEAU,1.0,220.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,7.0,6935.467,1:55:35.47,Matteo Xaxa,Italy,1,2,217.5,good,good,good,True,WWW,,,MATTEO XAXA,2.0,217.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,8.0,6997.733,1:56:37.73,Iván Cancel,Puerto Rico,1,2,217.5,good,good,good,True,WWW,,,IVAN CANCEL,2.0,217.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,9.0,7046.967,1:57:26.97,Tsunao Kudou,Japan,1,2,225.0,good,good,good,True,WWW,,,TSUNAO KUDOU,2.0,225.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,10.0,7079.067,1:57:59.07,Shawn Frasquillo,USA,1,2,225.0,good,good,good,True,WWW,,,SHAWN FRASQUILLO,2.0,225.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,11.0,7108.733,1:58:28.73,Bill Tenerelli,USA,1,2,232.5,good,good,good,True,WRW,,,WILLIAM TENERELLI,2.0,232.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,12.0,7155.933,1:59:15.93,Brice Bourdeau,Canada,1,2,240.0,good,good,good,True,WWW,,,BRICE BOURDEAU,2.0,240.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,13.0,7240.533,2:00:40.53,Iván Cancel,Puerto Rico,1,3,222.5,good,,good,True,WWW,,,IVAN CANCEL,3.0,222.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,14.0,7307.233,2:01:47.23,Matteo Xaxa,Italy,1,3,225.0,no_lift,,no_lift,True,RRR,,,MATTEO XAXA,3.0,225.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,15.0,7389.133,2:03:09.13,Tsunao Kudou,Japan,1,3,237.5,no_lift,,good,False,WWR,,,TSUNAO KUDOU,3.0,237.5,1.0,0.8,,"pays non lu ; désaccord : lumières WWR (good), OPL no_lift, pas de bandeau ultérieur pour confirmer → décision non unanime vraisemblablement inversée par le jury (art. 8.1 §9) ; motif de l'inversion non affiché"
+https://www.youtube.com/watch?v=9g2Twr_iYcg,16.0,7448.0,2:04:08.00,Shawn Frasquillo,USA,1,3,237.5,good,,good,True,WWW,,,SHAWN FRASQUILLO,3.0,237.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,17.0,7499.433,2:04:59.43,Bill Tenerelli,USA,1,3,245.5,no_lift,,no_lift,True,RRR,,,WILLIAM TENERELLI,3.0,245.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,18.0,7557.5,2:05:57.50,Brice Bourdeau,Canada,1,3,255.0,good,,good,True,WWW,,,BRICE BOURDEAU,3.0,255.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,19.0,7872.333,2:11:12.33,Jorge Gutho Pereira de Paula Mendes,Brazil,2,1,245.0,good,,good,True,WWW,,,J DE PAULA MEND,1.0,245.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Jorge Gutho Pereira de Paula Mendes,Brazil,2,2,252.5,no_lift,,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo
+https://www.youtube.com/watch?v=9g2Twr_iYcg,,,,Jorge Gutho Pereira de Paula Mendes,Brazil,2,3,252.5,no_lift,,,,,,,,,,,0.0,,essai OPL sans verdict détecté dans la vidéo

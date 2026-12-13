@@ -1,0 +1,25 @@
+source_url,det_id,t_verdict,t_verdict_hms,athlete,country,flight,attempt,load_kg,opl_result,banner_result,detected_decision,agree,lights,cards,ocr_country,ocr_name,ocr_attempt,ocr_load,name_score,confidence,candidates,notes
+https://www.youtube.com/watch?v=vwoCgTdPq04,1,6594.233,1:49:54.23,Tania Reiher,Thailand,1.0,1.0,57.5,good,good,good,True,WWW,,,TANIA REIHER,1.0,57.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,2,6645.767,1:50:45.77,Kylie Dwyer,Australia,1.0,1.0,60.0,good,good,good,True,WWW,,,KYLIE DWYER,1.0,60.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,3,6708.133,1:51:48.13,Amelie Mayo,Canada,1.0,1.0,65.0,good,good,good,True,WWW,,,AMELIE MAYO,1.0,65.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,4,6752.5,1:52:32.50,Maare Kauppinen,Finland,1.0,1.0,70.0,good,good,good,True,WWW,,,MAARE KAUPPINEN,1.0,70.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,5,6835.367,1:53:55.37,Bobby-Jo Williamson,New Zealand,1.0,1.0,82.5,good,good,good,True,WWW,,,BOBBY-JO WILLIAMSON,1.0,82.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,6,6888.233,1:54:48.23,Siri Hoogen,USA,1.0,1.0,82.5,good,good,good,True,WWW,,,SIRI HOOGEN,1.0,82.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,7,6962.767,1:56:02.77,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,8,7005.333,1:56:45.33,Joah Iannotta,USA,1.0,1.0,105.0,good,good,good,True,WWW,,,JOAH IANNOTTA,1.0,105.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,9,7064.4,1:57:44.40,Tania Reiher,Thailand,1.0,2.0,62.5,good,good,good,True,WWW,,,TANIA REIHER,2.0,62.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,10,7118.133,1:58:38.13,Kylie Dwyer,Australia,1.0,2.0,65.0,good,good,good,True,WWW,,,KYLIE DWYER,2.0,65.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,11,7167.633,1:59:27.63,Amelie Mayo,Canada,1.0,2.0,70.0,good,good,good,True,WWW,,,AMELIE MAYO,2.0,70.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,12,7225.233,2:00:25.23,Maare Kauppinen,Finland,1.0,2.0,75.0,good,good,good,True,WWW,,,MAARE KAUPPINEN,2.0,75.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,13,7296.7,2:01:36.70,Bobby-Jo Williamson,New Zealand,1.0,2.0,85.0,good,good,good,True,WWW,,,BOBBY-JO WILLIAMSON,2.0,85.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,14,7351.633,2:02:31.63,Siri Hoogen,USA,1.0,2.0,87.5,good,good,good,True,WWW,,,SIRI HOOGEN,2.0,87.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,15,7422.467,2:03:42.47,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,16,7467.367,2:04:27.37,Joah Iannotta,USA,1.0,2.0,110.0,good,good,good,True,WWW,,,JOAH IANNOTTA,2.0,110.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,17,7531.333,2:05:31.33,Tania Reiher,Thailand,1.0,3.0,65.0,no_lift,,no_lift,True,RRR,,,TANIA REIHER,3.0,65.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,18,7592.533,2:06:32.53,Kylie Dwyer,Australia,1.0,3.0,70.0,good,,good,True,WWW,,,KYLIE DWYER,3.0,70.0,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,19,7639.433,2:07:19.43,Amelie Mayo,Canada,1.0,3.0,72.5,no_lift,,no_lift,True,RRR,,,AMELIE MAYO,3.0,72.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,20,7704.167,2:08:24.17,Maare Kauppinen,Finland,1.0,3.0,80.0,no_lift,,no_lift,True,RRR,,,MAARE KAUPPINEN,3.0,,1.0,0.6,Maare Kauppinen#3 80kg (0.60) | Cicera Batista Tavares#3 95kg (0.45) | Anne Turunen#3 87.5kg (0.43),pays non lu ; charge non lu ; ambigu : voir candidates
+https://www.youtube.com/watch?v=vwoCgTdPq04,21,7777.133,2:09:37.13,Bobby-Jo Williamson,New Zealand,1.0,3.0,87.5,no_lift,,no_lift,True,RRR,,,BOBBY-JO WILLIAMSON,3.0,87.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,22,7835.8,2:10:35.80,Siri Hoogen,USA,1.0,3.0,92.5,good,,good,True,WWW,,,SIRI HOOGEN,3.0,92.5,1.0,0.8,,pays non lu
+https://www.youtube.com/watch?v=vwoCgTdPq04,23,7903.267,2:11:43.27,unknown,,,,,,,good,,WWW,,,,,,,0.0,,verdict détecté sans essai OPL correspondant dans la séquence attendue (fausse détection ou athlète hors groupe)
+https://www.youtube.com/watch?v=vwoCgTdPq04,24,7957.4,2:12:37.40,Joah Iannotta,USA,1.0,3.0,112.5,good,,good,True,WWW,,,JOAH IANNOTTA,3.0,112.5,1.0,0.8,,pays non lu

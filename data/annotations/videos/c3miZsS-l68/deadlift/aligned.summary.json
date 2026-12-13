@@ -1,0 +1,75 @@
+{
+  "n_detected": 54,
+  "n_opl_attempts_group": 54,
+  "n_aligned": 54,
+  "n_low_confidence": 3,
+  "verdict_agreement": {
+    "agree": 53,
+    "total": 54,
+    "rate": 0.9815,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 41,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 12
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 36,
+    "total": 36
+  },
+  "disagreements": [
+    {
+      "det_id": 15,
+      "t_verdict_hms": "2:36:45.20",
+      "athlete": "Darren Greville",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    }
+  ],
+  "flights": [
+    [
+      "Darren Greville",
+      "Tony Nikkel",
+      "Frédéric Spitz",
+      "Scott Robertson",
+      "Pjotr van den Hoek",
+      "Jan Altersten",
+      "Ryan J Stills"
+    ],
+    [
+      "Daniel Velazquez",
+      "Nicolás Urioste",
+      "Dagbjartur Finnsson",
+      "Karel Rada #1",
+      "Craig McMillan",
+      "Darren Scarfe",
+      "Peter Michaud",
+      "Kenneth Cameron",
+      "Bob Eucker",
+      "Sean Manders",
+      "Ichinnorov Teskhuu"
+    ]
+  ],
+  "not_in_video": [
+    "Robert Fuller",
+    "Roger Rogers"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 260 kg entre Scott Robertson, Pjotr van den Hoek → ordre observé",
+    "vague 2, round 1 : égalité à 260 kg entre Darren Scarfe, Peter Michaud → ordre observé",
+    "vague 2, round 3 : égalité à 250 kg entre Nicolás Urioste, Dagbjartur Finnsson → ordre observé",
+    "vague 2, round 3 : égalité à 275 kg entre Craig McMillan, Peter Michaud → ordre observé",
+    "vague 1, round 2 : égalité à 272.5 kg entre Scott Robertson, Pjotr van den Hoek, Frédéric Spitz → ordre NON observé (tirage inconnu), choisi par l'alignement : Scott Robertson, Pjotr van den Hoek, Frédéric Spitz",
+    "vague 1, round 3 : égalité à 280 kg entre Scott Robertson, Frédéric Spitz → ordre NON observé (tirage inconnu), choisi par l'alignement : Scott Robertson, Frédéric Spitz"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

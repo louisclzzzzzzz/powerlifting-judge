@@ -1,0 +1,57 @@
+{
+  "video_id": "IzxiCh9mlXI",
+  "lift": "deadlift",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "F 47,52,57,63 Masters 3",
+  "section": {
+    "n_all": 186,
+    "n_section": 63,
+    "section_index": 2,
+    "first_t": 8891.067,
+    "last_t": 12886.467,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 62,
+    "total": 63,
+    "rate": 0.9841,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "n_low_confidence": 0,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 21,
+      "t_verdict_hms": "2:47:17.37",
+      "athlete": "Ellen Frissen",
+      "attempt": 3,
+      "lights": "RWR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 63,
+  "results": {
+    "good": 54,
+    "no_lift": 9
+  },
+  "lights": {
+    "WWW": 48,
+    "RRR": 9,
+    "WRW": 2,
+    "RWW": 2,
+    "RWR": 1,
+    "WWR": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "n_detected": 64,
+  "n_opl_attempts_group": 48,
+  "n_aligned": 48,
+  "n_low_confidence": 20,
+  "verdict_agreement": {
+    "agree": 48,
+    "total": 48,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 41,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 7
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 32,
+    "total": 32
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Jelena Ivančić",
+      "Anna Kronborg Haar",
+      "Bianca Sullivan",
+      "Katja Jørgensen",
+      "Ziana Azariah",
+      "Erholove Izobodo-John"
+    ],
+    [
+      "Þorbjörg Matthíasdóttir",
+      "Mónika Lovas",
+      "Victoria Cavalier-Hirth",
+      "Stefanie Gierlinger",
+      "Matilda Hjälle",
+      "Amélie Mierger"
+    ],
+    [
+      "Martin Simonsen",
+      "Thorsteinn Ottarsson",
+      "Steve Ringoot",
+      "Temur Samkharadze"
+    ]
+  ],
+  "not_in_video": [
+    "Alison O'Reilly",
+    "Claudia Zamora Ferrus",
+    "Giada Palma",
+    "Patrík Korčok",
+    "Rubén Rico Martín",
+    "Sonita Muluh"
+  ],
+  "tie_notes": [
+    "vague 2, round 1 : égalité à 180 kg entre Mónika Lovas, Victoria Cavalier-Hirth → ordre observé",
+    "vague 2, round 2 : égalité à 215 kg entre Stefanie Gierlinger, Matilda Hjälle → ordre observé",
+    "vague 1, round 1 : égalité à 237.5 kg entre Ziana Azariah, Erholove Izobodo-John → ordre NON observé (tirage inconnu), choisi par l'alignement : Ziana Azariah, Erholove Izobodo-John",
+    "vague 1, round 2 : égalité à 250 kg entre Erholove Izobodo-John, Ziana Azariah → ordre NON observé (tirage inconnu), choisi par l'alignement : Ziana Azariah, Erholove Izobodo-John"
+  ],
+  "unmatched_detections": [
+    3,
+    5,
+    6,
+    12,
+    14,
+    15,
+    21,
+    22,
+    24,
+    34,
+    41,
+    48,
+    52,
+    56,
+    58,
+    63
+  ],
+  "unmatched_opl": []
+}

@@ -1,0 +1,86 @@
+{
+  "n_detected": 63,
+  "n_opl_attempts_group": 63,
+  "n_aligned": 63,
+  "n_low_confidence": 8,
+  "verdict_agreement": {
+    "agree": 61,
+    "total": 63,
+    "rate": 0.9683,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 53,
+        "opl_no_lift": 2
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 8
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 42,
+    "total": 42
+  },
+  "disagreements": [
+    {
+      "det_id": 27,
+      "t_verdict_hms": "1:42:06.03",
+      "athlete": "Harri Hagfors",
+      "attempt": 3,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 44,
+      "t_verdict_hms": "1:58:27.70",
+      "athlete": "Harold Veilleux",
+      "attempt": 1,
+      "lights": "WRW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "Stokeley Sawyers",
+      "Luis Zerpa",
+      "Jose Manuel Selem Ramirez",
+      "Harri Hagfors",
+      "Privat Madienguela",
+      "Clifford MacDuff",
+      "John Richardson #1",
+      "Eric Dumas",
+      "Derek Pomana",
+      "Jeff Olsen",
+      "Kalju Abner",
+      "David Ricks"
+    ],
+    [
+      "Bob Sadler",
+      "Paul Levine",
+      "Jukka Kallionkieli",
+      "David Charnock",
+      "Aldo Muñoz",
+      "Wilson Martinez",
+      "Harold Veilleux",
+      "Jens Vinther",
+      "Denis Bensch"
+    ]
+  ],
+  "not_in_video": [],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 90 kg entre Stokeley Sawyers, Luis Zerpa → ordre observé",
+    "vague 2, round 1 : égalité à 120 kg entre Paul Levine, Jukka Kallionkieli → ordre observé",
+    "vague 2, round 3 : égalité à 155 kg entre Harold Veilleux, Aldo Muñoz → ordre observé",
+    "vague 1, round 1 : égalité à 125 kg entre John Richardson #1, Clifford MacDuff → ordre NON observé (tirage inconnu), choisi par l'alignement : Clifford MacDuff, John Richardson #1",
+    "vague 1, round 2 : égalité à 115 kg entre Harri Hagfors, Jose Manuel Selem Ramirez → ordre NON observé (tirage inconnu), choisi par l'alignement : Jose Manuel Selem Ramirez, Harri Hagfors",
+    "vague 1, round 2 : égalité à 130 kg entre John Richardson #1, Clifford MacDuff → ordre NON observé (tirage inconnu), choisi par l'alignement : Clifford MacDuff, John Richardson #1",
+    "vague 1, round 3 : égalité à 135 kg entre Eric Dumas, Clifford MacDuff → ordre NON observé (tirage inconnu), choisi par l'alignement : Clifford MacDuff, Eric Dumas"
+  ],
+  "unmatched_detections": [],
+  "unmatched_opl": []
+}

@@ -5,6 +5,10 @@ valide (`good`) ou refusé (`no_lift`), et pourquoi. Le dépôt construit un jeu
 annoté avec les **décisions réelles des arbitres** et compare plusieurs familles de modèles
 (V-JEPA 2 + sonde, squelette 2D + géométrie, VLM zero-shot et LoRA).
 
+Depuis le 13 décembre 2026, le **développé couché** (`bench`) et le **soulevé de terre**
+(`deadlift`) suivent la même chaîne sur les mêmes vidéos (option `--lift`), sans revue manuelle :
+moments clés tirés du squelette (`src/lift_features.py`). Jeux : `bench_v1.csv`, `deadlift_v1.csv`.
+
 ## Où lire quoi
 
 | Fichier | Contenu |
@@ -80,6 +84,7 @@ Le projet a été déplacé de `~/Desktop/divers/vlm-power` vers `~/Projets/vlm-
 | `pose_extract`, `pose_features` | Baseline squelette : pose 2D, choix de l'athlète, variables, règles, évaluation |
 | `pose_viz`, `pose_viz_html` | Vidéos annotées (squelette, angles, courbes en direct) et page HTML |
 | `vlm_zeroshot`, `vlm_lora` | VLM Qwen en zero-shot et fine-tuning LoRA |
+| `lift_pose`, `fast_det`, `lift_features` | Bench et deadlift : pose 2D (CoreML), choix de l'athlète, variables, moments, évaluation |
 
 Commandes fréquentes de la baseline squelette (venv `.venv-mlx`) :
 

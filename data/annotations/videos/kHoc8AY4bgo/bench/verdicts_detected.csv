@@ -1,0 +1,79 @@
+det_id,t_verdict,t_verdict_hms,t_onset,t_offset,duration_s,n_frames,lights,lights_agreement,cards,cards_agreement,card_dx,decision,notes,thumbnail
+1,6100.267,1:41:40.27,6100.5,6103.5,3.0,7,RWW,1.0,Y--,1.0,+1|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_079_06100.27.png
+2,6151.367,1:42:31.37,6151.5,6153.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_080_06151.37.png
+3,6203.567,1:43:23.57,6203.5,6206.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_081_06203.57.png
+4,6263.933,1:44:23.93,6264.0,6268.5,4.5,10,WRW,1.0,-(RR)-,0.5,"-|-7,+2|-",good,"cartons variables {'-(RR)-': 4, '-R-': 4}; arbitre 2: plusieurs points (RR)",data/frames/verdicts/kHoc8AY4bgo/verdict_082_06263.93.png
+5,6306.067,1:45:06.07,6306.0,6308.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_083_06306.07.png
+6,6348.033,1:45:48.03,6348.0,6350.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_084_06348.03.png
+7,6408.133,1:46:48.13,6408.0,6410.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_085_06408.13.png
+8,6472.767,1:47:52.77,6473.0,6475.0,2.0,5,WRW,1.0,-Y-,1.0,-|+2|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_086_06472.77.png
+9,6522.767,1:48:42.77,6523.0,6525.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_087_06522.77.png
+10,6569.133,1:49:29.13,6569.0,6571.5,2.5,6,WRW,1.0,-R-,1.0,-|+2|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_088_06569.13.png
+11,6608.4,1:50:08.40,6608.5,6610.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_089_06608.40.png
+12,6649.4,1:50:49.40,6649.5,6651.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_090_06649.40.png
+13,6704.4,1:51:44.40,6704.5,6706.5,2.0,5,RRR,1.0,(RYR)YY,0.67,"-4,+1,+6|+1|+2",no_lift,"cartons variables {'(RYR)YY': 2, '(RY)YY': 1}; arbitre 1: plusieurs points (RYR)",data/frames/verdicts/kHoc8AY4bgo/verdict_091_06704.40.png
+14,6766.067,1:52:46.07,6766.0,6768.5,2.5,6,RRR,1.0,YYY,1.0,+1|+2|+3,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_092_06766.07.png
+15,6811.033,1:53:31.03,6811.0,6813.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_093_06811.03.png
+16,6856.167,1:54:16.17,6856.0,6858.5,2.5,6,RRR,1.0,YYY,0.5,+1|+1|+3,no_lift,"cartons variables {'YYY': 2, '(YR)YY': 2}",data/frames/verdicts/kHoc8AY4bgo/verdict_094_06856.17.png
+17,6908.233,1:55:08.23,6908.0,6910.5,2.5,6,RRR,1.0,YYY,0.75,+1|+2|+2,no_lift,"cartons variables {'YY(RY)': 1, 'YYY': 3}",data/frames/verdicts/kHoc8AY4bgo/verdict_095_06908.23.png
+18,6948.1,1:55:48.10,6948.0,6950.5,2.5,6,RRR,1.0,YYY,1.0,+2|+1|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_096_06948.10.png
+19,6994.9,1:56:34.90,6995.0,6997.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_097_06994.90.png
+20,7079.967,1:57:59.97,7080.0,7082.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_098_07079.97.png
+21,7127.133,1:58:47.13,7127.0,7129.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_099_07127.13.png
+22,7172.9,1:59:32.90,7173.0,7175.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_100_07172.90.png
+23,7236.667,2:00:36.67,7236.5,7239.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_101_07236.67.png
+24,7293.0,2:01:33.00,7293.0,7295.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_102_07293.00.png
+25,7339.3,2:02:19.30,7339.5,7341.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_103_07339.30.png
+26,7384.933,2:03:04.93,7385.0,7387.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_104_07384.93.png
+27,7432.933,2:03:52.93,7433.0,7435.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_105_07432.93.png
+28,7505.6,2:05:05.60,7505.5,7508.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_106_07505.60.png
+29,7553.033,2:05:53.03,7553.0,7555.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_107_07553.03.png
+30,7601.933,2:06:41.93,7602.0,7604.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_108_07601.93.png
+31,7674.267,2:07:54.27,7674.5,7676.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_109_07674.27.png
+32,7727.467,2:08:47.47,7727.5,7729.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_110_07727.47.png
+33,7786.9,2:09:46.90,7787.0,7789.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_111_07786.90.png
+34,7839.3,2:10:39.30,7839.5,7841.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_112_07839.30.png
+35,7890.267,2:11:30.27,7890.5,7892.5,2.0,5,WRW,1.0,-Y-,1.0,-|+2|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_113_07890.27.png
+36,7953.767,2:12:33.77,7954.0,7956.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_114_07953.77.png
+37,7997.333,2:13:17.33,7997.5,7999.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_115_07997.33.png
+38,8049.0,2:14:09.00,8049.0,8051.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_116_08049.00.png
+39,8126.3,2:15:26.30,8126.5,8128.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_117_08126.30.png
+40,8179.367,2:16:19.37,8179.5,8181.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_118_08179.37.png
+41,8229.3,2:17:09.30,8229.5,8231.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_119_08229.30.png
+42,8284.3,2:18:04.30,8284.5,8286.5,2.0,5,RRR,1.0,YYY,1.0,+2|+1|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_120_08284.30.png
+43,8338.733,2:18:58.73,8338.5,8341.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_121_08338.73.png
+44,8386.5,2:19:46.50,8386.5,8388.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_122_08386.50.png
+45,8441.5,2:20:41.50,8441.5,8443.5,2.0,5,RRR,1.0,YYY,1.0,+2|+2|+3,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_123_08441.50.png
+46,8492.2,2:21:32.20,8492.0,8494.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_124_08492.20.png
+47,8559.8,2:22:39.80,8560.0,8562.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_125_08559.80.png
+48,8604.0,2:23:24.00,8604.0,8606.0,2.0,5,RRR,1.0,YYY,1.0,+1|+2|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_126_08604.00.png
+49,8657.767,2:24:17.77,8658.0,8660.0,2.0,5,RRR,1.0,YYY,0.67,+1|+1|+2,no_lift,"cartons variables {'YYY': 2, '(YR)YY': 1}",data/frames/verdicts/kHoc8AY4bgo/verdict_127_08657.77.png
+50,8714.967,2:25:14.97,8715.0,8717.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_128_08714.97.png
+51,8768.1,2:26:08.10,8768.0,8770.5,2.5,6,RRR,1.0,YYY,0.75,+1|+2|+2,no_lift,"cartons variables {'(YR)YY': 1, 'YYY': 3}",data/frames/verdicts/kHoc8AY4bgo/verdict_129_08768.10.png
+52,8822.1,2:27:02.10,8822.0,8824.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_130_08822.10.png
+53,8864.8,2:27:44.80,8865.0,8867.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_131_08864.80.png
+54,8911.467,2:28:31.47,8911.5,8913.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_132_08911.47.png
+55,8960.2,2:29:20.20,8960.0,8962.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_133_08960.20.png
+56,9013.833,2:30:13.83,9014.0,9016.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_134_09013.83.png
+57,9065.6,2:31:05.60,9065.5,9068.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_135_09065.60.png
+58,9117.933,2:31:57.93,9118.0,9120.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_136_09117.93.png
+59,9182.367,2:33:02.37,9182.5,9184.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_137_09182.37.png
+60,9249.233,2:34:09.23,9249.0,9251.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_138_09249.23.png
+61,9301.7,2:35:01.70,9301.5,9304.0,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_139_09301.70.png
+62,9356.3,2:35:56.30,9356.5,9358.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_140_09356.30.png
+63,9409.933,2:36:49.93,9410.0,9412.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_141_09409.93.png
+64,9456.167,2:37:36.17,9456.0,9458.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_142_09456.17.png
+65,9505.767,2:38:25.77,9506.0,9508.0,2.0,5,WRW,1.0,-B-,1.0,-|+2|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_143_09505.77.png
+66,9562.533,2:39:22.53,9562.5,9564.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_144_09562.53.png
+67,9615.4,2:40:15.40,9615.5,9617.5,2.0,5,RRW,1.0,YB-,1.0,+1|+2|-,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_145_09615.40.png
+68,9681.267,2:41:21.27,9681.5,9683.5,2.0,5,RRR,1.0,YYY,0.67,+2|+2|+3,no_lift,"cartons variables {'(YR)YY': 1, 'YYY': 2}",data/frames/verdicts/kHoc8AY4bgo/verdict_146_09681.27.png
+69,9763.133,2:42:43.13,9763.0,9765.5,2.5,6,RRR,1.0,(YR)(RY)Y,0.5,"+1,+6|-8,+2|+2",no_lift,"cartons variables {'(YR)(RY)Y': 2, '(YR)YY': 1, 'YYY': 1}; arbitre 1: plusieurs points (YR); arbitre 2: plusieurs points (RY)",data/frames/verdicts/kHoc8AY4bgo/verdict_147_09763.13.png
+70,9827.867,2:43:47.87,9828.0,9830.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_148_09827.87.png
+71,9883.233,2:44:43.23,9883.0,9885.5,2.5,6,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_149_09883.23.png
+72,9936.3,2:45:36.30,9936.5,9938.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_150_09936.30.png
+73,9980.867,2:46:20.87,9981.0,9983.0,2.0,5,WRR,1.0,-BB,1.0,-|+2|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_151_09980.87.png
+74,10036.767,2:47:16.77,10037.0,10039.0,2.0,5,RRR,1.0,BBB,1.0,+1|+2|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_152_10036.77.png
+75,10093.767,2:48:13.77,10094.0,10096.0,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_153_10093.77.png
+76,10149.267,2:49:09.27,10149.5,10151.5,2.0,5,WWW,1.0,---,1.0,-|-|-,good,,data/frames/verdicts/kHoc8AY4bgo/verdict_154_10149.27.png
+77,10223.533,2:50:23.53,10223.5,10226.0,2.5,6,RRR,1.0,(YR)YY,0.5,"+1,+6|+1|+2",no_lift,"cartons variables {'(YR)YY': 2, 'YYY': 2}; arbitre 1: plusieurs points (YR)",data/frames/verdicts/kHoc8AY4bgo/verdict_155_10223.53.png
+78,10291.267,2:51:31.27,10291.5,10293.5,2.0,5,WRR,1.0,-BB,1.0,-|+2|+2,no_lift,,data/frames/verdicts/kHoc8AY4bgo/verdict_156_10291.27.png

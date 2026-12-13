@@ -1,0 +1,68 @@
+{
+  "video_id": "FCTZ73jEeHM",
+  "lift": "bench",
+  "broadcast": "reno2026",
+  "meet": "ipf/2605",
+  "category": "M 120,120+ Masters 1",
+  "section": {
+    "n_all": 104,
+    "n_section": 33,
+    "section_index": 1,
+    "first_t": 3836.633,
+    "last_t": 5568.0,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 31,
+    "total": 33,
+    "rate": 0.9394,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 28,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 1,
+        "opl_no_lift": 3
+      }
+    }
+  },
+  "n_low_confidence": 5,
+  "unmatched_detections": [],
+  "disagreements": [
+    {
+      "det_id": 28,
+      "t_verdict_hms": "1:28:19.20",
+      "athlete": "Didzis Bērziņš",
+      "attempt": 3,
+      "lights": "WWW",
+      "cards": NaN,
+      "opl_result": "no_lift",
+      "banner_result": ""
+    },
+    {
+      "det_id": 31,
+      "t_verdict_hms": "1:30:47.30",
+      "athlete": "Paul Doherty",
+      "attempt": 3,
+      "lights": "WRR",
+      "cards": NaN,
+      "opl_result": "good",
+      "banner_result": ""
+    }
+  ],
+  "n_clips": 33,
+  "results": {
+    "good": 28,
+    "no_lift": 3,
+    "unknown": 2
+  },
+  "lights": {
+    "WWW": 25,
+    "WRR": 2,
+    "WWR": 2,
+    "RWW": 2,
+    "RRR": 1,
+    "RWR": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "n_detected": 66,
+  "n_opl_attempts_group": 62,
+  "n_aligned": 61,
+  "n_low_confidence": 7,
+  "verdict_agreement": {
+    "agree": 61,
+    "total": 61,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 52,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 41,
+    "total": 41
+  },
+  "disagreements": [],
+  "flights": [
+    [
+      "Rafaela Reis",
+      "Tessa Ophoff",
+      "Justyna Szarek",
+      "Fanni Petresevics",
+      "Eszter Sallai",
+      "Clara Peyraud",
+      "Bettina Hanlon",
+      "Helene Marie Eckardt",
+      "Mara Hames"
+    ],
+    [
+      "Uroš Pihler",
+      "Matteo Marzolla",
+      "Antonio Pérez Barros",
+      "Karlo Mikešić",
+      "Jody de Ruiter",
+      "Jacob Slump",
+      "Toni Johannessen Amengual",
+      "Timo Jakobi",
+      "Jonathan Celis",
+      "Emil Norling",
+      "Regin SGA Stergakis",
+      "Anatolii Novopismennyi"
+    ]
+  ],
+  "not_in_video": [
+    "Adrián Mikel",
+    "Alessandro Gatt",
+    "Alexander Örn Kárason",
+    "Birgit Rós Becker",
+    "Bjarne Dücker",
+    "Bohdan Radysh",
+    "Dario Herrsche",
+    "Dominic Boss",
+    "Ellie O Neill",
+    "Erik Mata",
+    "Gaby Muller",
+    "Geir Øyvind Thorsen",
+    "Gordan Klasić",
+    "Jana Rojková",
+    "Kenneth Nwaezeigwe",
+    "Kristýna Gallová",
+    "Maria Pezkine",
+    "Matthew Henry #1",
+    "Natalja Kurusina",
+    "Sarah Doyle #1",
+    "Szilárd Bereczki-Király",
+    "Viktor Samúelsson",
+    "Vít Okrouhlý"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 102.5 kg entre Justyna Szarek, Fanni Petresevics → ordre observé",
+    "vague 1, round 1 : égalité à 120 kg entre Bettina Hanlon, Helene Marie Eckardt → ordre observé",
+    "vague 1, round 2 : égalité à 105 kg entre Tessa Ophoff, Justyna Szarek → ordre observé",
+    "vague 1, round 2 : égalité à 125 kg entre Bettina Hanlon, Clara Peyraud, Helene Marie Eckardt → ordre observé",
+    "vague 1, round 3 : égalité à 107.5 kg entre Tessa Ophoff, Justyna Szarek → ordre observé",
+    "vague 1, round 3 : égalité à 127.5 kg entre Clara Peyraud, Helene Marie Eckardt → ordre observé",
+    "vague 2, round 1 : égalité à 172.5 kg entre Matteo Marzolla, Antonio Pérez Barros → ordre observé",
+    "vague 2, round 1 : égalité à 182.5 kg entre Jody de Ruiter, Jacob Slump → ordre observé",
+    "vague 2, round 2 : égalité à 192.5 kg entre Jody de Ruiter, Jacob Slump → ordre observé",
+    "vague 2, round 3 : égalité à 197.5 kg entre Jody de Ruiter, Jacob Slump → ordre observé",
+    "vague 1, round 1 : égalité à 117.5 kg entre Clara Peyraud, Mara Hames → ordre NON observé (tirage inconnu), choisi par l'alignement : Clara Peyraud, Mara Hames"
+  ],
+  "unmatched_detections": [
+    34.0,
+    37.0,
+    47.0,
+    51.0,
+    58.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Mara Hames",
+      "attempt": 1.0
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 59 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M59.csv --lift Bench --cached
+2 athlètes, 6 essais → data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M59.csv
+résultats : {'no_lift': 4, 'good': 2}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 66 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M66.csv --lift Bench --cached
+6 athlètes, 18 essais → data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M66.csv
+résultats : {'good': 15, 'no_lift': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 74 --division Masters 2 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M74.csv --lift Bench --cached
+8 athlètes, 24 essais → data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts_M74.csv
+résultats : {'good': 17, 'no_lift': 7}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/b0JSYyOdnQ0.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/banners_ocr.csv
+#1 1:04:47.70 'ANDY LIDDLE' essai 1 @ None [current,empty,empty]
+#2 1:05:33.83 'DIRK VERBRUGGEN' essai 1 @ 80.0 [current,empty,empty]
+#3 1:06:32.57 'WARREN KIKUCHI' essai 1 @ 92.5 [current,empty,empty]
+#4 1:07:42.23 'TOMONORI HANAOKA' essai 1 @ 95.0 [current,empty,empty]
+#5 1:08:34.20 'RICHARD BRINK' essai 1 @ 100.0 [current,empty,empty]
+#6 1:09:27.37 'RON BRINKER' essai 1 @ 105.0 [current,empty,empty]
+#7 1:10:25.57 'KAZUYUKI KOMOBUCHI' essai 1 @ 110.0 [current,empty,empty]
+#9 1:12:30.07 'ANDY LIDDLE' essai 2 @ 85.0 [good,current,empty]
+#10 1:13:18.17 'DIRK VERBRUGGEN' essai 2 @ 87.5 [good,current,empty]
+#11 1:14:11.03 'WARREN KIKUCHI' essai 2 @ 97.5 [good,current,empty]
+#12 1:15:18.77 'TOMONORI HANAOKA' essai 2 @ 100.0 [good,current,empty]
+#13 1:16:13.30 'RICHARD BRINK' essai 2 @ 110.0 [good,current,empty]
+#14 1:16:58.43 'RON BRINKER' essai 2 @ 110.0 [good,current,empty]
+#15 1:18:04.53 'KAZUYUKI KOMOBUCHI' essai 2 @ 117.5 [good,current,empty]
+#16 1:18:52.67 'JEAN-SEBASTIEN RHEAUME' essai 2 @ 120.0 [good,current,empty]
+#17 1:19:53.17 'ANDY LIDDLE' essai 3 @ 85.0 [good,empty,current]
+#18 1:20:48.87 'DIRK VERBRUGGEN' essai 3 @ 92.5 [good,good,current]
+#19 1:21:45.77 'WARREN KIKUCHI' essai 3 @ 97.5 [good,no_lift,current]
+#20 1:22:51.40 'TOMONORI HANAOKA' essai 3 @ 100.0 [good,no_lift,current]
+#21 1:23:52.90 'RICHARD BRINK' essai 3 @ 112.5 [good,good,current]
+#22 1:24:37.43 'RON BRINKER' essai 3 @ 112.5 [good,good,current]
+#23 1:25:33.57 'JEAN-SEBASTIEN RHEAUME' essai 3 @ 120.0 [good,no_lift,current]
+#24 1:26:40.27 'KAZUYUKI KOMOBUCHI' essai 3 @ 122.5 [good,good,current]
+#25 1:27:32.97 'JOHNY PAELINCK' essai 1 @ 105.0 [current,empty,empty]
+#26 1:28:23.23 'BERNARD MCGURK' essai 1 @ 105.0 [current,empty,empty]
+#27 1:29:10.20 'BERNARD MCGURK' essai 1 @ 105.0 [current,empty,empty]
+#28 1:29:55.60 'MARTIN WEDEL' essai 1 @ 112.5 [current,empty,empty]
+#29 1:30:58.27 'SHUN KWOK' essai 1 @ 125.0 [current,empty,empty]
+#30 1:32:00.33 'DONALD BIGHAM' essai 1 @ 130.0 [current,empty,empty]
+#31 1:32:49.40 'SETH STOHLMANN' essai 1 @ 135.0 [current,empty,empty]
+#32 1:33:44.50 'MARKO FORSELL' essai 1 @ 135.0 [current,empty,empty]
+#33 1:34:38.37 'JOHNY PAELINCK' essai 2 @ 110.0 [good,current,empty]
+#34 1:35:24.23 'BERNARD MCGURK' essai 2 @ 110.0 [good,current,empty]
+#35 1:36:07.83 'BERNARD MCGURK' essai 2 @ 110.0 [good,current,empty]
+#36 1:37:05.93 'MARTIN WEDEL' essai 2 @ 117.5 [good,current,empty]
+#37 1:38:10.90 'SHUN KWOK' essai 2 @ 132.5 [good,current,empty]
+#38 1:39:19.20 'DONALD BIGHAM' essai 2 @ 137.5 [good,current,empty]
+#39 1:40:14.50 'MARKO FORSELL' essai 2 @ 140.0 [good,current,empty]
+#40 1:41:14.00 'SETH STOHLMANN' essai 2 @ 142.5 [good,current,empty]
+#41 1:42:24.43 'BERNARD MCGURK' essai 3 @ 110.0 [good,no_lift,current]
+#42 1:43:14.97 'JOHNY PAELINCK' essai 3 @ 112.5 [good,good,current]
+#44 1:44:59.87 'MARTIN WEDEL' essai 3 @ 117.5 [good,no_lift,current]
+#45 1:45:55.10 'SHUN KWOK' essai 3 @ 135.0 [good,good,current]
+#46 1:46:59.17 'DONALD BIGHAM' essai 3 @ 140.0 [good,good,current]
+#47 1:47:52.10 'MARKO FORSELL' essai 3 @ 142.5 [good,good,current]
+#48 1:48:54.10 'SETH STOHLMANN' essai 3 @ 145.0 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/banners_ocr.csv (46/48 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/aligned.csv --video-url https://www.youtube.com/watch?v=b0JSYyOdnQ0
+vagues : [8, 7] athlètes → 45 essais OPL attendus ; 48 verdicts détectés
+  vague 1 : Andy Liddle, Dirk Verbruggen, Warren Kikuchi, Tomonori Hanaoka, Richard Brink, Ron Brinker, Kazuyuki Komobuchi, Jean-Sébastien Rhéaume
+  vague 2 : Johny Paelinck, Bernie McGurk, Martin Wedel, Shun Kwok, Donald Bigham, Seth Stohlmann, Marko Forsell
+alignés : 45 ; confiance < 0.8 : 5
+accord détection ↔ OPL : 44/45 = 97.8%
+cases du bandeau ↔ OPL : 29/29
+  désaccord #35 1:36:07.83 Bernie McGurk essai 2 : WWW/nan → OPL no_lift, bandeau no_lift
+  note : vague 2, round 1 : égalité à 105 kg entre Johny Paelinck, Bernie McGurk → ordre observé
+  note : vague 2, round 1 : égalité à 135 kg entre Seth Stohlmann, Marko Forsell → ordre observé
+  note : vague 2, round 2 : égalité à 110 kg entre Johny Paelinck, Bernie McGurk → ordre observé
+  note : vague 1, round 1 : égalité à 80 kg entre Dirk Verbruggen, Andy Liddle → ordre NON observé (tirage inconnu), choisi par l'alignement : Andy Liddle, Dirk Verbruggen
+  note : vague 1, round 2 : égalité à 110 kg entre Richard Brink, Ron Brinker → ordre NON observé (tirage inconnu), choisi par l'alignement : Richard Brink, Ron Brinker
+  note : vague 1, round 3 : égalité à 112.5 kg entre Richard Brink, Ron Brinker → ordre NON observé (tirage inconnu), choisi par l'alignement : Richard Brink, Ron Brinker
+trous : [26, 34, 43] []
+→ data/annotations/videos/b0JSYyOdnQ0/bench/aligned.csv, data/annotations/videos/b0JSYyOdnQ0/bench/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/b0JSYyOdnQ0.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/clips.csv --prefix bp --preset veryfast
+b0JSYyOdnQ0_bp_001  1:04:22.70 → 1:04:46.70  (24.0 s, pre)
+b0JSYyOdnQ0_bp_002  1:05:08.83 → 1:05:32.83  (24.0 s, pre)
+b0JSYyOdnQ0_bp_003  1:06:07.58 → 1:06:31.58  (24.0 s, pre)
+b0JSYyOdnQ0_bp_004  1:07:17.23 → 1:07:41.23  (24.0 s, pre)
+b0JSYyOdnQ0_bp_005  1:08:09.20 → 1:08:33.20  (24.0 s, pre)
+b0JSYyOdnQ0_bp_006  1:09:02.38 → 1:09:26.38  (24.0 s, pre)
+b0JSYyOdnQ0_bp_007  1:10:00.58 → 1:10:24.58  (24.0 s, pre)
+b0JSYyOdnQ0_bp_008  1:10:51.00 → 1:11:15.00  (24.0 s, pre)
+b0JSYyOdnQ0_bp_009  1:12:05.08 → 1:12:29.08  (24.0 s, pre)
+b0JSYyOdnQ0_bp_010  1:12:53.18 → 1:13:17.18  (24.0 s, pre)
+b0JSYyOdnQ0_bp_011  1:13:46.03 → 1:14:10.03  (24.0 s, pre)
+b0JSYyOdnQ0_bp_012  1:14:53.78 → 1:15:17.78  (24.0 s, pre)
+b0JSYyOdnQ0_bp_013  1:15:48.30 → 1:16:12.30  (24.0 s, pre)
+b0JSYyOdnQ0_bp_014  1:16:33.43 → 1:16:57.43  (24.0 s, pre)
+b0JSYyOdnQ0_bp_015  1:17:39.53 → 1:18:03.53  (24.0 s, pre)
+b0JSYyOdnQ0_bp_016  1:18:27.68 → 1:18:51.68  (24.0 s, pre)
+b0JSYyOdnQ0_bp_017  1:19:28.18 → 1:19:52.18  (24.0 s, pre)
+b0JSYyOdnQ0_bp_018  1:20:23.88 → 1:20:47.88  (24.0 s, pre)
+b0JSYyOdnQ0_bp_019  1:21:20.78 → 1:21:44.78  (24.0 s, pre)
+b0JSYyOdnQ0_bp_020  1:22:26.40 → 1:22:50.40  (24.0 s, pre)
+b0JSYyOdnQ0_bp_021  1:23:27.90 → 1:23:51.90  (24.0 s, pre)
+b0JSYyOdnQ0_bp_022  1:24:12.43 → 1:24:36.43  (24.0 s, pre)
+b0JSYyOdnQ0_bp_023  1:25:08.58 → 1:25:32.58  (24.0 s, pre)
+b0JSYyOdnQ0_bp_024  1:26:15.28 → 1:26:39.28  (24.0 s, pre)
+b0JSYyOdnQ0_bp_025  1:27:07.98 → 1:27:31.98  (24.0 s, pre)
+b0JSYyOdnQ0_bp_026  1:27:58.23 → 1:28:22.23  (24.0 s, pre)
+b0JSYyOdnQ0_bp_027  1:28:45.20 → 1:29:09.20  (24.0 s, pre)
+b0JSYyOdnQ0_bp_028  1:29:30.60 → 1:29:54.60  (24.0 s, pre)
+b0JSYyOdnQ0_bp_029  1:30:33.28 → 1:30:57.28  (24.0 s, pre)
+b0JSYyOdnQ0_bp_030  1:31:35.33 → 1:31:59.33  (24.0 s, pre)
+b0JSYyOdnQ0_bp_031  1:32:24.40 → 1:32:48.40  (24.0 s, pre)
+b0JSYyOdnQ0_bp_032  1:33:19.50 → 1:33:43.50  (24.0 s, pre)
+b0JSYyOdnQ0_bp_033  1:34:13.38 → 1:34:37.38  (24.0 s, pre)
+b0JSYyOdnQ0_bp_034  1:34:59.23 → 1:35:23.23  (24.0 s, pre)
+b0JSYyOdnQ0_bp_035  1:35:42.83 → 1:36:06.83  (24.0 s, pre)
+b0JSYyOdnQ0_bp_036  1:36:40.93 → 1:37:04.93  (24.0 s, pre)
+b0JSYyOdnQ0_bp_037  1:37:45.90 → 1:38:09.90  (24.0 s, pre)
+b0JSYyOdnQ0_bp_038  1:38:54.20 → 1:39:18.20  (24.0 s, pre)
+b0JSYyOdnQ0_bp_039  1:39:49.50 → 1:40:13.50  (24.0 s, pre)
+b0JSYyOdnQ0_bp_040  1:40:49.00 → 1:41:13.00  (24.0 s, pre)
+b0JSYyOdnQ0_bp_041  1:41:59.43 → 1:42:23.43  (24.0 s, pre)
+b0JSYyOdnQ0_bp_042  1:42:49.98 → 1:43:13.98  (24.0 s, pre)
+b0JSYyOdnQ0_bp_043  1:43:46.73 → 1:44:10.73  (24.0 s, pre)
+b0JSYyOdnQ0_bp_044  1:44:34.88 → 1:44:58.88  (24.0 s, pre)
+b0JSYyOdnQ0_bp_045  1:45:30.10 → 1:45:54.10  (24.0 s, pre)
+b0JSYyOdnQ0_bp_046  1:46:34.18 → 1:46:58.18  (24.0 s, pre)
+b0JSYyOdnQ0_bp_047  1:47:27.10 → 1:47:51.10  (24.0 s, pre)
+b0JSYyOdnQ0_bp_048  1:48:29.10 → 1:48:53.10  (24.0 s, pre)
+→ data/annotations/videos/b0JSYyOdnQ0/bench/clips.csv (48 clips, 19.2 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/verdicts_detected.csv --lift bench --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/b0JSYyOdnQ0/bench/lifts.csv
+45 clips → data/annotations/videos/b0JSYyOdnQ0/bench/lifts.csv
+result : {'good': 32, 'no_lift': 13}  (refusés : 13/45 = 29%)
+reason : {'none': 32, 'autre_faute_ou_essai_non_termine': 12, 'unknown': 1}
+confidence min : 0.300

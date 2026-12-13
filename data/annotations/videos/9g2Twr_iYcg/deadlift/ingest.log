@@ -1,0 +1,77 @@
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 59 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M59.csv --lift Deadlift --cached
+4 athlètes, 12 essais → data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M59.csv
+résultats : {'good': 9, 'no_lift': 3}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 66 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M66.csv --lift Deadlift --cached
+2 athlètes, 6 essais → data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M66.csv
+résultats : {'good': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex M --weight-class 74 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M74.csv --lift Deadlift --cached
+10 athlètes, 30 essais → data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts_M74.csv
+résultats : {'good': 26, 'no_lift': 4}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/9g2Twr_iYcg.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/banners_ocr.csv
+#1 1:51:16.70 'MATTEO XAXA' essai 1 @ 210.0 [current,empty,empty]
+#2 1:52:00.23 'TSUNAO KUDOU' essai 1 @ 210.0 [current,empty,empty]
+#3 1:52:56.53 'IVAN CANCEL' essai 1 @ 210.0 [current,empty,empty]
+#4 1:53:32.87 'SHAWN FRASQUILLO' essai 1 @ 215.0 [current,empty,empty]
+#5 1:53:59.83 'WILLIAM TENERELLI' essai 1 @ 220.0 [current,empty,empty]
+#6 1:54:42.23 'BRICE BOURDEAU' essai 1 @ 220.0 [current,empty,empty]
+#7 1:55:35.47 'MATTEO XAXA' essai 2 @ 217.5 [good,current,empty]
+#8 1:56:37.73 'IVAN CANCEL' essai 2 @ 217.5 [good,current,empty]
+#9 1:57:26.97 'TSUNAO KUDOU' essai 2 @ 225.0 [good,current,empty]
+#10 1:57:59.07 'SHAWN FRASQUILLO' essai 2 @ 225.0 [good,current,empty]
+#11 1:58:28.73 'WILLIAM TENERELLI' essai 2 @ 232.5 [good,current,empty]
+#12 1:59:15.93 'BRICE BOURDEAU' essai 2 @ 240.0 [good,current,empty]
+#13 2:00:40.53 'IVAN CANCEL' essai 3 @ 222.5 [good,good,current]
+#14 2:01:47.23 'MATTEO XAXA' essai 3 @ 225.0 [good,good,current]
+#15 2:03:09.13 'TSUNAO KUDOU' essai 3 @ 237.5 [good,good,current]
+#16 2:04:08.00 'SHAWN FRASQUILLO' essai 3 @ 237.5 [good,good,current]
+#17 2:04:59.43 'WILLIAM TENERELLI' essai 3 @ 245.5 [good,good,current]
+#18 2:05:57.50 'BRICE BOURDEAU' essai 3 @ 255.0 [good,good,current]
+#19 2:11:12.33 'J DE PAULA MEND' essai 1 @ 245.0 [current,empty,empty]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/banners_ocr.csv (19/19 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=9g2Twr_iYcg
+vagues : [6, 1] athlètes → 21 essais OPL attendus ; 19 verdicts détectés
+  vague 1 : Matteo Xaxa, Tsunao Kudou, Iván Cancel, Shawn Frasquillo, Bill Tenerelli, Brice Bourdeau
+  vague 2 : Jorge Gutho Pereira de Paula Mendes
+alignés : 19 ; confiance < 0.8 : 2
+accord détection ↔ OPL : 18/19 = 94.7%
+cases du bandeau ↔ OPL : 12/12
+  désaccord #15 2:03:09.13 Tsunao Kudou essai 3 : WWR/nan → OPL no_lift, bandeau ∅
+  note : vague 1, round 1 : égalité à 210 kg entre Matteo Xaxa, Tsunao Kudou, Iván Cancel → ordre observé
+  note : vague 1, round 1 : égalité à 220 kg entre Bill Tenerelli, Brice Bourdeau → ordre observé
+  note : vague 1, round 2 : égalité à 217.5 kg entre Matteo Xaxa, Iván Cancel → ordre observé
+  note : vague 1, round 2 : égalité à 225 kg entre Tsunao Kudou, Shawn Frasquillo → ordre observé
+  note : vague 1, round 3 : égalité à 237.5 kg entre Tsunao Kudou, Shawn Frasquillo → ordre observé
+trous : [] [{'athlete': 'Jorge Gutho Pereira de Paula Mendes', 'attempt': 2}, {'athlete': 'Jorge Gutho Pereira de Paula Mendes', 'attempt': 3}]
+→ data/annotations/videos/9g2Twr_iYcg/deadlift/aligned.csv, data/annotations/videos/9g2Twr_iYcg/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/9g2Twr_iYcg.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/clips.csv --prefix dl --preset veryfast
+9g2Twr_iYcg_dl_001  1:50:51.70 → 1:51:15.70  (24.0 s, pre)
+9g2Twr_iYcg_dl_002  1:51:35.23 → 1:51:59.23  (24.0 s, pre)
+9g2Twr_iYcg_dl_003  1:52:31.53 → 1:52:55.53  (24.0 s, pre)
+9g2Twr_iYcg_dl_004  1:53:07.88 → 1:53:31.88  (24.0 s, pre)
+9g2Twr_iYcg_dl_005  1:53:38.00 → 1:53:58.83  (20.8 s, apres_panneau_precedent)  [début repoussé de 3.2 s (apres panneau precedent)]
+9g2Twr_iYcg_dl_006  1:54:17.23 → 1:54:41.23  (24.0 s, pre)
+9g2Twr_iYcg_dl_007  1:55:10.48 → 1:55:34.48  (24.0 s, pre)
+9g2Twr_iYcg_dl_008  1:56:12.73 → 1:56:36.73  (24.0 s, pre)
+9g2Twr_iYcg_dl_009  1:57:01.98 → 1:57:25.98  (24.0 s, pre)
+9g2Twr_iYcg_dl_010  1:57:34.08 → 1:57:58.08  (24.0 s, pre)
+9g2Twr_iYcg_dl_011  1:58:04.00 → 1:58:27.73  (23.7 s, apres_panneau_precedent)  [début repoussé de 0.3 s (apres panneau precedent)]
+9g2Twr_iYcg_dl_012  1:58:50.93 → 1:59:14.93  (24.0 s, pre)
+9g2Twr_iYcg_dl_013  2:00:15.53 → 2:00:39.53  (24.0 s, pre)
+9g2Twr_iYcg_dl_014  2:01:22.23 → 2:01:46.23  (24.0 s, pre)
+9g2Twr_iYcg_dl_015  2:02:44.13 → 2:03:08.13  (24.0 s, pre)
+9g2Twr_iYcg_dl_016  2:03:43.00 → 2:04:07.00  (24.0 s, pre)
+9g2Twr_iYcg_dl_017  2:04:34.43 → 2:04:58.43  (24.0 s, pre)
+9g2Twr_iYcg_dl_018  2:05:32.50 → 2:05:56.50  (24.0 s, pre)
+9g2Twr_iYcg_dl_019  2:10:47.33 → 2:11:11.33  (24.0 s, pre)
+→ data/annotations/videos/9g2Twr_iYcg/deadlift/clips.csv (19 clips, 7.5 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/9g2Twr_iYcg/deadlift/lifts.csv
+19 clips → data/annotations/videos/9g2Twr_iYcg/deadlift/lifts.csv
+result : {'good': 16, 'no_lift': 3}  (refusés : 3/19 = 16%)
+reason : {'none': 16, 'autre_faute_ou_essai_non_termine': 2, 'unknown': 1}
+confidence min : 0.800

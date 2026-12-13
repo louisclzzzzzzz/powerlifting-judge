@@ -1,0 +1,19 @@
+{
+  "source": "opl-data raw (copie locale)",
+  "file": "data/raw/opl/commonwealthpf_2601/entries.csv",
+  "sha256": "0f5419706af78a0ca8b8d62e4eadc993336c817ca4bf2b8d4735d54b2d3287e2",
+  "retrieved_utc": "2026-12-12T23:47:02+00:00",
+  "filters": {
+    "sex": "M",
+    "weight_class_kg": "120+",
+    "division": "Juniors",
+    "equipment": "Raw"
+  },
+  "flight_group": "non disponible dans OPL : toutes les athlètes de la catégorie sont gardées, le filtrage du groupe B se fera à l'alignement (étape 6)",
+  "n_athletes": 5,
+  "n_attempts": 15,
+  "consistency_issues": [
+    "Gerard Murphy #1: max des essais valides=180 ≠ Best3BenchKg=130",
+    "Gerard Murphy #1: charges décroissantes entre essais [120.0, 175.0, 125.0, 180.0, 130.0, 185.0] (interdit en IPF)"
+  ]
+}

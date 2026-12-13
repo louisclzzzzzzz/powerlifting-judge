@@ -1,0 +1,52 @@
+{
+  "video_id": "7_90qt_-zOE",
+  "lift": "bench",
+  "broadcast": "malta2026",
+  "meet": "epf/2604",
+  "category": "F,M 76,105 Open",
+  "section": {
+    "n_all": 203,
+    "n_section": 66,
+    "section_index": 1,
+    "first_t": 4950.267,
+    "last_t": 8667.7,
+    "dropped_small_parts": []
+  },
+  "aligned_agreement": {
+    "agree": 61,
+    "total": 61,
+    "rate": 1.0,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 52,
+        "opl_no_lift": 0
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 9
+      }
+    }
+  },
+  "n_low_confidence": 7,
+  "unmatched_detections": [
+    34.0,
+    37.0,
+    47.0,
+    51.0,
+    58.0
+  ],
+  "disagreements": [],
+  "n_clips": 61,
+  "results": {
+    "good": 52,
+    "no_lift": 9
+  },
+  "lights": {
+    "WWW": 44,
+    "RRR": 7,
+    "WRW": 4,
+    "RWW": 4,
+    "RWR": 1,
+    "RRW": 1
+  }
+}

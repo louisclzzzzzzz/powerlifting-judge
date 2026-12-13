@@ -1,0 +1,109 @@
+{
+  "n_detected": 46,
+  "n_opl_attempts_group": 45,
+  "n_aligned": 44,
+  "n_low_confidence": 4,
+  "verdict_agreement": {
+    "agree": 43,
+    "total": 44,
+    "rate": 0.9773,
+    "tableau_croise": {
+      "detecte_good": {
+        "opl_good": 38,
+        "opl_no_lift": 1
+      },
+      "detecte_no_lift": {
+        "opl_good": 0,
+        "opl_no_lift": 5
+      }
+    }
+  },
+  "banner_slots_vs_opl": {
+    "agree": 29,
+    "total": 29
+  },
+  "disagreements": [
+    {
+      "det_id": 10.0,
+      "t_verdict_hms": "1:08:27.50",
+      "athlete": "Trygve Sletten",
+      "attempt": 2.0,
+      "lights": "RWW",
+      "cards": "Y--",
+      "opl_result": "no_lift",
+      "banner_result": "no_lift"
+    }
+  ],
+  "flights": [
+    [
+      "William Pickering #1",
+      "Trygve Sletten",
+      "Sil Maris",
+      "Richard van Bezooijen",
+      "Mario Montaño Camacho",
+      "Richmond Baiden",
+      "Christian Ayandokun",
+      "Jakub Sedláček"
+    ],
+    [
+      "Toni Johannessen Amengual",
+      "Antonio Pérez Barros",
+      "Timo Jakobi",
+      "Ben Pape",
+      "Regin SGA Stergakis",
+      "Vladimir Mbassi",
+      "Corentin Clément"
+    ]
+  ],
+  "not_in_video": [
+    "Aaron Blackmore",
+    "Alexander Örn Kárason",
+    "Bohdan Radysh",
+    "Bruno Santos",
+    "Cian Madden",
+    "Colin Morales",
+    "Daniel Emil Ussing",
+    "Emil Norling",
+    "Gordan Klasić",
+    "Harrison Asena Kidaha",
+    "Jacob Slump",
+    "Jaka Pikl",
+    "Jakub Bellak",
+    "Jonathan Celis",
+    "Karlo Mikešić",
+    "Kenneth Nwaezeigwe",
+    "Luigi Barone",
+    "Maksym Skrypkin",
+    "Margus Silbaum",
+    "Matej Šalić",
+    "Patryk Szeliga",
+    "Rudi Starc",
+    "Soeren Glent-Madsen",
+    "Szilárd Bereczki-Király",
+    "Tamás Temesvári",
+    "Thomas Jost #1",
+    "Uroš Pihler",
+    "Valentino Maraš",
+    "Viktor Samúelsson",
+    "Áron Hegedűs #1"
+  ],
+  "tie_notes": [
+    "vague 1, round 1 : égalité à 192.5 kg entre Richmond Baiden, Christian Ayandokun → ordre observé",
+    "vague 1, round 2 : égalité à 190 kg entre Sil Maris, Richard van Bezooijen → ordre observé",
+    "vague 1, round 2 : égalité à 200 kg entre Richmond Baiden, Christian Ayandokun → ordre observé",
+    "vague 1, round 3 : égalité à 192.5 kg entre Sil Maris, Richard van Bezooijen → ordre observé",
+    "vague 1, round 3 : égalité à 205 kg entre Richmond Baiden, Christian Ayandokun → ordre observé",
+    "vague 2, round 2 : égalité à 187.5 kg entre Timo Jakobi, Ben Pape → ordre observé",
+    "vague 2, round 3 : égalité à 192.5 kg entre Timo Jakobi, Ben Pape → ordre observé"
+  ],
+  "unmatched_detections": [
+    37.0,
+    44.0
+  ],
+  "unmatched_opl": [
+    {
+      "athlete": "Toni Johannessen Amengual",
+      "attempt": 3.0
+    }
+  ]
+}

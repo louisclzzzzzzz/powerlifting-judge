@@ -1,0 +1,117 @@
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 47 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/opl_attempts_F47.csv --lift Deadlift --cached
+5 athlètes, 15 essais → data/annotations/videos/-0uLQyV32dg/deadlift/opl_attempts_F47.csv
+résultats : {'good': 14, 'no_lift': 1}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.opl_results --meet ipf/2605 --sex F --weight-class 52 --division Masters 1 --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/opl_attempts_F52.csv --lift Deadlift --cached
+9 athlètes, 27 essais → data/annotations/videos/-0uLQyV32dg/deadlift/opl_attempts_F52.csv
+résultats : {'good': 21, 'no_lift': 6}
+source : opl-data raw (copie locale) @ None
+incohérences : aucune
+$ src.read_scoreboard --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/-0uLQyV32dg.mp4 --config /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/scoreboard.yaml --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/banners_ocr.csv
+#1 2:07:22.40 'JOHANNA AREVALO' essai 1 @ 95.0 [current,empty,empty]
+#2 2:08:19.87 'HATSUMI INUI' essai 1 @ 115.0 [current,empty,empty]
+#3 2:09:14.97 'KANA KOYAMA' essai 1 @ 120.0 [current,empty,empty]
+#5 2:10:40.97 'KATIE PASKIN' essai 1 @ 127.5 [current,empty,empty]
+#6 2:11:39.47 'BECKY REVALK' essai 1 @ 130.0 [current,empty,empty]
+#7 2:12:18.80 'MARTINA PISANO' essai 1 @ 137.5 [current,empty,empty]
+#8 2:13:02.60 'THAO PHAM' essai 1 @ 137.5 [current,empty,empty]
+#9 2:13:47.27 'TIFFANY TRAN' essai 1 @ 140.0 [current,empty,empty]
+#10 2:14:43.83 'CLAUDIA SHERMAN' essai 1 @ 140.0 [current,empty,empty]
+#11 2:15:16.77 'YUKA UENO' essai 1 @ 140.0 [current,empty,empty]
+#12 2:16:07.10 'MEGUMI SAITO' essai 1 @ 145.0 [current,empty,empty]
+#13 2:16:58.27 'ELISA GUIDI' essai 1 @ 150.0 [current,empty,empty]
+#14 2:18:12.63 'STEPHANIE KEAN' essai 1 @ 162.5 [current,empty,empty]
+#15 2:19:25.77 'JOHANNA AREVALO' essai 2 @ 102.5 [good,current,empty]
+#16 2:20:33.77 'HATSUMI INUI' essai 2 @ 122.5 [good,current,empty]
+#17 2:21:21.07 'BRITT KAPTEINA' essai 2 @ 130.0 [good,current,empty]
+#18 2:22:13.87 'KANA KOYAMA' essai 2 @ 130.0 [good,current,empty]
+#19 2:22:59.90 'KATIE PASKIN' essai 2 @ 135.0 [good,current,empty]
+#20 2:23:35.57 'BECKY REVALK' essai 2 @ 137.5 [good,current,empty]
+#21 2:24:14.30 'MARTINA PISANO' essai 2 @ 145.0 [good,current,empty]
+#22 2:24:54.93 'TIFFANY TRAN' essai 2 @ 145.0 [no_lift,current,empty]
+#23 2:25:49.67 'THAO PHAM' essai 2 @ 147.5 [good,current,empty]
+#24 2:26:42.50 'CLAUDIA SHERMAN' essai 2 @ 150.0 [good,current,empty]
+#25 2:27:21.67 'YUKA UENO' essai 2 @ 150.0 [good,current,empty]
+#26 2:28:10.90 'MEGUMI SAITO' essai 2 @ 155.0 [good,current,empty]
+#27 2:29:00.90 'ELISA GUIDI' essai 2 @ 160.0 [good,current,empty]
+#28 2:30:17.87 'STEPHANIE KEAN' essai 2 @ 167.5 [good,current,empty]
+#29 2:31:19.77 'JOHANNA AREVALO' essai 3 @ 107.5 [good,good,current]
+#30 2:32:27.57 'HATSUMI INUI' essai 3 @ 125.0 [good,good,current]
+#31 2:33:19.00 'BRITT KAPTEINA' essai 3 @ 135.0 [good,good,current]
+#32 2:34:28.10 'KATIE PASKIN' essai 3 @ 137.5 [good,good,current]
+#33 2:35:30.90 'KANA KOYAMA' essai 3 @ 140.0 [good,good,current]
+#34 2:36:27.10 'TIFFANY TRAN' essai 3 @ 145.0 [no_lift,no_lift,current]
+#35 2:37:15.93 'BECKY REVALK' essai 3 @ 145.0 [good,good,current]
+#36 2:37:53.00 'MARTINA PISANO' essai 3 @ 147.5 [good,good,current]
+#37 2:38:55.07 'THAO PHAM' essai 3 @ 152.5 [good,no_lift,current]
+#38 2:39:56.97 'CLAUDIA SHERMAN' essai 3 @ 160.0 [good,good,current]
+#39 2:40:43.00 'YUKA UENO' essai 3 @ 160.0 [good,good,current]
+#40 2:41:46.00 'MEGUMI SAITO' essai 3 @ 163.0 [good,good,current]
+#41 2:43:02.03 'ELISA GUIDI' essai 3 @ 165.0 [good,good,current]
+#42 2:43:56.43 'STEPHANIE KEAN' essai 3 @ 172.5 [good,good,current]
+→ /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/banners_ocr.csv (41/42 lus)
+$ src.align --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/verdicts_detected.csv --opl /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/opl_attempts.csv --banners /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/banners_ocr.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/aligned.csv --video-url https://www.youtube.com/watch?v=-0uLQyV32dg
+vagues : [14] athlètes → 42 essais OPL attendus ; 42 verdicts détectés
+  vague 1 : Johanna Arevalo, Hatsumi Inui, Kana Koyama, Katie Paskin, Becky Revalk, Martina Pisano, Thao Pham #1, Tiffany Tran #1, Claudia Sherman, Yuka Ueno, Megumi Saito, Elisa Guidi, Stef Kean, Britt Kapteina
+alignés : 42 ; confiance < 0.8 : 1
+accord détection ↔ OPL : 41/42 = 97.6%
+cases du bandeau ↔ OPL : 28/28
+  désaccord #9 2:13:47.27 Tiffany Tran #1 essai 1 : WRW/nan → OPL no_lift, bandeau no_lift
+  note : vague 1, round 1 : égalité à 137.5 kg entre Martina Pisano, Thao Pham #1 → ordre observé
+  note : vague 1, round 1 : égalité à 140 kg entre Tiffany Tran #1, Claudia Sherman, Yuka Ueno → ordre observé
+  note : vague 1, round 2 : égalité à 130 kg entre Britt Kapteina, Kana Koyama → ordre observé
+  note : vague 1, round 2 : égalité à 145 kg entre Martina Pisano, Tiffany Tran #1 → ordre observé
+  note : vague 1, round 2 : égalité à 150 kg entre Claudia Sherman, Yuka Ueno → ordre observé
+  note : vague 1, round 3 : égalité à 145 kg entre Tiffany Tran #1, Becky Revalk → ordre observé
+  note : vague 1, round 3 : égalité à 160 kg entre Claudia Sherman, Yuka Ueno → ordre observé
+→ data/annotations/videos/-0uLQyV32dg/deadlift/aligned.csv, data/annotations/videos/-0uLQyV32dg/deadlift/aligned.summary.json
+$ src.make_clips --video /Users/louiscluzel/Projets/vlm-power/pl-judge/data/raw/-0uLQyV32dg.mp4 --overlay /Users/louiscluzel/Projets/vlm-power/pl-judge/configs/broadcasts/reno2026/overlay_roi.yaml --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/verdicts_detected.csv --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/clips.csv --prefix dl --preset veryfast
+-0uLQyV32dg_dl_001  2:06:57.40 → 2:07:21.40  (24.0 s, pre)
+-0uLQyV32dg_dl_002  2:07:54.88 → 2:08:18.88  (24.0 s, pre)
+-0uLQyV32dg_dl_003  2:08:49.98 → 2:09:13.98  (24.0 s, pre)
+-0uLQyV32dg_dl_004  2:09:20.58 → 2:09:44.58  (24.0 s, pre)
+-0uLQyV32dg_dl_005  2:10:15.98 → 2:10:39.98  (24.0 s, pre)
+-0uLQyV32dg_dl_006  2:11:14.48 → 2:11:38.48  (24.0 s, pre)
+-0uLQyV32dg_dl_007  2:11:53.80 → 2:12:17.80  (24.0 s, pre)
+-0uLQyV32dg_dl_008  2:12:37.60 → 2:13:01.60  (24.0 s, pre)
+-0uLQyV32dg_dl_009  2:13:22.28 → 2:13:46.28  (24.0 s, pre)
+-0uLQyV32dg_dl_010  2:14:18.83 → 2:14:42.83  (24.0 s, pre)
+-0uLQyV32dg_dl_011  2:14:51.78 → 2:15:15.78  (24.0 s, pre)
+-0uLQyV32dg_dl_012  2:15:42.10 → 2:16:06.10  (24.0 s, pre)
+-0uLQyV32dg_dl_013  2:16:33.28 → 2:16:57.28  (24.0 s, pre)
+-0uLQyV32dg_dl_014  2:17:47.63 → 2:18:11.63  (24.0 s, pre)
+-0uLQyV32dg_dl_015  2:19:00.78 → 2:19:24.78  (24.0 s, pre)
+-0uLQyV32dg_dl_016  2:20:08.78 → 2:20:32.78  (24.0 s, pre)
+-0uLQyV32dg_dl_017  2:20:56.08 → 2:21:20.08  (24.0 s, pre)
+-0uLQyV32dg_dl_018  2:21:48.88 → 2:22:12.88  (24.0 s, pre)
+-0uLQyV32dg_dl_019  2:22:34.90 → 2:22:58.90  (24.0 s, pre)
+-0uLQyV32dg_dl_020  2:23:10.58 → 2:23:34.58  (24.0 s, pre)
+-0uLQyV32dg_dl_021  2:23:49.30 → 2:24:13.30  (24.0 s, pre)
+-0uLQyV32dg_dl_022  2:24:29.93 → 2:24:53.93  (24.0 s, pre)
+-0uLQyV32dg_dl_023  2:25:24.68 → 2:25:48.68  (24.0 s, pre)
+-0uLQyV32dg_dl_024  2:26:17.50 → 2:26:41.50  (24.0 s, pre)
+-0uLQyV32dg_dl_025  2:26:56.68 → 2:27:20.68  (24.0 s, pre)
+-0uLQyV32dg_dl_026  2:27:45.90 → 2:28:09.90  (24.0 s, pre)
+-0uLQyV32dg_dl_027  2:28:35.90 → 2:28:59.90  (24.0 s, pre)
+-0uLQyV32dg_dl_028  2:29:52.88 → 2:30:16.88  (24.0 s, pre)
+-0uLQyV32dg_dl_029  2:30:54.78 → 2:31:18.78  (24.0 s, pre)
+-0uLQyV32dg_dl_030  2:32:02.58 → 2:32:26.58  (24.0 s, pre)
+-0uLQyV32dg_dl_031  2:32:54.00 → 2:33:18.00  (24.0 s, pre)
+-0uLQyV32dg_dl_032  2:34:03.10 → 2:34:27.10  (24.0 s, pre)
+-0uLQyV32dg_dl_033  2:35:05.90 → 2:35:29.90  (24.0 s, pre)
+-0uLQyV32dg_dl_034  2:36:02.10 → 2:36:26.10  (24.0 s, pre)
+-0uLQyV32dg_dl_035  2:36:50.93 → 2:37:14.93  (24.0 s, pre)
+-0uLQyV32dg_dl_036  2:37:28.00 → 2:37:52.00  (24.0 s, pre)
+-0uLQyV32dg_dl_037  2:38:30.08 → 2:38:54.08  (24.0 s, pre)
+-0uLQyV32dg_dl_038  2:39:31.98 → 2:39:55.98  (24.0 s, pre)
+-0uLQyV32dg_dl_039  2:40:18.00 → 2:40:42.00  (24.0 s, pre)
+-0uLQyV32dg_dl_040  2:41:21.00 → 2:41:45.00  (24.0 s, pre)
+-0uLQyV32dg_dl_041  2:42:37.03 → 2:43:01.03  (24.0 s, pre)
+-0uLQyV32dg_dl_042  2:43:31.43 → 2:43:55.43  (24.0 s, pre)
+→ data/annotations/videos/-0uLQyV32dg/deadlift/clips.csv (42 clips, 16.8 min)
+$ src.build_dataset --clips /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/clips_aligned.csv --aligned /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/aligned.csv --verdicts /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/verdicts_detected.csv --lift deadlift --out /Users/louiscluzel/Projets/vlm-power/pl-judge/data/annotations/videos/-0uLQyV32dg/deadlift/lifts.csv
+42 clips → data/annotations/videos/-0uLQyV32dg/deadlift/lifts.csv
+result : {'good': 35, 'no_lift': 7}  (refusés : 7/42 = 17%)
+reason : {'none': 35, 'autre_faute_ou_essai_non_termine': 4, 'unknown': 1, 'autre_faute_ou_essai_non_termine|redescente_ou_appui_cuisses': 1, 'verrouillage_final': 1}
+confidence min : 0.300
