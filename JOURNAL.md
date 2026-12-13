@@ -1159,3 +1159,36 @@ pas de nouveau téléchargement (23 vidéos encore dans `data/raw/`), moments cl
   Malaga 2025 (2), Croatie 2024, Tartu 2023. Les désaccords sont écartés à la fusion (« incertains »).
 - **04:13** Pose terminée (`logs/lift_pose.done`) : 2 338 clips, aucun manquant. La file
   `queue_lift_post.sh` démarre (fusion, variables, évaluation, V-JEPA).
+- **04:17** Évaluation squelette sur les jeux complets (`data/predictions/lift_eval__<lift>.*`,
+  `logs/lift_eval_<lift>.log`). AUC refus contre valides, IC 95 % bootstrap sur les athlètes :
+  - **bench** (1 169 essais, 210 refus dont 177 « jaune seul », 5 rouges, 18 bleus ; cycle trouvé 81 %) :
+    n° d'essai seul 0,785 [0,76 ; 0,81] ; contexte (essai, charge relative, saut, échec précédent)
+    0,80 ; squelette seul 0,785 (CV athlète) / 0,71 (CV retransmission) ; **squelette + contexte
+    0,85 [0,82 ; 0,88] (CV athlète) / 0,80 [0,77 ; 0,84] (CV retransmission)**. Essais que le
+    squelette voit terminés (713, 98 refus) : 0,85 / 0,79. Meilleure variable seule : angle du coude
+    en fin de poussée (AUC 0,76 ; bras non verrouillés ou barre pas remontée). Un arbitre seul :
+    précision équilibrée 0,95 ;
+  - **deadlift** (1 160 essais, 192 refus dont 138 « jaune seul », 27 avec rouge, 27 avec bleu ; cycle
+    trouvé 82 %) : n° d'essai 0,785 ; contexte 0,78 ; squelette seul 0,75 / 0,74 ; **squelette +
+    contexte 0,83 (CV athlète) / 0,84 (CV retransmission)**. Variables seules alignées sur le
+    règlement : refus rouges (verrouillage) → angle du genou au sommet (AUC 0,65) ; refus bleus
+    (appui sur les cuisses) → genou qui se replie pendant la montée (0,65). Un arbitre seul : 0,94 ;
+  - comme au squat, le numéro d'essai porte déjà beaucoup (les 3es essais ratent plus) ; le
+    squelette ajoute ~0,05 d'AUC au contexte. Rouge et bleu : trop peu de refus pour conclure.
+- **04:17** Commit local `76f2052` (code, configurations, jeux, prédictions ; pas les fichiers
+  d'autres sessions : `depth_eval__squats_v7*`, `archive_depth_review_2026-12-12/`).
+- **04:53 → 05:34** File `queue_lift_post.sh` terminée (`logs/queue_lift_post.done`). Extraction
+  V-JEPA 2 ViT-L : ~30 min par mouvement (1,3 s par clip). Sondes (`logs/lift_vjepa_probe_*.log`,
+  moyenne temporelle, C = 0,1 fixé d'avance) :
+  - bench : AUC 0,81 (une athlète laissée dehors), 0,63 (une retransmission laissée dehors) ;
+  - deadlift : 0,78 et 0,62. « Moyenne + max » donne +0,02 à +0,05, non retenu (choix après coup).
+  Même schéma qu'au squat : V-JEPA apprend la retransmission plus que le geste.
+- **05:35** Évaluation relancée avec V-JEPA et la fusion (`logs/lift_eval_<lift>_vjepa.log`, écrase les
+  sorties de 04:17, régénérables). Écart d'AUC apparié « squelette + contexte » − contexte :
+  - bench : +0,05 [+0,03 ; +0,08] en CV athlète, **+0,00 [−0,02 ; +0,03] en CV retransmission** ;
+  - deadlift : +0,05 [+0,03 ; +0,08] et **+0,06 [+0,04 ; +0,09]** ;
+  - fusion (rangs squelette + contexte et V-JEPA) : bench 0,87 [0,84 ; 0,91] en CV athlète, 0,78 en
+    CV retransmission ; deadlift 0,85 et 0,78.
+- **05:38** Documents : `REPORT.md` § 8 (données, méthodes, résultats, limites), figure
+  `docs/img/lift_auc.png` (`lift_features.py figure`), `DONNEES.md` § 5.5, statut du `README.md`,
+  `CLAUDE.md` (périmètre trois mouvements, nouveaux modules).

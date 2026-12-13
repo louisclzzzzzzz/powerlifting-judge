@@ -283,3 +283,103 @@ Clips où le genou de la personne choisie ne descend jamais sous 130° (mauvaise
 - Essais non terminés (5 cartons jaunes) : la règle « non terminé » en attrape 4, sans aucun faux
   refus. Toutes règles réunies : précision équilibrée 0,76 ; régression logistique (CV athlète,
   21 groupes) : 0,72 / AUC 0,72. Échantillon petit : intervalles larges.
+
+## 8. Développé couché et soulevé de terre (13 déc. 2026)
+
+Même chaîne que le squat, appliquée aux deux autres mouvements des **23 vidéos** encore sur le
+disque (7 retransmissions : Reno 2026 ×17, Malte 2026, Malte juniors 2024, Commonwealth 2026,
+Malaga 2025 ×2, Croatie 2024, Tartu 2023). Commandes : [README](README.md), section « Développé
+couché et soulevé de terre ». Journal détaillé : [JOURNAL.md](JOURNAL.md), 13 déc.
+
+### 8.1 Données
+
+| | Bench (`bench_v1.csv`) | Deadlift (`deadlift_v1.csv`) |
+|---|---|---|
+| Essais / athlètes | 1 170 / 383 | 1 163 / 381 |
+| Accord lumières ↔ OPL (avant fusion) | 1 162 / 1 174 (99,0 %) | 1 147 / 1 164 (98,5 %) |
+| Valides / refus | 959 / 210 (18 %) | 968 / 192 (17 %) |
+| Refus « jaune seul » | 177 | 138 |
+| Refus avec carton rouge / bleu | 5 / 18 | 27 / 27 |
+| Décisions inversées par le jury | 10 | 19 |
+| Cycle trouvé par le squelette | 81 % | 82 % |
+
+- Motifs : règlement IPF 2025 (art. 2.9, 4.2, 4.3), section `bench` / `deadlift` de
+  `configs/card_mapping.yaml`, marquée `a_verifier` (lu sur le texte extrait, pas relu à la main).
+- Les refus sont surtout jaunes : au bench, le jaune couvre les signaux (pause), les fessiers, les
+  pieds, les suiveurs et l'essai non terminé. Il n'y a pas assez de refus rouges ou bleus pour un
+  juge par motif comme la profondeur au squat (§ 7 et `PLAN_PROFONDEUR.md`).
+- Pas de revue manuelle : les moments clés (début, point bas ou verrouillage, fin) viennent du
+  squelette. Contrôle visuel par planches (`data/frames/lift_sheets/`), pas de mesure d'erreur.
+
+### 8.2 Méthodes
+
+- **Contexte** : numéro d'essai, charge relative au 1er essai, saut de charge, échec de l'essai
+  précédent. Tout est connu avant l'essai.
+- **Squelette** : pose 2D de toutes les personnes (YOLOX + RTMPose, CoreML), choix de l'athlète par
+  Viterbi, ~25 variables par mouvement (bench : hauteur de barre, pause, vitesses, arrêts, angle des
+  coudes, asymétrie, hanches, tête, pieds, mains des pareurs ; deadlift : montée, arrêts, tenue,
+  redescente, angles du genou et de la hanche au sommet, genou qui se replie, pieds). Arbres boostés
+  et régression logistique.
+- **V-JEPA 2 ViT-L** gelé + sonde logistique (moyenne temporelle, C = 0,1 fixé d'avance), sur le
+  segment du mouvement donné par le squelette (sinon fenêtre fixe), comme au squat.
+- **Fusion** : moyenne des rangs « squelette + contexte » et V-JEPA.
+- Validation croisée par athlète (10 plis groupés ; V-JEPA : une athlète laissée dehors) et par
+  retransmission (une laissée dehors). IC à 95 % par bootstrap sur les athlètes, écarts appariés.
+- Script : `src/lift_features.py evaluate` ; sorties `data/predictions/lift_eval__<lift>.*`.
+
+### 8.3 Résultats
+
+AUC refus contre valides, tous les refus (IC 95 %) :
+
+| | Bench, CV athlète | Bench, CV retransmission | Deadlift, CV athlète | Deadlift, CV retransmission |
+|---|---|---|---|---|
+| N° d'essai seul | 0,785 [0,76 ; 0,81] | 0,785 | 0,785 [0,75 ; 0,81] | 0,785 |
+| Contexte | 0,80 [0,77 ; 0,83] | 0,80 | 0,78 [0,75 ; 0,81] | 0,78 |
+| Squelette seul | 0,785 | 0,71 | 0,75 | 0,74 |
+| **Squelette + contexte** | **0,85 [0,82 ; 0,88]** | 0,80 [0,77 ; 0,84] | **0,83 [0,80 ; 0,87]** | **0,84 [0,80 ; 0,87]** |
+| V-JEPA 2 + sonde | 0,81 [0,77 ; 0,85] | 0,63 [0,59 ; 0,68] | 0,78 [0,73 ; 0,82] | 0,62 [0,58 ; 0,67] |
+| Fusion | **0,87 [0,84 ; 0,91]** | 0,78 | 0,85 [0,81 ; 0,88] | 0,78 |
+| Un arbitre seul (précision équilibrée) | 0,95 | | 0,94 | |
+
+![AUC par mouvement](docs/img/lift_auc.png)
+
+Ce que le squelette ajoute au contexte (écart d'AUC apparié, IC 95 %) :
+
+| | Bench | Deadlift |
+|---|---|---|
+| CV athlète | +0,05 [+0,03 ; +0,08] | +0,05 [+0,03 ; +0,08] |
+| CV retransmission | **+0,00 [−0,02 ; +0,03]** | +0,06 [+0,04 ; +0,09] |
+
+- **Le numéro d'essai fait déjà 0,785** pour les deux mouvements : les 3es essais, plus lourds,
+  ratent plus. Comme au squat, l'AUC globale ne doit pas se lire seule.
+- **Deadlift : le squelette apporte un gain modeste mais stable**, y compris sur une retransmission
+  jamais vue (+0,06). Les variables seules qui ressortent sont celles du règlement : angle du genou
+  au sommet pour les refus rouges (verrouillage, AUC 0,65), genou qui se replie pendant la montée
+  pour les refus bleus (appui sur les cuisses, 0,65), arrêts pendant la montée (0,61).
+- **Bench : le gain ne se transfère pas d'une retransmission à l'autre.** Reno fait 68 % des essais ;
+  sans Reno, il reste 380 essais pour apprendre, filmés autrement (multicaméra à Malte, caméra basse
+  et pareurs devant l'athlète au Commonwealth). La meilleure variable seule est l'angle du coude en
+  fin de poussée (0,76 : bras non verrouillés ou barre pas remontée).
+- **V-JEPA reproduit le schéma du squat** : correct au sein d'une retransmission (bench 0,81), il
+  s'effondre sur une retransmission inconnue (0,62-0,63, sous le numéro d'essai). Il apprend le
+  décor plus que le geste. La fusion aide en CV athlète (bench +0,08 sur le contexte) mais pas en CV
+  retransmission.
+- **Essais terminés selon le squelette** (barre revenue bras tendus au bench, hanches en haut au
+  deadlift ; 98 et 104 refus restent) : mêmes conclusions (bench 0,85 / 0,79 ; deadlift 0,82 / 0,83
+  pour squelette + contexte). Le gain ne vient donc pas seulement des barres bloquées.
+- Refus rouges et bleus pris à part : intervalles trop larges (5 à 27 refus) pour conclure.
+- Distance à l'humain : la meilleure précision équilibrée est 0,76-0,78, contre 0,94-0,95 pour un
+  arbitre seul.
+
+### 8.4 Limites
+
+- **Pause au bench** : le squelette 2D à 10 images/s ne la voit que sur 53 % des essais valides
+  (barre à moins de 12 % de sa course pendant au moins 0,3 s). La pause, faute fréquente du jaune,
+  reste hors de portée.
+- **Moments clés automatiques**, non vérifiés essai par essai : 19 % (bench) et 18 % (deadlift) des
+  clips n'ont pas de cycle trouvé ; V-JEPA prend alors une fenêtre fixe (`moments_source`).
+- **Motifs jaunes indistincts** : le badge de Reno ne donne que la couleur du carton ; « essai non
+  terminé » et « pause non respectée » sont mélangés.
+- **Correspondance carton → motif** non relue par un humain (`a_verifier: true`).
+- **Une retransmission domine** (Reno, masters) : les chiffres par retransmission
+  (`lift_eval__<lift>.summary.json`, `par_retransmission`) portent sur 25 à 108 essais ailleurs.

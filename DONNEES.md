@@ -361,6 +361,26 @@ Sonnet 5.5 à la place de Gemini (1744 essais). Juge = moyenne V-JEPA recadré +
 - Claude Sonnet 5.5 en **juge** zero-shot (30 clips revus, 15 / 15) : AUC 0,56, précision équilibrée 0,50,
   1 refus retrouvé sur 15. Comme Qwen : un VLM sait localiser les moments, pas arbitrer.
 
+### 5.5 Développé couché et soulevé de terre (13 décembre 2026)
+
+Détail : [REPORT.md](REPORT.md) § 8 et `JOURNAL.md` (13 déc.).
+
+| | Bench | Deadlift |
+|---|---|---|
+| Jeu | `bench_v1.csv` : 1 170 essais, 383 athlètes, 210 refus | `deadlift_v1.csv` : 1 163 essais, 381 athlètes, 192 refus |
+| Moments pour V-JEPA | `bench_v1_moments.csv` (squelette 935, fenêtre fixe 235) | `deadlift_v1_moments.csv` (943 / 220) |
+| Clips | `data/clips/<id>_bp_NNN.mp4` | `data/clips/<id>_dl_NNN.mp4` (2 441 clips en tout, 13 Go) |
+| Pose 2D | `data/features/pose_lift/` (2 338 clips, 414 Mo) | idem |
+| Variables | `data/features/lift_features__bench.csv` | `lift_features__deadlift.csv` |
+| V-JEPA 2 | `data/features/vjepa2/vitl/<clip>.npz` | idem |
+| AUC n° d'essai seul | 0,785 | 0,785 |
+| AUC squelette + contexte (CV athlète / retransmission) | 0,85 / 0,80 | 0,83 / 0,84 |
+| AUC V-JEPA 2 + sonde (CV athlète / retransmission) | 0,81 / 0,63 | 0,78 / 0,62 |
+| Un arbitre seul (précision équilibrée) | 0,95 | 0,94 |
+
+Prédictions : `data/predictions/lift_eval__<lift>.{csv,oof.csv,gains.csv,variables.csv,summary.json}`,
+`vjepa2_probe__vitl__<lift>_v1_moments__cv-{athlete,broadcast}.*`. Figure : `docs/img/lift_auc.png`.
+
 ## 6. Limites à garder en tête
 
 - **Déséquilibre** : 22 % de refus ; la précision brute (78 % en prédisant toujours `good`) est

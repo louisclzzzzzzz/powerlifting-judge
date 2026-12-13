@@ -1,0 +1,492 @@
+{
+  "run": "vjepa2_probe__vitl__deadlift_v1_moments__cv-broadcast",
+  "model": "facebook/vjepa2-vitl-fpc64-256",
+  "n_clips": 1163,
+  "n_athletes": 381,
+  "class_balance_official": {
+    "good": 968,
+    "no_lift": 192,
+    "unknown": 3
+  },
+  "class_balance_lights": {
+    "good": 971,
+    "no_lift": 192
+  },
+  "dataset": "deadlift_v1_moments.csv",
+  "cv": "leave-one-broadcast-out",
+  "Cs": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "results": [
+    {
+      "target": "official",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.835,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 0.0,
+      "recall_good": 1.0
+    },
+    {
+      "target": "official",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.647,
+      "balanced_accuracy": 0.657,
+      "auc": 0.655,
+      "recall_no_lift": 0.672,
+      "recall_good": 0.643
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.521,
+      "balanced_accuracy": 0.594,
+      "auc": 0.659,
+      "recall_no_lift": 0.703,
+      "recall_good": 0.485
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.535,
+      "balanced_accuracy": 0.59,
+      "auc": 0.623,
+      "recall_no_lift": 0.672,
+      "recall_good": 0.508
+    },
+    {
+      "target": "official",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.552,
+      "balanced_accuracy": 0.583,
+      "auc": 0.612,
+      "recall_no_lift": 0.63,
+      "recall_good": 0.537
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.564,
+      "balanced_accuracy": 0.595,
+      "auc": 0.686,
+      "recall_no_lift": 0.641,
+      "recall_good": 0.549
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.583,
+      "balanced_accuracy": 0.587,
+      "auc": 0.672,
+      "recall_no_lift": 0.594,
+      "recall_good": 0.581
+    },
+    {
+      "target": "official",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.606,
+      "balanced_accuracy": 0.605,
+      "auc": 0.668,
+      "recall_no_lift": 0.604,
+      "recall_good": 0.607
+    },
+    {
+      "target": "lights_majority",
+      "features": "majority_class",
+      "C": NaN,
+      "accuracy": 0.835,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5,
+      "recall_no_lift": 0.0,
+      "recall_good": 1.0
+    },
+    {
+      "target": "lights_majority",
+      "features": "segment_duration_only",
+      "C": 1.0,
+      "accuracy": 0.651,
+      "balanced_accuracy": 0.663,
+      "auc": 0.661,
+      "recall_no_lift": 0.682,
+      "recall_good": 0.645
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.01,
+      "accuracy": 0.508,
+      "balanced_accuracy": 0.593,
+      "auc": 0.665,
+      "recall_no_lift": 0.719,
+      "recall_good": 0.467
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 0.1,
+      "accuracy": 0.502,
+      "balanced_accuracy": 0.564,
+      "auc": 0.619,
+      "recall_no_lift": 0.656,
+      "recall_good": 0.472
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean",
+      "C": 1.0,
+      "accuracy": 0.523,
+      "balanced_accuracy": 0.564,
+      "auc": 0.603,
+      "recall_no_lift": 0.625,
+      "recall_good": 0.503
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.01,
+      "accuracy": 0.58,
+      "balanced_accuracy": 0.61,
+      "auc": 0.698,
+      "recall_no_lift": 0.656,
+      "recall_good": 0.564
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 0.1,
+      "accuracy": 0.621,
+      "balanced_accuracy": 0.62,
+      "auc": 0.679,
+      "recall_no_lift": 0.62,
+      "recall_good": 0.621
+    },
+    {
+      "target": "lights_majority",
+      "features": "mean+max",
+      "C": 1.0,
+      "accuracy": 0.62,
+      "balanced_accuracy": 0.607,
+      "auc": 0.674,
+      "recall_no_lift": 0.589,
+      "recall_good": 0.626
+    }
+  ],
+  "by_broadcast_official": {
+    "p_official__mean__C0.01": {
+      "reno2026": {
+        "accuracy": 0.393,
+        "balanced_accuracy": 0.59,
+        "auc": 0.704,
+        "recall_no_lift": 0.872,
+        "recall_good": 0.309
+      },
+      "malta2026": {
+        "accuracy": 0.889,
+        "balanced_accuracy": 0.731,
+        "auc": 0.873,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.962
+      },
+      "croatia2024": {
+        "accuracy": 0.917,
+        "balanced_accuracy": 0.833,
+        "auc": 0.812,
+        "recall_no_lift": 0.714,
+        "recall_good": 0.951
+      },
+      "malaga2025": {
+        "accuracy": 0.697,
+        "balanced_accuracy": 0.63,
+        "auc": 0.669,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.759
+      },
+      "commonwealth2026": {
+        "accuracy": 0.808,
+        "balanced_accuracy": 0.485,
+        "auc": 0.646,
+        "recall_no_lift": 0.0,
+        "recall_good": 0.969
+      },
+      "tartu2023": {
+        "accuracy": 0.731,
+        "balanced_accuracy": 0.65,
+        "auc": 0.708,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.8
+      },
+      "maltajr2024": {
+        "accuracy": 0.712,
+        "balanced_accuracy": 0.654,
+        "auc": 0.752,
+        "recall_no_lift": 0.538,
+        "recall_good": 0.769
+      }
+    },
+    "p_official__mean__C0.1": {
+      "reno2026": {
+        "accuracy": 0.414,
+        "balanced_accuracy": 0.592,
+        "auc": 0.665,
+        "recall_no_lift": 0.846,
+        "recall_good": 0.339
+      },
+      "malta2026": {
+        "accuracy": 0.905,
+        "balanced_accuracy": 0.741,
+        "auc": 0.874,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.981
+      },
+      "croatia2024": {
+        "accuracy": 0.875,
+        "balanced_accuracy": 0.631,
+        "auc": 0.793,
+        "recall_no_lift": 0.286,
+        "recall_good": 0.976
+      },
+      "malaga2025": {
+        "accuracy": 0.688,
+        "balanced_accuracy": 0.676,
+        "auc": 0.691,
+        "recall_no_lift": 0.654,
+        "recall_good": 0.699
+      },
+      "commonwealth2026": {
+        "accuracy": 0.821,
+        "balanced_accuracy": 0.492,
+        "auc": 0.568,
+        "recall_no_lift": 0.0,
+        "recall_good": 0.985
+      },
+      "tartu2023": {
+        "accuracy": 0.731,
+        "balanced_accuracy": 0.592,
+        "auc": 0.679,
+        "recall_no_lift": 0.333,
+        "recall_good": 0.85
+      },
+      "maltajr2024": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.603,
+        "auc": 0.761,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.897
+      }
+    },
+    "p_official__mean__C1": {
+      "reno2026": {
+        "accuracy": 0.447,
+        "balanced_accuracy": 0.598,
+        "auc": 0.633,
+        "recall_no_lift": 0.812,
+        "recall_good": 0.384
+      },
+      "malta2026": {
+        "accuracy": 0.905,
+        "balanced_accuracy": 0.741,
+        "auc": 0.885,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.981
+      },
+      "croatia2024": {
+        "accuracy": 0.833,
+        "balanced_accuracy": 0.547,
+        "auc": 0.787,
+        "recall_no_lift": 0.143,
+        "recall_good": 0.951
+      },
+      "malaga2025": {
+        "accuracy": 0.661,
+        "balanced_accuracy": 0.632,
+        "auc": 0.689,
+        "recall_no_lift": 0.577,
+        "recall_good": 0.687
+      },
+      "commonwealth2026": {
+        "accuracy": 0.821,
+        "balanced_accuracy": 0.492,
+        "auc": 0.477,
+        "recall_no_lift": 0.0,
+        "recall_good": 0.985
+      },
+      "tartu2023": {
+        "accuracy": 0.654,
+        "balanced_accuracy": 0.483,
+        "auc": 0.675,
+        "recall_no_lift": 0.167,
+        "recall_good": 0.8
+      },
+      "maltajr2024": {
+        "accuracy": 0.769,
+        "balanced_accuracy": 0.615,
+        "auc": 0.728,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.923
+      }
+    },
+    "p_official__mean+max__C0.01": {
+      "reno2026": {
+        "accuracy": 0.45,
+        "balanced_accuracy": 0.61,
+        "auc": 0.752,
+        "recall_no_lift": 0.838,
+        "recall_good": 0.382
+      },
+      "malta2026": {
+        "accuracy": 0.905,
+        "balanced_accuracy": 0.741,
+        "auc": 0.85,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.981
+      },
+      "croatia2024": {
+        "accuracy": 0.896,
+        "balanced_accuracy": 0.702,
+        "auc": 0.767,
+        "recall_no_lift": 0.429,
+        "recall_good": 0.976
+      },
+      "malaga2025": {
+        "accuracy": 0.734,
+        "balanced_accuracy": 0.614,
+        "auc": 0.734,
+        "recall_no_lift": 0.385,
+        "recall_good": 0.843
+      },
+      "commonwealth2026": {
+        "accuracy": 0.833,
+        "balanced_accuracy": 0.531,
+        "auc": 0.655,
+        "recall_no_lift": 0.077,
+        "recall_good": 0.985
+      },
+      "tartu2023": {
+        "accuracy": 0.692,
+        "balanced_accuracy": 0.567,
+        "auc": 0.717,
+        "recall_no_lift": 0.333,
+        "recall_good": 0.8
+      },
+      "maltajr2024": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.603,
+        "auc": 0.795,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.897
+      }
+    },
+    "p_official__mean+max__C0.1": {
+      "reno2026": {
+        "accuracy": 0.485,
+        "balanced_accuracy": 0.62,
+        "auc": 0.741,
+        "recall_no_lift": 0.812,
+        "recall_good": 0.428
+      },
+      "malta2026": {
+        "accuracy": 0.889,
+        "balanced_accuracy": 0.731,
+        "auc": 0.848,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.962
+      },
+      "croatia2024": {
+        "accuracy": 0.833,
+        "balanced_accuracy": 0.547,
+        "auc": 0.732,
+        "recall_no_lift": 0.143,
+        "recall_good": 0.951
+      },
+      "malaga2025": {
+        "accuracy": 0.725,
+        "balanced_accuracy": 0.582,
+        "auc": 0.719,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.855
+      },
+      "commonwealth2026": {
+        "accuracy": 0.821,
+        "balanced_accuracy": 0.492,
+        "auc": 0.629,
+        "recall_no_lift": 0.0,
+        "recall_good": 0.985
+      },
+      "tartu2023": {
+        "accuracy": 0.769,
+        "balanced_accuracy": 0.675,
+        "auc": 0.679,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.85
+      },
+      "maltajr2024": {
+        "accuracy": 0.712,
+        "balanced_accuracy": 0.526,
+        "auc": 0.775,
+        "recall_no_lift": 0.154,
+        "recall_good": 0.897
+      }
+    },
+    "p_official__mean+max__C1": {
+      "reno2026": {
+        "accuracy": 0.506,
+        "balanced_accuracy": 0.625,
+        "auc": 0.734,
+        "recall_no_lift": 0.795,
+        "recall_good": 0.455
+      },
+      "malta2026": {
+        "accuracy": 0.905,
+        "balanced_accuracy": 0.781,
+        "auc": 0.85,
+        "recall_no_lift": 0.6,
+        "recall_good": 0.962
+      },
+      "croatia2024": {
+        "accuracy": 0.833,
+        "balanced_accuracy": 0.547,
+        "auc": 0.749,
+        "recall_no_lift": 0.143,
+        "recall_good": 0.951
+      },
+      "malaga2025": {
+        "accuracy": 0.761,
+        "balanced_accuracy": 0.619,
+        "auc": 0.722,
+        "recall_no_lift": 0.346,
+        "recall_good": 0.892
+      },
+      "commonwealth2026": {
+        "accuracy": 0.821,
+        "balanced_accuracy": 0.492,
+        "auc": 0.678,
+        "recall_no_lift": 0.0,
+        "recall_good": 0.985
+      },
+      "tartu2023": {
+        "accuracy": 0.808,
+        "balanced_accuracy": 0.7,
+        "auc": 0.667,
+        "recall_no_lift": 0.5,
+        "recall_good": 0.9
+      },
+      "maltajr2024": {
+        "accuracy": 0.788,
+        "balanced_accuracy": 0.628,
+        "auc": 0.763,
+        "recall_no_lift": 0.308,
+        "recall_good": 0.949
+      }
+    }
+  }
+}

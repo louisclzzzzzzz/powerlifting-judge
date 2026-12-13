@@ -4,9 +4,11 @@ Dataset de vidéos de squats de compétition de force athlétique (IPF), annoté
 **verdicts réels des arbitres** (lumières + cartons de motif), pour entraîner un modèle
 de fondation vidéo et un VLM capables de juger un mouvement et d'expliquer le verdict.
 
-> Statut : v0, prototype sur une seule vidéo (Mondial IPF Classic 2025, Chemnitz,
-> femmes −69 kg, groupe B). **30 squats validés à la main, dont 50 % refusés.**
-> Chiffres, cas d'échec et pistes pour plusieurs vidéos : [REPORT.md](REPORT.md).
+> Statut (13 déc. 2026) : les **trois mouvements** sont couverts. Squat : jeu `squats_v7.csv`
+> et juge de profondeur ([PLAN_PROFONDEUR.md](PLAN_PROFONDEUR.md), [DONNEES.md](DONNEES.md)).
+> Développé couché et soulevé de terre : 1 170 et 1 163 essais sur 23 vidéos (7 retransmissions),
+> juges squelette et V-JEPA 2 évalués ([REPORT.md](REPORT.md), § 8).
+> Historique : v0 = prototype sur une seule vidéo (30 squats validés à la main), § 1 à 6 du rapport.
 
 ## Principe
 
